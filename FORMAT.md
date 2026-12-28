@@ -31,8 +31,10 @@ One file per language, `languages/es.json` and `languages/fr.json`, made by `pyt
 
 ## A lesson
 
-Top level: `id`, `language`, `name`, `title`, `intro`, `credit`, `slots`, `words`, `dialogue`, `idea`, `builder`, `grammar`, `writing` with `writingLead` (Mandarin) or `spelling` (Spanish, French), `practiceRef`, `practice`, `test`.
+Top level: `id`, `language`, `name`, `title`, `intro`, `can`, `credit`, `slots`, `words`, `dialogue`, `idea`, `builder`, `grammar`, `writing` with `writingLead` (Mandarin) or `spelling` (Spanish, French), `practiceRef`, `practice`, `test`.
 
+- **Can**: one line, at most 140 letters, on what the learner can say after the lesson. The path of lessons is measured by these.
+- **Words a lesson brings**: at most 40 new ones, and from the second lesson on at least 10 from the lessons before it, so that old words keep being used.
 - **Slots**: `[{"key", "name", "about"}]`, in sentence order.
 - **A sentence**: `{"s": ["我"], "a": ["也", "不"], "v": ["知道"], "end": "！", "en": "I don't know either!"}`. One list of tokens per slot, plus `c` (what stands in front of the slots), `x` (a phrase outside them) and `hl` (the slot to mark).
 - **A token**: in Mandarin a word of the list, with its reading after a slash when it differs (`不/bú`). In Spanish and French the word as it stands, marks and capitals included (`¿Trabajan`), with a gloss after a slash when it differs there (`trabaja/you-work`).
@@ -43,5 +45,5 @@ Top level: `id`, `language`, `name`, `title`, `intro`, `credit`, `slots`, `words
 - **Casual** (optional): `casual` holds `title`, `idea` (paragraphs) and `items`, the lesson's own words as they are said among friends and typed online. An item has `said`, `en`, `note` and `where` (`spoken`, `slang`, `idiom` or `texting`, shown as Online), `py` in Mandarin, `plain` when the lesson teaches a standard form of it, and `say` when what is spoken differs from what is typed (`666` is said 六六六). A `texting` item with no `say` has no play button. It is its own part of the lesson after the grammar, and it is never tested.
 - **Spelling**: `rules`, and a `drill` of words cut into `syl` with the `strong` one counted from 0. The drill asks for whatever `drillAbout` says (the stressed syllable in Spanish, the silent letters in French); `drillMiss` is what a wrong tap is told, where the Spanish wording does not fit.
 - **Practice**: `order`, `choose`, `judge` or `write`. Never scored.
-- **Test**: `pass` (0.8), `texts`, and `parts` with `key`, `part` (what to review), `name`, `how`, `ask` (how many to draw), `items`, and `words` (asked from their meaning). Questions are `type`, `choose` or `hand`. A Mandarin answer is a list of tokens. A Spanish answer can hold choices: `[Yo] vivo {aquí|acá}`. `exact` makes accents count.
+- **Test**: `pass` (0.8), `texts`, and `parts` with `key`, `part` (what to review), `name`, `how`, `ask` (how many to draw), `items`, and `words` (asked from their meaning). Questions are `type`, `choose` or `hand`. A Mandarin answer is a list of tokens. A Spanish answer can hold choices: `[Yo] vivo {aquí|acá}`. `exact` makes accents count. A part with `ask` holds at least three more questions than it asks: a lesson page asks three of them first (Try it), and the test should still have fresh ones.
 - No question, name or `how` may show its own answer. A character is never shown before it has been written or given up.

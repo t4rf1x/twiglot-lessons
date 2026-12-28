@@ -1,0 +1,4366 @@
+{
+ "id": "zh-2",
+ "language": "zh-Hans",
+ "name": "Lesson 2",
+ "title": "的 ties a word to its noun",
+ "intro": "English has my, your and Lin's, and sometimes puts the describing part after the noun: the name of the teacher. Mandarin has one tool for all of it. Whatever describes a noun comes before it, and 的 ties the two together.",
+ "can": "Say whose something is, ask whose it is, and talk about your friends, family and teachers.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "Subject",
+   "about": "Who or what the sentence is about. It can be a whole phrase with 的 inside."
+  },
+  {
+   "key": "a",
+   "name": "Adverb",
+   "about": "也 first, then 不. Always right before the verb."
+  },
+  {
+   "key": "v",
+   "name": "Verb",
+   "about": "One form for every person."
+  },
+  {
+   "key": "o",
+   "name": "Object",
+   "about": "A noun, with whatever describes it in front. Or the describer alone, ending in 的."
+  },
+  {
+   "key": "p",
+   "name": "Particle",
+   "about": "吗 comes last and turns the whole sentence into a question."
+  }
+ ],
+ "words": {
+  "的": {
+   "py": "de",
+   "gl": "'s",
+   "cue": "the word that ties a describer to its noun",
+   "pos": "Particle",
+   "slot": "",
+   "note": "Has no tone and leans on the word before it. That word, plus 的, describes the noun that follows."
+  },
+  "这": {
+   "py": "zhè",
+   "alt": [
+    "zhèi"
+   ],
+   "gl": "this",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Points at something near. Also said zhèi in everyday speech."
+  },
+  "那": {
+   "py": "nà",
+   "alt": [
+    "nèi"
+   ],
+   "gl": "that",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Points at something further away. Also said nèi in everyday speech."
+  },
+  "书": {
+   "py": "shū",
+   "gl": "book",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "No plural ending: 书 is a book or books."
+  },
+  "手机": {
+   "py": "shǒujī",
+   "gl": "phone",
+   "cue": "mobile phone",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Word for word: hand machine."
+  },
+  "笔": {
+   "py": "bǐ",
+   "gl": "pen",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Any pen, pencil or brush."
+  },
+  "朋友": {
+   "py": "péngyou",
+   "gl": "friend",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "The second syllable is light and has no tone."
+  },
+  "同学": {
+   "py": "tóngxué",
+   "gl": "classmate",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Word for word: same study. It is also how a teacher addresses a student."
+  },
+  "妈妈": {
+   "py": "māma",
+   "gl": "mother",
+   "cue": "mother, mom",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "The second syllable is light. After a pronoun it usually needs no 的: 我妈妈."
+  },
+  "爸爸": {
+   "py": "bàba",
+   "gl": "father",
+   "cue": "father, dad",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "The second syllable is light. After a pronoun it usually needs no 的: 我爸爸."
+  },
+  "我们": {
+   "py": "wǒmen",
+   "gl": "we",
+   "cue": "we, us",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "们 makes a pronoun plural. It is light and has no tone."
+  },
+  "你们": {
+   "py": "nǐmen",
+   "gl": "you-all",
+   "cue": "you, more than one person",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "你 with 们: the people you are talking to."
+  },
+  "他们": {
+   "py": "tāmen",
+   "gl": "they",
+   "cue": "they, them",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Serves for a mixed group too. A group of women only is written 她们, and sounds the same."
+  },
+  "中文": {
+   "py": "Zhōngwén",
+   "gl": "Chinese",
+   "cue": "the Chinese language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "The language. Before a noun it names a kind and takes no 的: 中文书, 中文老师."
+  },
+  "对": {
+   "py": "duì",
+   "gl": "right",
+   "cue": "right, correct",
+   "pos": "Answer",
+   "slot": "",
+   "note": "Agrees with what was just said. It is a second way to say yes, beside repeating the verb."
+  },
+  "请问": {
+   "py": "qǐngwèn",
+   "gl": "may-I-ask",
+   "cue": "excuse me, may I ask",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Opens a question to someone you don't know. Word for word: please ask."
+  },
+  "谢谢": {
+   "py": "xièxie",
+   "gl": "thank-you",
+   "cue": "thank you",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "The second syllable is light."
+  },
+  "不客气": {
+   "py": "bú kèqi",
+   "gl": "you're-welcome",
+   "cue": "you're welcome",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Word for word: don't be polite. 不 is said bú here because kè is fourth tone."
+  },
+  "王": {
+   "py": "Wáng",
+   "gl": "Wang",
+   "pos": "Surname",
+   "slot": "",
+   "note": "One of the most common surnames. The surname comes first, before a title: 王老师."
+  },
+  "你": {
+   "py": "nǐ",
+   "gl": "you",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "The same form as subject and object: there is no separate \"me\" or \"him\" in Mandarin."
+  },
+  "我": {
+   "py": "wǒ",
+   "gl": "I",
+   "cue": "I, me",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "I and me are both 我. The slot tells you which."
+  },
+  "她": {
+   "py": "tā",
+   "gl": "she",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "他 and 她 sound exactly the same. Only the writing tells them apart."
+  },
+  "他": {
+   "py": "tā",
+   "gl": "he",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "他 and 她 sound exactly the same. Only the writing tells them apart."
+  },
+  "也": {
+   "py": "yě",
+   "gl": "also",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Goes before the verb, and before 不. It cannot sit at the end of the sentence the way \"too\" does."
+  },
+  "不": {
+   "py": "bù",
+   "gl": "not",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Said bú before a fourth-tone word: bú shì, bú xìng, bú jiào. Otherwise bù: bù zhīdào."
+  },
+  "是": {
+   "py": "shì",
+   "gl": "be",
+   "cue": "am, are, is",
+   "pos": "Verb",
+   "slot": "v",
+   "note": "Links one noun to another. It covers am, are and is."
+  },
+  "姓": {
+   "py": "xìng",
+   "gl": "be-surnamed",
+   "cue": "to have the surname",
+   "pos": "Verb",
+   "slot": "v",
+   "note": "A verb in its own right, followed by a surname only."
+  },
+  "叫": {
+   "py": "jiào",
+   "gl": "be-called",
+   "cue": "to be called, by full name",
+   "pos": "Verb",
+   "slot": "v",
+   "note": "Followed by a full name, or a given name of two syllables. Compare Spanish llamarse."
+  },
+  "知道": {
+   "py": "zhīdào",
+   "gl": "know",
+   "pos": "Verb",
+   "slot": "v",
+   "note": "Knowing a fact, like Spanish saber. Knowing a person is a different verb, which comes later."
+  },
+  "老师": {
+   "py": "lǎoshī",
+   "gl": "teacher",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Also a title. Titles follow the surname: 林老师, \"Lin teacher\"."
+  },
+  "学生": {
+   "py": "xuésheng",
+   "gl": "student",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "No article and no plural ending: 学生 is a student, the student, or students."
+  },
+  "名字": {
+   "py": "míngzi",
+   "gl": "name",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Often used with 什么: 什么名字, \"what name\"."
+  },
+  "什么": {
+   "py": "shénme",
+   "gl": "what",
+   "pos": "Question word",
+   "slot": "o",
+   "note": "Stands exactly where the answer will stand. It can be alone or before a noun."
+  },
+  "谁": {
+   "py": "shéi",
+   "alt": [
+    "shuí"
+   ],
+   "gl": "who",
+   "pos": "Question word",
+   "slot": "o",
+   "note": "Works in the subject slot or the object slot, wherever the missing person belongs. Also said shuí."
+  },
+  "吗": {
+   "py": "ma",
+   "gl": "Q",
+   "cue": "the word that ends a yes or no question",
+   "pos": "Particle",
+   "slot": "p",
+   "note": "No meaning of its own. It marks a yes or no question. Q is the usual gloss."
+  },
+  "你好": {
+   "py": "nǐ hǎo",
+   "alt": [
+    "ní hǎo"
+   ],
+   "gl": "hello",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Two third tones in a row, so the first is said as a second tone: ní hǎo."
+  },
+  "但": {
+   "py": "dàn",
+   "gl": "but",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two complete sentences, so it stands in front of all five slots."
+  },
+  "林": {
+   "py": "Lín",
+   "gl": "Lin",
+   "pos": "Surname",
+   "slot": "",
+   "note": "The surname comes first, before a given name or a title."
+  },
+  "林月": {
+   "py": "Lín Yuè",
+   "gl": "Lin Yue",
+   "pos": "Name",
+   "slot": "",
+   "note": "Surname 林, given name 月."
+  },
+  "周": {
+   "py": "Zhōu",
+   "gl": "Zhou",
+   "pos": "Surname",
+   "slot": "",
+   "note": "The surname comes first, before a given name or a title."
+  },
+  "周安": {
+   "py": "Zhōu Ān",
+   "gl": "Zhou An",
+   "pos": "Name",
+   "slot": "",
+   "note": "Surname 周, given name 安."
+  }
+ },
+ "dialogue": {
+  "title": "Whose phone is this?",
+  "scene": "After the calligraphy class, a phone, a book and a pen are left on a desk. Lin Yue and Zhou An try to work out whose they are.",
+  "lines": [
+   {
+    "who": "林月",
+    "parts": [
+     {
+      "x": [
+       "请问"
+      ],
+      "end": "，",
+      "en": "Excuse me,"
+     },
+     {
+      "s": [
+       "这"
+      ],
+      "v": [
+       "是"
+      ],
+      "o": [
+       "你",
+       "的",
+       "手机"
+      ],
+      "p": [
+       "吗"
+      ],
+      "end": "？",
+      "en": "is this your phone?"
+     }
+    ]
+   },
+   {
+    "who": "周安",
+    "parts": [
+     {
+      "a": [
+       "不/bú"
+      ],
+      "v": [
+       "是"
+      ],
+      "o": [
+       "我",
+       "的"
+      ],
+      "end": "。",
+      "en": "It's not mine."
+     },
+     {
+      "v": [
+       "是"
+      ],
+      "o": [
+       "王",
+       "老师",
+       "的"
+      ],
+      "p": [
+       "吗"
+      ],
+      "end": "？",
+      "en": "Is it Teacher Wang's?"
+     }
+    ]
+   },
+   {
+    "who": "林月",
+    "parts": [
+     {
+      "s": [
+       "我"
+      ],
+      "a": [
+       "不"
+      ],
+      "v": [
+       "知道"
+      ],
+      "end": "。",
+      "en": "I don't know."
+     },
+     {
+      "s": [
+       "那"
+      ],
+      "v": [
+       "是"
+      ],
+      "o": [
+       "谁",
+       "的",
+       "书"
+      ],
+      "end": "？",
+      "en": "Whose book is that?"
+     }
+    ]
+   },
+   {
+    "who": "周安",
+    "parts": [
+     {
+      "s": [
+       "那"
+      ],
+      "v": [
+       "是"
+      ],
+      "o": [
+       "我",
+       "的",
+       "中文",
+       "书"
+      ],
+      "end": "。",
+      "en": "That's my Chinese book."
+     },
+     {
+      "s": [
+       "这"
+      ],
+      "a": [
+       "也"
+      ],
+      "v": [
+       "是"
+      ],
+      "o": [
+       "我",
+       "的",
+       "笔"
+      ],
+      "end": "。",
+      "en": "This is my pen too."
+     }
+    ]
+   },
+   {
+    "who": "林月",
+    "parts": [
+     {
+      "s": [
+       "手机"
+      ],
+      "a": [
+       "也"
+      ],
+      "v": [
+       "是"
+      ],
+      "o": [
+       "你",
+       "的"
+      ],
+      "p": [
+       "吗"
+      ],
+      "end": "？",
+      "en": "Is the phone yours too?"
+     }
+    ]
+   },
+   {
+    "who": "周安",
+    "parts": [
+     {
+      "a": [
+       "不/bú"
+      ],
+      "v": [
+       "是"
+      ],
+      "end": "。",
+      "en": "No."
+     },
+     {
+      "v": [
+       "是"
+      ],
+      "o": [
+       "我",
+       "同学",
+       "的"
+      ],
+      "end": "！",
+      "en": "It's my classmate's!"
+     },
+     {
+      "x": [
+       "谢谢"
+      ],
+      "end": "！",
+      "en": "Thanks!"
+     }
+    ]
+   },
+   {
+    "who": "林月",
+    "parts": [
+     {
+      "x": [
+       "不客气"
+      ],
+      "end": "。",
+      "en": "You're welcome."
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "s": [
+    "这"
+   ],
+   "v": [
+    "是"
+   ],
+   "o": [
+    "书"
+   ],
+   "end": "。",
+   "en": "This is a book."
+  },
+  {
+   "s": [
+    "这"
+   ],
+   "v": [
+    "是"
+   ],
+   "o": [
+    "我",
+    "的",
+    "书"
+   ],
+   "end": "。",
+   "en": "This is my book.",
+   "hl": "o"
+  },
+  {
+   "s": [
+    "这"
+   ],
+   "v": [
+    "是"
+   ],
+   "o": [
+    "老师",
+    "的",
+    "书"
+   ],
+   "end": "。",
+   "en": "This is the teacher's book.",
+   "hl": "o"
+  },
+  {
+   "s": [
+    "我",
+    "的",
+    "老师"
+   ],
+   "v": [
+    "姓"
+   ],
+   "o": [
+    "王"
+   ],
+   "end": "。",
+   "en": "My teacher's surname is Wang.",
+   "hl": "s"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "的 turns any word into a describer",
+   "idea": [
+    "Mandarin has no my, your or her, and no 's. Put 的 after a pronoun, a name or a noun, and it describes the noun that comes next: 我的书, 老师的书.",
+    "The describing part always comes first. English can say the teacher's name or the name of the teacher. Mandarin has only the first order."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "这"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "的",
+      "书"
+     ],
+     "end": "。",
+     "en": "This is my book."
+    },
+    {
+     "s": [
+      "这"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "你",
+      "的",
+      "手机"
+     ],
+     "end": "。",
+     "en": "This is your phone."
+    },
+    {
+     "s": [
+      "那"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "老师",
+      "的",
+      "笔"
+     ],
+     "end": "。",
+     "en": "That is the teacher's pen."
+    },
+    {
+     "s": [
+      "她"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "周安",
+      "的",
+      "同学"
+     ],
+     "end": "。",
+     "en": "She is Zhou An's classmate."
+    },
+    {
+     "s": [
+      "你",
+      "的",
+      "老师"
+     ],
+     "v": [
+      "姓"
+     ],
+     "o": [
+      "什么"
+     ],
+     "end": "？",
+     "en": "What is your teacher's surname?",
+     "hl": "s"
+    },
+    {
+     "s": [
+      "我"
+     ],
+     "a": [
+      "不"
+     ],
+     "v": [
+      "知道"
+     ],
+     "o": [
+      "他",
+      "的",
+      "名字"
+     ],
+     "end": "。",
+     "en": "I don't know his name."
+    }
+   ],
+   "notice": "Read the object column. Whatever stands before 的 answers the question whose. The noun after it is the thing itself, and it comes last.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "这是书我的。",
+     "why": "The describer cannot follow its noun. Say 我的书."
+    },
+    {
+     "mark": "?",
+     "text": "这是我书。",
+     "why": "In careful speech a thing keeps its 的: 我的书. Leaving it out is heard only in quick, casual talk."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "my book, the teacher's book",
+     "A special word for each person, and 's for nouns."
+    ],
+    [
+     "Spanish",
+     "mi libro, el libro de la profesora",
+     "With de, the owner comes after the thing."
+    ],
+    [
+     "Mandarin",
+     "我的书, 老师的书",
+     "One pattern for both: owner, 的, thing."
+    ]
+   ]
+  },
+  {
+   "title": "Close ties and labels do without 的",
+   "idea": [
+    "Between a pronoun and a person close to it, 的 is usually dropped: 我妈妈, 我朋友, 我们老师. With 的 it is still correct, only more deliberate.",
+    "A noun that names a kind, and not an owner, also stands straight before its noun: 中文书 is a Chinese-language book, 中文老师 a teacher of Chinese. Things you own keep their 的: 我的书."
+   ],
+   "focus": "",
+   "examples": [
+    {
+     "s": [
+      "我",
+      "妈妈"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "老师"
+     ],
+     "end": "。",
+     "en": "My mother is a teacher.",
+     "hl": "s"
+    },
+    {
+     "s": [
+      "他",
+      "爸爸"
+     ],
+     "v": [
+      "姓"
+     ],
+     "o": [
+      "王"
+     ],
+     "end": "。",
+     "en": "His father's surname is Wang.",
+     "hl": "s"
+    },
+    {
+     "s": [
+      "她"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "朋友"
+     ],
+     "end": "。",
+     "en": "She is my friend.",
+     "hl": "o"
+    },
+    {
+     "s": [
+      "我们",
+      "老师"
+     ],
+     "v": [
+      "叫"
+     ],
+     "o": [
+      "林月"
+     ],
+     "end": "。",
+     "en": "Our teacher is called Lin Yue.",
+     "hl": "s"
+    },
+    {
+     "s": [
+      "这"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "中文",
+      "书"
+     ],
+     "end": "。",
+     "en": "This is a Chinese book.",
+     "hl": "o"
+    },
+    {
+     "s": [
+      "这"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "的",
+      "中文",
+      "书"
+     ],
+     "end": "。",
+     "en": "This is my Chinese book.",
+     "hl": "o"
+    },
+    {
+     "s": [
+      "王",
+      "老师"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我们",
+      "的",
+      "中文",
+      "老师"
+     ],
+     "end": "。",
+     "en": "Teacher Wang is our Chinese teacher.",
+     "hl": "o"
+    }
+   ],
+   "notice": "们 makes a pronoun plural: 我们 we, 你们 you all, 他们 they. Nouns and verbs stay as they are, so 他们是学生 is \"they are students\" with nothing else changed.",
+   "breaks": [
+    {
+     "mark": "?",
+     "text": "我的妈妈是老师。",
+     "why": "Correct, and a little formal. In everyday speech it is 我妈妈."
+    },
+    {
+     "mark": "*",
+     "text": "他是老师中文。",
+     "why": "A label comes before its noun, like every describer: 中文老师."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "my mother, my book, a Chinese book",
+     "The same my for a mother and for a book."
+    ],
+    [
+     "Spanish",
+     "mi madre, mi libro, un libro de chino",
+     "Mi for both, and de for the kind."
+    ],
+    [
+     "Mandarin",
+     "我妈妈, 我的书, 中文书",
+     "的 goes when the tie is close, or when the word is a label."
+    ]
+   ]
+  },
+  {
+   "title": "Without its noun, 的 stands for the thing",
+   "idea": [
+    "Once the thing is known, leave the noun out. 我的 alone means mine, 老师的 the teacher's, and 谁的 whose.",
+    "This is how you ask and answer about owners. As in lesson 1, the question and the answer have the same shape: 谁的 waits where the owner goes."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "这"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "谁",
+      "的",
+      "书"
+     ],
+     "end": "？",
+     "en": "Whose book is this?"
+    },
+    {
+     "s": [
+      "这"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "谁",
+      "的"
+     ],
+     "end": "？",
+     "en": "Whose is this?"
+    },
+    {
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "的"
+     ],
+     "end": "。",
+     "en": "It's mine."
+    },
+    {
+     "s": [
+      "这"
+     ],
+     "a": [
+      "不/bú"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "的"
+     ],
+     "end": "。",
+     "en": "This is not mine."
+    },
+    {
+     "s": [
+      "那"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "你",
+      "的"
+     ],
+     "p": [
+      "吗"
+     ],
+     "end": "？",
+     "en": "Is that yours?"
+    },
+    {
+     "s": [
+      "那"
+     ],
+     "a": [
+      "也"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "老师",
+      "的"
+     ],
+     "end": "。",
+     "en": "That is the teacher's too."
+    },
+    {
+     "s": [
+      "手机"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "周安",
+      "的"
+     ],
+     "end": "。",
+     "en": "The phone is Zhou An's."
+    }
+   ],
+   "notice": "English changes the word: my becomes mine, and your becomes yours. Mandarin changes nothing. It only stops before the noun.",
+   "breaks": [
+    {
+     "mark": "?",
+     "text": "这是我。",
+     "why": "A good sentence, but it means \"This is me.\" Mine is 我的."
+    },
+    {
+     "mark": "*",
+     "text": "谁的这是？",
+     "why": "谁的 stays in the object slot, where the answer will stand: 这是谁的？"
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "Whose is it? It's mine.",
+     "Whose moves to the front, and my turns into mine."
+    ],
+    [
+     "Spanish",
+     "¿De quién es? Es mío.",
+     "De quién moves to the front, and mi turns into mío."
+    ],
+    [
+     "Mandarin",
+     "这是谁的？是我的。",
+     "Nothing moves, and nothing changes its form."
+    ]
+   ]
+  },
+  {
+   "title": "的 phrases chain, and the thing comes last",
+   "idea": [
+    "A describer can have a describer of its own. Read from the left, and each part narrows down the noun at the very end: 我朋友的书 is my friend's book.",
+    "However long the chain, the last noun is what the phrase is about. Find it first, then work backwards."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "这"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "朋友",
+      "的",
+      "书"
+     ],
+     "end": "。",
+     "en": "This is my friend's book."
+    },
+    {
+     "s": [
+      "那"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "妈妈",
+      "的",
+      "手机"
+     ],
+     "end": "。",
+     "en": "That is my mother's phone."
+    },
+    {
+     "s": [
+      "她"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "同学",
+      "的",
+      "妈妈"
+     ],
+     "end": "。",
+     "en": "She is my classmate's mother."
+    },
+    {
+     "s": [
+      "我"
+     ],
+     "v": [
+      "知道"
+     ],
+     "o": [
+      "你",
+      "老师",
+      "的",
+      "名字"
+     ],
+     "end": "。",
+     "en": "I know your teacher's name."
+    },
+    {
+     "s": [
+      "林月"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "王",
+      "老师",
+      "的",
+      "学生"
+     ],
+     "end": "。",
+     "en": "Lin Yue is Teacher Wang's student."
+    },
+    {
+     "s": [
+      "他"
+     ],
+     "v": [
+      "是"
+     ],
+     "o": [
+      "我",
+      "朋友",
+      "的",
+      "同学",
+      "的",
+      "爸爸"
+     ],
+     "end": "。",
+     "en": "He is my friend's classmate's father."
+    }
+   ],
+   "notice": "English runs out of 's and switches to of: the father of a classmate of my friend. Mandarin keeps one direction all the way, and the thing itself always comes last.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "这是书的我朋友。",
+     "why": "The owner comes first and the thing last: 我朋友的书."
+    },
+    {
+     "mark": "?",
+     "text": "这是我的朋友的同学的爸爸的书。",
+     "why": "Correct, but four 的 in a row is heavy. Speakers drop it after the close ties: 我朋友的同学的爸爸的书."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "my friend's book, the book of my friend",
+     "Two directions to choose from."
+    ],
+    [
+     "Spanish",
+     "el libro de mi amigo",
+     "The thing first, then the owner."
+    ],
+    [
+     "Mandarin",
+     "我朋友的书",
+     "The owner first, always, and the thing last."
+    ]
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "ch": "的",
+   "names": [
+    "left-falling",
+    "vertical",
+    "horizontal, turn",
+    "horizontal",
+    "horizontal",
+    "left-falling",
+    "horizontal, turn, hook",
+    "dot"
+   ],
+   "strokes": [
+    "M32 12 C29 19 24 25 18 30",
+    "M16 32 L16 86",
+    "M16 32 L44 32 L44 86",
+    "M16 58 L44 58",
+    "M16 84 L44 84",
+    "M64 10 C62 22 58 32 52 40",
+    "M58 30 L88 30 C88 55 86 75 82 86 L72 80",
+    "M66 50 C69 54 72 58 74 62"
+   ],
+   "hints": [
+    "A short stroke at the top left, falling to the left.",
+    "Start under it and go straight down the left side.",
+    "One stroke: across the top of the box, then down its right side.",
+    "The bar across the middle of the box.",
+    "The bar that closes the box at the bottom.",
+    "Now the right half: a stroke falling to the left from the top.",
+    "One stroke: across, down the right side, and a small hook up to the left.",
+    "A dot in the middle of the right half."
+   ],
+   "note": "Left half first, then the right. The left half is 白, white, which only lends its shape here."
+  },
+  {
+   "ch": "书",
+   "names": [
+    "horizontal, turn",
+    "horizontal, turn, hook",
+    "vertical",
+    "dot"
+   ],
+   "strokes": [
+    "M24 28 L62 28 L60 50",
+    "M14 52 L80 52 C80 66 78 76 74 84 L64 78",
+    "M44 10 L44 92",
+    "M70 14 C74 18 78 22 82 27"
+   ],
+   "hints": [
+    "One stroke: a short bar near the top, then down a little.",
+    "One stroke: a longer bar below it, down the right side, and a small hook to the left.",
+    "Start above everything and go straight down through both.",
+    "A dot at the top right, last of all."
+   ],
+   "note": "Four strokes. The vertical runs through both turns, and the dot comes last."
+  }
+ ],
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "This is my friend's book.",
+   "tiles": [
+    "书",
+    "我",
+    "是",
+    "的",
+    "这",
+    "朋友"
+   ],
+   "answers": [
+    "这是我朋友的书"
+   ],
+   "rules": [
+    {
+     "before": [
+      "朋友",
+      "的"
+     ],
+     "say": "的 follows the owner."
+    },
+    {
+     "before": [
+      "的",
+      "书"
+     ],
+     "say": "The thing comes after 的, last of all."
+    },
+    {
+     "before": [
+      "我",
+      "朋友"
+     ],
+     "say": "我 describes 朋友, so it comes first."
+    },
+    {
+     "before": [
+      "是",
+      "我"
+     ],
+     "say": "The whole phrase is the object, after the verb."
+    },
+    {
+     "before": [
+      "这",
+      "是"
+     ],
+     "say": "The subject comes first."
+    }
+   ],
+   "done": "Owner, 的, thing. The phrase fills the object slot as one piece."
+  },
+  {
+   "type": "order",
+   "kind": "Transform",
+   "ask": "Ask the question this sentence answers.",
+   "given": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is Zhou An's phone.",
+    "hl": "o"
+   },
+   "tiles": [
+    "的",
+    "这",
+    "谁",
+    "手机",
+    "是"
+   ],
+   "answers": [
+    "这是谁的手机"
+   ],
+   "rules": [
+    {
+     "before": [
+      "谁",
+      "的"
+     ],
+     "say": "谁 stands where 周安 stood, before 的."
+    },
+    {
+     "before": [
+      "的",
+      "手机"
+     ],
+     "say": "The thing still comes last."
+    },
+    {
+     "before": [
+      "这",
+      "是"
+     ],
+     "say": "The subject still comes first."
+    }
+   ],
+   "done": "Only the owner changed: 周安 became 谁."
+  },
+  {
+   "type": "choose",
+   "kind": "Fill the slot",
+   "ask": "This is my mother's phone.",
+   "before": [
+    "这",
+    "是",
+    "我",
+    "妈妈"
+   ],
+   "after": [
+    "手机"
+   ],
+   "options": [
+    "吗",
+    "的",
+    "也"
+   ],
+   "answer": "的",
+   "why": {
+    "吗": "吗 only closes a sentence.",
+    "也": "也 goes before the verb.",
+    "的": "的 ties 我妈妈 to 手机."
+   },
+   "end": "。"
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "这是我的书。",
+     "ok": true,
+     "why": "Owner, 的, thing."
+    },
+    {
+     "text": "那是手机的老师。",
+     "ok": false,
+     "why": "This says \"the phone's teacher\". Say 老师的手机。"
+    },
+    {
+     "text": "她是我朋友。",
+     "ok": true,
+     "why": "A close tie can do without 的."
+    },
+    {
+     "text": "谁的这是书？",
+     "ok": false,
+     "why": "谁的 stays with its noun in the object slot. Say 这是谁的书？"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "Whose is this?",
+   "accept": [
+    "这是谁的"
+   ],
+   "done": "这是谁的？ 谁的 waits where the owner goes, and the noun is left out."
+  }
+ ],
+ "test": {
+  "title": "Lesson 2 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 3 opens when all eight are. Type in pinyin, with or without tones, or in characters. Only the writing part needs your finger or Pencil.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "周安",
+     "这是你的书吗？"
+    ],
+    [
+     "林月",
+     "不是我的，是我朋友的。"
+    ],
+    [
+     "周安",
+     "你朋友姓什么？"
+    ],
+    [
+     "林月",
+     "她姓王，是我的同学。"
+    ],
+    [
+     "周安",
+     "她也是王老师的学生吗？"
+    ],
+    [
+     "林月",
+     "对。王老师是她妈妈。"
+    ]
+   ],
+   "b": [
+    [
+     "林月",
+     "那是谁的手机？"
+    ],
+    [
+     "周安",
+     "是我爸爸的。"
+    ],
+    [
+     "林月",
+     "你爸爸是老师吗？"
+    ],
+    [
+     "周安",
+     "不是。我妈妈是老师，是中文老师。"
+    ],
+    [
+     "林月",
+     "我妈妈也是中文老师！"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "The tie and its noun",
+    "how": "What comes before the tie, and what comes after",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Which word is the thing itself?",
+      "options": [
+       "这",
+       "我",
+       "的",
+       "书"
+      ],
+      "answer": "书",
+      "why": "The noun after 的 is the thing. What stands before 的 describes it.",
+      "show": [
+       "这",
+       "是",
+       "我",
+       "的",
+       "书",
+       "。"
+      ]
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "老师的手机. Which word names the owner?",
+      "options": [
+       "手机",
+       "的",
+       "老师"
+      ],
+      "answer": "老师",
+      "why": "The owner comes before 的."
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "Where does the describing part go?",
+      "options": [
+       "Before the noun",
+       "After the noun",
+       "Before the verb",
+       "At the end of the sentence"
+      ],
+      "answer": "Before the noun",
+      "why": "我的书: owner, 的, thing."
+     },
+     {
+      "id": "3",
+      "type": "choose",
+      "ask": "这是我的书 becomes 这是我的. What does it mean now?",
+      "options": [
+       "This is me",
+       "This is a book",
+       "This is my book",
+       "This is mine"
+      ],
+      "answer": "This is mine",
+      "why": "的 holds the place of the noun."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "Make it your book, not mine.",
+      "answers": [
+       [
+        "这",
+        "是",
+        "你",
+        "的",
+        "书"
+       ]
+      ],
+      "why": "Only the word before 的 changes.",
+      "show": [
+       "这",
+       "是",
+       "我",
+       "的",
+       "书",
+       "。"
+      ]
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "Make it the teacher's.",
+      "answers": [
+       [
+        "那",
+        "是",
+        "老师",
+        "的",
+        "笔"
+       ]
+      ],
+      "why": "A noun takes 的 exactly as a pronoun does.",
+      "show": [
+       "那",
+       "是",
+       "我",
+       "的",
+       "笔",
+       "。"
+      ]
+     },
+     {
+      "id": "6",
+      "type": "type",
+      "ask": "Make this a question about the owner.",
+      "answers": [
+       [
+        "这",
+        "是",
+        "谁",
+        "的",
+        "书"
+       ]
+      ],
+      "why": "谁 stands where the owner stood, and nothing else moves.",
+      "show": [
+       "这",
+       "是",
+       "老师",
+       "的",
+       "书",
+       "。"
+      ]
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "Which phrase means \"my friend's name\"?",
+      "options": [
+       "名字的我朋友",
+       "我的名字朋友",
+       "朋友我的名字",
+       "我朋友的名字"
+      ],
+      "answer": "我朋友的名字",
+      "why": "Owner first, thing last."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words, in characters only",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Whose book is it?",
+      "options": [
+       "Lin Yue's",
+       "Lin Yue's friend's",
+       "Zhou An's",
+       "Teacher Wang's"
+      ],
+      "answer": "Lin Yue's friend's",
+      "why": "不是我的，是我朋友的。 \"It's not mine, it's my friend's.\"",
+      "text": "a"
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "What do we learn about the friend?",
+      "options": [
+       "She is a teacher",
+       "Her surname is Wang, and she is a classmate",
+       "She is called Lin Yue",
+       "She is Zhou An's mother"
+      ],
+      "answer": "Her surname is Wang, and she is a classmate",
+      "why": "她姓王，是我的同学。",
+      "text": "a"
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "Who is Teacher Wang?",
+      "options": [
+       "Lin Yue's mother",
+       "Zhou An's mother",
+       "The friend's mother",
+       "Lin Yue's friend"
+      ],
+      "answer": "The friend's mother",
+      "why": "王老师是她妈妈。 \"Teacher Wang is her mother.\"",
+      "text": "a"
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "Zhou An guesses again. Ask: \"Is this your friend's book?\"",
+      "answers": [
+       [
+        "这",
+        "是",
+        "你",
+        "朋友",
+        "的",
+        "书",
+        "吗"
+       ],
+       [
+        "这",
+        "是",
+        "你",
+        "的",
+        "朋友",
+        "的",
+        "书",
+        "吗"
+       ]
+      ],
+      "why": "你朋友的书: the owner, 的, then the thing.",
+      "text": "a"
+     },
+     {
+      "id": "4",
+      "type": "choose",
+      "ask": "Whose phone is it?",
+      "options": [
+       "Zhou An's",
+       "Lin Yue's",
+       "Zhou An's father's",
+       "Zhou An's mother's"
+      ],
+      "answer": "Zhou An's father's",
+      "why": "是我爸爸的。",
+      "text": "b"
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "Who teaches Chinese?",
+      "options": [
+       "Zhou An's father",
+       "Only Lin Yue's mother",
+       "Nobody",
+       "Both mothers"
+      ],
+      "answer": "Both mothers",
+      "why": "我妈妈也是中文老师！ \"My mother is a Chinese teacher too!\"",
+      "text": "b"
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Why is there no 的 in 我妈妈?",
+      "options": [
+       "It is a mistake",
+       "妈妈 is a verb",
+       "的 never follows 我",
+       "The tie is close"
+      ],
+      "answer": "The tie is close",
+      "why": "Between a pronoun and a close person, 的 is usually dropped.",
+      "text": "b"
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "Ask Zhou An: \"Is that your father's phone?\"",
+      "answers": [
+       [
+        "那",
+        "是",
+        "你",
+        "爸爸",
+        "的",
+        "手机",
+        "吗"
+       ],
+       [
+        "那",
+        "是",
+        "你",
+        "的",
+        "爸爸",
+        "的",
+        "手机",
+        "吗"
+       ]
+      ],
+      "why": "你爸爸的手机, then 吗 to close.",
+      "text": "b"
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "Every new word from its meaning, and some tones",
+    "words": [
+     "的",
+     "这",
+     "那",
+     "书",
+     "手机",
+     "笔",
+     "朋友",
+     "同学",
+     "妈妈",
+     "爸爸",
+     "我们",
+     "你们",
+     "他们",
+     "中文",
+     "对",
+     "请问",
+     "谢谢",
+     "不客气"
+    ],
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Which are the tones of 朋友?",
+      "options": [
+       "pěngyǒu",
+       "pēngyóu",
+       "péngyou",
+       "pèngyòu"
+      ],
+      "answer": "péngyou",
+      "why": "Second tone, then a light syllable with no tone."
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "How is 不客气 said?",
+      "options": [
+       "bù kèqi",
+       "bǔ kèqi",
+       "bū kèqi",
+       "bú kèqi"
+      ],
+      "answer": "bú kèqi",
+      "why": "不 is said bú before a fourth-tone word, and kè is fourth tone."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: the tie",
+    "how": "Owner first, then the thing",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "This is my book.",
+      "answers": [
+       [
+        "这",
+        "是",
+        "我",
+        "的",
+        "书"
+       ]
+      ],
+      "why": "Owner, 的, thing."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "That is your phone.",
+      "answers": [
+       [
+        "那",
+        "是",
+        "你",
+        "的",
+        "手机"
+       ]
+      ],
+      "why": "Owner, 的, thing."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "She is Zhou An's classmate.",
+      "answers": [
+       [
+        "她",
+        "是",
+        "周安",
+        "的",
+        "同学"
+       ]
+      ],
+      "why": "A name takes 的 exactly as a pronoun does."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "That is the teacher's pen.",
+      "answers": [
+       [
+        "那",
+        "是",
+        "老师",
+        "的",
+        "笔"
+       ]
+      ],
+      "why": "A noun takes 的 exactly as a pronoun does."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "I don't know her name.",
+      "answers": [
+       [
+        "我",
+        "不",
+        "知道",
+        "她",
+        "的",
+        "名字"
+       ],
+       [
+        "我",
+        "不",
+        "知道",
+        "他",
+        "的",
+        "名字"
+       ]
+      ],
+      "why": "她的名字 fills the object slot as one piece."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "This copies English order. Write it correctly.",
+      "answers": [
+       [
+        "这",
+        "是",
+        "我",
+        "的",
+        "书"
+       ]
+      ],
+      "why": "The describer comes before its noun.",
+      "show": [
+       "这",
+       "是",
+       "书",
+       "我",
+       "的",
+       "。"
+      ]
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Which means \"the student's name\"?",
+      "options": [
+       "名字的学生",
+       "学生名字的",
+       "的学生名字",
+       "学生的名字"
+      ],
+      "answer": "学生的名字",
+      "why": "Owner, 的, thing."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "English has my, your, his and her. What does Mandarin use?",
+      "options": [
+       "A different word for each",
+       "An ending on the noun",
+       "Nothing at all",
+       "The pronoun plus 的"
+      ],
+      "answer": "The pronoun plus 的",
+      "why": "我的, 你的, 他的, 她的."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: when the tie drops",
+    "how": "Close ties and labels",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "My mother is a teacher.",
+      "answers": [
+       [
+        "我",
+        "妈妈",
+        "是",
+        "老师"
+       ],
+       [
+        "我",
+        "的",
+        "妈妈",
+        "是",
+        "老师"
+       ]
+      ],
+      "why": "我妈妈 is the everyday form. With 的 it is also right."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "She is my friend.",
+      "answers": [
+       [
+        "她",
+        "是",
+        "我",
+        "朋友"
+       ],
+       [
+        "她",
+        "是",
+        "我",
+        "的",
+        "朋友"
+       ],
+       [
+        "他",
+        "是",
+        "我",
+        "朋友"
+       ],
+       [
+        "他",
+        "是",
+        "我",
+        "的",
+        "朋友"
+       ]
+      ],
+      "why": "我朋友 or 我的朋友. Both are right."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "Our teacher's surname is Wang.",
+      "answers": [
+       [
+        "我们",
+        "老师",
+        "姓",
+        "王"
+       ],
+       [
+        "我们",
+        "的",
+        "老师",
+        "姓",
+        "王"
+       ]
+      ],
+      "why": "我们老师 is the usual way to say our teacher."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "This is a Chinese book.",
+      "answers": [
+       [
+        "这",
+        "是",
+        "中文",
+        "书"
+       ]
+      ],
+      "why": "中文 names the kind of book, so no 的."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "This is my Chinese book.",
+      "answers": [
+       [
+        "这",
+        "是",
+        "我",
+        "的",
+        "中文",
+        "书"
+       ]
+      ],
+      "why": "The owner takes 的. The label does not."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "They are students too.",
+      "answers": [
+       [
+        "他们",
+        "也",
+        "是",
+        "学生"
+       ]
+      ],
+      "why": "们 makes the pronoun plural. The noun and the verb stay as they are."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Which is the everyday way to say \"my father\"?",
+      "options": [
+       "爸爸我",
+       "爸爸的我",
+       "我们的爸爸",
+       "我爸爸"
+      ],
+      "answer": "我爸爸",
+      "why": "A close tie does without 的."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "中文老师. What is 中文 doing?",
+      "options": [
+       "Naming the kind of teacher",
+       "Naming the teacher's owner",
+       "Asking a question",
+       "Closing the sentence"
+      ],
+      "answer": "Naming the kind of teacher",
+      "why": "A label stands straight before its noun."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: without the noun",
+    "how": "Mine, yours, whose",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "Whose book is this?",
+      "answers": [
+       [
+        "这",
+        "是",
+        "谁",
+        "的",
+        "书"
+       ]
+      ],
+      "why": "谁的 stands where the owner goes."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "Whose is that?",
+      "answers": [
+       [
+        "那",
+        "是",
+        "谁",
+        "的"
+       ]
+      ],
+      "why": "谁的, with the noun left out."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "It's mine.",
+      "answers": [
+       [
+        "是",
+        "我",
+        "的"
+       ],
+       [
+        "这",
+        "是",
+        "我",
+        "的"
+       ],
+       [
+        "那",
+        "是",
+        "我",
+        "的"
+       ]
+      ],
+      "why": "我的 alone is mine."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "This is not mine.",
+      "answers": [
+       [
+        "这",
+        "不/bú",
+        "是",
+        "我",
+        "的"
+       ]
+      ],
+      "why": "不 before the verb, and 我的 in the object slot."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "Is that yours?",
+      "answers": [
+       [
+        "那",
+        "是",
+        "你",
+        "的",
+        "吗"
+       ],
+       [
+        "那",
+        "是",
+        "你们",
+        "的",
+        "吗"
+       ]
+      ],
+      "why": "你的, then 吗 to close."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "The phone is the teacher's.",
+      "answers": [
+       [
+        "手机",
+        "是",
+        "老师",
+        "的"
+       ]
+      ],
+      "why": "老师的 is the teacher's."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "这是谁的？ Which reply fits?",
+      "options": [
+       "是周安。",
+       "是周安的。",
+       "周安的是。",
+       "的周安。"
+      ],
+      "answer": "是周安的。",
+      "why": "The answer stands where 谁 stood, and 的 stays."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "My becomes mine in English. What changes in Mandarin?",
+      "options": [
+       "的 becomes another word",
+       "我 changes its tone",
+       "Nothing: the noun is left out",
+       "The order turns around"
+      ],
+      "answer": "Nothing: the noun is left out",
+      "why": "我的书, 我的."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: chains",
+    "how": "One tie after another",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "This is my friend's book.",
+      "answers": [
+       [
+        "这",
+        "是",
+        "我",
+        "朋友",
+        "的",
+        "书"
+       ],
+       [
+        "这",
+        "是",
+        "我",
+        "的",
+        "朋友",
+        "的",
+        "书"
+       ]
+      ],
+      "why": "我朋友, then 的, then the thing."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "That is my mother's phone.",
+      "answers": [
+       [
+        "那",
+        "是",
+        "我",
+        "妈妈",
+        "的",
+        "手机"
+       ],
+       [
+        "那",
+        "是",
+        "我",
+        "的",
+        "妈妈",
+        "的",
+        "手机"
+       ]
+      ],
+      "why": "我妈妈, then 的, then the thing."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "She is my classmate's mother.",
+      "answers": [
+       [
+        "她",
+        "是",
+        "我",
+        "同学",
+        "的",
+        "妈妈"
+       ],
+       [
+        "她",
+        "是",
+        "我",
+        "的",
+        "同学",
+        "的",
+        "妈妈"
+       ]
+      ],
+      "why": "The last noun, 妈妈, is who she is."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "Lin Yue is Teacher Wang's student.",
+      "answers": [
+       [
+        "林月",
+        "是",
+        "王",
+        "老师",
+        "的",
+        "学生"
+       ]
+      ],
+      "why": "王老师的, then the thing."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "I know your teacher's name.",
+      "answers": [
+       [
+        "我",
+        "知道",
+        "你",
+        "老师",
+        "的",
+        "名字"
+       ],
+       [
+        "我",
+        "知道",
+        "你",
+        "的",
+        "老师",
+        "的",
+        "名字"
+       ],
+       [
+        "我",
+        "知道",
+        "你们",
+        "老师",
+        "的",
+        "名字"
+       ],
+       [
+        "我",
+        "知道",
+        "你们",
+        "的",
+        "老师",
+        "的",
+        "名字"
+       ]
+      ],
+      "why": "The whole chain fills the object slot."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "Whose is my friend's pen? Say only: \"my friend's pen\".",
+      "answers": [
+       [
+        "我",
+        "朋友",
+        "的",
+        "笔"
+       ],
+       [
+        "我",
+        "的",
+        "朋友",
+        "的",
+        "笔"
+       ]
+      ],
+      "why": "Owner first, thing last."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "我同学的妈妈的手机. What is this phrase about?",
+      "options": [
+       "A mother",
+       "A classmate",
+       "Me",
+       "A phone"
+      ],
+      "answer": "A phone",
+      "why": "The last noun is the thing itself."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "Which means \"my teacher's friend\"?",
+      "options": [
+       "我朋友的老师",
+       "朋友的我老师",
+       "老师我的朋友",
+       "我老师的朋友"
+      ],
+      "answer": "我老师的朋友",
+      "why": "The friend comes last, so the phrase is about the friend."
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "part": "writing",
+    "name": "Writing from memory",
+    "how": "Two characters, by finger or Pencil",
+    "items": [
+     {
+      "id": "0",
+      "type": "hand",
+      "ch": "的",
+      "ask": "Write the word that ties a describer to its noun, de.",
+      "why": "Eight strokes: the left half from the top down, then the right half."
+     },
+     {
+      "id": "1",
+      "type": "hand",
+      "ch": "书",
+      "ask": "Write the character for \"book\", shū.",
+      "why": "Four strokes: the two turns, the vertical through them, then the dot."
+     }
+    ]
+   }
+  ]
+ },
+ "writingLead": {
+  "title": "Write the tie and the thing",
+  "text": "are this lesson's tie and its first thing. Use a finger or your Pencil."
+ },
+ "practiceRef": {
+  "title": "The five slots, with a phrase inside",
+  "rows": [
+   {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "is this your phone?"
+   },
+   {
+    "s": [
+     "那"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "中文",
+     "书"
+    ],
+    "end": "。",
+    "en": "That's my Chinese book."
+   },
+   {
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "同学",
+     "的"
+    ],
+    "end": "！",
+    "en": "It's my classmate's!"
+   }
+  ]
+ },
+ "builder": {
+  "title": "Build one",
+  "about": "Change the owner and the thing, then take the thing away. 的 never moves.",
+  "controls": [
+   {
+    "key": "owner",
+    "pick": [
+     "我",
+     "你",
+     "老师",
+     "周安"
+    ]
+   },
+   {
+    "key": "thing",
+    "pick": [
+     "书",
+     "手机",
+     "笔"
+    ]
+   },
+   {
+    "key": "bu",
+    "switch": "不"
+   },
+   {
+    "key": "ma",
+    "switch": "吗"
+   },
+   {
+    "key": "drop",
+    "switch": "No noun"
+   }
+  ],
+  "start": {
+   "owner": "我",
+   "thing": "书",
+   "bu": "0",
+   "ma": "0",
+   "drop": "0"
+  },
+  "say": [
+   {
+    "when": {
+     "drop": "1"
+    },
+    "text": "的 holds the place of the noun. What is meant has to be clear from the situation."
+   },
+   {
+    "when": {
+     "owner": "老师"
+    },
+    "text": "A noun takes 的 exactly as a pronoun does. There is no separate 's."
+   },
+   {
+    "when": {
+     "ma": "1"
+    },
+    "text": "The 的 phrase stays whole inside the object slot, and 吗 still comes last."
+   },
+   {
+    "when": {},
+    "text": "Change the owner and only the word before 的 changes."
+   }
+  ],
+  "rows": {
+   "我|书|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "书"
+    ],
+    "end": "。",
+    "en": "This is my book."
+   },
+   "我|书|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is mine (the book)."
+   },
+   "我|书|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "书"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this my book?"
+   },
+   "我|书|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this mine (the book)?"
+   },
+   "我|书|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "书"
+    ],
+    "end": "。",
+    "en": "This is not my book."
+   },
+   "我|书|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not mine (the book)."
+   },
+   "我|书|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "书"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this my book?"
+   },
+   "我|书|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this mine (the book)?"
+   },
+   "我|手机|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is my phone."
+   },
+   "我|手机|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is mine (the phone)."
+   },
+   "我|手机|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this my phone?"
+   },
+   "我|手机|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this mine (the phone)?"
+   },
+   "我|手机|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is not my phone."
+   },
+   "我|手机|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not mine (the phone)."
+   },
+   "我|手机|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this my phone?"
+   },
+   "我|手机|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this mine (the phone)?"
+   },
+   "我|笔|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "笔"
+    ],
+    "end": "。",
+    "en": "This is my pen."
+   },
+   "我|笔|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is mine (the pen)."
+   },
+   "我|笔|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "笔"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this my pen?"
+   },
+   "我|笔|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this mine (the pen)?"
+   },
+   "我|笔|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "笔"
+    ],
+    "end": "。",
+    "en": "This is not my pen."
+   },
+   "我|笔|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not mine (the pen)."
+   },
+   "我|笔|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的",
+     "笔"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this my pen?"
+   },
+   "我|笔|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "我",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this mine (the pen)?"
+   },
+   "你|书|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "书"
+    ],
+    "end": "。",
+    "en": "This is your book."
+   },
+   "你|书|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is yours (the book)."
+   },
+   "你|书|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "书"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this your book?"
+   },
+   "你|书|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this yours (the book)?"
+   },
+   "你|书|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "书"
+    ],
+    "end": "。",
+    "en": "This is not your book."
+   },
+   "你|书|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not yours (the book)."
+   },
+   "你|书|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "书"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this your book?"
+   },
+   "你|书|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this yours (the book)?"
+   },
+   "你|手机|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is your phone."
+   },
+   "你|手机|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is yours (the phone)."
+   },
+   "你|手机|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this your phone?"
+   },
+   "你|手机|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this yours (the phone)?"
+   },
+   "你|手机|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is not your phone."
+   },
+   "你|手机|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not yours (the phone)."
+   },
+   "你|手机|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this your phone?"
+   },
+   "你|手机|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this yours (the phone)?"
+   },
+   "你|笔|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "笔"
+    ],
+    "end": "。",
+    "en": "This is your pen."
+   },
+   "你|笔|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is yours (the pen)."
+   },
+   "你|笔|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "笔"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this your pen?"
+   },
+   "你|笔|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this yours (the pen)?"
+   },
+   "你|笔|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "笔"
+    ],
+    "end": "。",
+    "en": "This is not your pen."
+   },
+   "你|笔|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not yours (the pen)."
+   },
+   "你|笔|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的",
+     "笔"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this your pen?"
+   },
+   "你|笔|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "你",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this yours (the pen)?"
+   },
+   "老师|书|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "书"
+    ],
+    "end": "。",
+    "en": "This is the teacher's book."
+   },
+   "老师|书|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is the teacher's (the book)."
+   },
+   "老师|书|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "书"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this the teacher's book?"
+   },
+   "老师|书|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this the teacher's (the book)?"
+   },
+   "老师|书|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "书"
+    ],
+    "end": "。",
+    "en": "This is not the teacher's book."
+   },
+   "老师|书|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not the teacher's (the book)."
+   },
+   "老师|书|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "书"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this the teacher's book?"
+   },
+   "老师|书|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this the teacher's (the book)?"
+   },
+   "老师|手机|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is the teacher's phone."
+   },
+   "老师|手机|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is the teacher's (the phone)."
+   },
+   "老师|手机|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this the teacher's phone?"
+   },
+   "老师|手机|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this the teacher's (the phone)?"
+   },
+   "老师|手机|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is not the teacher's phone."
+   },
+   "老师|手机|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not the teacher's (the phone)."
+   },
+   "老师|手机|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this the teacher's phone?"
+   },
+   "老师|手机|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this the teacher's (the phone)?"
+   },
+   "老师|笔|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "笔"
+    ],
+    "end": "。",
+    "en": "This is the teacher's pen."
+   },
+   "老师|笔|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is the teacher's (the pen)."
+   },
+   "老师|笔|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "笔"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this the teacher's pen?"
+   },
+   "老师|笔|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this the teacher's (the pen)?"
+   },
+   "老师|笔|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "笔"
+    ],
+    "end": "。",
+    "en": "This is not the teacher's pen."
+   },
+   "老师|笔|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not the teacher's (the pen)."
+   },
+   "老师|笔|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的",
+     "笔"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this the teacher's pen?"
+   },
+   "老师|笔|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "老师",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this the teacher's (the pen)?"
+   },
+   "周安|书|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "书"
+    ],
+    "end": "。",
+    "en": "This is Zhou An's book."
+   },
+   "周安|书|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is Zhou An's (the book)."
+   },
+   "周安|书|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "书"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this Zhou An's book?"
+   },
+   "周安|书|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this Zhou An's (the book)?"
+   },
+   "周安|书|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "书"
+    ],
+    "end": "。",
+    "en": "This is not Zhou An's book."
+   },
+   "周安|书|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not Zhou An's (the book)."
+   },
+   "周安|书|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "书"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this Zhou An's book?"
+   },
+   "周安|书|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this Zhou An's (the book)?"
+   },
+   "周安|手机|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is Zhou An's phone."
+   },
+   "周安|手机|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is Zhou An's (the phone)."
+   },
+   "周安|手机|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this Zhou An's phone?"
+   },
+   "周安|手机|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this Zhou An's (the phone)?"
+   },
+   "周安|手机|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "手机"
+    ],
+    "end": "。",
+    "en": "This is not Zhou An's phone."
+   },
+   "周安|手机|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not Zhou An's (the phone)."
+   },
+   "周安|手机|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "手机"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this Zhou An's phone?"
+   },
+   "周安|手机|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this Zhou An's (the phone)?"
+   },
+   "周安|笔|0|0|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "笔"
+    ],
+    "end": "。",
+    "en": "This is Zhou An's pen."
+   },
+   "周安|笔|0|0|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is Zhou An's (the pen)."
+   },
+   "周安|笔|0|1|0": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "笔"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this Zhou An's pen?"
+   },
+   "周安|笔|0|1|1": {
+    "s": [
+     "这"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Is this Zhou An's (the pen)?"
+   },
+   "周安|笔|1|0|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "笔"
+    ],
+    "end": "。",
+    "en": "This is not Zhou An's pen."
+   },
+   "周安|笔|1|0|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "end": "。",
+    "en": "This is not Zhou An's (the pen)."
+   },
+   "周安|笔|1|1|0": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的",
+     "笔"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this Zhou An's pen?"
+   },
+   "周安|笔|1|1|1": {
+    "s": [
+     "这"
+    ],
+    "a": [
+     "不/bú"
+    ],
+    "v": [
+     "是"
+    ],
+    "o": [
+     "周安",
+     "的"
+    ],
+    "p": [
+     "吗"
+    ],
+    "end": "？",
+    "en": "Isn't this Zhou An's (the pen)?"
+   }
+  }
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the Mandarin of a textbook. Among friends, family words get shorter, friends get their own names, and thanks are brushed off quickly.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from place to place. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "我妈",
+    "py": "wǒ mā",
+    "plain": "我妈妈",
+    "en": "my mom",
+    "where": "spoken",
+    "note": "After 我, family words are often cut to one syllable: 我妈, 我爸. Never with 的."
+   },
+   {
+    "said": "哥们儿",
+    "py": "gēmenr",
+    "plain": "朋友",
+    "en": "buddy, mate",
+    "where": "slang",
+    "note": "Northern, and mostly between men. Said about a friend, or straight to him."
+   },
+   {
+    "said": "闺蜜",
+    "py": "guīmì",
+    "plain": "朋友",
+    "en": "a woman's best friend",
+    "where": "slang",
+    "note": "A woman's closest female friend. 我闺蜜 takes no 的, like any close tie."
+   },
+   {
+    "said": "我的天！",
+    "py": "wǒ de tiān",
+    "en": "Oh my god!",
+    "where": "idiom",
+    "note": "Word for word: my heaven. The same 的 as in 我的书."
+   },
+   {
+    "said": "谢了",
+    "py": "xiè le",
+    "plain": "谢谢",
+    "en": "Thanks.",
+    "where": "spoken",
+    "note": "A quick thanks between friends."
+   },
+   {
+    "said": "没事",
+    "py": "méi shì",
+    "plain": "不客气",
+    "en": "No problem.",
+    "where": "spoken",
+    "note": "Word for word: there is no matter. The everyday answer to thanks, less formal than 不客气."
+   },
+   {
+    "said": "3Q",
+    "py": "sān Q",
+    "plain": "谢谢",
+    "en": "thank you",
+    "where": "texting",
+    "say": "谢谢",
+    "note": "Three is sān, so 3Q sounds like thank you. An old internet joke that still turns up."
+   },
+   {
+    "said": "好滴",
+    "py": "hǎo di",
+    "plain": "好的",
+    "en": "okay!",
+    "where": "texting",
+    "say": "好的",
+    "note": "的 spelled 滴 to sound soft and playful. 好的 itself is okay, good. For friendly messages only."
+   }
+  ]
+ }
+}

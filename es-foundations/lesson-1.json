@@ -4,6 +4,7 @@
  "name": "Lesson 1",
  "title": "The ending is the subject",
  "intro": "English needs a subject in every sentence. Spanish puts it on the end of the verb, so the subject slot can stay empty. Read the ending first, and the rest of the sentence falls into place.",
+ "can": "Say what you and others do, ask a friend, a stranger or a group the same, and say not, also and neither.",
  "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
  "slots": [
   {"key": "s", "name": "Subject", "about": "Who does it. Often empty."},
@@ -665,7 +666,8 @@
       "answers": ["[Tú] no hablas inglés"],
       "why": "No goes right before the verb."
      },
-     {"id": "they", "type": "type", "ask": "Make this about them.", "show": "Leo.", "answers": ["[Ellos|Ellas] leen"], "why": "They is -n: leen."}
+     {"id": "they", "type": "type", "ask": "Make this about them.", "show": "Leo.", "answers": ["[Ellos|Ellas] leen"], "why": "They is -n: leen."},
+     {"id": "friend", "type": "type", "ask": "Make this about you, a friend.", "show": "Trabajo aquí.", "answers": ["[Tú] trabajas {aquí|acá}"], "why": "Tú is -s, and an -ar verb puts an a before it."}
     ]
    },
    {
@@ -838,6 +840,13 @@
       "options": ["-o", "-amos", "-an", "-es"],
       "answer": "-o",
       "why": "Hablo, leo, vivo."
+     },
+     {
+      "id": "buy",
+      "type": "type",
+      "ask": "She buys a book.",
+      "answers": ["[Ella] compra un libro"],
+      "why": "She takes -a with an -ar verb."
      }
     ]
    },
@@ -899,6 +908,13 @@
       "options": ["None: the ending covers it", "No", "Importa without its -a", "One was left out by mistake"],
       "answer": "None: the ending covers it",
       "why": "Spanish has no word for an it that stands for nothing."
+     },
+     {
+      "id": "we",
+      "type": "type",
+      "ask": "We speak Spanish.",
+      "answers": ["[Nosotros|Nosotras] hablamos español"],
+      "why": "Hablamos español is complete. The -amos already says we."
      }
     ]
    },
@@ -961,6 +977,13 @@
       "options": ["You, more than one person", "You, one person", "We", "They, and not you"],
       "answer": "You, more than one person",
       "why": "Ustedes is the group you are talking to."
+     },
+     {
+      "id": "group-ask",
+      "type": "type",
+      "ask": "Do you speak English? (to several people)",
+      "answers": ["¿[Ustedes] hablan inglés?", "¿Hablan ustedes inglés?", "¿Hablan inglés ustedes?", "¿[Vosotros|Vosotras] habláis inglés?"],
+      "why": "Ustedes takes the ending of they."
      }
     ]
    },
@@ -1015,6 +1038,13 @@
       "options": ["No, no compro libros.", "No, compro libros.", "Compro no libros.", "No, compro no libros."],
       "answer": "No, no compro libros.",
       "why": "The first no answers. The second denies the verb."
+     },
+     {
+      "id": "she-too",
+      "type": "type",
+      "ask": "She speaks English too.",
+      "answers": ["[Ella] también habla inglés", "[Ella] habla inglés también"],
+      "why": "También goes before the verb, or at the end."
      }
     ]
    },

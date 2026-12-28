@@ -4,6 +4,7 @@
  "name": "Lesson 1",
  "title": "Every word has a slot",
  "intro": "English rearranges a sentence to ask a question. Mandarin keeps the order it had and changes what fills a slot. Learn the five slots, and every sentence in this lesson falls into place.",
+ "can": "Say who someone is and what they are called, ask their name, and say what is also so or not so.",
  "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
  "slots": [
   {"key": "s", "name": "Subject", "about": "Who or what the sentence is about."},
@@ -423,6 +424,15 @@
       "show": ["她", "是", "老师", "。"],
       "answers": [["她", "也", "是", "老师"]],
       "why": "也 goes before the verb, not at the end."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "Which word fills the object slot?",
+      "show": ["她", "也", "是", "学生", "。"],
+      "options": ["她", "也", "是", "学生"],
+      "answer": "学生",
+      "why": "The object slot comes right after the verb."
      }
     ]
    },
@@ -563,6 +573,13 @@
       "options": ["姓", "叫", "知道", "是"],
       "answer": "姓",
       "why": "姓 takes the surname only. 叫 wants a fuller name."
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "I am a student.",
+      "answers": [["我", "是", "学生"]],
+      "why": "Subject, verb, object. 是 has the same form for I as for you and her."
      }
     ]
    },
@@ -600,6 +617,13 @@
       "options": ["是。", "吗。", "知道。", "叫。"],
       "answer": "是。",
       "why": "Repeat the verb of the question."
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "Is she a teacher?",
+      "answers": [["她", "是", "老师", "吗"]],
+      "why": "The statement, then 吗."
      }
     ]
    },
@@ -655,6 +679,13 @@
       "options": ["谁 already asks the question", "谁 has to come last", "知道 needs an object", "吗 has to come first"],
       "answer": "谁 already asks the question",
       "why": "With a question word in the sentence, 吗 has nothing left to do."
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "What is your name?",
+      "answers": [["你", "叫", "什么", "名字"], ["你", "叫", "什么"]],
+      "why": "什么名字 stands after 叫, where the name will go."
      }
     ]
    },
@@ -709,6 +740,13 @@
       "options": ["你也不知道。", "你不也知道。", "你不知道也。", "你知道也不。"],
       "answer": "你也不知道。",
       "why": "也, then 不, then the verb."
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "I don't know either.",
+      "answers": [["我", "也", "不", "知道"]],
+      "why": "也 first, then 不, then the verb."
      }
     ]
    },

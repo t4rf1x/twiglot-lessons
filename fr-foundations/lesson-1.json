@@ -4,6 +4,7 @@
  "name": "Lesson 1",
  "title": "The subject is always said",
  "intro": "Spanish puts the subject on the end of the verb. French still writes endings, but parle, parles and parlent all sound the same. So the pronoun does the ending's work, and the subject slot is never empty. Not is built around the verb as well: ne before it, pas after it.",
+ "can": "Say what you and others do and where, ask a friend or a stranger the same, and say not and also.",
  "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
  "slots": [
   {
@@ -3119,6 +3120,16 @@
        "{Ils|Elles} habitent ici"
       ],
       "why": "Ils or elles, and -ent in writing. Aloud the verb does not change. Only the s of ils is heard, as z, linking to the vowel of habitent."
+     },
+     {
+      "id": "we",
+      "type": "type",
+      "ask": "Make this about us. (use nous)",
+      "show": "Je travaille ici.",
+      "answers": [
+       "Nous travaillons ici"
+      ],
+      "why": "Nous takes -ons, one of the two endings you hear."
      }
     ]
    },
@@ -3382,6 +3393,15 @@
       ],
       "answer": "parlons",
       "why": "The -ons is heard. The other three end on the l."
+     },
+     {
+      "id": "look",
+      "type": "type",
+      "ask": "He looks for a job.",
+      "answers": [
+       "Il cherche un travail"
+      ],
+      "why": "Il takes -e."
      }
     ]
    },
@@ -3569,6 +3589,18 @@
       ],
       "answer": "She now treats him as a friend",
       "why": "Tu is for one person you are close to."
+     },
+     {
+      "id": "shift-polite",
+      "type": "type",
+      "ask": "Make this polite.",
+      "show": "Tu habites ici ?",
+      "answers": [
+       "Vous habitez ici ?",
+       "Est-ce que vous habitez ici ?",
+       "Habitez-vous ici ?"
+      ],
+      "why": "Vous takes -ez, and you hear it."
      }
     ]
    },
