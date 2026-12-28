@@ -4,7 +4,7 @@
  "language": "pt",
  "name": "Portuguese foundations",
  "about": "From the first sentence, in the Portuguese of Brazil or of Portugal. The system, starting with the small words that fuse.",
- "version": 5,
+ "version": 6,
  "sounds": "sounds.json",
  "varieties": [
   {"tag": "pt-BR", "name": "Brazil"},

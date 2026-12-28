@@ -4,7 +4,7 @@
  "language": "es",
  "name": "Spanish foundations",
  "about": "For someone who can already read a simple page. The system, rebuilt from the verb outward.",
- "version": 7,
+ "version": 8,
  "sounds": "sounds.json",
  "lessons": [
   {"id": "es-1", "name": "Lesson 1", "title": "The ending is the subject", "file": "lesson-1.json", "needs": null, "checked": {"against": "a grammar checker, verb tables and open reference grammars", "by": "Claude (no fluent speaker yet)", "on": "2026-12-27"}},

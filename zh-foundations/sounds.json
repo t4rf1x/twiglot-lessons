@@ -284,9 +284,17 @@
     "Tongue flat on the palate",
     "Back of the mouth"
    ],
+   "terms": [
+    "Labial",
+    "Alveolar",
+    "Retroflex",
+    "Alveolo-palatal",
+    "Velar"
+   ],
    "rows": [
     {
      "name": "Stop, no puff",
+     "term": "Unaspirated plosive",
      "cells": [
       [
        {
@@ -297,7 +305,8 @@
         "word": "八",
         "py": "bā",
         "en": "eight",
-        "note": "Like the p of spy: no puff of air, and no buzz."
+        "note": "Like the p of spy: no puff of air, and no buzz.",
+        "term": "unaspirated voiceless bilabial plosive"
        }
       ],
       [
@@ -309,7 +318,8 @@
         "word": "大",
         "py": "dà",
         "en": "big",
-        "note": "Like the t of sty."
+        "note": "Like the t of sty.",
+        "term": "unaspirated voiceless alveolar plosive"
        }
       ],
       [],
@@ -323,13 +333,15 @@
         "word": "哥",
         "py": "gē",
         "en": "older brother",
-        "note": "Like the k of sky."
+        "note": "Like the k of sky.",
+        "term": "unaspirated voiceless velar plosive"
        }
       ]
      ]
     },
     {
      "name": "Stop, with a puff",
+     "term": "Aspirated plosive",
      "cells": [
       [
        {
@@ -340,7 +352,8 @@
         "word": "怕",
         "py": "pà",
         "en": "to fear",
-        "note": "Like the p of pie, with a strong puff of air."
+        "note": "Like the p of pie, with a strong puff of air.",
+        "term": "aspirated voiceless bilabial plosive"
        }
       ],
       [
@@ -351,7 +364,8 @@
         "say": "他",
         "word": "他",
         "py": "tā",
-        "en": "he"
+        "en": "he",
+        "term": "aspirated voiceless alveolar plosive"
        }
       ],
       [],
@@ -364,13 +378,15 @@
         "say": "看",
         "word": "看",
         "py": "kàn",
-        "en": "to look"
+        "en": "to look",
+        "term": "aspirated voiceless velar plosive"
        }
       ]
      ]
     },
     {
      "name": "Stop into a hiss, no puff",
+     "term": "Unaspirated affricate",
      "cells": [
       [],
       [
@@ -382,7 +398,8 @@
         "word": "字",
         "py": "zì",
         "en": "character",
-        "note": "Like the ds of kids."
+        "note": "Like the ds of kids.",
+        "term": "unaspirated voiceless alveolar affricate"
        }
       ],
       [
@@ -394,7 +411,8 @@
         "word": "知",
         "py": "zhī",
         "en": "to know",
-        "note": "Like the j of jump, with the tongue tip curled back."
+        "note": "Like the j of jump, with the tongue tip curled back.",
+        "term": "unaspirated voiceless retroflex affricate"
        }
       ],
       [
@@ -406,7 +424,8 @@
         "word": "鸡",
         "py": "jī",
         "en": "chicken",
-        "note": "Like the j of jeep, with the tongue flat and the lips spread."
+        "note": "Like the j of jeep, with the tongue flat and the lips spread.",
+        "term": "unaspirated voiceless alveolo-palatal affricate"
        }
       ],
       []
@@ -414,6 +433,7 @@
     },
     {
      "name": "Stop into a hiss, with a puff",
+     "term": "Aspirated affricate",
      "cells": [
       [],
       [
@@ -425,7 +445,8 @@
         "word": "词",
         "py": "cí",
         "en": "word",
-        "note": "Like the ts of cats. Never a k or an s."
+        "note": "Like the ts of cats. Never a k or an s.",
+        "term": "aspirated voiceless alveolar affricate"
        }
       ],
       [
@@ -437,7 +458,8 @@
         "word": "吃",
         "py": "chī",
         "en": "to eat",
-        "note": "Like the ch of church, with the tongue tip curled back."
+        "note": "Like the ch of church, with the tongue tip curled back.",
+        "term": "aspirated voiceless retroflex affricate"
        }
       ],
       [
@@ -449,7 +471,8 @@
         "word": "七",
         "py": "qī",
         "en": "seven",
-        "note": "Like the ch of cheese, with the tongue flat. Never a k."
+        "note": "Like the ch of cheese, with the tongue flat. Never a k.",
+        "term": "aspirated voiceless alveolo-palatal affricate"
        }
       ],
       []
@@ -457,6 +480,7 @@
     },
     {
      "name": "Hiss",
+     "term": "Fricative",
      "cells": [
       [
        {
@@ -466,7 +490,8 @@
         "say": "飞",
         "word": "飞",
         "py": "fēi",
-        "en": "to fly"
+        "en": "to fly",
+        "term": "voiceless labiodental fricative"
        }
       ],
       [
@@ -477,7 +502,8 @@
         "say": "四",
         "word": "四",
         "py": "sì",
-        "en": "four"
+        "en": "four",
+        "term": "voiceless alveolar fricative"
        }
       ],
       [
@@ -489,7 +515,8 @@
         "word": "是",
         "py": "shì",
         "en": "to be",
-        "note": "Like the sh of shirt, with the tongue tip curled back."
+        "note": "Like the sh of shirt, with the tongue tip curled back.",
+        "term": "voiceless retroflex fricative"
        },
        {
         "ipa": "ʐ",
@@ -499,7 +526,8 @@
         "word": "人",
         "py": "rén",
         "en": "person",
-        "note": "The same place as sh, with the voice on. Between the r of run and the s of measure."
+        "note": "The same place as sh, with the voice on. Between the r of run and the s of measure.",
+        "term": "voiced retroflex fricative"
        }
       ],
       [
@@ -511,7 +539,8 @@
         "word": "西",
         "py": "xī",
         "en": "west",
-        "note": "Like the sh of sheep, with the tongue flat and the lips spread."
+        "note": "Like the sh of sheep, with the tongue flat and the lips spread.",
+        "term": "voiceless alveolo-palatal fricative"
        }
       ],
       [
@@ -523,13 +552,15 @@
         "word": "很",
         "py": "hěn",
         "en": "very",
-        "note": "Rougher than an English h, made at the back of the mouth."
+        "note": "Rougher than an English h, made at the back of the mouth.",
+        "term": "voiceless velar fricative"
        }
       ]
      ]
     },
     {
      "name": "Through the nose",
+     "term": "Nasal",
      "cells": [
       [
        {
@@ -539,7 +570,8 @@
         "say": "妈",
         "word": "妈",
         "py": "mā",
-        "en": "mother"
+        "en": "mother",
+        "term": "bilabial nasal"
        }
       ],
       [
@@ -550,7 +582,8 @@
         "say": "你",
         "word": "你",
         "py": "nǐ",
-        "en": "you"
+        "en": "you",
+        "term": "alveolar nasal"
        }
       ],
       [],
@@ -560,6 +593,7 @@
     },
     {
      "name": "Around the tongue",
+     "term": "Lateral approximant",
      "cells": [
       [],
       [
@@ -570,7 +604,8 @@
         "say": "来",
         "word": "来",
         "py": "lái",
-        "en": "to come"
+        "en": "to come",
+        "term": "alveolar lateral approximant"
        }
       ],
       [],
@@ -682,9 +717,16 @@
     "Middle",
     "Back"
    ],
+   "terms": [
+    "Front unrounded",
+    "Front rounded",
+    "Central",
+    "Back"
+   ],
    "rows": [
     {
      "name": "Mouth nearly closed",
+     "term": "Close",
      "cells": [
       [
        {
@@ -695,7 +737,8 @@
         "word": "衣",
         "py": "yī",
         "en": "clothes",
-        "note": "The ee of see."
+        "note": "The ee of see.",
+        "term": "close front unrounded vowel"
        }
       ],
       [
@@ -707,7 +750,8 @@
         "word": "鱼",
         "py": "yú",
         "en": "fish",
-        "note": "Say ee and round the lips. Written u after j, q, x and y."
+        "note": "Say ee and round the lips. Written u after j, q, x and y.",
+        "term": "close front rounded vowel"
        }
       ],
       [],
@@ -720,13 +764,15 @@
         "word": "五",
         "py": "wǔ",
         "en": "five",
-        "note": "The oo of moon, with the lips well rounded."
+        "note": "The oo of moon, with the lips well rounded.",
+        "term": "close back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Half open",
+     "term": "Mid",
      "cells": [
       [],
       [],
@@ -739,7 +785,8 @@
         "word": "饿",
         "py": "è",
         "en": "hungry",
-        "note": "Like the u of fur without the r: an o said with the lips spread."
+        "note": "Like the u of fur without the r: an o said with the lips spread.",
+        "term": "close-mid back unrounded vowel"
        }
       ],
       [
@@ -751,13 +798,15 @@
         "word": "我",
         "py": "wǒ",
         "en": "I",
-        "note": "Starts from a short u: wo."
+        "note": "Starts from a short u: wo.",
+        "term": "mid back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Open",
+     "term": "Open",
      "cells": [
       [],
       [],
@@ -770,7 +819,8 @@
         "word": "八",
         "py": "bā",
         "en": "eight",
-        "note": "The a of father."
+        "note": "The a of father.",
+        "term": "open central unrounded vowel"
        }
       ],
       []

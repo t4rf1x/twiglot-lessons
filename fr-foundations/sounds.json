@@ -22,9 +22,16 @@
     "Middle",
     "Back"
    ],
+   "terms": [
+    "Front unrounded",
+    "Front rounded",
+    "Central",
+    "Back"
+   ],
    "rows": [
     {
      "name": "Mouth nearly closed",
+     "term": "Close",
      "cells": [
       [
        {
@@ -33,7 +40,8 @@
         "say": "lit",
         "word": "lit",
         "en": "bed",
-        "note": "The ee of see."
+        "note": "The ee of see.",
+        "term": "close front unrounded vowel"
        }
       ],
       [
@@ -43,7 +51,8 @@
         "say": "tu",
         "word": "tu",
         "en": "you",
-        "note": "Say ee and round the lips tightly."
+        "note": "Say ee and round the lips tightly.",
+        "term": "close front rounded vowel"
        }
       ],
       [],
@@ -54,13 +63,15 @@
         "say": "vous",
         "word": "vous",
         "en": "you",
-        "note": "The oo of moon."
+        "note": "The oo of moon.",
+        "term": "close back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Half closed",
+     "term": "Close-mid",
      "cells": [
       [
        {
@@ -69,7 +80,8 @@
         "say": "été",
         "word": "été",
         "en": "summer",
-        "note": "The ay of day without the slide."
+        "note": "The ay of day without the slide.",
+        "term": "close-mid front unrounded vowel"
        }
       ],
       [
@@ -79,7 +91,8 @@
         "say": "deux",
         "word": "deux",
         "en": "two",
-        "note": "Say é and round the lips."
+        "note": "Say é and round the lips.",
+        "term": "close-mid front rounded vowel"
        }
       ],
       [],
@@ -90,13 +103,15 @@
         "say": "eau",
         "word": "eau",
         "en": "water",
-        "note": "A closed o, with no slide."
+        "note": "A closed o, with no slide.",
+        "term": "close-mid back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "In between",
+     "term": "Mid",
      "cells": [
       [],
       [],
@@ -107,7 +122,8 @@
         "say": "le",
         "word": "le",
         "en": "the",
-        "note": "Weak and short, and often dropped altogether."
+        "note": "Weak and short, and often dropped altogether.",
+        "term": "mid central vowel"
        }
       ],
       []
@@ -115,6 +131,7 @@
     },
     {
      "name": "Half open",
+     "term": "Open-mid",
      "cells": [
       [
        {
@@ -123,7 +140,8 @@
         "say": "mère",
         "word": "mère",
         "en": "mother",
-        "note": "The e of bet."
+        "note": "The e of bet.",
+        "term": "open-mid front unrounded vowel"
        }
       ],
       [
@@ -133,7 +151,8 @@
         "say": "sœur",
         "word": "sœur",
         "en": "sister",
-        "note": "Say è and round the lips."
+        "note": "Say è and round the lips.",
+        "term": "open-mid front rounded vowel"
        }
       ],
       [],
@@ -144,13 +163,15 @@
         "say": "porte",
         "word": "porte",
         "en": "door",
-        "note": "An open o, as in British hot."
+        "note": "An open o, as in British hot.",
+        "term": "open-mid back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Open",
+     "term": "Open",
      "cells": [
       [
        {
@@ -159,7 +180,8 @@
         "say": "chat",
         "word": "chat",
         "en": "cat",
-        "note": "The a of father, further forward."
+        "note": "The a of father, further forward.",
+        "term": "open front unrounded vowel"
        }
       ],
       [],
@@ -255,7 +277,8 @@
      "say": "grand",
      "word": "grand",
      "en": "big",
-     "note": "An open a through the nose."
+     "note": "An open a through the nose.",
+     "term": "nasal open back unrounded vowel"
     },
     {
      "ipa": "ɔ̃",
@@ -263,7 +286,8 @@
      "say": "bon",
      "word": "bon",
      "en": "good",
-     "note": "A closed o through the nose."
+     "note": "A closed o through the nose.",
+     "term": "nasal open-mid back rounded vowel"
     },
     {
      "ipa": "ɛ̃",
@@ -271,7 +295,8 @@
      "say": "vin",
      "word": "vin",
      "en": "wine",
-     "note": "An è through the nose. In Paris un is said this way too."
+     "note": "An è through the nose. In Paris un is said this way too.",
+     "term": "nasal open-mid front unrounded vowel"
     }
    ],
    "notes": [
@@ -307,9 +332,16 @@
     "Palate",
     "Back of the mouth"
    ],
+   "terms": [
+    "Labial",
+    "Dental and alveolar",
+    "Postalveolar and palatal",
+    "Velar and uvular"
+   ],
    "rows": [
     {
      "name": "Stop",
+     "term": "Plosive",
      "cells": [
       [
        {
@@ -318,14 +350,16 @@
         "say": "père",
         "word": "père",
         "en": "father",
-        "note": "No puff of air."
+        "note": "No puff of air.",
+        "term": "voiceless bilabial plosive"
        },
        {
         "ipa": "b",
         "sp": "b",
         "say": "bon",
         "word": "bon",
-        "en": "good"
+        "en": "good",
+        "term": "voiced bilabial plosive"
        }
       ],
       [
@@ -334,14 +368,16 @@
         "sp": "t",
         "say": "tu",
         "word": "tu",
-        "en": "you"
+        "en": "you",
+        "term": "voiceless dental plosive"
        },
        {
         "ipa": "d",
         "sp": "d",
         "say": "deux",
         "word": "deux",
-        "en": "two"
+        "en": "two",
+        "term": "voiced dental plosive"
        }
       ],
       [],
@@ -351,20 +387,23 @@
         "sp": "c, qu, k",
         "say": "café",
         "word": "café",
-        "en": "coffee"
+        "en": "coffee",
+        "term": "voiceless velar plosive"
        },
        {
         "ipa": "ɡ",
         "sp": "g, gu",
         "say": "gare",
         "word": "gare",
-        "en": "station"
+        "en": "station",
+        "term": "voiced velar plosive"
        }
       ]
      ]
     },
     {
      "name": "Hiss",
+     "term": "Fricative",
      "cells": [
       [
        {
@@ -372,14 +411,16 @@
         "sp": "f, ph",
         "say": "feu",
         "word": "feu",
-        "en": "fire"
+        "en": "fire",
+        "term": "voiceless labiodental fricative"
        },
        {
         "ipa": "v",
         "sp": "v",
         "say": "vous",
         "word": "vous",
-        "en": "you"
+        "en": "you",
+        "term": "voiced labiodental fricative"
        }
       ],
       [
@@ -388,7 +429,8 @@
         "sp": "s, ss, c, ç",
         "say": "sac",
         "word": "sac",
-        "en": "bag"
+        "en": "bag",
+        "term": "voiceless alveolar fricative"
        },
        {
         "ipa": "z",
@@ -396,7 +438,8 @@
         "say": "maison",
         "word": "maison",
         "en": "house",
-        "note": "One s between two vowels is a z."
+        "note": "One s between two vowels is a z.",
+        "term": "voiced alveolar fricative"
        }
       ],
       [
@@ -406,7 +449,8 @@
         "say": "chat",
         "word": "chat",
         "en": "cat",
-        "note": "The sh of shoe."
+        "note": "The sh of shoe.",
+        "term": "voiceless postalveolar fricative"
        },
        {
         "ipa": "ʒ",
@@ -414,7 +458,8 @@
         "say": "je",
         "word": "je",
         "en": "I",
-        "note": "The s of measure. g has this sound before e and i."
+        "note": "The s of measure. g has this sound before e and i.",
+        "term": "voiced postalveolar fricative"
        }
       ],
       [
@@ -424,13 +469,15 @@
         "say": "rue",
         "word": "rue",
         "en": "street",
-        "note": "Made at the back of the throat, like a soft gargle. The tongue tip stays down."
+        "note": "Made at the back of the throat, like a soft gargle. The tongue tip stays down.",
+        "term": "voiced uvular fricative"
        }
       ]
      ]
     },
     {
      "name": "Through the nose",
+     "term": "Nasal",
      "cells": [
       [
        {
@@ -438,7 +485,8 @@
         "sp": "m",
         "say": "mère",
         "word": "mère",
-        "en": "mother"
+        "en": "mother",
+        "term": "bilabial nasal"
        }
       ],
       [
@@ -447,7 +495,8 @@
         "sp": "n",
         "say": "non",
         "word": "non",
-        "en": "no"
+        "en": "no",
+        "term": "alveolar nasal"
        }
       ],
       [
@@ -457,7 +506,8 @@
         "say": "montagne",
         "word": "montagne",
         "en": "mountain",
-        "note": "The ny of canyon, as one sound."
+        "note": "The ny of canyon, as one sound.",
+        "term": "palatal nasal"
        }
       ],
       []
@@ -465,6 +515,7 @@
     },
     {
      "name": "Around the tongue",
+     "term": "Lateral approximant",
      "cells": [
       [],
       [
@@ -474,7 +525,8 @@
         "say": "lit",
         "word": "lit",
         "en": "bed",
-        "note": "Always light, as in leaf."
+        "note": "Always light, as in leaf.",
+        "term": "alveolar lateral approximant"
        }
       ],
       [],
@@ -483,6 +535,7 @@
     },
     {
      "name": "Glide",
+     "term": "Approximant",
      "cells": [
       [
        {
@@ -491,7 +544,8 @@
         "say": "oui",
         "word": "oui",
         "en": "yes",
-        "note": "oi is said wa: moi."
+        "note": "oi is said wa: moi.",
+        "term": "labial-velar approximant"
        },
        {
         "ipa": "ɥ",
@@ -499,7 +553,8 @@
         "say": "huit",
         "word": "huit",
         "en": "eight",
-        "note": "The u of tu said quickly before another vowel."
+        "note": "The u of tu said quickly before another vowel.",
+        "term": "labial-palatal approximant"
        }
       ],
       [],
@@ -510,7 +565,8 @@
         "say": "fille",
         "word": "fille",
         "en": "girl, daughter",
-        "note": "The y of yes."
+        "note": "The y of yes.",
+        "term": "palatal approximant"
        }
       ],
       []

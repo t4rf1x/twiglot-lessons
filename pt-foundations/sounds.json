@@ -21,9 +21,15 @@
     "Middle",
     "Back"
    ],
+   "terms": [
+    "Front",
+    "Central",
+    "Back"
+   ],
    "rows": [
     {
      "name": "Mouth nearly closed",
+     "term": "Close",
      "cells": [
       [
        {
@@ -32,7 +38,8 @@
         "say": "aqui",
         "word": "aqui",
         "en": "here",
-        "note": "The ee of see."
+        "note": "The ee of see.",
+        "term": "close front unrounded vowel"
        }
       ],
       [],
@@ -43,13 +50,15 @@
         "say": "tu",
         "word": "tu",
         "en": "you",
-        "note": "The oo of moon."
+        "note": "The oo of moon.",
+        "term": "close back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Half closed",
+     "term": "Close-mid",
      "cells": [
       [
        {
@@ -58,7 +67,8 @@
         "say": "você",
         "word": "você",
         "en": "you",
-        "note": "The ay of day without the slide."
+        "note": "The ay of day without the slide.",
+        "term": "close-mid front unrounded vowel"
        }
       ],
       [],
@@ -69,13 +79,15 @@
         "say": "avô",
         "word": "avô",
         "en": "grandfather",
-        "note": "A closed o, with no slide."
+        "note": "A closed o, with no slide.",
+        "term": "close-mid back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Half open",
+     "term": "Open-mid",
      "cells": [
       [
        {
@@ -84,7 +96,8 @@
         "say": "café",
         "word": "café",
         "en": "coffee",
-        "note": "The e of bet."
+        "note": "The e of bet.",
+        "term": "open-mid front unrounded vowel"
        }
       ],
       [
@@ -94,7 +107,8 @@
         "say": "casa",
         "word": "casa",
         "en": "house",
-        "note": "An unstressed a at the end is weaker: listen to the second a."
+        "note": "An unstressed a at the end is weaker: listen to the second a.",
+        "term": "near-open central vowel"
        }
       ],
       [
@@ -104,13 +118,15 @@
         "say": "avó",
         "word": "avó",
         "en": "grandmother",
-        "note": "An open o, as in British hot."
+        "note": "An open o, as in British hot.",
+        "term": "open-mid back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Open",
+     "term": "Open",
      "cells": [
       [],
       [
@@ -120,7 +136,8 @@
         "say": "lá",
         "word": "lá",
         "en": "there",
-        "note": "The a of father."
+        "note": "The a of father.",
+        "term": "open central unrounded vowel"
        }
       ],
       []
@@ -236,35 +253,40 @@
      "sp": "ã, an, am",
      "say": "irmã",
      "word": "irmã",
-     "en": "sister"
+     "en": "sister",
+     "term": "nasal near-open central vowel"
     },
     {
      "ipa": "ẽ",
      "sp": "en, em",
      "say": "tempo",
      "word": "tempo",
-     "en": "time, weather"
+     "en": "time, weather",
+     "term": "nasal close-mid front unrounded vowel"
     },
     {
      "ipa": "ĩ",
      "sp": "in, im",
      "say": "sim",
      "word": "sim",
-     "en": "yes"
+     "en": "yes",
+     "term": "nasal close front unrounded vowel"
     },
     {
      "ipa": "õ",
      "sp": "on, om",
      "say": "bom",
      "word": "bom",
-     "en": "good"
+     "en": "good",
+     "term": "nasal close-mid back rounded vowel"
     },
     {
      "ipa": "ũ",
      "sp": "un, um",
      "say": "um",
      "word": "um",
-     "en": "one, a"
+     "en": "one, a",
+     "term": "nasal close back rounded vowel"
     },
     {
      "ipa": "ɐ̃w̃",
@@ -272,21 +294,24 @@
      "say": "não",
      "word": "não",
      "en": "no, not",
-     "note": "Starts as ã and closes towards u, all through the nose. A final -am on a verb is the same sound, unstressed: falam."
+     "note": "Starts as ã and closes towards u, all through the nose. A final -am on a verb is the same sound, unstressed: falam.",
+     "term": "nasal diphthong"
     },
     {
      "ipa": "ɐ̃j̃",
      "sp": "ãe",
      "say": "mãe",
      "word": "mãe",
-     "en": "mother"
+     "en": "mother",
+     "term": "nasal diphthong"
     },
     {
      "ipa": "õj̃",
      "sp": "õe",
      "say": "põe",
      "word": "põe",
-     "en": "puts"
+     "en": "puts",
+     "term": "nasal diphthong"
     },
     {
      "ipa": "ẽj̃",
@@ -294,7 +319,8 @@
      "say": "bem",
      "word": "bem",
      "en": "well",
-     "note": "A final -em slides towards i."
+     "note": "A final -em slides towards i.",
+     "term": "nasal diphthong"
     }
    ]
   },
@@ -312,9 +338,16 @@
     "Palate",
     "Back of the mouth"
    ],
+   "terms": [
+    "Labial",
+    "Dental and alveolar",
+    "Postalveolar and palatal",
+    "Velar and glottal"
+   ],
    "rows": [
     {
      "name": "Stop",
+     "term": "Plosive",
      "cells": [
       [
        {
@@ -323,14 +356,16 @@
         "say": "pai",
         "word": "pai",
         "en": "father",
-        "note": "No puff of air."
+        "note": "No puff of air.",
+        "term": "voiceless bilabial plosive"
        },
        {
         "ipa": "b",
         "sp": "b",
         "say": "bom",
         "word": "bom",
-        "en": "good"
+        "en": "good",
+        "term": "voiced bilabial plosive"
        }
       ],
       [
@@ -339,14 +374,16 @@
         "sp": "t",
         "say": "tu",
         "word": "tu",
-        "en": "you"
+        "en": "you",
+        "term": "voiceless dental plosive"
        },
        {
         "ipa": "d",
         "sp": "d",
         "say": "dois",
         "word": "dois",
-        "en": "two"
+        "en": "two",
+        "term": "voiced dental plosive"
        }
       ],
       [],
@@ -356,20 +393,23 @@
         "sp": "c, qu",
         "say": "casa",
         "word": "casa",
-        "en": "house"
+        "en": "house",
+        "term": "voiceless velar plosive"
        },
        {
         "ipa": "ɡ",
         "sp": "g, gu",
         "say": "gato",
         "word": "gato",
-        "en": "cat"
+        "en": "cat",
+        "term": "voiced velar plosive"
        }
       ]
      ]
     },
     {
      "name": "Stop into a hiss",
+     "term": "Affricate",
      "cells": [
       [],
       [],
@@ -380,7 +420,8 @@
         "say": "noite",
         "word": "noite",
         "en": "night",
-        "note": "t before an i sound, and that includes a final e: noite, tia."
+        "note": "t before an i sound, and that includes a final e: noite, tia.",
+        "term": "voiceless postalveolar affricate"
        },
        {
         "ipa": "dʒ",
@@ -388,7 +429,8 @@
         "say": "dia",
         "word": "dia",
         "en": "day",
-        "note": "d before an i sound: dia, cidade, de."
+        "note": "d before an i sound: dia, cidade, de.",
+        "term": "voiced postalveolar affricate"
        }
       ],
       []
@@ -396,6 +438,7 @@
     },
     {
      "name": "Hiss",
+     "term": "Fricative",
      "cells": [
       [
        {
@@ -403,14 +446,16 @@
         "sp": "f",
         "say": "falo",
         "word": "falo",
-        "en": "I speak"
+        "en": "I speak",
+        "term": "voiceless labiodental fricative"
        },
        {
         "ipa": "v",
         "sp": "v",
         "say": "você",
         "word": "você",
-        "en": "you"
+        "en": "you",
+        "term": "voiced labiodental fricative"
        }
       ],
       [
@@ -419,7 +464,8 @@
         "sp": "s, ss, c, ç",
         "say": "sim",
         "word": "sim",
-        "en": "yes"
+        "en": "yes",
+        "term": "voiceless alveolar fricative"
        },
        {
         "ipa": "z",
@@ -427,7 +473,8 @@
         "say": "casa",
         "word": "casa",
         "en": "house",
-        "note": "One s between two vowels is a z."
+        "note": "One s between two vowels is a z.",
+        "term": "voiced alveolar fricative"
        }
       ],
       [
@@ -437,7 +484,8 @@
         "say": "chá",
         "word": "chá",
         "en": "tea",
-        "note": "The sh of shoe."
+        "note": "The sh of shoe.",
+        "term": "voiceless postalveolar fricative"
        },
        {
         "ipa": "ʒ",
@@ -445,7 +493,8 @@
         "say": "hoje",
         "word": "hoje",
         "en": "today",
-        "note": "The s of measure. g has this sound before e and i."
+        "note": "The s of measure. g has this sound before e and i.",
+        "term": "voiced postalveolar fricative"
        }
       ],
       [
@@ -455,13 +504,15 @@
         "say": "rio",
         "word": "rio",
         "en": "river",
-        "note": "The strong r: at the start of a word and written rr. In most of Brazil it is an h, from soft to rough."
+        "note": "The strong r: at the start of a word and written rr. In most of Brazil it is an h, from soft to rough.",
+        "term": "voiceless glottal fricative"
        }
       ]
      ]
     },
     {
      "name": "Through the nose",
+     "term": "Nasal",
      "cells": [
       [
        {
@@ -469,7 +520,8 @@
         "sp": "m",
         "say": "mãe",
         "word": "mãe",
-        "en": "mother"
+        "en": "mother",
+        "term": "bilabial nasal"
        }
       ],
       [
@@ -478,7 +530,8 @@
         "sp": "n",
         "say": "não",
         "word": "não",
-        "en": "no"
+        "en": "no",
+        "term": "alveolar nasal"
        }
       ],
       [
@@ -488,7 +541,8 @@
         "say": "amanhã",
         "word": "amanhã",
         "en": "tomorrow",
-        "note": "The ny of canyon, as one sound."
+        "note": "The ny of canyon, as one sound.",
+        "term": "palatal nasal"
        }
       ],
       []
@@ -496,6 +550,7 @@
     },
     {
      "name": "Around the tongue",
+     "term": "Lateral approximant",
      "cells": [
       [],
       [
@@ -504,7 +559,8 @@
         "sp": "l",
         "say": "livro",
         "word": "livro",
-        "en": "book"
+        "en": "book",
+        "term": "alveolar lateral approximant"
        }
       ],
       [
@@ -514,7 +570,8 @@
         "say": "trabalho",
         "word": "trabalho",
         "en": "work, I work",
-        "note": "The lli of million, as one sound."
+        "note": "The lli of million, as one sound.",
+        "term": "palatal lateral approximant"
        }
       ],
       []
@@ -522,6 +579,7 @@
     },
     {
      "name": "One tap",
+     "term": "Tap",
      "cells": [
       [],
       [
@@ -531,7 +589,8 @@
         "say": "caro",
         "word": "caro",
         "en": "expensive",
-        "note": "One r between vowels: a quick tap of the tongue, the tt of American butter."
+        "note": "One r between vowels: a quick tap of the tongue, the tt of American butter.",
+        "term": "alveolar tap"
        }
       ],
       [],
@@ -540,6 +599,7 @@
     },
     {
      "name": "Glide",
+     "term": "Approximant",
      "cells": [
       [
        {
@@ -548,7 +608,8 @@
         "say": "Brasil",
         "word": "Brasil",
         "en": "Brazil",
-        "note": "An l at the end of a syllable is said as a w."
+        "note": "An l at the end of a syllable is said as a w.",
+        "term": "labial-velar approximant"
        }
       ],
       [],
@@ -558,7 +619,8 @@
         "sp": "i",
         "say": "pai",
         "word": "pai",
-        "en": "father"
+        "en": "father",
+        "term": "palatal approximant"
        }
       ],
       []

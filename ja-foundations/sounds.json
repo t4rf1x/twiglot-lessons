@@ -33,7 +33,8 @@
         "ipa": "a",
         "sp": "あ",
         "alt": "a",
-        "say": "ア"
+        "say": "ア",
+        "term": "open central unrounded vowel"
        }
       ],
       [
@@ -41,7 +42,8 @@
         "ipa": "i",
         "sp": "い",
         "alt": "i",
-        "say": "イ"
+        "say": "イ",
+        "term": "close front unrounded vowel"
        }
       ],
       [
@@ -50,7 +52,8 @@
         "sp": "う",
         "alt": "u",
         "say": "ウ",
-        "note": "The oo of moon with the lips left flat."
+        "note": "The oo of moon with the lips left flat.",
+        "term": "close back unrounded vowel"
        }
       ],
       [
@@ -58,7 +61,8 @@
         "ipa": "e",
         "sp": "え",
         "alt": "e",
-        "say": "エ"
+        "say": "エ",
+        "term": "mid front unrounded vowel"
        }
       ],
       [
@@ -66,7 +70,8 @@
         "ipa": "o",
         "sp": "お",
         "alt": "o",
-        "say": "オ"
+        "say": "オ",
+        "term": "mid back rounded vowel"
        }
       ]
      ]
@@ -79,7 +84,8 @@
         "ipa": "ka",
         "sp": "か",
         "alt": "ka",
-        "say": "カ"
+        "say": "カ",
+        "term": "k: voiceless velar plosive"
        }
       ],
       [
@@ -87,7 +93,8 @@
         "ipa": "ki",
         "sp": "き",
         "alt": "ki",
-        "say": "キ"
+        "say": "キ",
+        "term": "k: voiceless velar plosive"
        }
       ],
       [
@@ -95,7 +102,8 @@
         "ipa": "kɯ",
         "sp": "く",
         "alt": "ku",
-        "say": "ク"
+        "say": "ク",
+        "term": "k: voiceless velar plosive"
        }
       ],
       [
@@ -103,7 +111,8 @@
         "ipa": "ke",
         "sp": "け",
         "alt": "ke",
-        "say": "ケ"
+        "say": "ケ",
+        "term": "k: voiceless velar plosive"
        }
       ],
       [
@@ -111,7 +120,8 @@
         "ipa": "ko",
         "sp": "こ",
         "alt": "ko",
-        "say": "コ"
+        "say": "コ",
+        "term": "k: voiceless velar plosive"
        }
       ]
      ]
@@ -124,7 +134,8 @@
         "ipa": "sa",
         "sp": "さ",
         "alt": "sa",
-        "say": "サ"
+        "say": "サ",
+        "term": "s: voiceless alveolar fricative"
        }
       ],
       [
@@ -133,7 +144,8 @@
         "sp": "し",
         "alt": "shi",
         "say": "シ",
-        "note": "Not si: the sh of sheep."
+        "note": "Not si: the sh of sheep.",
+        "term": "ɕ: voiceless alveolo-palatal fricative"
        }
       ],
       [
@@ -141,7 +153,8 @@
         "ipa": "sɯ",
         "sp": "す",
         "alt": "su",
-        "say": "ス"
+        "say": "ス",
+        "term": "s: voiceless alveolar fricative"
        }
       ],
       [
@@ -149,7 +162,8 @@
         "ipa": "se",
         "sp": "せ",
         "alt": "se",
-        "say": "セ"
+        "say": "セ",
+        "term": "s: voiceless alveolar fricative"
        }
       ],
       [
@@ -157,7 +171,8 @@
         "ipa": "so",
         "sp": "そ",
         "alt": "so",
-        "say": "ソ"
+        "say": "ソ",
+        "term": "s: voiceless alveolar fricative"
        }
       ]
      ]
@@ -170,7 +185,8 @@
         "ipa": "ta",
         "sp": "た",
         "alt": "ta",
-        "say": "タ"
+        "say": "タ",
+        "term": "t: voiceless alveolar plosive"
        }
       ],
       [
@@ -179,7 +195,8 @@
         "sp": "ち",
         "alt": "chi",
         "say": "チ",
-        "note": "Not ti: the ch of cheese."
+        "note": "Not ti: the ch of cheese.",
+        "term": "tɕ: voiceless alveolo-palatal affricate"
        }
       ],
       [
@@ -188,7 +205,8 @@
         "sp": "つ",
         "alt": "tsu",
         "say": "ツ",
-        "note": "Not tu: the ts of cats."
+        "note": "Not tu: the ts of cats.",
+        "term": "ts: voiceless alveolar affricate"
        }
       ],
       [
@@ -196,7 +214,8 @@
         "ipa": "te",
         "sp": "て",
         "alt": "te",
-        "say": "テ"
+        "say": "テ",
+        "term": "t: voiceless alveolar plosive"
        }
       ],
       [
@@ -204,7 +223,8 @@
         "ipa": "to",
         "sp": "と",
         "alt": "to",
-        "say": "ト"
+        "say": "ト",
+        "term": "t: voiceless alveolar plosive"
        }
       ]
      ]
@@ -217,7 +237,8 @@
         "ipa": "na",
         "sp": "な",
         "alt": "na",
-        "say": "ナ"
+        "say": "ナ",
+        "term": "n: alveolar nasal"
        }
       ],
       [
@@ -225,7 +246,8 @@
         "ipa": "ɲi",
         "sp": "に",
         "alt": "ni",
-        "say": "ニ"
+        "say": "ニ",
+        "term": "ɲ: palatal nasal"
        }
       ],
       [
@@ -233,7 +255,8 @@
         "ipa": "nɯ",
         "sp": "ぬ",
         "alt": "nu",
-        "say": "ヌ"
+        "say": "ヌ",
+        "term": "n: alveolar nasal"
        }
       ],
       [
@@ -241,7 +264,8 @@
         "ipa": "ne",
         "sp": "ね",
         "alt": "ne",
-        "say": "ネ"
+        "say": "ネ",
+        "term": "n: alveolar nasal"
        }
       ],
       [
@@ -249,7 +273,8 @@
         "ipa": "no",
         "sp": "の",
         "alt": "no",
-        "say": "ノ"
+        "say": "ノ",
+        "term": "n: alveolar nasal"
        }
       ]
      ]
@@ -263,7 +288,8 @@
         "sp": "は",
         "alt": "ha",
         "say": "ハ",
-        "note": "As the marker after a topic, は is said wa."
+        "note": "As the marker after a topic, は is said wa.",
+        "term": "h: voiceless glottal fricative"
        }
       ],
       [
@@ -280,7 +306,8 @@
         "sp": "ふ",
         "alt": "fu",
         "say": "フ",
-        "note": "Not an English f: blow between the two lips, as if cooling soup."
+        "note": "Not an English f: blow between the two lips, as if cooling soup.",
+        "term": "ɸ: voiceless bilabial fricative"
        }
       ],
       [
@@ -289,7 +316,8 @@
         "sp": "へ",
         "alt": "he",
         "say": "ヘ",
-        "note": "As the marker for towards, へ is said e."
+        "note": "As the marker for towards, へ is said e.",
+        "term": "h: voiceless glottal fricative"
        }
       ],
       [
@@ -297,7 +325,8 @@
         "ipa": "ho",
         "sp": "ほ",
         "alt": "ho",
-        "say": "ホ"
+        "say": "ホ",
+        "term": "h: voiceless glottal fricative"
        }
       ]
      ]
@@ -310,7 +339,8 @@
         "ipa": "ma",
         "sp": "ま",
         "alt": "ma",
-        "say": "マ"
+        "say": "マ",
+        "term": "m: bilabial nasal"
        }
       ],
       [
@@ -318,7 +348,8 @@
         "ipa": "mi",
         "sp": "み",
         "alt": "mi",
-        "say": "ミ"
+        "say": "ミ",
+        "term": "m: bilabial nasal"
        }
       ],
       [
@@ -326,7 +357,8 @@
         "ipa": "mɯ",
         "sp": "む",
         "alt": "mu",
-        "say": "ム"
+        "say": "ム",
+        "term": "m: bilabial nasal"
        }
       ],
       [
@@ -334,7 +366,8 @@
         "ipa": "me",
         "sp": "め",
         "alt": "me",
-        "say": "メ"
+        "say": "メ",
+        "term": "m: bilabial nasal"
        }
       ],
       [
@@ -342,7 +375,8 @@
         "ipa": "mo",
         "sp": "も",
         "alt": "mo",
-        "say": "モ"
+        "say": "モ",
+        "term": "m: bilabial nasal"
        }
       ]
      ]
@@ -355,7 +389,8 @@
         "ipa": "ja",
         "sp": "や",
         "alt": "ya",
-        "say": "ヤ"
+        "say": "ヤ",
+        "term": "j: palatal approximant"
        }
       ],
       [],
@@ -364,7 +399,8 @@
         "ipa": "jɯ",
         "sp": "ゆ",
         "alt": "yu",
-        "say": "ユ"
+        "say": "ユ",
+        "term": "j: palatal approximant"
        }
       ],
       [],
@@ -373,7 +409,8 @@
         "ipa": "jo",
         "sp": "よ",
         "alt": "yo",
-        "say": "ヨ"
+        "say": "ヨ",
+        "term": "j: palatal approximant"
        }
       ]
      ]
@@ -387,7 +424,8 @@
         "sp": "ら",
         "alt": "ra",
         "say": "ラ",
-        "note": "One quick tap of the tongue, between an English r, l and d. The same for the whole row."
+        "note": "One quick tap of the tongue, between an English r, l and d. The same for the whole row.",
+        "term": "ɾ: alveolar tap"
        }
       ],
       [
@@ -395,7 +433,8 @@
         "ipa": "ɾi",
         "sp": "り",
         "alt": "ri",
-        "say": "リ"
+        "say": "リ",
+        "term": "ɾ: alveolar tap"
        }
       ],
       [
@@ -403,7 +442,8 @@
         "ipa": "ɾɯ",
         "sp": "る",
         "alt": "ru",
-        "say": "ル"
+        "say": "ル",
+        "term": "ɾ: alveolar tap"
        }
       ],
       [
@@ -411,7 +451,8 @@
         "ipa": "ɾe",
         "sp": "れ",
         "alt": "re",
-        "say": "レ"
+        "say": "レ",
+        "term": "ɾ: alveolar tap"
        }
       ],
       [
@@ -419,7 +460,8 @@
         "ipa": "ɾo",
         "sp": "ろ",
         "alt": "ro",
-        "say": "ロ"
+        "say": "ロ",
+        "term": "ɾ: alveolar tap"
        }
       ]
      ]
@@ -432,7 +474,8 @@
         "ipa": "wa",
         "sp": "わ",
         "alt": "wa",
-        "say": "ワ"
+        "say": "ワ",
+        "term": "w: labial-velar approximant"
        }
       ],
       [],
@@ -444,7 +487,8 @@
         "sp": "を",
         "alt": "o",
         "say": "オ",
-        "note": "を is said o. It is only ever the marker after an object."
+        "note": "を is said o. It is only ever the marker after an object.",
+        "term": "mid back rounded vowel"
        }
       ]
      ]
@@ -458,7 +502,8 @@
         "sp": "ん",
         "alt": "n",
         "say": "ン",
-        "note": "A beat of its own, said through the nose. It takes the shape of what follows: m before p and b, ng before k and g."
+        "note": "A beat of its own, said through the nose. It takes the shape of what follows: m before p and b, ng before k and g.",
+        "term": "uvular nasal"
        }
       ],
       [],
@@ -494,7 +539,8 @@
         "ipa": "ɡa",
         "sp": "が",
         "alt": "ga",
-        "say": "ガ"
+        "say": "ガ",
+        "term": "ɡ: voiced velar plosive"
        }
       ],
       [
@@ -502,7 +548,8 @@
         "ipa": "ɡi",
         "sp": "ぎ",
         "alt": "gi",
-        "say": "ギ"
+        "say": "ギ",
+        "term": "ɡ: voiced velar plosive"
        }
       ],
       [
@@ -510,7 +557,8 @@
         "ipa": "ɡɯ",
         "sp": "ぐ",
         "alt": "gu",
-        "say": "グ"
+        "say": "グ",
+        "term": "ɡ: voiced velar plosive"
        }
       ],
       [
@@ -518,7 +566,8 @@
         "ipa": "ɡe",
         "sp": "げ",
         "alt": "ge",
-        "say": "ゲ"
+        "say": "ゲ",
+        "term": "ɡ: voiced velar plosive"
        }
       ],
       [
@@ -526,7 +575,8 @@
         "ipa": "ɡo",
         "sp": "ご",
         "alt": "go",
-        "say": "ゴ"
+        "say": "ゴ",
+        "term": "ɡ: voiced velar plosive"
        }
       ]
      ]
@@ -539,7 +589,8 @@
         "ipa": "za",
         "sp": "ざ",
         "alt": "za",
-        "say": "ザ"
+        "say": "ザ",
+        "term": "z: voiced alveolar fricative"
        }
       ],
       [
@@ -548,7 +599,8 @@
         "sp": "じ",
         "alt": "ji",
         "say": "ジ",
-        "note": "Not zi: the j of jeep."
+        "note": "Not zi: the j of jeep.",
+        "term": "dʑ: voiced alveolo-palatal affricate"
        }
       ],
       [
@@ -556,7 +608,8 @@
         "ipa": "zɯ",
         "sp": "ず",
         "alt": "zu",
-        "say": "ズ"
+        "say": "ズ",
+        "term": "z: voiced alveolar fricative"
        }
       ],
       [
@@ -564,7 +617,8 @@
         "ipa": "ze",
         "sp": "ぜ",
         "alt": "ze",
-        "say": "ゼ"
+        "say": "ゼ",
+        "term": "z: voiced alveolar fricative"
        }
       ],
       [
@@ -572,7 +626,8 @@
         "ipa": "zo",
         "sp": "ぞ",
         "alt": "zo",
-        "say": "ゾ"
+        "say": "ゾ",
+        "term": "z: voiced alveolar fricative"
        }
       ]
      ]
@@ -585,7 +640,8 @@
         "ipa": "da",
         "sp": "だ",
         "alt": "da",
-        "say": "ダ"
+        "say": "ダ",
+        "term": "d: voiced alveolar plosive"
        }
       ],
       [
@@ -594,7 +650,8 @@
         "sp": "ぢ",
         "alt": "ji",
         "say": "ヂ",
-        "note": "Said the same as じ, and rare."
+        "note": "Said the same as じ, and rare.",
+        "term": "dʑ: voiced alveolo-palatal affricate"
        }
       ],
       [
@@ -603,7 +660,8 @@
         "sp": "づ",
         "alt": "zu",
         "say": "ヅ",
-        "note": "Said the same as ず, and rare."
+        "note": "Said the same as ず, and rare.",
+        "term": "z: voiced alveolar fricative"
        }
       ],
       [
@@ -611,7 +669,8 @@
         "ipa": "de",
         "sp": "で",
         "alt": "de",
-        "say": "デ"
+        "say": "デ",
+        "term": "d: voiced alveolar plosive"
        }
       ],
       [
@@ -619,7 +678,8 @@
         "ipa": "do",
         "sp": "ど",
         "alt": "do",
-        "say": "ド"
+        "say": "ド",
+        "term": "d: voiced alveolar plosive"
        }
       ]
      ]
@@ -632,7 +692,8 @@
         "ipa": "ba",
         "sp": "ば",
         "alt": "ba",
-        "say": "バ"
+        "say": "バ",
+        "term": "b: voiced bilabial plosive"
        }
       ],
       [
@@ -640,7 +701,8 @@
         "ipa": "bi",
         "sp": "び",
         "alt": "bi",
-        "say": "ビ"
+        "say": "ビ",
+        "term": "b: voiced bilabial plosive"
        }
       ],
       [
@@ -648,7 +710,8 @@
         "ipa": "bɯ",
         "sp": "ぶ",
         "alt": "bu",
-        "say": "ブ"
+        "say": "ブ",
+        "term": "b: voiced bilabial plosive"
        }
       ],
       [
@@ -656,7 +719,8 @@
         "ipa": "be",
         "sp": "べ",
         "alt": "be",
-        "say": "ベ"
+        "say": "ベ",
+        "term": "b: voiced bilabial plosive"
        }
       ],
       [
@@ -664,7 +728,8 @@
         "ipa": "bo",
         "sp": "ぼ",
         "alt": "bo",
-        "say": "ボ"
+        "say": "ボ",
+        "term": "b: voiced bilabial plosive"
        }
       ]
      ]
@@ -677,7 +742,8 @@
         "ipa": "pa",
         "sp": "ぱ",
         "alt": "pa",
-        "say": "パ"
+        "say": "パ",
+        "term": "p: voiceless bilabial plosive"
        }
       ],
       [
@@ -685,7 +751,8 @@
         "ipa": "pi",
         "sp": "ぴ",
         "alt": "pi",
-        "say": "ピ"
+        "say": "ピ",
+        "term": "p: voiceless bilabial plosive"
        }
       ],
       [
@@ -693,7 +760,8 @@
         "ipa": "pɯ",
         "sp": "ぷ",
         "alt": "pu",
-        "say": "プ"
+        "say": "プ",
+        "term": "p: voiceless bilabial plosive"
        }
       ],
       [
@@ -701,7 +769,8 @@
         "ipa": "pe",
         "sp": "ぺ",
         "alt": "pe",
-        "say": "ペ"
+        "say": "ペ",
+        "term": "p: voiceless bilabial plosive"
        }
       ],
       [
@@ -709,7 +778,8 @@
         "ipa": "po",
         "sp": "ぽ",
         "alt": "po",
-        "say": "ポ"
+        "say": "ポ",
+        "term": "p: voiceless bilabial plosive"
        }
       ]
      ]
@@ -732,32 +802,37 @@
      "sp": "きゃ",
      "alt": "kya",
      "say": "キャ",
-     "note": "ki with a small ya: one beat."
+     "note": "ki with a small ya: one beat.",
+     "term": "k: palatalized voiceless velar plosive"
     },
     {
      "ipa": "ɕa",
      "sp": "しゃ",
      "alt": "sha",
-     "say": "シャ"
+     "say": "シャ",
+     "term": "ɕ: voiceless alveolo-palatal fricative"
     },
     {
      "ipa": "tɕa",
      "sp": "ちゃ",
      "alt": "cha",
-     "say": "チャ"
+     "say": "チャ",
+     "term": "tɕ: voiceless alveolo-palatal affricate"
     },
     {
      "ipa": "ɲo",
      "sp": "にょ",
      "alt": "nyo",
-     "say": "ニョ"
+     "say": "ニョ",
+     "term": "ɲ: palatal nasal"
     },
     {
      "ipa": "ɾʲo",
      "sp": "りょ",
      "alt": "ryo",
      "say": "リョ",
-     "note": "The hardest one for English speakers: the tap and the y together."
+     "note": "The hardest one for English speakers: the tap and the y together.",
+     "term": "ɾ: palatalized alveolar tap"
     },
     {
      "ipa": "kʲoː",
@@ -766,7 +841,8 @@
      "word": "今日",
      "py": "kyō",
      "en": "today",
-     "note": "A long o is most often written with う."
+     "note": "A long o is most often written with う.",
+     "term": "k: palatalized voiceless velar plosive"
     },
     {
      "ipa": "oː",
@@ -774,7 +850,8 @@
      "say": "大きい",
      "word": "大きい",
      "py": "ōkii",
-     "en": "big"
+     "en": "big",
+     "term": "long mid back rounded vowel"
     },
     {
      "ipa": "eː",
@@ -783,7 +860,8 @@
      "word": "先生",
      "py": "sensei",
      "en": "teacher",
-     "note": "ei is said as a long e."
+     "note": "ei is said as a long e.",
+     "term": "long mid front unrounded vowel"
     },
     {
      "ipa": "tː",
@@ -792,7 +870,8 @@
      "word": "切手",
      "py": "kitte",
      "en": "stamp",
-     "note": "The small っ is a beat of silence before the next consonant: kit-te."
+     "note": "The small っ is a beat of silence before the next consonant: kit-te.",
+     "term": "long voiceless alveolar plosive"
     }
    ],
    "drill": {

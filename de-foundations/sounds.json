@@ -22,9 +22,16 @@
     "Middle",
     "Back"
    ],
+   "terms": [
+    "Front unrounded",
+    "Front rounded",
+    "Central",
+    "Back"
+   ],
    "rows": [
     {
      "name": "Nearly closed, long",
+     "term": "Close, tense",
      "cells": [
       [
        {
@@ -32,7 +39,8 @@
         "sp": "ie, i, ih",
         "say": "Liebe",
         "word": "Liebe",
-        "en": "love"
+        "en": "love",
+        "term": "long close front unrounded vowel"
        }
       ],
       [
@@ -42,7 +50,8 @@
         "say": "Tür",
         "word": "Tür",
         "en": "door",
-        "note": "Say ee and round the lips."
+        "note": "Say ee and round the lips.",
+        "term": "long close front rounded vowel"
        }
       ],
       [],
@@ -52,13 +61,15 @@
         "sp": "u, uh",
         "say": "gut",
         "word": "gut",
-        "en": "good"
+        "en": "good",
+        "term": "long close back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Nearly closed, short",
+     "term": "Near-close, lax",
      "cells": [
       [
        {
@@ -67,7 +78,8 @@
         "say": "bitte",
         "word": "bitte",
         "en": "please",
-        "note": "The i of bit."
+        "note": "The i of bit.",
+        "term": "near-close front unrounded vowel"
        }
       ],
       [
@@ -76,7 +88,8 @@
         "sp": "ü",
         "say": "fünf",
         "word": "fünf",
-        "en": "five"
+        "en": "five",
+        "term": "near-close front rounded vowel"
        }
       ],
       [],
@@ -87,13 +100,15 @@
         "say": "Mutter",
         "word": "Mutter",
         "en": "mother",
-        "note": "The u of put."
+        "note": "The u of put.",
+        "term": "near-close back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Half closed, long",
+     "term": "Close-mid, tense",
      "cells": [
       [
        {
@@ -102,7 +117,8 @@
         "say": "See",
         "word": "See",
         "en": "lake",
-        "note": "The ay of day without the slide."
+        "note": "The ay of day without the slide.",
+        "term": "long close-mid front unrounded vowel"
        }
       ],
       [
@@ -112,7 +128,8 @@
         "say": "schön",
         "word": "schön",
         "en": "beautiful",
-        "note": "Say eh and round the lips."
+        "note": "Say eh and round the lips.",
+        "term": "long close-mid front rounded vowel"
        }
       ],
       [],
@@ -123,13 +140,15 @@
         "say": "Boot",
         "word": "Boot",
         "en": "boat",
-        "note": "With no slide."
+        "note": "With no slide.",
+        "term": "long close-mid back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Half open, short",
+     "term": "Open-mid, lax",
      "cells": [
       [
        {
@@ -138,7 +157,8 @@
         "say": "Bett",
         "word": "Bett",
         "en": "bed",
-        "note": "The e of bet."
+        "note": "The e of bet.",
+        "term": "open-mid front unrounded vowel"
        }
       ],
       [
@@ -147,7 +167,8 @@
         "sp": "ö",
         "say": "zwölf",
         "word": "zwölf",
-        "en": "twelve"
+        "en": "twelve",
+        "term": "open-mid front rounded vowel"
        }
       ],
       [
@@ -157,7 +178,8 @@
         "say": "bitte",
         "word": "bitte",
         "en": "please",
-        "note": "The weak e at the end of a word."
+        "note": "The weak e at the end of a word.",
+        "term": "mid central vowel"
        },
        {
         "ipa": "ɐ",
@@ -165,7 +187,8 @@
         "say": "Lehrer",
         "word": "Lehrer",
         "en": "teacher",
-        "note": "-er at the end is a short a-like sound, with no r."
+        "note": "-er at the end is a short a-like sound, with no r.",
+        "term": "near-open central vowel"
        }
       ],
       [
@@ -174,13 +197,15 @@
         "sp": "o",
         "say": "Sonne",
         "word": "Sonne",
-        "en": "sun"
+        "en": "sun",
+        "term": "open-mid back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Open",
+     "term": "Open",
      "cells": [
       [],
       [],
@@ -191,7 +216,8 @@
         "say": "Tag",
         "word": "Tag",
         "en": "day",
-        "note": "The a of father."
+        "note": "The a of father.",
+        "term": "long open central unrounded vowel"
        },
        {
         "ipa": "a",
@@ -199,7 +225,8 @@
         "say": "Mann",
         "word": "Mann",
         "en": "man",
-        "note": "The same sound, cut short."
+        "note": "The same sound, cut short.",
+        "term": "open central unrounded vowel"
        }
       ],
       []
@@ -336,9 +363,17 @@
     "Back of the mouth",
     "Throat"
    ],
+   "terms": [
+    "Labial",
+    "Alveolar",
+    "Postalveolar and palatal",
+    "Velar and uvular",
+    "Glottal"
+   ],
    "rows": [
     {
      "name": "Stop",
+     "term": "Plosive",
      "cells": [
       [
        {
@@ -346,14 +381,16 @@
         "sp": "p",
         "say": "Park",
         "word": "Park",
-        "en": "park"
+        "en": "park",
+        "term": "voiceless bilabial plosive"
        },
        {
         "ipa": "b",
         "sp": "b",
         "say": "Buch",
         "word": "Buch",
-        "en": "book"
+        "en": "book",
+        "term": "voiced bilabial plosive"
        }
       ],
       [
@@ -362,14 +399,16 @@
         "sp": "t",
         "say": "Tag",
         "word": "Tag",
-        "en": "day"
+        "en": "day",
+        "term": "voiceless alveolar plosive"
        },
        {
         "ipa": "d",
         "sp": "d",
         "say": "du",
         "word": "du",
-        "en": "you"
+        "en": "you",
+        "term": "voiced alveolar plosive"
        }
       ],
       [],
@@ -379,14 +418,16 @@
         "sp": "k, ck",
         "say": "Kind",
         "word": "Kind",
-        "en": "child"
+        "en": "child",
+        "term": "voiceless velar plosive"
        },
        {
         "ipa": "ɡ",
         "sp": "g",
         "say": "gut",
         "word": "gut",
-        "en": "good"
+        "en": "good",
+        "term": "voiced velar plosive"
        }
       ],
       []
@@ -394,6 +435,7 @@
     },
     {
      "name": "Stop into a hiss",
+     "term": "Affricate",
      "cells": [
       [
        {
@@ -402,7 +444,8 @@
         "say": "Apfel",
         "word": "Apfel",
         "en": "apple",
-        "note": "Both letters are said, as one sound."
+        "note": "Both letters are said, as one sound.",
+        "term": "voiceless labiodental affricate"
        }
       ],
       [
@@ -412,7 +455,8 @@
         "say": "Zeit",
         "word": "Zeit",
         "en": "time",
-        "note": "The ts of cats, also at the start of a word."
+        "note": "The ts of cats, also at the start of a word.",
+        "term": "voiceless alveolar affricate"
        }
       ],
       [
@@ -422,7 +466,8 @@
         "say": "Deutsch",
         "word": "Deutsch",
         "en": "German",
-        "note": "The ch of church."
+        "note": "The ch of church.",
+        "term": "voiceless postalveolar affricate"
        }
       ],
       [],
@@ -431,6 +476,7 @@
     },
     {
      "name": "Hiss",
+     "term": "Fricative",
      "cells": [
       [
        {
@@ -439,7 +485,8 @@
         "say": "Vater",
         "word": "Vater",
         "en": "father",
-        "note": "v is an f in German words."
+        "note": "v is an f in German words.",
+        "term": "voiceless labiodental fricative"
        },
        {
         "ipa": "v",
@@ -447,7 +494,8 @@
         "say": "Wasser",
         "word": "Wasser",
         "en": "water",
-        "note": "w is always the v of very."
+        "note": "w is always the v of very.",
+        "term": "voiced labiodental fricative"
        }
       ],
       [
@@ -457,7 +505,8 @@
         "say": "groß",
         "word": "groß",
         "en": "big",
-        "note": "ß and ss are always this sound."
+        "note": "ß and ss are always this sound.",
+        "term": "voiceless alveolar fricative"
        },
        {
         "ipa": "z",
@@ -465,7 +514,8 @@
         "say": "Sonne",
         "word": "Sonne",
         "en": "sun",
-        "note": "One s before a vowel is a z."
+        "note": "One s before a vowel is a z.",
+        "term": "voiced alveolar fricative"
        }
       ],
       [
@@ -475,7 +525,8 @@
         "say": "Schule",
         "word": "Schule",
         "en": "school",
-        "note": "The sh of shoe. s has this sound before p and t at the start of a word: Stadt, sprechen."
+        "note": "The sh of shoe. s has this sound before p and t at the start of a word: Stadt, sprechen.",
+        "term": "voiceless postalveolar fricative"
        },
        {
         "ipa": "ç",
@@ -493,7 +544,8 @@
         "say": "Buch",
         "word": "Buch",
         "en": "book",
-        "note": "After a, o, u and au. The ch of Scottish loch."
+        "note": "After a, o, u and au. The ch of Scottish loch.",
+        "term": "voiceless velar fricative"
        },
        {
         "ipa": "ʁ",
@@ -501,7 +553,8 @@
         "say": "rot",
         "word": "rot",
         "en": "red",
-        "note": "Made at the back of the throat. After a vowel it fades into a short a."
+        "note": "Made at the back of the throat. After a vowel it fades into a short a.",
+        "term": "voiced uvular fricative"
        }
       ],
       [
@@ -511,13 +564,15 @@
         "say": "Haus",
         "word": "Haus",
         "en": "house",
-        "note": "After a vowel h is silent and only makes it long: Lehrer."
+        "note": "After a vowel h is silent and only makes it long: Lehrer.",
+        "term": "voiceless glottal fricative"
        }
       ]
      ]
     },
     {
      "name": "Through the nose",
+     "term": "Nasal",
      "cells": [
       [
        {
@@ -525,7 +580,8 @@
         "sp": "m",
         "say": "Mann",
         "word": "Mann",
-        "en": "man"
+        "en": "man",
+        "term": "bilabial nasal"
        }
       ],
       [
@@ -534,7 +590,8 @@
         "sp": "n",
         "say": "nein",
         "word": "nein",
-        "en": "no"
+        "en": "no",
+        "term": "alveolar nasal"
        }
       ],
       [],
@@ -545,7 +602,8 @@
         "say": "lang",
         "word": "lang",
         "en": "long",
-        "note": "The ng of sing. No g is heard after it."
+        "note": "The ng of sing. No g is heard after it.",
+        "term": "velar nasal"
        }
       ],
       []
@@ -553,6 +611,7 @@
     },
     {
      "name": "Around the tongue",
+     "term": "Lateral approximant",
      "cells": [
       [],
       [
@@ -562,7 +621,8 @@
         "say": "lernen",
         "word": "lernen",
         "en": "to learn",
-        "note": "Always light, as in leaf."
+        "note": "Always light, as in leaf.",
+        "term": "alveolar lateral approximant"
        }
       ],
       [],
@@ -572,6 +632,7 @@
     },
     {
      "name": "Glide",
+     "term": "Approximant",
      "cells": [
       [],
       [],
@@ -582,7 +643,8 @@
         "say": "ja",
         "word": "ja",
         "en": "yes",
-        "note": "The y of yes."
+        "note": "The y of yes.",
+        "term": "palatal approximant"
        }
       ],
       [],

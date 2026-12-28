@@ -20,9 +20,15 @@
     "Middle",
     "Back"
    ],
+   "terms": [
+    "Front",
+    "Central",
+    "Back"
+   ],
    "rows": [
     {
      "name": "Mouth nearly closed",
+     "term": "Close",
      "cells": [
       [
        {
@@ -31,7 +37,8 @@
         "say": "sí",
         "word": "sí",
         "en": "yes",
-        "note": "The ee of see, cut short."
+        "note": "The ee of see, cut short.",
+        "term": "close front unrounded vowel"
        }
       ],
       [],
@@ -42,13 +49,15 @@
         "say": "tú",
         "word": "tú",
         "en": "you",
-        "note": "The oo of moon, cut short."
+        "note": "The oo of moon, cut short.",
+        "term": "close back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Half open",
+     "term": "Mid",
      "cells": [
       [
        {
@@ -57,7 +66,8 @@
         "say": "mesa",
         "word": "mesa",
         "en": "table",
-        "note": "The e of bet. It never slides into ay."
+        "note": "The e of bet. It never slides into ay.",
+        "term": "mid front unrounded vowel"
        }
       ],
       [],
@@ -68,13 +78,15 @@
         "say": "como",
         "word": "como",
         "en": "how, like",
-        "note": "It never slides into ow."
+        "note": "It never slides into ow.",
+        "term": "mid back rounded vowel"
        }
       ]
      ]
     },
     {
      "name": "Open",
+     "term": "Open",
      "cells": [
       [],
       [
@@ -84,7 +96,8 @@
         "say": "casa",
         "word": "casa",
         "en": "house",
-        "note": "The a of father, also at the end of a word."
+        "note": "The a of father, also at the end of a word.",
+        "term": "open central unrounded vowel"
        }
       ],
       []
@@ -136,9 +149,17 @@
     "Palate",
     "Back of the mouth"
    ],
+   "terms": [
+    "Labial",
+    "Dental",
+    "Alveolar",
+    "Palatal",
+    "Velar"
+   ],
    "rows": [
     {
      "name": "Stop",
+     "term": "Plosive",
      "cells": [
       [
        {
@@ -147,7 +168,8 @@
         "say": "pan",
         "word": "pan",
         "en": "bread",
-        "note": "No puff of air: the p of spy."
+        "note": "No puff of air: the p of spy.",
+        "term": "voiceless bilabial plosive"
        },
        {
         "ipa": "b",
@@ -155,7 +177,8 @@
         "say": "bien",
         "word": "bien",
         "en": "well",
-        "note": "b and v are the same sound."
+        "note": "b and v are the same sound.",
+        "term": "voiced bilabial plosive"
        }
       ],
       [
@@ -165,7 +188,8 @@
         "say": "tú",
         "word": "tú",
         "en": "you",
-        "note": "The tongue touches the teeth, with no puff."
+        "note": "The tongue touches the teeth, with no puff.",
+        "term": "voiceless dental plosive"
        },
        {
         "ipa": "d",
@@ -173,7 +197,8 @@
         "say": "día",
         "word": "día",
         "en": "day",
-        "note": "The tongue touches the teeth."
+        "note": "The tongue touches the teeth.",
+        "term": "voiced dental plosive"
        }
       ],
       [],
@@ -185,7 +210,8 @@
         "say": "casa",
         "word": "casa",
         "en": "house",
-        "note": "c before a, o, u; qu before e, i."
+        "note": "c before a, o, u; qu before e, i.",
+        "term": "voiceless velar plosive"
        },
        {
         "ipa": "ɡ",
@@ -193,13 +219,15 @@
         "say": "gato",
         "word": "gato",
         "en": "cat",
-        "note": "g before a, o, u; gu before e, i."
+        "note": "g before a, o, u; gu before e, i.",
+        "term": "voiced velar plosive"
        }
       ]
      ]
     },
     {
      "name": "Soft, between vowels",
+     "term": "Approximant",
      "cells": [
       [
        {
@@ -208,7 +236,8 @@
         "say": "vivo",
         "word": "vivo",
         "en": "I live",
-        "note": "The lips come close and do not shut. Listen to the second v."
+        "note": "The lips come close and do not shut. Listen to the second v.",
+        "term": "voiced bilabial fricative, here an approximant"
        }
       ],
       [
@@ -218,7 +247,8 @@
         "say": "nada",
         "word": "nada",
         "en": "nothing",
-        "note": "The th of this."
+        "note": "The th of this.",
+        "term": "voiced dental fricative, here an approximant"
        }
       ],
       [],
@@ -230,13 +260,15 @@
         "say": "amigo",
         "word": "amigo",
         "en": "friend",
-        "note": "A g that never quite closes."
+        "note": "A g that never quite closes.",
+        "term": "voiced velar fricative, here an approximant"
        }
       ]
      ]
     },
     {
      "name": "Hiss",
+     "term": "Fricative",
      "cells": [
       [
        {
@@ -244,7 +276,8 @@
         "sp": "f",
         "say": "café",
         "word": "café",
-        "en": "coffee"
+        "en": "coffee",
+        "term": "voiceless labiodental fricative"
        }
       ],
       [],
@@ -255,7 +288,8 @@
         "say": "zapato",
         "word": "zapato",
         "en": "shoe",
-        "note": "z, and c before e or i, are an s in Latin America. In most of Spain they are the th of thin."
+        "note": "z, and c before e or i, are an s in Latin America. In most of Spain they are the th of thin.",
+        "term": "voiceless alveolar fricative"
        }
       ],
       [
@@ -265,7 +299,8 @@
         "say": "calle",
         "word": "calle",
         "en": "street",
-        "note": "A firm y. ll and y sound the same almost everywhere."
+        "note": "A firm y. ll and y sound the same almost everywhere.",
+        "term": "voiced palatal fricative"
        }
       ],
       [
@@ -275,13 +310,15 @@
         "say": "jugo",
         "word": "jugo",
         "en": "juice",
-        "note": "A rough h from the back of the mouth. g has this sound before e and i: gente."
+        "note": "A rough h from the back of the mouth. g has this sound before e and i: gente.",
+        "term": "voiceless velar fricative"
        }
       ]
      ]
     },
     {
      "name": "Stop into a hiss",
+     "term": "Affricate",
      "cells": [
       [],
       [],
@@ -293,7 +330,8 @@
         "say": "chico",
         "word": "chico",
         "en": "boy",
-        "note": "The ch of church."
+        "note": "The ch of church.",
+        "term": "voiceless postalveolar affricate"
        }
       ],
       []
@@ -301,6 +339,7 @@
     },
     {
      "name": "Through the nose",
+     "term": "Nasal",
      "cells": [
       [
        {
@@ -308,7 +347,8 @@
         "sp": "m",
         "say": "mamá",
         "word": "mamá",
-        "en": "mom"
+        "en": "mom",
+        "term": "bilabial nasal"
        }
       ],
       [],
@@ -318,7 +358,8 @@
         "sp": "n",
         "say": "no",
         "word": "no",
-        "en": "no"
+        "en": "no",
+        "term": "alveolar nasal"
        }
       ],
       [
@@ -328,7 +369,8 @@
         "say": "año",
         "word": "año",
         "en": "year",
-        "note": "The ny of canyon, as one sound."
+        "note": "The ny of canyon, as one sound.",
+        "term": "palatal nasal"
        }
       ],
       []
@@ -336,6 +378,7 @@
     },
     {
      "name": "Around the tongue",
+     "term": "Lateral approximant",
      "cells": [
       [],
       [],
@@ -346,7 +389,8 @@
         "say": "libro",
         "word": "libro",
         "en": "book",
-        "note": "Always light, as in leaf, even at the end of a word."
+        "note": "Always light, as in leaf, even at the end of a word.",
+        "term": "alveolar lateral approximant"
        }
       ],
       [],
@@ -355,6 +399,7 @@
     },
     {
      "name": "One tap",
+     "term": "Tap",
      "cells": [
       [],
       [],
@@ -365,7 +410,8 @@
         "say": "pero",
         "word": "pero",
         "en": "but",
-        "note": "One quick tap of the tongue: the tt of American butter."
+        "note": "One quick tap of the tongue: the tt of American butter.",
+        "term": "alveolar tap"
        }
       ],
       [],
@@ -374,6 +420,7 @@
     },
     {
      "name": "Trill",
+     "term": "Trill",
      "cells": [
       [],
       [],
@@ -384,7 +431,8 @@
         "say": "perro",
         "word": "perro",
         "en": "dog",
-        "note": "The tongue tip flutters. rr between vowels, and r at the start of a word: rojo."
+        "note": "The tongue tip flutters. rr between vowels, and r at the start of a word: rojo.",
+        "term": "alveolar trill"
        }
       ],
       [],
