@@ -4,7 +4,7 @@
  "language": "ja",
  "name": "Japanese foundations",
  "about": "From the first sentence. The system: markers after each piece, and the verb last. Readings in romaji, kana taught two at a time.",
- "version": 1,
+ "version": 2,
  "lessons": [
   {
    "id": "ja-1",
@@ -13,13 +13,17 @@
    "file": "lesson-1.json",
    "needs": null,
    "checked": null
+  },
+  {
+   "id": "ja-2",
+   "name": "Lesson 2",
+   "title": "の ties a word to its noun",
+   "file": "lesson-2.json",
+   "needs": "ja-1",
+   "checked": {"against": "the lesson checker, and KanjiVG for stroke order", "by": "Claude (no fluent speaker yet)", "on": "2026-12-28"}
   }
  ],
  "planned": [
-  {
-   "name": "Lesson 2",
-   "title": "の ties a word to its noun"
-  },
   {
    "name": "Lesson 3",
    "title": "Verbs come last, and を marks what they act on"

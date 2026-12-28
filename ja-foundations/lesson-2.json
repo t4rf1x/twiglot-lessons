@@ -1,0 +1,5159 @@
+{
+ "id": "ja-2",
+ "language": "ja",
+ "name": "Lesson 2",
+ "title": "の ties a word to its noun",
+ "intro": "Lesson 1 gave each piece one bare noun. To say whose something is, or what kind it is, Japanese puts the describing word first and ties it to the noun with の. One small marker does the work of my, 's and of.",
+ "can": "Say whose something is, point at things near and far, say what kind of thing it is, and ask whose.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used. The stroke paths were drawn for this app.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "Topic",
+   "about": "What the sentence is about, with whatever の ties to it. Left out once it is known."
+  },
+  {
+   "key": "p",
+   "name": "Marker",
+   "about": "は for the topic, or も for also. After the whole piece."
+  },
+  {
+   "key": "o",
+   "name": "What",
+   "about": "What the topic is: a noun, with its owner or kind tied on by の."
+  },
+  {
+   "key": "v",
+   "name": "Ending",
+   "about": "です, or じゃないです to deny. One form for every person."
+  },
+  {
+   "key": "q",
+   "name": "Question",
+   "about": "か comes last and turns the whole sentence into a question."
+  }
+ ],
+ "words": {
+  "私": {
+   "py": "watashi",
+   "gl": "I",
+   "alt": [
+    "わたし"
+   ],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "I and me, for anyone. Once it is clear you are talking about yourself, leave it out."
+  },
+  "田中": {
+   "py": "Tanaka",
+   "gl": "Tanaka",
+   "alt": [
+    "たなか"
+   ],
+   "pos": "Name",
+   "slot": "s",
+   "note": "A common family name. Japanese gives the family name first, and people who have just met use it."
+  },
+  "エマ": {
+   "py": "Ema",
+   "gl": "Emma",
+   "alt": [
+    "えま"
+   ],
+   "pos": "Name",
+   "slot": "s",
+   "note": "A foreign name, written in katakana, the kana for borrowed words."
+  },
+  "さん": {
+   "py": "san",
+   "gl": "Mr., Ms.",
+   "cue": "the polite word after someone's name",
+   "pos": "Title",
+   "slot": "s",
+   "note": "Follows a name, for anyone but yourself: 田中さん. It works for men and women, family names and given names."
+  },
+  "こちら": {
+   "py": "kochira",
+   "gl": "this person",
+   "cue": "this person (when you introduce someone)",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Word for word: this side. The polite way to point at someone you are introducing."
+  },
+  "は": {
+   "py": "wa",
+   "gl": "as for",
+   "cue": "the marker for the topic",
+   "alt": [
+    "ha"
+   ],
+   "pos": "Marker",
+   "slot": "p",
+   "note": "Marks the topic: what the sentence is about. Written with the kana ha and said wa. It follows the piece it marks."
+  },
+  "も": {
+   "py": "mo",
+   "gl": "also",
+   "cue": "the marker for also",
+   "pos": "Marker",
+   "slot": "p",
+   "note": "Also, too. It stands where は would stand, and は disappears."
+  },
+  "学生": {
+   "py": "gakusei",
+   "gl": "student",
+   "alt": [
+    "がくせい"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A student, the student or students: nouns have no plural and no article."
+  },
+  "先生": {
+   "py": "sensei",
+   "gl": "teacher",
+   "alt": [
+    "せんせい"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A teacher. Also a title after a name, for teachers and doctors: 田中先生. Never used of yourself."
+  },
+  "会社員": {
+   "py": "kaishain",
+   "gl": "office worker",
+   "cue": "office worker, company employee",
+   "alt": [
+    "かいしゃいん"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Someone employed by a company. 会社 is a company, and 員 a member."
+  },
+  "医者": {
+   "py": "isha",
+   "gl": "doctor",
+   "alt": [
+    "いしゃ"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A medical doctor."
+  },
+  "日本人": {
+   "py": "nihonjin",
+   "gl": "Japanese",
+   "cue": "Japanese (a person)",
+   "alt": [
+    "にほんじん"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A Japanese person: 日本, Japan, and 人, person. Nationalities are made this way."
+  },
+  "アメリカ人": {
+   "py": "amerikajin",
+   "gl": "American",
+   "cue": "American (a person)",
+   "alt": [
+    "あめりかじん"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "An American: アメリカ in katakana, and 人, person."
+  },
+  "誰": {
+   "py": "dare",
+   "gl": "who",
+   "alt": [
+    "だれ"
+   ],
+   "pos": "Question word",
+   "slot": "o",
+   "note": "Stands where the answer will go: 先生は誰ですか."
+  },
+  "何": {
+   "py": "nan",
+   "gl": "what",
+   "alt": [
+    "nani",
+    "なん",
+    "なに"
+   ],
+   "pos": "Question word",
+   "slot": "o",
+   "note": "Said nan before です, and nani in most other places."
+  },
+  "お名前": {
+   "py": "onamae",
+   "gl": "your name",
+   "cue": "name (someone else's, politely)",
+   "alt": [
+    "おなまえ"
+   ],
+   "pos": "Noun",
+   "slot": "s",
+   "note": "名前 is a name. The お in front is polite, so this is someone else's name, never your own."
+  },
+  "お仕事": {
+   "py": "oshigoto",
+   "gl": "your job",
+   "cue": "job (someone else's, politely)",
+   "alt": [
+    "おしごと"
+   ],
+   "pos": "Noun",
+   "slot": "s",
+   "note": "仕事 is work, a job. With the polite お it is someone else's job, never your own."
+  },
+  "そう": {
+   "py": "sō",
+   "gl": "so",
+   "cue": "so, that way",
+   "alt": [
+    "sou",
+    "so"
+   ],
+   "pos": "Adverb",
+   "slot": "o",
+   "note": "So, that way. そうです is that is so, the usual way to confirm."
+  },
+  "です": {
+   "py": "desu",
+   "gl": "is",
+   "cue": "am, is, are",
+   "alt": [
+    "des"
+   ],
+   "pos": "Copula",
+   "slot": "v",
+   "note": "Am, is and are, in the polite style. It never changes for person and always comes last. The u is barely said: des."
+  },
+  "じゃないです": {
+   "py": "ja nai desu",
+   "gl": "is not",
+   "cue": "am not, is not, are not",
+   "pos": "Copula",
+   "slot": "v",
+   "note": "Denies what stands before it. The spoken form. In formal speech and writing it is ではありません."
+  },
+  "か": {
+   "py": "ka",
+   "gl": "?",
+   "cue": "the word that closes a question",
+   "pos": "Marker",
+   "slot": "q",
+   "note": "Closes a sentence and makes it a question. Nothing else moves."
+  },
+  "はい": {
+   "py": "hai",
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "Yes. Also said simply to show you are listening."
+  },
+  "いいえ": {
+   "py": "iie",
+   "gl": "no",
+   "alt": [
+    "ie"
+   ],
+   "pos": "Answer",
+   "slot": "",
+   "note": "No. A long i and then e: i-i-e."
+  },
+  "こんにちは": {
+   "py": "konnichiwa",
+   "gl": "hello",
+   "alt": [
+    "konnichiha",
+    "konichiwa"
+   ],
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Hello, during the day. Its last kana is the marker は, so it is said wa."
+  },
+  "初めまして": {
+   "py": "hajimemashite",
+   "gl": "nice to meet you",
+   "cue": "nice to meet you (at a first meeting)",
+   "alt": [
+    "はじめまして"
+   ],
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Said once, the first time you meet someone. Word for word: for the first time."
+  },
+  "よろしくお願いします": {
+   "py": "yoroshiku onegaishimasu",
+   "gl": "please be good to me",
+   "cue": "the phrase that closes an introduction",
+   "alt": [
+    "よろしくおねがいします"
+   ],
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Closes an introduction. It asks for goodwill in what comes next, and English has no match for it."
+  },
+  "の": {
+   "py": "no",
+   "gl": "'s",
+   "cue": "the marker that ties a word to the noun after it",
+   "pos": "Marker",
+   "slot": "o",
+   "note": "Ties the word before it to the noun after it: 私の本, my book. The owner or the kind comes first, and the thing itself last."
+  },
+  "これ": {
+   "py": "kore",
+   "gl": "this",
+   "cue": "this (near me)",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "This thing, near the speaker. It stands alone as a piece and takes は or も. For a person you introduce, the word is こちら."
+  },
+  "それ": {
+   "py": "sore",
+   "gl": "that",
+   "cue": "that (near you)",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "That thing, near the listener. What you call これ, the person facing you calls それ."
+  },
+  "あれ": {
+   "py": "are",
+   "gl": "that over there",
+   "cue": "that over there (away from us both)",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "That thing over there, away from both speakers."
+  },
+  "本": {
+   "py": "hon",
+   "gl": "book",
+   "alt": [
+    "ほん"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A book, the book or books."
+  },
+  "傘": {
+   "py": "kasa",
+   "gl": "umbrella",
+   "alt": [
+    "かさ"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "An umbrella."
+  },
+  "かばん": {
+   "py": "kaban",
+   "gl": "bag",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A bag or briefcase. It has a kanji, 鞄, but is most often written in kana."
+  },
+  "車": {
+   "py": "kuruma",
+   "gl": "car",
+   "alt": [
+    "くるま"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A car."
+  },
+  "鍵": {
+   "py": "kagi",
+   "gl": "key",
+   "alt": [
+    "かぎ"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A key, and also a lock. 車の鍵 is a car key."
+  },
+  "名刺": {
+   "py": "meishi",
+   "gl": "business card",
+   "alt": [
+    "めいし"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A business card. In Japan people hand one over when they first meet for work."
+  },
+  "日本語": {
+   "py": "nihongo",
+   "gl": "Japanese",
+   "cue": "Japanese (the language)",
+   "alt": [
+    "にほんご"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "The Japanese language: 日本, Japan, and 語, language. 日本人 is the person."
+  },
+  "英語": {
+   "py": "eigo",
+   "gl": "English",
+   "cue": "English (the language)",
+   "alt": [
+    "えいご"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "The English language. Languages end in 語."
+  },
+  "大学": {
+   "py": "daigaku",
+   "gl": "university",
+   "alt": [
+    "だいがく"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A university. 大学の先生 is a university teacher."
+  },
+  "会社": {
+   "py": "kaisha",
+   "gl": "company",
+   "alt": [
+    "かいしゃ"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A company. You met it inside 会社員, a company's member."
+  },
+  "友達": {
+   "py": "tomodachi",
+   "gl": "friend",
+   "alt": [
+    "ともだち"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A friend or friends."
+  },
+  "名前": {
+   "py": "namae",
+   "gl": "name",
+   "alt": [
+    "なまえ"
+   ],
+   "pos": "Noun",
+   "slot": "s",
+   "note": "A name. Your own is 名前, and someone else's takes the polite お: お名前."
+  },
+  "仕事": {
+   "py": "shigoto",
+   "gl": "job",
+   "cue": "job, work",
+   "alt": [
+    "しごと"
+   ],
+   "pos": "Noun",
+   "slot": "s",
+   "note": "Work, a job. Your own is 仕事, and someone else's is お仕事."
+  },
+  "すみません": {
+   "py": "sumimasen",
+   "gl": "excuse me",
+   "cue": "excuse me, sorry",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Excuse me, when you stop someone, and also a light sorry."
+  },
+  "ありがとうございます": {
+   "py": "arigatō gozaimasu",
+   "gl": "thank you",
+   "alt": [
+    "arigatou gozaimasu",
+    "arigato gozaimasu"
+   ],
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Thank you, in the polite style. Between friends ありがとう is enough."
+  },
+  "どうぞ": {
+   "py": "dōzo",
+   "gl": "here you are",
+   "cue": "here you are, go ahead",
+   "alt": [
+    "douzo",
+    "dozo"
+   ],
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Said as you hand something over or let someone go first: here you are, go ahead."
+  }
+ },
+ "dialogue": {
+  "title": "After class",
+  "scene": "The pottery class is over. Emma is holding an umbrella and a book that were left on the long table.",
+  "lines": [
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "x": [
+       "すみません"
+      ],
+      "end": "。",
+      "en": "Excuse me."
+     },
+     {
+      "s": [
+       "これ"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "田中",
+       "さん",
+       "の",
+       "傘"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "Is this your umbrella, Tanaka-san?"
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "x": [
+       "いいえ"
+      ],
+      "end": "、",
+      "en": "No,"
+     },
+     {
+      "o": [
+       "私",
+       "の"
+      ],
+      "v": [
+       "じゃないです"
+      ],
+      "end": "。",
+      "en": "it's not mine."
+     },
+     {
+      "s": [
+       "私",
+       "の",
+       "傘"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "あれ"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "My umbrella is that one over there."
+     }
+    ]
+   },
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "o": [
+       "誰",
+       "の",
+       "傘"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "Whose umbrella is it?"
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "o": [
+       "先生",
+       "の"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "It's the teacher's."
+     },
+     {
+      "s": [
+       "それ"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "何",
+       "の",
+       "本"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "What book is that?"
+     }
+    ]
+   },
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "o": [
+       "これ"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "This?"
+     },
+     {
+      "o": [
+       "日本語",
+       "の",
+       "本"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "It's a Japanese book."
+     },
+     {
+      "o": [
+       "私",
+       "の",
+       "日本語",
+       "の",
+       "先生",
+       "の",
+       "本"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "It's my Japanese teacher's book."
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "s": [
+       "エマ",
+       "さん",
+       "の",
+       "日本語",
+       "の",
+       "先生"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "誰"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "Who is your Japanese teacher?"
+     }
+    ]
+   },
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "o": [
+       "友達"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "A friend."
+     },
+     {
+      "o": [
+       "大学",
+       "の",
+       "友達"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "A friend from university."
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "o": [
+       "そう"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "I see."
+     },
+     {
+      "s": [
+       "これ"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "私",
+       "の",
+       "名刺"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "This is my card."
+     },
+     {
+      "x": [
+       "どうぞ"
+      ],
+      "end": "。",
+      "en": "Here you are."
+     }
+    ]
+   },
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "x": [
+       "ありがとうございます"
+      ],
+      "end": "。",
+      "en": "Thank you."
+     },
+     {
+      "s": [
+       "田中",
+       "さん",
+       "の",
+       "会社"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "何",
+       "の",
+       "会社"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "What kind of company is your company?"
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "o": [
+       "車",
+       "の",
+       "会社"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "A car company."
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "s": [
+    "これ"
+   ],
+   "p": [
+    "は"
+   ],
+   "o": [
+    "私",
+    "の",
+    "本"
+   ],
+   "v": [
+    "です"
+   ],
+   "end": "。",
+   "en": "This is my book.",
+   "hl": "o"
+  },
+  {
+   "s": [
+    "それ"
+   ],
+   "p": [
+    "は"
+   ],
+   "o": [
+    "田中",
+    "さん",
+    "の",
+    "本"
+   ],
+   "v": [
+    "です"
+   ],
+   "end": "。",
+   "en": "That is Tanaka-san's book.",
+   "hl": "o"
+  },
+  {
+   "s": [
+    "これ"
+   ],
+   "p": [
+    "は"
+   ],
+   "o": [
+    "日本語",
+    "の",
+    "本"
+   ],
+   "v": [
+    "です"
+   ],
+   "end": "。",
+   "en": "This is a Japanese book.",
+   "hl": "o"
+  },
+  {
+   "s": [
+    "あれ"
+   ],
+   "p": [
+    "は"
+   ],
+   "o": [
+    "誰",
+    "の",
+    "本"
+   ],
+   "v": [
+    "です"
+   ],
+   "q": [
+    "か"
+   ],
+   "end": "。",
+   "en": "Whose book is that over there?",
+   "hl": "o"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "の ties an owner to a thing",
+   "idea": [
+    "A の B is A's B. The owner comes first, の follows it, and the thing comes last: 私の名前, my name. It works like 's, and it follows its piece, as は does.",
+    "There is no separate word for my, your or her. They are all made with の: 私の, 田中さんの, 先生の. For your, say the person's name: 田中さんのお仕事."
+   ],
+   "focus": "s",
+   "examples": [
+    {
+     "s": [
+      "私",
+      "の",
+      "名前"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "エマ"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "My name is Emma."
+    },
+    {
+     "s": [
+      "こちら"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "私",
+      "の",
+      "友達"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "This is my friend.",
+     "hl": "o"
+    },
+    {
+     "s": [
+      "田中",
+      "さん",
+      "の",
+      "先生"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "アメリカ人"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "Tanaka-san's teacher is American."
+    },
+    {
+     "s": [
+      "エマ",
+      "さん",
+      "の",
+      "友達"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "医者"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "Emma's friend is a doctor."
+    },
+    {
+     "s": [
+      "田中",
+      "さん",
+      "の",
+      "お仕事"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "何"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "What is your job, Tanaka-san?"
+    },
+    {
+     "s": [
+      "私",
+      "の",
+      "友達"
+     ],
+     "p": [
+      "も"
+     ],
+     "o": [
+      "学生"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "My friend is a student too."
+    }
+   ],
+   "notice": "The whole of 私の友達 is one piece, and the marker comes after all of it: 私の友達は. Whatever stands before の only narrows the noun after it. The sentence is still about the last noun.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "名前の私はエマです。",
+     "why": "The owner comes first: 私の名前."
+    },
+    {
+     "mark": "*",
+     "text": "私名前はエマです。",
+     "why": "Two nouns need の between them: 私の名前."
+    },
+    {
+     "mark": "?",
+     "text": "私のお名前はエマです。",
+     "why": "The polite お is for someone else's name. Of your own: 私の名前."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "my name, Tanaka's teacher",
+     "A special word for my, and 's after a name."
+    ],
+    [
+     "Mandarin",
+     "我的名字, 田中的老师",
+     "的 in the same place as の."
+    ],
+    [
+     "Japanese",
+     "私の名前, 田中さんの先生",
+     "One の for both."
+    ],
+    [
+     "Spanish",
+     "mi nombre, el profesor de Tanaka",
+     "With de the order is reversed: the thing first."
+    ]
+   ]
+  },
+  {
+   "title": "これ, それ and あれ point at things",
+   "idea": [
+    "これ is this, near me. それ is that, near you. あれ is that over there, away from us both. Each stands alone as a piece and takes は or も.",
+    "They change with the speaker. The book in your hand is これ to you and それ to the person facing you."
+   ],
+   "focus": "s",
+   "examples": [
+    {
+     "s": [
+      "これ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "私",
+      "の",
+      "本"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "This is my book."
+    },
+    {
+     "s": [
+      "それ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "田中",
+      "さん",
+      "の",
+      "傘"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Is that your umbrella, Tanaka-san?"
+    },
+    {
+     "s": [
+      "あれ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "先生",
+      "の",
+      "車"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "That over there is the teacher's car."
+    },
+    {
+     "s": [
+      "これ"
+     ],
+     "p": [
+      "も"
+     ],
+     "o": [
+      "私",
+      "の",
+      "かばん"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "This is my bag too."
+    },
+    {
+     "s": [
+      "それ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "何"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "What is that?"
+    },
+    {
+     "s": [
+      "これ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "名刺"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "This is a business card."
+    }
+   ],
+   "notice": "A question with それ is often answered with これ, because the thing is near the one who answers. それは何ですか。 これは名刺です。 The three words share an ending, and only the first kana changes: こ, そ, あ.",
+   "breaks": [
+    {
+     "mark": "?",
+     "text": "こちらは私の本です。",
+     "why": "こちら is the polite word for a person you introduce. A thing is これ."
+    },
+    {
+     "mark": "*",
+     "text": "これ私の本です。",
+     "why": "In the polite style the topic keeps its marker: これは."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "this, that",
+     "Two distances."
+    ],
+    [
+     "Mandarin",
+     "这, 那",
+     "Two distances."
+    ],
+    [
+     "Japanese",
+     "これ, それ, あれ",
+     "Three: near me, near you, away from both."
+    ],
+    [
+     "Spanish",
+     "esto, eso, aquello",
+     "Three, divided the same way."
+    ]
+   ]
+  },
+  {
+   "title": "の also says what kind, and it chains",
+   "idea": [
+    "The word before の need not be an owner. It can say what kind of thing the noun is: 日本語の本 is a Japanese book, 大学の先生 a university teacher, 車の会社 a car company.",
+    "の can follow の. Each one ties everything before it to the next noun, and the last noun is the thing itself: 私の友達の車 is a car. 何の asks what kind."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "これ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "日本語",
+      "の",
+      "本"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "This is a Japanese book."
+    },
+    {
+     "s": [
+      "田中",
+      "さん"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "大学",
+      "の",
+      "先生"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "Tanaka-san is a university teacher."
+    },
+    {
+     "s": [
+      "私",
+      "の",
+      "会社"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "車",
+      "の",
+      "会社"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "My company is a car company."
+    },
+    {
+     "s": [
+      "こちら"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "私",
+      "の",
+      "日本語",
+      "の",
+      "先生"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "This is my Japanese teacher."
+    },
+    {
+     "s": [
+      "それ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "何",
+      "の",
+      "本"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "What book is that?"
+    },
+    {
+     "o": [
+      "英語",
+      "の",
+      "本"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "It's an English book."
+    },
+    {
+     "s": [
+      "あれ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "私",
+      "の",
+      "友達",
+      "の",
+      "車"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "That over there is my friend's car."
+    }
+   ],
+   "notice": "Read a chain from its end. 私の日本語の先生 is a teacher, of Japanese, who is mine. English needs three different shapes for this: a Japanese book, my friend's car, a teacher of Japanese. Japanese uses の for all three.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "これは日本語本です。",
+     "why": "Two nouns need の between them: 日本語の本."
+    },
+    {
+     "mark": "?",
+     "text": "こちらは先生の日本語です。",
+     "why": "Good grammar, but the last noun is the thing, so this says the teacher's Japanese. A teacher of Japanese is 日本語の先生."
+    },
+    {
+     "mark": "*",
+     "text": "それは本の何ですか。",
+     "why": "何 stands where the kind would go, before の: 何の本."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "a Japanese book, my friend's car",
+     "The kind stands bare before the noun, and the owner takes 's."
+    ],
+    [
+     "Mandarin",
+     "日语书, 我朋友的车",
+     "The kind stands bare. 的 marks the owner."
+    ],
+    [
+     "Japanese",
+     "日本語の本, 私の友達の車",
+     "の every time."
+    ],
+    [
+     "Spanish",
+     "un libro de japonés, el coche de mi amigo",
+     "De every time, with the thing first."
+    ]
+   ]
+  },
+  {
+   "title": "誰の asks whose, and の can stand without its noun",
+   "idea": [
+    "Whose is 誰の: who, and の. It stands where the owner would stand: これは誰の傘ですか.",
+    "When the thing is already known, leave it out and stop at の. 私のです is it is mine, and 田中さんのです is it is Tanaka-san's. To deny, です becomes じゃないです as before."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "これ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "誰",
+      "の",
+      "傘"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Whose umbrella is this?"
+    },
+    {
+     "o": [
+      "田中",
+      "さん",
+      "の"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "It's Tanaka-san's."
+    },
+    {
+     "s": [
+      "それ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "私",
+      "の"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "That is mine."
+    },
+    {
+     "s": [
+      "あれ"
+     ],
+     "p": [
+      "も"
+     ],
+     "o": [
+      "先生",
+      "の"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Is that over there the teacher's too?"
+    },
+    {
+     "x": [
+      "いいえ"
+     ],
+     "end": "、",
+     "en": "No,"
+    },
+    {
+     "o": [
+      "先生",
+      "の"
+     ],
+     "v": [
+      "じゃないです"
+     ],
+     "end": "。",
+     "en": "it's not the teacher's."
+    },
+    {
+     "s": [
+      "これ"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "誰",
+      "の"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Whose is this?"
+    }
+   ],
+   "notice": "English has a second set of words for this: mine, yours, hers. Japanese just stops at の. Lesson 1 left out the topic once it was known, and this is the same habit applied to the noun.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "これは誰傘ですか。",
+     "why": "誰 needs の to tie it to the noun: 誰の傘."
+    },
+    {
+     "mark": "?",
+     "text": "これは私です。",
+     "why": "Good grammar, but it says this is me. This is mine keeps の: これは私のです。"
+    },
+    {
+     "mark": "*",
+     "text": "これは私のじゃないですです。",
+     "why": "じゃないです is already the ending. Nothing follows it but か."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "Whose is this? It's mine.",
+     "Whose and mine are words of their own."
+    ],
+    [
+     "Mandarin",
+     "这是谁的？是我的。",
+     "谁的 and 我的, stopping at 的."
+    ],
+    [
+     "Japanese",
+     "これは誰のですか。私のです。",
+     "誰の and 私の, stopping at の."
+    ],
+    [
+     "Spanish",
+     "¿De quién es esto? Es mío.",
+     "De quién, and a word of its own for mine."
+    ]
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "ch": "の",
+   "names": [
+    "one looping stroke"
+   ],
+   "strokes": [
+    "M52 24 C49 44 41 64 31 76 C24 83 15 72 16 58 C18 38 36 24 54 24 C73 24 87 38 87 56 C87 72 75 83 59 87"
+   ],
+   "hints": [
+    "Start at the top middle and come down to the lower left. Without lifting, swing up the left side, over the top, and round the right side down to the bottom."
+   ],
+   "note": "One stroke. The first slant runs inside the loop, and the loop is left open at the bottom."
+  },
+  {
+   "ch": "か",
+   "names": [
+    "horizontal that turns down into a hook",
+    "long slant",
+    "short dot"
+   ],
+   "strokes": [
+    "M22 40 C36 36 50 33 58 35 C66 37 66 48 64 58 C62 70 57 80 50 86 L43 77",
+    "M46 15 C43 38 34 64 21 86",
+    "M74 28 C81 36 87 46 89 57"
+   ],
+   "hints": [
+    "Start at the left, go across to the right, turn down, and finish with a hook that flicks back to the left.",
+    "Start above the first stroke, and slant down to the lower left, crossing it.",
+    "A short stroke at the upper right, slanting down to the right."
+   ],
+   "note": "Three strokes: the hooked one, the long slant through it, then the dot on the right."
+  }
+ ],
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "This is my book.",
+   "tiles": [
+    "本",
+    "これ",
+    "の",
+    "です",
+    "は",
+    "私"
+   ],
+   "answers": [
+    "これは私の本です"
+   ],
+   "rules": [
+    {
+     "before": [
+      "これ",
+      "は"
+     ],
+     "say": "The topic and its marker come first."
+    },
+    {
+     "before": [
+      "私",
+      "の"
+     ],
+     "say": "の follows the owner: 私の."
+    },
+    {
+     "before": [
+      "の",
+      "本"
+     ],
+     "say": "The thing comes after の."
+    },
+    {
+     "before": [
+      "本",
+      "です"
+     ],
+     "say": "です closes the sentence."
+    }
+   ],
+   "done": "Topic, は, then owner, の, thing, and です last."
+  },
+  {
+   "type": "order",
+   "kind": "Transform",
+   "ask": "Ask the question this sentence answers.",
+   "given": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "end": "。",
+    "en": "This is the teacher's umbrella.",
+    "hl": "o"
+   },
+   "tiles": [
+    "か",
+    "誰",
+    "これ",
+    "の",
+    "傘",
+    "は",
+    "です"
+   ],
+   "answers": [
+    "これは誰の傘ですか"
+   ],
+   "rules": [
+    {
+     "before": [
+      "これ",
+      "は"
+     ],
+     "say": "The topic keeps its marker."
+    },
+    {
+     "before": [
+      "誰",
+      "の"
+     ],
+     "say": "誰 stands where 先生 stood, before の."
+    },
+    {
+     "before": [
+      "の",
+      "傘"
+     ],
+     "say": "The thing still follows の."
+    },
+    {
+     "before": [
+      "です",
+      "か"
+     ],
+     "say": "か comes last."
+    }
+   ],
+   "done": "Only 先生 changed, into 誰. Then か closed the sentence."
+  },
+  {
+   "type": "choose",
+   "kind": "Fill the slot",
+   "ask": "This is a Japanese book.",
+   "before": [
+    "これ",
+    "は",
+    "日本語"
+   ],
+   "after": [
+    "本",
+    "です"
+   ],
+   "options": [
+    "の",
+    "は",
+    "も"
+   ],
+   "answer": "の",
+   "why": {
+    "の": "の ties the kind to the noun: 日本語の本.",
+    "は": "は marks a topic, and the topic here is これ.",
+    "も": "も would mean also, and marks a topic."
+   },
+   "end": "。"
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "これは私の本です。",
+     "ok": true,
+     "why": "Owner, の, thing."
+    },
+    {
+     "text": "これは本の私です。",
+     "ok": false,
+     "why": "The owner comes first: 私の本."
+    },
+    {
+     "text": "田中さんのです。",
+     "ok": true,
+     "why": "The thing is known, so the sentence stops at の."
+    },
+    {
+     "text": "これは日本語本です。",
+     "ok": false,
+     "why": "Two nouns need の: 日本語の本."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "It's not mine.",
+   "accept": [
+    "私のじゃないです",
+    "これは私のじゃないです",
+    "それは私のじゃないです"
+   ],
+   "done": "私のじゃないです。 The thing is left out, and the denial closes the sentence."
+  }
+ ],
+ "test": {
+  "title": "Lesson 2 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 3 opens when all eight are. Type in romaji or in kana. Only the writing part needs your finger or Pencil.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "田中",
+     "すみません。これはエマさんのかばんですか。"
+    ],
+    [
+     "エマ",
+     "いいえ、私のじゃないです。私のかばんはあれです。"
+    ],
+    [
+     "田中",
+     "誰のかばんですか。"
+    ],
+    [
+     "エマ",
+     "先生のです。"
+    ],
+    [
+     "田中",
+     "これも先生のですか。"
+    ],
+    [
+     "エマ",
+     "はい、それは先生の車の鍵です。"
+    ]
+   ],
+   "b": [
+    [
+     "エマ",
+     "田中さんの会社は何の会社ですか。"
+    ],
+    [
+     "田中",
+     "車の会社です。エマさんのお仕事は何ですか。"
+    ],
+    [
+     "エマ",
+     "英語の先生です。大学の先生です。"
+    ],
+    [
+     "田中",
+     "そうですか。私の友達も大学の先生です。"
+    ],
+    [
+     "エマ",
+     "何の先生ですか。"
+    ],
+    [
+     "田中",
+     "日本語の先生です。これは友達の名刺です。どうぞ。"
+    ],
+    [
+     "エマ",
+     "ありがとうございます。"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "The tie",
+    "how": "What the tie does, and which noun is the thing",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Where does の go?",
+      "options": [
+       "After the first noun, before the second",
+       "Before both nouns",
+       "After both nouns",
+       "At the end of the sentence"
+      ],
+      "answer": "After the first noun, before the second",
+      "why": "Owner or kind, の, then the thing."
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "Which word is the thing itself?",
+      "options": [
+       "私",
+       "の",
+       "本",
+       "Both nouns"
+      ],
+      "answer": "本",
+      "why": "The last noun is the thing. What stands before の narrows it.",
+      "show": [
+       "私",
+       "の",
+       "本"
+      ]
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "What is 田中さんの傘?",
+      "options": [
+       "The umbrella's Tanaka-san",
+       "Tanaka-san's umbrella",
+       "Tanaka-san and an umbrella",
+       "Tanaka-san is an umbrella"
+      ],
+      "answer": "Tanaka-san's umbrella",
+      "why": "Owner, の, thing."
+     },
+     {
+      "id": "3",
+      "type": "choose",
+      "ask": "How does Japanese say my?",
+      "options": [
+       "With a word of its own",
+       "With 私 alone",
+       "私の: I, and の",
+       "It cannot"
+      ],
+      "answer": "私の: I, and の",
+      "why": "My, your and her are all made with の."
+     },
+     {
+      "id": "4",
+      "type": "choose",
+      "ask": "What is の doing in 日本語の本?",
+      "options": [
+       "Saying who owns the book",
+       "Saying what kind of book",
+       "Asking a question",
+       "Marking the topic"
+      ],
+      "answer": "Saying what kind of book",
+      "why": "A Japanese book: the kind comes before の."
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "What is 私の友達の車?",
+      "options": [
+       "A friend",
+       "A person",
+       "A car",
+       "A company"
+      ],
+      "answer": "A car",
+      "why": "The last noun is the thing: my friend's car."
+     },
+     {
+      "id": "6",
+      "type": "type",
+      "ask": "Make it Tanaka-san's.",
+      "answers": [
+       [
+        "これ",
+        "は",
+        "田中",
+        "さん",
+        "の",
+        "本",
+        "です"
+       ]
+      ],
+      "why": "Only the owner changes. の stays where it was.",
+      "show": [
+       "これ",
+       "は",
+       "私",
+       "の",
+       "本",
+       "です",
+       "。"
+      ]
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "The umbrella is already known. Leave it out.",
+      "answers": [
+       [
+        "これ",
+        "は",
+        "私",
+        "の",
+        "です"
+       ]
+      ],
+      "why": "The sentence stops at の.",
+      "show": [
+       "これ",
+       "は",
+       "私",
+       "の",
+       "傘",
+       "です",
+       "。"
+      ]
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words, in characters only",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Whose bag is Tanaka-san holding?",
+      "options": [
+       "The teacher's",
+       "Emma's",
+       "His own",
+       "Nobody says"
+      ],
+      "answer": "The teacher's",
+      "why": "先生のです。",
+      "text": "a"
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "Where is Emma's bag?",
+      "options": [
+       "In Tanaka-san's hand",
+       "In Emma's hand",
+       "She has none",
+       "Away from both of them"
+      ],
+      "answer": "Away from both of them",
+      "why": "私のかばんはあれです。",
+      "text": "a"
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "What is the second thing Tanaka-san holds up?",
+      "options": [
+       "Emma's car key",
+       "The teacher's book",
+       "A business card",
+       "The teacher's car key"
+      ],
+      "answer": "The teacher's car key",
+      "why": "それは先生の車の鍵です。",
+      "text": "a"
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "Point across the room and ask: \"Is that Emma's bag?\"",
+      "answers": [
+       [
+        "あれ",
+        "は",
+        "エマ",
+        "さん",
+        "の",
+        "かばん",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "あれ for what is away from you both.",
+      "text": "a"
+     },
+     {
+      "id": "4",
+      "type": "choose",
+      "ask": "What kind of company is Tanaka-san's?",
+      "options": [
+       "A university",
+       "A car company",
+       "A company that teaches English",
+       "He doesn't say"
+      ],
+      "answer": "A car company",
+      "why": "車の会社です。",
+      "text": "b"
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "What does Emma teach?",
+      "options": [
+       "English",
+       "Japanese",
+       "Nothing: she is a student",
+       "She doesn't say"
+      ],
+      "answer": "English",
+      "why": "英語の先生です。",
+      "text": "b"
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Whose card does Tanaka-san hand over?",
+      "options": [
+       "His own",
+       "Emma's",
+       "The teacher's",
+       "His friend's"
+      ],
+      "answer": "His friend's",
+      "why": "これは友達の名刺です。",
+      "text": "b"
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "Ask Tanaka-san: \"Is your friend Japanese?\"",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "の",
+        "友達",
+        "は",
+        "日本人",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "Your is the person's name and の.",
+      "text": "b"
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "Every new word from its meaning, and three things about them",
+    "words": [
+     "の",
+     "これ",
+     "それ",
+     "あれ",
+     "本",
+     "傘",
+     "かばん",
+     "車",
+     "鍵",
+     "名刺",
+     "日本語",
+     "英語",
+     "大学",
+     "会社",
+     "友達",
+     "名前",
+     "仕事",
+     "すみません",
+     "ありがとうございます",
+     "どうぞ"
+    ],
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Which is the reading of 日本語?",
+      "options": [
+       "nihongo",
+       "nihonjin",
+       "eigo",
+       "daigaku"
+      ],
+      "answer": "nihongo",
+      "why": "日本語, nihongo: the language. 日本人 is the person."
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "Which word points at a thing near the listener?",
+      "options": [
+       "これ",
+       "あれ",
+       "それ",
+       "こちら"
+      ],
+      "answer": "それ",
+      "why": "これ near me, それ near you, あれ away from both."
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "Which do you use for your own name?",
+      "options": [
+       "お名前",
+       "名前",
+       "Either",
+       "Neither"
+      ],
+      "answer": "名前",
+      "why": "The polite お is for someone else's."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: owner and thing",
+    "how": "A's B",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "My name is Emma.",
+      "answers": [
+       [
+        "私",
+        "の",
+        "名前",
+        "は",
+        "エマ",
+        "です"
+       ]
+      ],
+      "why": "私の名前: the owner first."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "This is my friend. (you are introducing them)",
+      "answers": [
+       [
+        "こちら",
+        "は",
+        "私",
+        "の",
+        "友達",
+        "です"
+       ]
+      ],
+      "why": "こちら for a person, and 私の友達."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "Tanaka-san's teacher is American.",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "の",
+        "先生",
+        "は",
+        "アメリカ人",
+        "です"
+       ]
+      ],
+      "why": "は comes after the whole piece: 田中さんの先生は."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "Emma's friend is a doctor.",
+      "answers": [
+       [
+        "エマ",
+        "さん",
+        "の",
+        "友達",
+        "は",
+        "医者",
+        "です"
+       ]
+      ],
+      "why": "の after さん."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "What is Tanaka-san's job? (politely)",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "の",
+        "お仕事",
+        "は",
+        "何",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "Someone else's job takes お."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "My friend is a student too.",
+      "answers": [
+       [
+        "私",
+        "の",
+        "友達",
+        "も",
+        "学生",
+        "です"
+       ]
+      ],
+      "why": "も after the whole piece."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Someone writes 本の私 for my book. What is wrong?",
+      "options": [
+       "The owner comes first: 私の本",
+       "の is missing",
+       "It needs は",
+       "Nothing"
+      ],
+      "answer": "The owner comes first: 私の本",
+      "why": "Owner, の, thing."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "How do you say your to Tanaka-san?",
+      "options": [
+       "私の",
+       "こちらの",
+       "With お alone",
+       "田中さんの: his name, and の"
+      ],
+      "answer": "田中さんの: his name, and の",
+      "why": "田中さんのお仕事は何ですか。"
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: pointing",
+    "how": "Near me, near you, away from both",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "This is my book.",
+      "answers": [
+       [
+        "これ",
+        "は",
+        "私",
+        "の",
+        "本",
+        "です"
+       ]
+      ],
+      "why": "これ for what is near you."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "That is Tanaka-san's umbrella. (it is near the listener)",
+      "answers": [
+       [
+        "それ",
+        "は",
+        "田中",
+        "さん",
+        "の",
+        "傘",
+        "です"
+       ]
+      ],
+      "why": "それ for what is near the listener."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "That over there is the teacher's car.",
+      "answers": [
+       [
+        "あれ",
+        "は",
+        "先生",
+        "の",
+        "車",
+        "です"
+       ]
+      ],
+      "why": "あれ for what is away from both."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "What is that? (it is near the listener)",
+      "answers": [
+       [
+        "それ",
+        "は",
+        "何",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "何 stands where the answer will go."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "This is my bag too.",
+      "answers": [
+       [
+        "これ",
+        "も",
+        "私",
+        "の",
+        "かばん",
+        "です"
+       ]
+      ],
+      "why": "も takes the place of は."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "This is a business card.",
+      "answers": [
+       [
+        "これ",
+        "は",
+        "名刺",
+        "です"
+       ]
+      ],
+      "why": "No word for a."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "You are holding a key. Which word do you use for it?",
+      "options": [
+       "それ",
+       "あれ",
+       "これ",
+       "こちら"
+      ],
+      "answer": "これ",
+      "why": "What is near the speaker is これ."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "An umbrella stands across the room from you both. Which word?",
+      "options": [
+       "これ",
+       "それ",
+       "あれ",
+       "誰"
+      ],
+      "answer": "あれ",
+      "why": "Away from both speakers: あれ."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: kinds and chains",
+    "how": "What kind, and one tie after another",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "This is a Japanese book.",
+      "answers": [
+       [
+        "これ",
+        "は",
+        "日本語",
+        "の",
+        "本",
+        "です"
+       ]
+      ],
+      "why": "The kind comes before の."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "Tanaka-san is a university teacher.",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "は",
+        "大学",
+        "の",
+        "先生",
+        "です"
+       ]
+      ],
+      "why": "大学の先生."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "My company is a car company.",
+      "answers": [
+       [
+        "私",
+        "の",
+        "会社",
+        "は",
+        "車",
+        "の",
+        "会社",
+        "です"
+       ]
+      ],
+      "why": "の once for the owner, and once for the kind."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "This is my Japanese teacher. (you are introducing them)",
+      "answers": [
+       [
+        "こちら",
+        "は",
+        "私",
+        "の",
+        "日本語",
+        "の",
+        "先生",
+        "です"
+       ]
+      ],
+      "why": "The last noun, 先生, is the person."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "What book is that? (it is near the listener)",
+      "answers": [
+       [
+        "それ",
+        "は",
+        "何",
+        "の",
+        "本",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "何の asks what kind."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "That over there is my friend's car.",
+      "answers": [
+       [
+        "あれ",
+        "は",
+        "私",
+        "の",
+        "友達",
+        "の",
+        "車",
+        "です"
+       ]
+      ],
+      "why": "Read it from the end: a car, my friend's."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Which of these is a teacher?",
+      "options": [
+       "先生の日本語",
+       "Both",
+       "日本語の先生",
+       "Neither"
+      ],
+      "answer": "日本語の先生",
+      "why": "The last noun is the thing itself."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "What is 車の鍵?",
+      "options": [
+       "A key's car",
+       "A car key",
+       "A car and a key",
+       "A car company"
+      ],
+      "answer": "A car key",
+      "why": "The kind, の, then the thing."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: whose, and leaving the thing out",
+    "how": "Asking whose, and saying mine",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "Whose umbrella is this?",
+      "answers": [
+       [
+        "これ",
+        "は",
+        "誰",
+        "の",
+        "傘",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "誰の stands where the owner goes."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "It's Tanaka-san's. (leave out the topic and the thing)",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "の",
+        "です"
+       ]
+      ],
+      "why": "The sentence stops at の."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "That is mine. (it is near the listener)",
+      "answers": [
+       [
+        "それ",
+        "は",
+        "私",
+        "の",
+        "です"
+       ]
+      ],
+      "why": "私の, and nothing after it but です."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "No, it's not the teacher's. (leave out the topic and the thing)",
+      "answers": [
+       [
+        "いいえ",
+        "先生",
+        "の",
+        "じゃないです"
+       ]
+      ],
+      "why": "じゃないです in place of です."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "Is that over there the teacher's too?",
+      "answers": [
+       [
+        "あれ",
+        "も",
+        "先生",
+        "の",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "も for too, and か to close."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "Whose is this?",
+      "answers": [
+       [
+        "これ",
+        "は",
+        "誰",
+        "の",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "誰の, with the thing left out."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Which sentence says the thing is yours?",
+      "options": [
+       "これは私です。",
+       "これは私のです。",
+       "Both",
+       "Neither"
+      ],
+      "answer": "これは私のです。",
+      "why": "Without の it says this is me."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "Where does 誰 go in a question about whose?",
+      "options": [
+       "After の",
+       "After the thing",
+       "At the end",
+       "Where the owner would go, before の"
+      ],
+      "answer": "Where the owner would go, before の",
+      "why": "これは誰の傘ですか。"
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "part": "writing",
+    "name": "Writing from memory",
+    "how": "Two kana, by finger or Pencil",
+    "items": [
+     {
+      "id": "0",
+      "type": "hand",
+      "ch": "の",
+      "ask": "Write the marker that ties a word to its noun, no.",
+      "why": "One stroke: down to the lower left, then the big loop round to the right."
+     },
+     {
+      "id": "1",
+      "type": "hand",
+      "ch": "か",
+      "ask": "Write the marker that closes a question, ka.",
+      "why": "Three strokes: the hooked one, the long slant through it, then the dot."
+     }
+    ]
+   }
+  ]
+ },
+ "writingLead": {
+  "title": "Write の and か",
+  "text": "are this lesson's tie and the marker that closes a question. Use a finger or your Pencil."
+ },
+ "practiceRef": {
+  "title": "The tie inside a piece",
+  "rows": [
+   {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "日本語",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "end": "。",
+    "en": "This is my Japanese book."
+   },
+   {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "誰",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "end": "。",
+    "en": "Whose umbrella is that over there?"
+   },
+   {
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "end": "。",
+    "en": "It's not mine."
+   }
+  ]
+ },
+ "builder": {
+  "title": "Build one",
+  "about": "Point at something, change whose it is and what it is, then leave the thing out and ask. Watch の: it never leaves its owner.",
+  "controls": [
+   {
+    "key": "s",
+    "pick": [
+     "これ",
+     "それ",
+     "あれ"
+    ]
+   },
+   {
+    "key": "o",
+    "pick": [
+     "私",
+     "田中さん",
+     "先生"
+    ]
+   },
+   {
+    "key": "n",
+    "pick": [
+     "本",
+     "傘",
+     "車"
+    ]
+   },
+   {
+    "key": "drop",
+    "switch": "leave the thing out"
+   },
+   {
+    "key": "ka",
+    "switch": "か"
+   }
+  ],
+  "start": {
+   "s": "これ",
+   "o": "私",
+   "n": "本",
+   "drop": "0",
+   "ka": "0"
+  },
+  "say": [
+   {
+    "when": {
+     "drop": "1"
+    },
+    "text": "The thing is known, so the sentence stops at の. This is how Japanese says mine and hers."
+   },
+   {
+    "when": {
+     "ka": "1"
+    },
+    "text": "か comes last. Nothing else moves."
+   },
+   {
+    "when": {
+     "s": "あれ"
+    },
+    "text": "あれ: away from both of you."
+   },
+   {
+    "when": {
+     "s": "それ"
+    },
+    "text": "それ: near the person you are talking to."
+   },
+   {
+    "when": {},
+    "text": "Owner, の, thing. The owner comes first, and the thing last."
+   }
+  ],
+  "rows": {
+   "これ|私|本|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is my book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|本|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this my book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|本|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|本|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|傘|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is my umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|傘|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this my umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|傘|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|傘|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|車|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is my car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|車|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this my car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|車|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|私|車|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|本|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is Tanaka-san's book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|本|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this Tanaka-san's book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|本|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|本|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|傘|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is Tanaka-san's umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|傘|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this Tanaka-san's umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|傘|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|傘|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|車|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is Tanaka-san's car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|車|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this Tanaka-san's car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|車|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|田中さん|車|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|本|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is the teacher's book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|本|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this the teacher's book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|本|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|本|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this the teacher's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|傘|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is the teacher's umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|傘|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this the teacher's umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|傘|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|傘|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this the teacher's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|車|0|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is the teacher's car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|車|0|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this the teacher's car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|車|1|0": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "This is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "これ|先生|車|1|1": {
+    "s": [
+     "これ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is this the teacher's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|本|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is my book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|本|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that my book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|本|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|本|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|傘|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is my umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|傘|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that my umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|傘|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|傘|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|車|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is my car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|車|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that my car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|車|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|私|車|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|本|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is Tanaka-san's book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|本|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that Tanaka-san's book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|本|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|本|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|傘|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is Tanaka-san's umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|傘|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that Tanaka-san's umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|傘|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|傘|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|車|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is Tanaka-san's car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|車|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that Tanaka-san's car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|車|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|田中さん|車|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|本|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is the teacher's book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|本|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that the teacher's book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|本|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|本|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that the teacher's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|傘|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is the teacher's umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|傘|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that the teacher's umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|傘|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|傘|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that the teacher's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|車|0|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is the teacher's car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|車|0|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that the teacher's car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|車|1|0": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "それ|先生|車|1|1": {
+    "s": [
+     "それ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that the teacher's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|本|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is my book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|本|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there my book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|本|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|本|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|傘|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is my umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|傘|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there my umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|傘|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|傘|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|車|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is my car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|車|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there my car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|車|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is mine.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|私|車|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "私",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there mine?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|本|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is Tanaka-san's book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|本|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there Tanaka-san's book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|本|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|本|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|傘|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is Tanaka-san's umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|傘|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there Tanaka-san's umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|傘|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|傘|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|車|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is Tanaka-san's car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|車|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there Tanaka-san's car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|車|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is Tanaka-san's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|田中さん|車|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there Tanaka-san's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|本|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is the teacher's book.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|本|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "本"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there the teacher's book?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|本|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|本|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there the teacher's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|傘|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is the teacher's umbrella.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|傘|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "傘"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there the teacher's umbrella?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|傘|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|傘|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there the teacher's?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|車|0|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is the teacher's car.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|車|0|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の",
+     "車"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there the teacher's car?",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|車|1|0": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "That over there is the teacher's.",
+    "end": "。",
+    "hl": "o"
+   },
+   "あれ|先生|車|1|1": {
+    "s": [
+     "あれ"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "先生",
+     "の"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is that over there the teacher's?",
+    "end": "。",
+    "hl": "o"
+   }
+  }
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the polite style. Between friends は and です fall away, and the sentence can end on の or on a rising voice.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "これ、誰の？",
+    "py": "kore, dare no?",
+    "plain": "これは誰のですか。",
+    "en": "Whose is this?",
+    "where": "spoken",
+    "note": "は and ですか both drop. The voice rises on の."
+   },
+   {
+    "said": "私の。",
+    "py": "watashi no",
+    "plain": "私のです。",
+    "en": "Mine.",
+    "where": "spoken",
+    "note": "Among friends the sentence can stop at の, with no です."
+   },
+   {
+    "said": "これ、何？",
+    "py": "kore, nani?",
+    "plain": "これは何ですか。",
+    "en": "What's this?",
+    "where": "spoken",
+    "note": "Without です after it, 何 is said nani."
+   },
+   {
+    "said": "俺の",
+    "py": "ore no",
+    "plain": "私の",
+    "en": "mine",
+    "where": "spoken",
+    "note": "俺 is a rough I that many men use with friends. Never with a teacher or a stranger."
+   },
+   {
+    "said": "うちの会社",
+    "py": "uchi no kaisha",
+    "plain": "私の会社",
+    "en": "my company, our company",
+    "where": "spoken",
+    "note": "うち is my home and my side. People say うちの for the company, family or team they belong to."
+   },
+   {
+    "said": "すいません。",
+    "py": "suimasen",
+    "plain": "すみません。",
+    "en": "'Scuse me.",
+    "where": "spoken",
+    "note": "How すみません usually comes out in fast speech."
+   },
+   {
+    "said": "ありがとう。",
+    "py": "arigatō",
+    "plain": "ありがとうございます。",
+    "en": "Thanks.",
+    "where": "spoken",
+    "note": "The short form, for friends and family."
+   },
+   {
+    "said": "あざす",
+    "py": "azasu",
+    "plain": "ありがとうございます。",
+    "en": "thx",
+    "where": "slang",
+    "note": "ありがとうございます squeezed into three kana. Young, mostly male, and very casual."
+   },
+   {
+    "said": "おけ",
+    "py": "oke",
+    "en": "ok",
+    "where": "texting",
+    "note": "OK typed in kana. Also written おk."
+   }
+  ]
+ }
+}
