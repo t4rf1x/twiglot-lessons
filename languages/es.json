@@ -207,7 +207,8 @@
    },
    "noun": {
     "gender": [
-     "masculine"
+     "masculine",
+     "feminine"
     ],
     "glosses": [
      "Spaniard (man)",
@@ -360,6 +361,7 @@
      "no"
     ],
     "plural": [
+     "noes",
      "nos"
     ]
    }

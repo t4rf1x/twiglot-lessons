@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "pt-foundations",
+ "language": "pt",
+ "name": "Portuguese foundations",
+ "about": "From the first sentence, in the Portuguese of Brazil. The system, starting with the small words that fuse.",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "pt-1",
+   "name": "Lesson 1",
+   "title": "Small words fuse with the article",
+   "file": "lesson-1.json",
+   "needs": null,
+   "checked": null
+  }
+ ],
+ "planned": [
+  {
+   "name": "Lesson 2",
+   "title": "Ser and estar divide being"
+  },
+  {
+   "name": "Lesson 3",
+   "title": "Agreement runs through the noun phrase"
+  },
+  {
+   "name": "Lesson 4",
+   "title": "Three families of verbs, and the ones that go their own way"
+  },
+  {
+   "name": "Lesson 5",
+   "title": "Going to: the future you speak"
+  },
+  {
+   "name": "Lesson 6",
+   "title": "A gente, and the small pronouns"
+  },
+  {
+   "name": "Lesson 7",
+   "title": "Two views of the past"
+  },
+  {
+   "name": "Lesson 8",
+   "title": "More fusions: num, pelo, dele"
+  },
+  {
+   "name": "Lesson 9",
+   "title": "The infinitive that takes a person"
+  },
+  {
+   "name": "Lesson 10",
+   "title": "What que does to the next verb"
+  }
+ ],
+ "credits": []
+}

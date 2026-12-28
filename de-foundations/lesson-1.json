@@ -1,0 +1,3216 @@
+{
+ "id": "de-1",
+ "language": "de",
+ "name": "Lesson 1",
+ "title": "The verb is always second",
+ "intro": "English keeps the subject in front of the verb. German keeps the verb in second place and lets almost anything stand first. The verb's ending says who does it, and every ending is heard. Learn where the verb sits, and the rest of the sentence arranges itself around it.",
+ "can": "Say where you live and come from and what you do, ask a friend or a stranger the same, and say not.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "First",
+   "about": "One piece, and only one. Often the subject, but when and where can stand here too."
+  },
+  {
+   "key": "v",
+   "name": "Verb",
+   "about": "Always the second piece of a statement. Its ending says who."
+  },
+  {
+   "key": "m",
+   "name": "Middle",
+   "about": "The subject, when something else stands first. Then when, also and gern."
+  },
+  {
+   "key": "n",
+   "name": "Nicht",
+   "about": "Not. Before the piece it denies, or last."
+  },
+  {
+   "key": "o",
+   "name": "Rest",
+   "about": "What, where, where from."
+  }
+ ],
+ "words": {
+  "ich": {
+   "gl": "I",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -e. It takes a small letter, unlike English I."
+  },
+  "du": {
+   "gl": "you",
+   "cue": "you, to one friend",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "For one person you are close to. Its verb ends in -st."
+  },
+  "er": {
+   "gl": "he",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -t. Also it, for a masculine noun."
+  },
+  "sie": {
+   "gl": "she",
+   "cue": "she, or they",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Three words in one spelling. With -t on the verb it is she: sie wohnt. With -en it is they: sie wohnen. With -en and a capital letter it is the polite you: Sie wohnen."
+  },
+  "wir": {
+   "gl": "we",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -en, which is the dictionary form itself. The w sounds like English v."
+  },
+  "ihr": {
+   "gl": "you",
+   "cue": "you, to several friends",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "For several people you would each call du. Its verb ends in -t, like the form for er."
+  },
+  "wer": {
+   "gl": "who",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Takes first place and the ending of er: wer wohnt hier? It looks like where and means who."
+  },
+  "was": {
+   "gl": "what",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Takes first place, and the verb follows at once: was lernst du?"
+  },
+  "wo": {
+   "gl": "where",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Takes first place: wo wohnst du? It looks like who and means where."
+  },
+  "wohnen": {
+   "gl": "live",
+   "cue": "to live (somewhere)",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "Living at an address or in a city: ich wohne in Berlin. The h is silent and makes the o long.",
+   "forms": [
+    [
+     "wohn-e",
+     "live",
+     "ich"
+    ],
+    [
+     "wohn-st",
+     "live",
+     "du"
+    ],
+    [
+     "wohn-t",
+     "live",
+     "er, sie, es, ihr"
+    ],
+    [
+     "wohn-en",
+     "live",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "lernen": {
+   "gl": "learn",
+   "cue": "to learn, to study",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "Learning a language or a skill, and studying for school: ich lerne Deutsch.",
+   "forms": [
+    [
+     "lern-e",
+     "learn",
+     "ich"
+    ],
+    [
+     "lern-st",
+     "learn",
+     "du"
+    ],
+    [
+     "lern-t",
+     "learn",
+     "er, sie, es, ihr"
+    ],
+    [
+     "lern-en",
+     "learn",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "kommen": {
+   "gl": "come",
+   "cue": "to come",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "With aus it says where you are from: ich komme aus London.",
+   "forms": [
+    [
+     "komm-e",
+     "come",
+     "ich"
+    ],
+    [
+     "komm-st",
+     "come",
+     "du"
+    ],
+    [
+     "komm-t",
+     "come",
+     "er, sie, es, ihr"
+    ],
+    [
+     "komm-en",
+     "come",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "verstehen": {
+   "gl": "understand",
+   "cue": "to understand",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "The stress is on steh, and st is said sht. A language follows with nothing in between: ich verstehe Englisch.",
+   "forms": [
+    [
+     "versteh-e",
+     "understand",
+     "ich"
+    ],
+    [
+     "versteh-st",
+     "understand",
+     "du"
+    ],
+    [
+     "versteh-t",
+     "understand",
+     "er, sie, es, ihr"
+    ],
+    [
+     "versteh-en",
+     "understand",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "suchen": {
+   "gl": "look-for",
+   "cue": "to look for",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "For is already inside the verb: ich suche Arbeit, with nothing between them.",
+   "forms": [
+    [
+     "such-e",
+     "look-for",
+     "ich"
+    ],
+    [
+     "such-st",
+     "look-for",
+     "du"
+    ],
+    [
+     "such-t",
+     "look-for",
+     "er, sie, es, ihr"
+    ],
+    [
+     "such-en",
+     "look-for",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "arbeiten": {
+   "gl": "work",
+   "cue": "to work",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "The stem ends in t, so an extra e goes in before -st and -t: du arbeitest, er arbeitet. Ei rhymes with eye.",
+   "forms": [
+    [
+     "arbeit-e",
+     "work",
+     "ich"
+    ],
+    [
+     "arbeit-est",
+     "work",
+     "du"
+    ],
+    [
+     "arbeit-et",
+     "work",
+     "er, sie, es, ihr"
+    ],
+    [
+     "arbeit-en",
+     "work",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "heute": {
+   "gl": "today",
+   "pos": "Adverb of time",
+   "slot": "m",
+   "note": "In the middle, right after the verb or the subject. Or in first place, and then the subject steps behind the verb. Eu sounds like oy."
+  },
+  "jetzt": {
+   "gl": "now",
+   "pos": "Adverb of time",
+   "slot": "m",
+   "note": "Like heute, it often takes first place: jetzt wohne ich hier. J sounds like y and z like ts."
+  },
+  "auch": {
+   "gl": "also",
+   "cue": "also, too",
+   "pos": "Adverb",
+   "slot": "m",
+   "note": "In the middle, before what it adds: ich verstehe auch Englisch. With ich and no verb it is me too: ich auch."
+  },
+  "gern": {
+   "gl": "gladly",
+   "cue": "gladly: with a verb, like doing it",
+   "pos": "Adverb",
+   "slot": "m",
+   "note": "German says like doing with a verb and gern: ich lerne gern Deutsch is I like learning German."
+  },
+  "nicht": {
+   "gl": "not",
+   "pos": "Negative particle",
+   "slot": "n",
+   "note": "Stands before the piece it denies: nicht hier. When it denies the whole sentence it goes to the end: ich arbeite nicht."
+  },
+  "hier": {
+   "gl": "here",
+   "pos": "Adverb of place",
+   "slot": "o",
+   "note": "Tells where, so it comes late in the sentence, after nicht. In first place it sets the scene: hier arbeitet Jonas."
+  },
+  "in": {
+   "gl": "in",
+   "pos": "Preposition",
+   "slot": "o",
+   "note": "In a city or a country: in Berlin."
+  },
+  "aus": {
+   "gl": "from",
+   "cue": "from, out of",
+   "pos": "Preposition",
+   "slot": "o",
+   "note": "Where someone is from: ich komme aus London."
+  },
+  "Deutsch": {
+   "gl": "German",
+   "cue": "German, the language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Every noun takes a capital letter, languages included. Eu sounds like oy, and tsch like the ch of church."
+  },
+  "Englisch": {
+   "gl": "English",
+   "cue": "English, the language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A capital letter, as on every noun. Sch is the sh of ship."
+  },
+  "Arbeit": {
+   "gl": "work",
+   "cue": "work, a job",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "The noun beside arbeiten. Work in general takes no article: ich suche Arbeit."
+  },
+  "Berlin": {
+   "gl": "Berlin",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "Stressed on the last syllable, unlike most German words."
+  },
+  "München": {
+   "gl": "Munich",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "Munich. The ü is ee said with rounded lips, and the ch is the soft hiss of ich."
+  },
+  "London": {
+   "gl": "London",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "Spelled as in English. Both o's are short."
+  },
+  "ja": {
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "J sounds like English y. With its comma it stands in front of the sentence and takes no place in it."
+  },
+  "nein": {
+   "gl": "no",
+   "pos": "Answer",
+   "slot": "",
+   "note": "The answer no. It is not the not of a sentence, which is nicht. Ei rhymes with eye."
+  },
+  "und": {
+   "gl": "and",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two sentences and takes no place in either. It also opens a follow-up question: und du?"
+  },
+  "aber": {
+   "gl": "but",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two sentences and stands in front of the slots, so the verb is still second after it: aber ich arbeite hier."
+  },
+  "hallo": {
+   "gl": "hello",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "To anyone, at any time of day. Stressed on the first syllable."
+  },
+  "Emma": {
+   "gl": "Emma",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the ending of er and sie: Emma lernt."
+  },
+  "Jonas": {
+   "gl": "Jonas",
+   "pos": "Name",
+   "slot": "",
+   "note": "The J sounds like English y. A name takes the ending of er and sie: Jonas arbeitet."
+  }
+ },
+ "dialogue": {
+  "title": "Wohnst du hier?",
+  "scene": "A party in a shared flat in Berlin. Jonas has never met Emma. They are both students, so he says du from the first word.",
+  "lines": [
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "x": [
+       "Hallo"
+      ],
+      "end": "!",
+      "en": "Hello!"
+     },
+     {
+      "v": [
+       "Wohnst"
+      ],
+      "m": [
+       "du"
+      ],
+      "o": [
+       "hier"
+      ],
+      "end": "?",
+      "en": "Do you live here?"
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "c": [
+       "Nein,"
+      ],
+      "s": [
+       "ich"
+      ],
+      "v": [
+       "wohne"
+      ],
+      "n": [
+       "nicht"
+      ],
+      "o": [
+       "hier"
+      ],
+      "end": ".",
+      "en": "No, I don't live here."
+     },
+     {
+      "s": [
+       "Ich"
+      ],
+      "v": [
+       "komme"
+      ],
+      "o": [
+       "aus",
+       "London"
+      ],
+      "end": ".",
+      "en": "I come from London."
+     }
+    ]
+   },
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "x": [
+       "Aus",
+       "London"
+      ],
+      "end": "!",
+      "en": "From London!"
+     },
+     {
+      "c": [
+       "Und"
+      ],
+      "s": [
+       "was"
+      ],
+      "v": [
+       "lernst"
+      ],
+      "m": [
+       "du"
+      ],
+      "o": [
+       "hier"
+      ],
+      "end": "?",
+      "en": "And what are you learning here?"
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "s": [
+       "Ich"
+      ],
+      "v": [
+       "lerne"
+      ],
+      "o": [
+       "Deutsch"
+      ],
+      "end": ".",
+      "en": "I am learning German."
+     },
+     {
+      "s": [
+       "Jetzt"
+      ],
+      "v": [
+       "wohne"
+      ],
+      "m": [
+       "ich"
+      ],
+      "o": [
+       "in",
+       "Berlin"
+      ],
+      "end": ".",
+      "en": "Now I live in Berlin."
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "x": [
+       "Und",
+       "du"
+      ],
+      "end": "?",
+      "en": "And you?"
+     },
+     {
+      "v": [
+       "Kommst"
+      ],
+      "m": [
+       "du"
+      ],
+      "o": [
+       "aus",
+       "Berlin"
+      ],
+      "end": "?",
+      "en": "Do you come from Berlin?"
+     }
+    ]
+   },
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "c": [
+       "Nein,"
+      ],
+      "s": [
+       "ich"
+      ],
+      "v": [
+       "komme"
+      ],
+      "o": [
+       "aus",
+       "München"
+      ],
+      "end": ".",
+      "en": "No, I come from Munich."
+     },
+     {
+      "c": [
+       "Aber"
+      ],
+      "s": [
+       "ich"
+      ],
+      "v": [
+       "arbeite"
+      ],
+      "o": [
+       "hier"
+      ],
+      "end": ".",
+      "en": "But I work here."
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "v": [
+       "Arbeitest"
+      ],
+      "m": [
+       "du",
+       "heute"
+      ],
+      "end": "?",
+      "en": "Are you working today?"
+     }
+    ]
+   },
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "c": [
+       "Nein,"
+      ],
+      "s": [
+       "heute"
+      ],
+      "v": [
+       "arbeite"
+      ],
+      "m": [
+       "ich"
+      ],
+      "n": [
+       "nicht"
+      ],
+      "end": ".",
+      "en": "No, today I am not working."
+     },
+     {
+      "s": [
+       "Heute"
+      ],
+      "v": [
+       "lerne"
+      ],
+      "m": [
+       "ich"
+      ],
+      "o": [
+       "Englisch"
+      ],
+      "end": "!",
+      "en": "Today I am learning English!"
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "x": [
+       "Englisch"
+      ],
+      "end": "?",
+      "en": "English?"
+     },
+     {
+      "s": [
+       "Ich"
+      ],
+      "v": [
+       "verstehe"
+      ],
+      "m": [
+       "auch"
+      ],
+      "o": [
+       "Englisch"
+      ],
+      "end": "!",
+      "en": "I understand English too!"
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "s": [
+    "Ich"
+   ],
+   "v": [
+    "lerne"
+   ],
+   "m": [
+    "heute"
+   ],
+   "o": [
+    "Deutsch"
+   ],
+   "end": ".",
+   "en": "I am learning German today.",
+   "hl": "v"
+  },
+  {
+   "s": [
+    "Heute"
+   ],
+   "v": [
+    "lerne"
+   ],
+   "m": [
+    "ich"
+   ],
+   "o": [
+    "Deutsch"
+   ],
+   "end": ".",
+   "en": "Today I am learning German.",
+   "hl": "v"
+  },
+  {
+   "s": [
+    "Ich"
+   ],
+   "v": [
+    "wohne"
+   ],
+   "m": [
+    "jetzt"
+   ],
+   "o": [
+    "in",
+    "Berlin"
+   ],
+   "end": ".",
+   "en": "I live in Berlin now.",
+   "hl": "v"
+  },
+  {
+   "s": [
+    "Jetzt"
+   ],
+   "v": [
+    "wohne"
+   ],
+   "m": [
+    "ich"
+   ],
+   "o": [
+    "in",
+    "Berlin"
+   ],
+   "end": ".",
+   "en": "Now I live in Berlin.",
+   "hl": "v"
+  }
+ ],
+ "builder": {
+  "title": "Build one",
+  "about": "Change the person and say each ending aloud. Then put heute first, add nicht, and ask. Watch what the verb does: nothing.",
+  "controls": [
+   {
+    "key": "who",
+    "pick": [
+     "ich",
+     "du",
+     "er",
+     "wir",
+     "ihr",
+     "Sie"
+    ]
+   },
+   {
+    "key": "first",
+    "switch": "heute first"
+   },
+   {
+    "key": "neg",
+    "switch": "nicht"
+   },
+   {
+    "key": "ask",
+    "switch": "?"
+   }
+  ],
+  "start": {
+   "who": "ich",
+   "first": "0",
+   "neg": "0",
+   "ask": "0"
+  },
+  "off": {
+   "when": {
+    "ask": "1"
+   },
+   "keys": [
+    "first"
+   ]
+  },
+  "say": [
+   {
+    "when": {
+     "ask": "1"
+    },
+    "text": "First place is empty, so the sentence starts with the verb. Nothing else moves."
+   },
+   {
+    "when": {
+     "first": "1"
+    },
+    "text": "Heute took first place. The verb did not move, so the subject steps behind it."
+   },
+   {
+    "when": {
+     "neg": "1"
+    },
+    "text": "Nicht denies the whole sentence here, so it goes to the end."
+   },
+   {
+    "when": {
+     "who": "du"
+    },
+    "text": "The stem ends in t, so an e goes in before the ending: arbeitest."
+   },
+   {
+    "when": {
+     "who": "Sie"
+    },
+    "text": "The polite Sie takes the ending of they, and keeps its capital letter anywhere in the sentence."
+   },
+   {
+    "when": {},
+    "text": "One piece, then the verb. Say the ending aloud: every one is heard."
+   }
+  ],
+  "rows": {
+   "ich|0|0|0": {
+    "s": [
+     "Ich"
+    ],
+    "v": [
+     "arbeite"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "I am working today.",
+    "hl": "v"
+   },
+   "ich|0|0|1": {
+    "v": [
+     "Arbeite"
+    ],
+    "m": [
+     "ich",
+     "heute"
+    ],
+    "end": "?",
+    "en": "Am I working today?",
+    "hl": "v"
+   },
+   "ich|0|1|0": {
+    "s": [
+     "Ich"
+    ],
+    "v": [
+     "arbeite"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "I am not working today.",
+    "hl": "v"
+   },
+   "ich|0|1|1": {
+    "v": [
+     "Arbeite"
+    ],
+    "m": [
+     "ich",
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": "?",
+    "en": "Am I not working today?",
+    "hl": "v"
+   },
+   "ich|1|0|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeite"
+    ],
+    "m": [
+     "ich"
+    ],
+    "end": ".",
+    "en": "Today I am working.",
+    "hl": "v"
+   },
+   "ich|1|1|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeite"
+    ],
+    "m": [
+     "ich"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "Today I am not working.",
+    "hl": "v"
+   },
+   "du|0|0|0": {
+    "s": [
+     "Du"
+    ],
+    "v": [
+     "arbeitest"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "You are working today.",
+    "hl": "v"
+   },
+   "du|0|0|1": {
+    "v": [
+     "Arbeitest"
+    ],
+    "m": [
+     "du",
+     "heute"
+    ],
+    "end": "?",
+    "en": "Are you working today?",
+    "hl": "v"
+   },
+   "du|0|1|0": {
+    "s": [
+     "Du"
+    ],
+    "v": [
+     "arbeitest"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "You are not working today.",
+    "hl": "v"
+   },
+   "du|0|1|1": {
+    "v": [
+     "Arbeitest"
+    ],
+    "m": [
+     "du",
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": "?",
+    "en": "Are you not working today?",
+    "hl": "v"
+   },
+   "du|1|0|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeitest"
+    ],
+    "m": [
+     "du"
+    ],
+    "end": ".",
+    "en": "Today you are working.",
+    "hl": "v"
+   },
+   "du|1|1|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeitest"
+    ],
+    "m": [
+     "du"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "Today you are not working.",
+    "hl": "v"
+   },
+   "er|0|0|0": {
+    "s": [
+     "Er"
+    ],
+    "v": [
+     "arbeitet/works"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "He is working today.",
+    "hl": "v"
+   },
+   "er|0|0|1": {
+    "v": [
+     "Arbeitet/works"
+    ],
+    "m": [
+     "er",
+     "heute"
+    ],
+    "end": "?",
+    "en": "Is he working today?",
+    "hl": "v"
+   },
+   "er|0|1|0": {
+    "s": [
+     "Er"
+    ],
+    "v": [
+     "arbeitet/works"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "He is not working today.",
+    "hl": "v"
+   },
+   "er|0|1|1": {
+    "v": [
+     "Arbeitet/works"
+    ],
+    "m": [
+     "er",
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": "?",
+    "en": "Is he not working today?",
+    "hl": "v"
+   },
+   "er|1|0|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeitet/works"
+    ],
+    "m": [
+     "er"
+    ],
+    "end": ".",
+    "en": "Today he is working.",
+    "hl": "v"
+   },
+   "er|1|1|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeitet/works"
+    ],
+    "m": [
+     "er"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "Today he is not working.",
+    "hl": "v"
+   },
+   "wir|0|0|0": {
+    "s": [
+     "Wir"
+    ],
+    "v": [
+     "arbeiten"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "We are working today.",
+    "hl": "v"
+   },
+   "wir|0|0|1": {
+    "v": [
+     "Arbeiten"
+    ],
+    "m": [
+     "wir",
+     "heute"
+    ],
+    "end": "?",
+    "en": "Are we working today?",
+    "hl": "v"
+   },
+   "wir|0|1|0": {
+    "s": [
+     "Wir"
+    ],
+    "v": [
+     "arbeiten"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "We are not working today.",
+    "hl": "v"
+   },
+   "wir|0|1|1": {
+    "v": [
+     "Arbeiten"
+    ],
+    "m": [
+     "wir",
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": "?",
+    "en": "Are we not working today?",
+    "hl": "v"
+   },
+   "wir|1|0|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeiten"
+    ],
+    "m": [
+     "wir"
+    ],
+    "end": ".",
+    "en": "Today we are working.",
+    "hl": "v"
+   },
+   "wir|1|1|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeiten"
+    ],
+    "m": [
+     "wir"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "Today we are not working.",
+    "hl": "v"
+   },
+   "ihr|0|0|0": {
+    "s": [
+     "Ihr"
+    ],
+    "v": [
+     "arbeitet"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "You are working today.",
+    "hl": "v"
+   },
+   "ihr|0|0|1": {
+    "v": [
+     "Arbeitet"
+    ],
+    "m": [
+     "ihr",
+     "heute"
+    ],
+    "end": "?",
+    "en": "Are you working today?",
+    "hl": "v"
+   },
+   "ihr|0|1|0": {
+    "s": [
+     "Ihr"
+    ],
+    "v": [
+     "arbeitet"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "You are not working today.",
+    "hl": "v"
+   },
+   "ihr|0|1|1": {
+    "v": [
+     "Arbeitet"
+    ],
+    "m": [
+     "ihr",
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": "?",
+    "en": "Are you not working today?",
+    "hl": "v"
+   },
+   "ihr|1|0|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeitet"
+    ],
+    "m": [
+     "ihr"
+    ],
+    "end": ".",
+    "en": "Today you are working.",
+    "hl": "v"
+   },
+   "ihr|1|1|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeitet"
+    ],
+    "m": [
+     "ihr"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "Today you are not working.",
+    "hl": "v"
+   },
+   "Sie|0|0|0": {
+    "s": [
+     "Sie/you"
+    ],
+    "v": [
+     "arbeiten"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "You are working today.",
+    "hl": "v"
+   },
+   "Sie|0|0|1": {
+    "v": [
+     "Arbeiten"
+    ],
+    "m": [
+     "Sie/you",
+     "heute"
+    ],
+    "end": "?",
+    "en": "Are you working today?",
+    "hl": "v"
+   },
+   "Sie|0|1|0": {
+    "s": [
+     "Sie/you"
+    ],
+    "v": [
+     "arbeiten"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "You are not working today.",
+    "hl": "v"
+   },
+   "Sie|0|1|1": {
+    "v": [
+     "Arbeiten"
+    ],
+    "m": [
+     "Sie/you",
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": "?",
+    "en": "Are you not working today?",
+    "hl": "v"
+   },
+   "Sie|1|0|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeiten"
+    ],
+    "m": [
+     "Sie/you"
+    ],
+    "end": ".",
+    "en": "Today you are working.",
+    "hl": "v"
+   },
+   "Sie|1|1|0": {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeiten"
+    ],
+    "m": [
+     "Sie/you"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "Today you are not working.",
+    "hl": "v"
+   }
+  }
+ },
+ "grammar": [
+  {
+   "title": "An ending for each person, and you hear them all",
+   "idea": [
+    "Take -en off a German verb and the stem is left: wohn- is about living. An ending goes back on for the person who does it: -e for ich, -st for du, -t for er and sie, -en for wir.",
+    "Unlike French, every ending is pronounced. But seven pronouns share four endings, so German still says the subject every time."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "wohne"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "I live here."
+    },
+    {
+     "s": [
+      "Du"
+     ],
+     "v": [
+      "wohnst"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "You live here."
+    },
+    {
+     "s": [
+      "Er"
+     ],
+     "v": [
+      "wohnt/lives"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "He lives here."
+    },
+    {
+     "s": [
+      "Wir"
+     ],
+     "v": [
+      "wohnen"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "We live here."
+    },
+    {
+     "s": [
+      "Ihr"
+     ],
+     "v": [
+      "wohnt"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "You live here. (several friends)"
+    },
+    {
+     "s": [
+      "Sie/they"
+     ],
+     "v": [
+      "wohnen"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "They live here."
+    },
+    {
+     "s": [
+      "Emma"
+     ],
+     "v": [
+      "lernt/learns"
+     ],
+     "o": [
+      "Deutsch"
+     ],
+     "end": ".",
+     "en": "Emma is learning German."
+    }
+   ],
+   "table": {
+    "title": "Four endings for seven pronouns",
+    "head": [
+     "",
+     "wohnen",
+     "lernen",
+     "arbeiten"
+    ],
+    "rows": [
+     [
+      "ich",
+      "wohn-e",
+      "lern-e",
+      "arbeit-e"
+     ],
+     [
+      "du",
+      "wohn-st",
+      "lern-st",
+      "arbeit-est"
+     ],
+     [
+      "er, sie, es",
+      "wohn-t",
+      "lern-t",
+      "arbeit-et"
+     ],
+     [
+      "wir",
+      "wohn-en",
+      "lern-en",
+      "arbeit-en"
+     ],
+     [
+      "ihr",
+      "wohn-t",
+      "lern-t",
+      "arbeit-et"
+     ],
+     [
+      "sie, Sie",
+      "wohn-en",
+      "lern-en",
+      "arbeit-en"
+     ]
+    ],
+    "note": "A stem that ends in t or d takes an extra e before -st and -t, so that the ending can be heard: du arbeitest, er arbeitet."
+   },
+   "notice": "The form for wir and for sie, they, is the dictionary form itself. Sie wohnt is she lives and sie wohnen is they live: only the verb's ending tells she from they. German has one present where English has two: ich lerne is I learn and I am learning.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Ich wohnt hier.",
+     "why": "The -t belongs to er and sie. Ich takes -e: ich wohne."
+    },
+    {
+     "mark": "*",
+     "text": "Du arbeitst hier.",
+     "why": "After a stem in t an e goes in, so that the ending can be said: du arbeitest."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I live, she lives",
+     "One ending is left."
+    ],
+    [
+     "German",
+     "wohne, wohnst, wohnt, wohnen",
+     "Four endings, all heard."
+    ],
+    [
+     "Spanish",
+     "vivo, vives, vive, vivimos",
+     "An ending for each person, so the subject can go."
+    ],
+    [
+     "Mandarin",
+     "我是, 你是, 她是",
+     "No endings at all. The word order carries it."
+    ]
+   ]
+  },
+  {
+   "title": "The verb is second, whatever comes first",
+   "idea": [
+    "In a German statement the verb, with its ending, is the second piece. Not the second word: the second piece. One piece stands before it, and that piece need not be the subject.",
+    "Put heute or jetzt first, to say when, and the verb stays where it is. The subject steps behind it: heute lerne ich Deutsch. English says today I learn. German cannot."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "lerne"
+     ],
+     "m": [
+      "heute"
+     ],
+     "o": [
+      "Deutsch"
+     ],
+     "end": ".",
+     "en": "I am learning German today."
+    },
+    {
+     "s": [
+      "Heute"
+     ],
+     "v": [
+      "lerne"
+     ],
+     "m": [
+      "ich"
+     ],
+     "o": [
+      "Deutsch"
+     ],
+     "end": ".",
+     "en": "Today I am learning German."
+    },
+    {
+     "s": [
+      "Jetzt"
+     ],
+     "v": [
+      "wohne"
+     ],
+     "m": [
+      "ich"
+     ],
+     "o": [
+      "in",
+      "Berlin"
+     ],
+     "end": ".",
+     "en": "Now I live in Berlin."
+    },
+    {
+     "s": [
+      "Hier"
+     ],
+     "v": [
+      "arbeitet/works"
+     ],
+     "m": [
+      "Jonas"
+     ],
+     "end": ".",
+     "en": "Jonas works here."
+    },
+    {
+     "s": [
+      "In",
+      "Berlin"
+     ],
+     "v": [
+      "lernen"
+     ],
+     "m": [
+      "wir"
+     ],
+     "o": [
+      "Deutsch"
+     ],
+     "end": ".",
+     "en": "In Berlin we are learning German."
+    },
+    {
+     "s": [
+      "Emma"
+     ],
+     "v": [
+      "kommt/comes"
+     ],
+     "o": [
+      "aus",
+      "London"
+     ],
+     "end": ".",
+     "en": "Emma comes from London."
+    },
+    {
+     "c": [
+      "Aber"
+     ],
+     "s": [
+      "ich"
+     ],
+     "v": [
+      "arbeite"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "But I work here."
+    }
+   ],
+   "notice": "Und and aber join two sentences and stand in front of the slots, so they take no place: aber ich arbeite hier. Ja and nein, with their comma, take none either: nein, heute arbeite ich nicht. In Berlin is two words and one piece, so the verb comes right after it.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Heute ich lerne Deutsch.",
+     "why": "Two pieces stand before the verb. Only one can: heute lerne ich Deutsch."
+    },
+    {
+     "mark": "*",
+     "text": "Ich heute lerne Deutsch.",
+     "why": "The verb has to be the second piece: ich lerne heute Deutsch."
+    },
+    {
+     "mark": "?",
+     "text": "Deutsch lerne ich heute.",
+     "why": "Correct, and it leans on Deutsch: it is German I am learning today, not something else."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "Today I am learning German.",
+     "The subject keeps its place before the verb."
+    ],
+    [
+     "German",
+     "Heute lerne ich Deutsch.",
+     "The verb keeps second place. The subject moves."
+    ],
+    [
+     "Spanish",
+     "Hoy aprendo alemán.",
+     "The subject is in the ending, so nothing has to move."
+    ],
+    [
+     "Mandarin",
+     "我今天学德语。",
+     "When comes after the subject and before the verb."
+    ]
+   ]
+  },
+  {
+   "title": "Du for one friend, ihr for several, Sie for everyone else",
+   "idea": [
+    "Du is for one person you are close to, and ihr for several of them. Each has its own ending: du wohnst, ihr wohnt.",
+    "Sie, always with a capital letter, is for anyone you keep a polite distance from, one person or many. It takes the ending of they: Sie wohnen. Only the capital, and the situation, tell Sie from sie."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Du"
+     ],
+     "v": [
+      "wohnst"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "You live here. (a friend)"
+    },
+    {
+     "s": [
+      "Ihr"
+     ],
+     "v": [
+      "wohnt"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "You live here. (several friends)"
+    },
+    {
+     "s": [
+      "Sie/you"
+     ],
+     "v": [
+      "wohnen"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "You live here. (politely)"
+    },
+    {
+     "v": [
+      "Verstehst"
+     ],
+     "m": [
+      "du"
+     ],
+     "o": [
+      "Englisch"
+     ],
+     "end": "?",
+     "en": "Do you understand English? (a friend)"
+    },
+    {
+     "v": [
+      "Versteht"
+     ],
+     "m": [
+      "ihr"
+     ],
+     "o": [
+      "Englisch"
+     ],
+     "end": "?",
+     "en": "Do you understand English? (several friends)"
+    },
+    {
+     "v": [
+      "Verstehen"
+     ],
+     "m": [
+      "Sie/you"
+     ],
+     "o": [
+      "Englisch"
+     ],
+     "end": "?",
+     "en": "Do you understand English? (politely)"
+    }
+   ],
+   "notice": "Spanish gave usted the ending of he and she, and French uses its plural you. German borrows they. Among students, and at a party, du comes at once, as in the dialogue. To a stranger in the street, in a shop or in an office, start with Sie.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Sie wohnst hier.",
+     "why": "The -st belongs to du. The polite Sie takes -en: Sie wohnen."
+    },
+    {
+     "mark": "*",
+     "text": "Ihr wohnst hier.",
+     "why": "Ihr takes -t: ihr wohnt."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "you",
+     "One word for a friend, a stranger and a crowd."
+    ],
+    [
+     "German",
+     "du, ihr, Sie",
+     "Friend, friends, and anyone at a distance."
+    ],
+    [
+     "Spanish",
+     "tú, vosotros, usted, ustedes",
+     "The same split, with a plural for the polite form too."
+    ],
+    [
+     "Mandarin",
+     "你, 您",
+     "A polite you as well, and no ending changes."
+    ]
+   ]
+  },
+  {
+   "title": "Nicht, and questions that begin with the verb",
+   "idea": [
+    "Nicht is not. It stands before the piece it denies, a place for instance: ich wohne nicht hier. When it denies the whole sentence, it goes to the end: ich arbeite nicht.",
+    "For a yes or no question, leave first place empty and start with the verb: wohnst du hier? With a question word, that word takes first place and the verb is second as always: wo wohnst du?"
+   ],
+   "focus": "n",
+   "examples": [
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "wohne"
+     ],
+     "n": [
+      "nicht"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "I don't live here."
+    },
+    {
+     "s": [
+      "Emma"
+     ],
+     "v": [
+      "kommt/comes"
+     ],
+     "n": [
+      "nicht"
+     ],
+     "o": [
+      "aus",
+      "Berlin"
+     ],
+     "end": ".",
+     "en": "Emma doesn't come from Berlin."
+    },
+    {
+     "s": [
+      "Heute"
+     ],
+     "v": [
+      "arbeite"
+     ],
+     "m": [
+      "ich"
+     ],
+     "n": [
+      "nicht"
+     ],
+     "end": ".",
+     "en": "Today I am not working."
+    },
+    {
+     "v": [
+      "Wohnst"
+     ],
+     "m": [
+      "du"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": "?",
+     "en": "Do you live here?",
+     "hl": "v"
+    },
+    {
+     "v": [
+      "Lernt"
+     ],
+     "m": [
+      "ihr"
+     ],
+     "o": [
+      "Deutsch"
+     ],
+     "end": "?",
+     "en": "Are you learning German? (several friends)",
+     "hl": "v"
+    },
+    {
+     "s": [
+      "Wo"
+     ],
+     "v": [
+      "wohnen"
+     ],
+     "m": [
+      "Sie/you"
+     ],
+     "end": "?",
+     "en": "Where do you live? (politely)",
+     "hl": "v"
+    },
+    {
+     "s": [
+      "Was"
+     ],
+     "v": [
+      "lernst"
+     ],
+     "m": [
+      "du"
+     ],
+     "end": "?",
+     "en": "What are you learning?",
+     "hl": "v"
+    },
+    {
+     "s": [
+      "Wer"
+     ],
+     "v": [
+      "versteht/understands"
+     ],
+     "o": [
+      "Englisch"
+     ],
+     "end": "?",
+     "en": "Who understands English?",
+     "hl": "v"
+    }
+   ],
+   "notice": "English brings in do for both jobs: I do not live here, do you live here? German adds nothing but nicht and moves nothing but the verb. A noun without an article is denied with another word, kein, which lesson 2 takes up.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Ich nicht wohne hier.",
+     "why": "The verb is second. Nicht comes after it: ich wohne nicht hier."
+    },
+    {
+     "mark": "*",
+     "text": "Wo du wohnst?",
+     "why": "After the question word comes the verb: wo wohnst du?"
+    },
+    {
+     "mark": "?",
+     "text": "Du wohnst hier?",
+     "why": "Possible as a surprised echo: you live here? The plain question starts with the verb."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I don't live here. Do you live here?",
+     "Brings in do for both."
+    ],
+    [
+     "German",
+     "Ich wohne nicht hier. Wohnst du hier?",
+     "One small word, and the verb in first place."
+    ],
+    [
+     "Spanish",
+     "No vivo aquí. ¿Vives aquí?",
+     "One small word before the verb, and a change of melody."
+    ],
+    [
+     "Mandarin",
+     "我不是。你是吗？",
+     "不 stands before the verb. 吗 closes the question."
+    ]
+   ]
+  }
+ ],
+ "spelling": {
+  "title": "Letters that are not what they seem",
+  "idea": [
+   "German is spelled as it sounds, and there are no silent endings. A few letters stand for other sounds than in English, and they do so every time.",
+   "Most words are stressed on their first syllable. A prefix like ver- is not: verstehen is stressed on steh."
+  ],
+  "rules": [
+   {
+    "name": "W and v",
+    "text": "W sounds like English v. V mostly sounds like f.",
+    "words": [
+     "wohnen",
+     "wir",
+     "wer",
+     "verstehen"
+    ]
+   },
+   {
+    "name": "Ei and ie",
+    "text": "Ei rhymes with eye, and ie is a long ee. Say the English name of the second letter and you have it.",
+    "words": [
+     "arbeiten",
+     "nein",
+     "sie",
+     "hier"
+    ]
+   },
+   {
+    "name": "Sch and st",
+    "text": "Sch is the sh of ship. At the start of a stem, st is said sht.",
+    "words": [
+     "Englisch",
+     "Deutsch",
+     "verstehen"
+    ]
+   },
+   {
+    "name": "Ch",
+    "text": "After i and e, and in München, a soft hiss made where you say the y of yes. After a, o and u it is rougher, at the back of the mouth.",
+    "words": [
+     "ich",
+     "nicht",
+     "München",
+     "auch",
+     "suchen"
+    ]
+   },
+   {
+    "name": "Ü",
+    "text": "The two dots change the vowel: say ee with rounded lips. They are part of the spelling.",
+    "words": [
+     "München"
+    ]
+   },
+   {
+    "name": "Capital letters",
+    "text": "Every noun takes a capital, not only names. So does the polite Sie. Ich does not.",
+    "words": [
+     "Deutsch",
+     "Arbeit",
+     "Sie"
+    ]
+   }
+  ],
+  "drillTitle": "Find the strong syllable",
+  "drillAbout": "Play the word, then tap the part that is said strongest.",
+  "drillMiss": "Another part is stronger. Play it again and listen.",
+  "drill": [
+   {
+    "syl": [
+     "ar",
+     "bei",
+     "ten"
+    ],
+    "strong": 0,
+    "word": "arbeiten",
+    "why": "The first syllable, as in most German words."
+   },
+   {
+    "syl": [
+     "ver",
+     "ste",
+     "hen"
+    ],
+    "strong": 1,
+    "word": "verstehen",
+    "why": "Ver- is a prefix and carries no stress. The stem, steh, does."
+   },
+   {
+    "syl": [
+     "Ber",
+     "lin"
+    ],
+    "strong": 1,
+    "word": "Berlin",
+    "why": "An exception: the city is stressed on its last syllable."
+   },
+   {
+    "syl": [
+     "Eng",
+     "lisch"
+    ],
+    "strong": 0,
+    "word": "Englisch",
+    "why": "The first syllable."
+   },
+   {
+    "syl": [
+     "heu",
+     "te"
+    ],
+    "strong": 0,
+    "word": "heute",
+    "why": "The first syllable. The final e is short and weak, but it is said."
+   },
+   {
+    "syl": [
+     "woh",
+     "nen"
+    ],
+    "strong": 0,
+    "word": "wohnen",
+    "why": "The first syllable. The h is silent and makes the o long."
+   },
+   {
+    "syl": [
+     "Mün",
+     "chen"
+    ],
+    "strong": 0,
+    "word": "München",
+    "why": "The first syllable."
+   },
+   {
+    "syl": [
+     "ler",
+     "nen"
+    ],
+    "strong": 0,
+    "word": "lernen",
+    "why": "The first syllable. The ending -en is always weak."
+   }
+  ]
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the German you write. In speech the same sentences lose their edges: the -e of ich drops, du melts into the verb, and nein has a dozen relaxed forms.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from region to region. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "Ich wohn in Berlin.",
+    "plain": "Ich wohne in Berlin.",
+    "en": "I live in Berlin.",
+    "where": "spoken",
+    "note": "The -e of ich drops in everyday speech: ich wohn, ich komm, ich versteh."
+   },
+   {
+    "said": "Kommste?",
+    "plain": "Kommst du?",
+    "en": "You coming?",
+    "where": "spoken",
+    "note": "After the verb, du melts into its ending: kommste, wohnste. Written this way only in messages."
+   },
+   {
+    "said": "Nee.",
+    "plain": "Nein.",
+    "en": "Nope.",
+    "where": "spoken",
+    "note": "The relaxed no. Nö is another, with a shrug in it."
+   },
+   {
+    "said": "Na?",
+    "en": "Hey, how's it going?",
+    "where": "spoken",
+    "note": "A whole greeting in one syllable, between people who know each other. The answer can be na? as well."
+   },
+   {
+    "said": "Moin!",
+    "plain": "Hallo!",
+    "en": "Hi!",
+    "where": "spoken",
+    "note": "The hello of the north, good at any time of day."
+   },
+   {
+    "said": "Ich jobbe hier.",
+    "plain": "Ich arbeite hier.",
+    "en": "I work here.",
+    "where": "slang",
+    "note": "Jobben is casual work, often a student's. A regular verb: ich jobbe, du jobbst."
+   },
+   {
+    "said": "Ich verstehe nur Bahnhof.",
+    "en": "It's all Greek to me.",
+    "where": "idiom",
+    "note": "Word for word: I understand only train station. Said when you cannot follow at all."
+   },
+   {
+    "said": "kp",
+    "plain": "kein Plan",
+    "en": "no idea",
+    "where": "texting",
+    "say": "Kein Plan.",
+    "note": "Short for kein Plan, no plan, which is how speech says I have no idea."
+   },
+   {
+    "said": "lg",
+    "plain": "Liebe Grüße",
+    "en": "best wishes",
+    "where": "texting",
+    "say": "Liebe Grüße.",
+    "note": "Closes a friendly message. Its formal cousin, mfg, closes a letter."
+   }
+  ]
+ },
+ "practiceRef": {
+  "title": "The five slots",
+  "rows": [
+   {
+    "s": [
+     "Heute"
+    ],
+    "v": [
+     "arbeite"
+    ],
+    "m": [
+     "ich"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "Today I am not working."
+   },
+   {
+    "v": [
+     "Wohnst"
+    ],
+    "m": [
+     "du"
+    ],
+    "o": [
+     "hier"
+    ],
+    "end": "?",
+    "en": "Do you live here?"
+   },
+   {
+    "s": [
+     "Ich"
+    ],
+    "v": [
+     "lerne"
+    ],
+    "m": [
+     "jetzt"
+    ],
+    "o": [
+     "Deutsch"
+    ],
+    "end": ".",
+    "en": "I am learning German now."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "Today I am not working. (start with heute)",
+   "tiles": [
+    "nicht",
+    "ich",
+    "heute",
+    "arbeite"
+   ],
+   "answers": [
+    "heute arbeite ich nicht"
+   ],
+   "rules": [
+    {
+     "before": [
+      "heute",
+      "arbeite"
+     ],
+     "say": "One piece first, then the verb."
+    },
+    {
+     "before": [
+      "arbeite",
+      "ich"
+     ],
+     "say": "The subject steps behind the verb."
+    },
+    {
+     "before": [
+      "ich",
+      "nicht"
+     ],
+     "say": "Nicht denies the whole sentence and goes last."
+    }
+   ],
+   "done": "Heute, the verb, the subject, nicht. The verb is the second piece."
+  },
+  {
+   "type": "choose",
+   "kind": "Pick the ending",
+   "ask": "You live here. (to a friend)",
+   "before": [
+    "Du"
+   ],
+   "after": [
+    "hier"
+   ],
+   "end": ".",
+   "options": [
+    "wohne",
+    "wohnst",
+    "wohnt"
+   ],
+   "answer": "wohnst",
+   "why": {
+    "wohne": "The -e is for ich.",
+    "wohnt": "The -t is for er, sie and ihr.",
+    "wohnst": "Du takes -st."
+   }
+  },
+  {
+   "type": "write",
+   "kind": "Transform",
+   "ask": "Put heute in first place.",
+   "given": {
+    "s": [
+     "Ich"
+    ],
+    "v": [
+     "lerne"
+    ],
+    "m": [
+     "heute"
+    ],
+    "o": [
+     "Deutsch"
+    ],
+    "end": ".",
+    "en": "I am learning German today.",
+    "hl": "v"
+   },
+   "accept": [
+    "Heute lerne ich Deutsch"
+   ],
+   "done": "Heute lerne ich Deutsch. The verb stays second, and ich steps behind it."
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "Jetzt wohne ich in Berlin.",
+     "ok": true,
+     "why": "Jetzt is first, the verb second, and the subject follows."
+    },
+    {
+     "text": "Heute ich arbeite.",
+     "ok": false,
+     "why": "Two pieces stand before the verb: heute arbeite ich."
+    },
+    {
+     "text": "Wohnen Sie hier?",
+     "ok": true,
+     "why": "A yes or no question starts with the verb."
+    },
+    {
+     "text": "Ich nicht komme aus London.",
+     "ok": false,
+     "why": "The verb is second, and nicht follows it: ich komme nicht aus London."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "We don't live here.",
+   "accept": [
+    "Wir wohnen nicht hier"
+   ],
+   "done": "Wir wohnen nicht hier. Nicht stands before hier, the piece it denies."
+  }
+ ],
+ "test": {
+  "title": "Lesson 1 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 2 opens when all eight are. Everything is typed. Capital letters are not marked, and the two dots count only in the spelling part.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "Lena",
+     "Hallo! Kommst du aus Berlin?"
+    ],
+    [
+     "Emma",
+     "Nein, ich komme aus London. Aber jetzt wohne ich hier."
+    ],
+    [
+     "Lena",
+     "Und was lernst du?"
+    ],
+    [
+     "Emma",
+     "Ich lerne Deutsch. Und du? Arbeitest du hier?"
+    ],
+    [
+     "Lena",
+     "Ja, ich arbeite in Berlin. Heute arbeite ich nicht."
+    ]
+   ],
+   "b": [
+    [
+     "Jonas",
+     "Hallo. Suchen Sie Arbeit?"
+    ],
+    [
+     "Frau Kaya",
+     "Ja, ich suche Arbeit in München."
+    ],
+    [
+     "Jonas",
+     "Wohnen Sie jetzt in München?"
+    ],
+    [
+     "Frau Kaya",
+     "Nein, ich wohne in Berlin. Aber ich arbeite gern in München."
+    ],
+    [
+     "Jonas",
+     "Verstehen Sie Englisch?"
+    ],
+    [
+     "Frau Kaya",
+     "Ja. Und ich lerne auch Deutsch."
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "The verb's place",
+    "how": "Where the verb stands, and what moves around it",
+    "ask": 5,
+    "items": [
+     {
+      "id": "second",
+      "type": "choose",
+      "ask": "Where does the verb stand in a German statement?",
+      "options": [
+       "In second place",
+       "At the end",
+       "Always right after the subject",
+       "Anywhere"
+      ],
+      "answer": "In second place",
+      "why": "One piece, then the verb."
+     },
+     {
+      "id": "gap",
+      "type": "choose",
+      "ask": "Heute ___ ich Deutsch. What fills the gap?",
+      "options": [
+       "Nothing",
+       "The verb: lerne",
+       "Nicht",
+       "The subject again"
+      ],
+      "answer": "The verb: lerne",
+      "why": "The verb is the second piece."
+     },
+     {
+      "id": "behind",
+      "type": "choose",
+      "ask": "Heute comes first. Where does the subject go?",
+      "options": [
+       "It is left out",
+       "Before heute",
+       "To the end",
+       "Right behind the verb"
+      ],
+      "answer": "Right behind the verb",
+      "why": "Heute lerne ich Deutsch."
+     },
+     {
+      "id": "pieces",
+      "type": "choose",
+      "ask": "How many pieces can stand before the verb in a statement?",
+      "options": [
+       "As many as you like",
+       "Two",
+       "One",
+       "None"
+      ],
+      "answer": "One",
+      "why": "One piece, which can be several words: in Berlin."
+     },
+     {
+      "id": "heard",
+      "type": "choose",
+      "ask": "Wohne, wohnst, wohnt. How do the three sound?",
+      "options": [
+       "The same",
+       "Different: every ending is heard",
+       "Only the last is heard",
+       "Only the first is heard"
+      ],
+      "answer": "Different: every ending is heard",
+      "why": "German has no silent endings."
+     },
+     {
+      "id": "right",
+      "type": "choose",
+      "ask": "Which of these is right?",
+      "options": [
+       "Jetzt in Berlin ich wohne.",
+       "Jetzt ich wohne in Berlin.",
+       "Ich jetzt wohne in Berlin.",
+       "Jetzt wohne ich in Berlin."
+      ],
+      "answer": "Jetzt wohne ich in Berlin.",
+      "why": "Jetzt, then the verb, then the subject."
+     },
+     {
+      "id": "first",
+      "type": "choose",
+      "ask": "In Berlin lernen wir Deutsch. What is in first place?",
+      "options": [
+       "Lernen",
+       "In",
+       "Wir",
+       "In Berlin"
+      ],
+      "answer": "In Berlin",
+      "why": "Two words, one piece."
+     },
+     {
+      "id": "ending",
+      "type": "choose",
+      "ask": "What does the ending of the verb tell you?",
+      "options": [
+       "Whether it is a question",
+       "When it happens",
+       "Where it happens",
+       "Who does it"
+      ],
+      "answer": "Who does it",
+      "why": "-e for ich, -st for du, -t for er and sie."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words",
+    "ask": 5,
+    "items": [
+     {
+      "id": "a-from",
+      "type": "choose",
+      "ask": "Where does Emma come from?",
+      "text": "a",
+      "options": [
+       "München",
+       "Berlin",
+       "London",
+       "She doesn't say"
+      ],
+      "answer": "London",
+      "why": "Nein, ich komme aus London."
+     },
+     {
+      "id": "a-lives",
+      "type": "choose",
+      "ask": "Where does Emma live now?",
+      "text": "a",
+      "options": [
+       "In Berlin",
+       "In London",
+       "In München",
+       "She doesn't say"
+      ],
+      "answer": "In Berlin",
+      "why": "Aber jetzt wohne ich hier, and Lena asked about Berlin."
+     },
+     {
+      "id": "a-today",
+      "type": "choose",
+      "ask": "Is Lena working today?",
+      "text": "a",
+      "options": [
+       "No",
+       "Yes",
+       "She doesn't say"
+      ],
+      "answer": "No",
+      "why": "Heute arbeite ich nicht."
+     },
+     {
+      "id": "a-yes",
+      "type": "type",
+      "ask": "Answer Lena for someone who does come from Berlin: Yes, I come from Berlin.",
+      "text": "a",
+      "answers": [
+       "[Ja,] ich komme aus Berlin"
+      ],
+      "why": "The verb is second: ich komme."
+     },
+     {
+      "id": "b-sie",
+      "type": "choose",
+      "ask": "Why does Jonas say Sie?",
+      "text": "b",
+      "options": [
+       "It is a question",
+       "He is talking to several people",
+       "She is a child",
+       "He does not know Frau Kaya well"
+      ],
+      "answer": "He does not know Frau Kaya well",
+      "why": "Sie is for anyone at a polite distance."
+     },
+     {
+      "id": "b-lives",
+      "type": "choose",
+      "ask": "Where does Frau Kaya live?",
+      "text": "b",
+      "options": [
+       "In München",
+       "In Berlin",
+       "In London",
+       "She doesn't say"
+      ],
+      "answer": "In Berlin",
+      "why": "Nein, ich wohne in Berlin."
+     },
+     {
+      "id": "b-looks",
+      "type": "choose",
+      "ask": "What is Frau Kaya looking for?",
+      "text": "b",
+      "options": [
+       "Work in München",
+       "A flat in Berlin",
+       "A German class",
+       "Jonas"
+      ],
+      "answer": "Work in München",
+      "why": "Ich suche Arbeit in München."
+     },
+     {
+      "id": "b-ask",
+      "type": "type",
+      "ask": "Ask Frau Kaya: Do you understand German?",
+      "text": "b",
+      "answers": [
+       "Verstehen Sie Deutsch?"
+      ],
+      "why": "The verb first, and -en for the polite Sie."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "The words from their meaning, and how two of them work",
+    "words": [
+     "wohnen",
+     "arbeiten",
+     "lernen",
+     "kommen",
+     "verstehen",
+     "suchen",
+     "wir",
+     "ihr",
+     "wer",
+     "was",
+     "wo",
+     "nicht",
+     "auch",
+     "gern",
+     "heute",
+     "jetzt",
+     "hier",
+     "aus",
+     "aber",
+     "Arbeit"
+    ],
+    "items": [
+     {
+      "id": "gern",
+      "type": "choose",
+      "ask": "Ich lerne gern Deutsch. What does gern add?",
+      "options": [
+       "Nothing",
+       "That I do it often",
+       "That I do it well",
+       "That I like doing it"
+      ],
+      "answer": "That I like doing it",
+      "why": "A verb with gern is how German says like doing."
+     },
+     {
+      "id": "sie",
+      "type": "choose",
+      "ask": "Wohnen Sie hier? Who is Sie, with its capital in the middle of the sentence?",
+      "options": [
+       "A name",
+       "She",
+       "They",
+       "You, said politely"
+      ],
+      "answer": "You, said politely",
+      "why": "The polite Sie keeps its capital everywhere."
+     },
+     {
+      "id": "wer",
+      "type": "choose",
+      "ask": "Wer wohnt hier? What is being asked?",
+      "options": [
+       "What is here",
+       "Where someone lives",
+       "Who lives here",
+       "When"
+      ],
+      "answer": "Who lives here",
+      "why": "Wer is who. Where is wo."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: the endings",
+    "how": "An ending for each person",
+    "ask": 5,
+    "items": [
+     {
+      "id": "i",
+      "type": "type",
+      "ask": "I live here.",
+      "answers": [
+       "Ich wohne hier"
+      ],
+      "why": "Ich takes -e."
+     },
+     {
+      "id": "du",
+      "type": "type",
+      "ask": "You live here. (to a friend)",
+      "answers": [
+       "Du wohnst hier"
+      ],
+      "why": "Du takes -st."
+     },
+     {
+      "id": "she",
+      "type": "type",
+      "ask": "She is learning German.",
+      "answers": [
+       "Sie lernt Deutsch"
+      ],
+      "why": "Sie, she, takes -t."
+     },
+     {
+      "id": "we",
+      "type": "type",
+      "ask": "We work in Berlin.",
+      "answers": [
+       "Wir arbeiten in Berlin"
+      ],
+      "why": "Wir takes -en."
+     },
+     {
+      "id": "he",
+      "type": "type",
+      "ask": "He works here.",
+      "answers": [
+       "Er arbeitet hier"
+      ],
+      "why": "After the t of the stem, -et."
+     },
+     {
+      "id": "they",
+      "type": "type",
+      "ask": "They come from London.",
+      "answers": [
+       "Sie kommen aus London"
+      ],
+      "why": "Sie, they, takes -en."
+     },
+     {
+      "id": "ihr",
+      "type": "type",
+      "ask": "You understand English. (to several friends)",
+      "answers": [
+       "Ihr versteht Englisch"
+      ],
+      "why": "Ihr takes -t."
+     },
+     {
+      "id": "she-they",
+      "type": "choose",
+      "ask": "Sie wohnt, sie wohnen. What tells she from they?",
+      "options": [
+       "The capital letter",
+       "The ending of the verb",
+       "The word order",
+       "Nothing"
+      ],
+      "answer": "The ending of the verb",
+      "why": "-t for she, -en for they."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: the verb is second",
+    "how": "One piece, then the verb",
+    "ask": 5,
+    "items": [
+     {
+      "id": "today",
+      "type": "type",
+      "ask": "Today I am learning German. (start with heute)",
+      "answers": [
+       "Heute lerne ich Deutsch"
+      ],
+      "why": "Heute, the verb, then the subject."
+     },
+     {
+      "id": "now",
+      "type": "type",
+      "ask": "Now we live in Berlin. (start with jetzt)",
+      "answers": [
+       "Jetzt wohnen wir in Berlin"
+      ],
+      "why": "Jetzt, the verb, then wir."
+     },
+     {
+      "id": "here",
+      "type": "type",
+      "ask": "Jonas works here. (start with hier)",
+      "answers": [
+       "Hier arbeitet Jonas"
+      ],
+      "why": "Hier took first place, so Jonas follows the verb."
+     },
+     {
+      "id": "plain",
+      "type": "type",
+      "ask": "I am learning German today. (start with ich)",
+      "answers": [
+       "Ich lerne heute Deutsch"
+      ],
+      "why": "The subject first, the verb second, then when."
+     },
+     {
+      "id": "emma",
+      "type": "type",
+      "ask": "Now Emma lives in Berlin. (start with jetzt)",
+      "answers": [
+       "Jetzt wohnt Emma in Berlin"
+      ],
+      "why": "A name steps behind the verb like any subject."
+     },
+     {
+      "id": "why",
+      "type": "choose",
+      "ask": "Heute lerne ich Deutsch. Why is ich behind the verb?",
+      "options": [
+       "Ich always follows the verb",
+       "Ich is the object",
+       "It is a question",
+       "Heute took first place, and the verb stays second"
+      ],
+      "answer": "Heute took first place, and the verb stays second",
+      "why": "Only one piece stands before the verb."
+     },
+     {
+      "id": "count",
+      "type": "choose",
+      "ask": "In Berlin lernen wir Deutsch. How many pieces stand before the verb?",
+      "options": [
+       "None",
+       "Two: in and Berlin",
+       "One: in Berlin",
+       "Three"
+      ],
+      "answer": "One: in Berlin",
+      "why": "A piece can be more than one word."
+     },
+     {
+      "id": "aber",
+      "type": "choose",
+      "ask": "Aber ich arbeite hier. Does aber take first place?",
+      "options": [
+       "Only with ich",
+       "Yes",
+       "Only in questions",
+       "No, it stands in front of the slots"
+      ],
+      "answer": "No, it stands in front of the slots",
+      "why": "Und and aber take no place, so the verb is still second."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: du, ihr and Sie",
+    "how": "A friend, friends, a stranger",
+    "ask": 5,
+    "items": [
+     {
+      "id": "friend",
+      "type": "type",
+      "ask": "Do you live here? (to a friend)",
+      "answers": [
+       "Wohnst du hier?"
+      ],
+      "why": "Du takes -st."
+     },
+     {
+      "id": "polite",
+      "type": "type",
+      "ask": "Do you live here? (politely)",
+      "answers": [
+       "Wohnen Sie hier?"
+      ],
+      "why": "Sie takes -en."
+     },
+     {
+      "id": "friends",
+      "type": "type",
+      "ask": "Do you live here? (to several friends)",
+      "answers": [
+       "Wohnt ihr hier?"
+      ],
+      "why": "Ihr takes -t."
+     },
+     {
+      "id": "english",
+      "type": "type",
+      "ask": "You understand English. (politely)",
+      "answers": [
+       "Sie verstehen Englisch"
+      ],
+      "why": "The ending of they, and a capital S."
+     },
+     {
+      "id": "work",
+      "type": "type",
+      "ask": "Are you looking for work? (to a friend)",
+      "answers": [
+       "Suchst du Arbeit?"
+      ],
+      "why": "Du takes -st. Work in general takes no article."
+     },
+     {
+      "id": "where",
+      "type": "type",
+      "ask": "Where do you work? (politely)",
+      "answers": [
+       "Wo arbeiten Sie?"
+      ],
+      "why": "Wo first, then the verb, then Sie."
+     },
+     {
+      "id": "which",
+      "type": "choose",
+      "ask": "The polite Sie takes the ending of which person?",
+      "options": [
+       "Du: -st",
+       "He and she: -t",
+       "They: -en",
+       "An ending of its own"
+      ],
+      "answer": "They: -en",
+      "why": "Sie wohnen, like sie wohnen."
+     },
+     {
+      "id": "party",
+      "type": "choose",
+      "ask": "You meet a student your own age at a party. Which is usual?",
+      "options": [
+       "du",
+       "Sie",
+       "ihr",
+       "Either, there is no difference"
+      ],
+      "answer": "du",
+      "why": "Among students du comes at once."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: nicht and questions",
+    "how": "Saying not, and asking",
+    "ask": 5,
+    "items": [
+     {
+      "id": "not",
+      "type": "type",
+      "ask": "I don't live here.",
+      "answers": [
+       "Ich wohne nicht hier"
+      ],
+      "why": "Nicht stands before hier, the piece it denies."
+     },
+     {
+      "id": "she",
+      "type": "type",
+      "ask": "She doesn't come from Berlin.",
+      "answers": [
+       "Sie kommt nicht aus Berlin"
+      ],
+      "why": "Nicht before aus Berlin."
+     },
+     {
+      "id": "we",
+      "type": "type",
+      "ask": "We are not working today. (start with wir)",
+      "answers": [
+       "Wir arbeiten heute nicht"
+      ],
+      "why": "Nicht denies the whole sentence and goes to the end."
+     },
+     {
+      "id": "today",
+      "type": "type",
+      "ask": "Today I am not working. (start with heute)",
+      "answers": [
+       "Heute arbeite ich nicht"
+      ],
+      "why": "Heute, the verb, the subject, nicht."
+     },
+     {
+      "id": "where",
+      "type": "type",
+      "ask": "Where do you live? (to a friend)",
+      "answers": [
+       "Wo wohnst du?"
+      ],
+      "why": "The question word first, the verb second."
+     },
+     {
+      "id": "what",
+      "type": "type",
+      "ask": "What are you learning? (to a friend)",
+      "answers": [
+       "Was lernst du?"
+      ],
+      "why": "Was first, the verb second."
+     },
+     {
+      "id": "who",
+      "type": "type",
+      "ask": "Who understands German?",
+      "answers": [
+       "Wer versteht Deutsch?"
+      ],
+      "why": "Wer takes the ending of er."
+     },
+     {
+      "id": "ask",
+      "type": "type",
+      "ask": "Are you learning German? (to several friends)",
+      "answers": [
+       "Lernt ihr Deutsch?"
+      ],
+      "why": "The verb first. There is no word for do."
+     },
+     {
+      "id": "makes",
+      "type": "choose",
+      "ask": "Wohnst du hier? What makes it a question?",
+      "options": [
+       "A word for do",
+       "The verb comes first",
+       "The word nicht",
+       "Only the question mark"
+      ],
+      "answer": "The verb comes first",
+      "why": "First place is left empty."
+     }
+    ]
+   },
+   {
+    "key": "spelling",
+    "part": "spelling",
+    "name": "Spelling",
+    "how": "One word at a time, the two dots count",
+    "ask": 6,
+    "items": [
+     {
+      "id": "munchen",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "Munchen",
+      "answers": [
+       "München"
+      ],
+      "why": "Ü, not u."
+     },
+     {
+      "id": "wohnen",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "wohnen",
+      "answers": [
+       "wohnen"
+      ],
+      "why": "No dots. The h makes the o long."
+     },
+     {
+      "id": "suchen",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "suchen",
+      "answers": [
+       "suchen"
+      ],
+      "why": "No dots."
+     },
+     {
+      "id": "arbeiten",
+      "type": "type",
+      "ask": "Write the word with ei or ie: arb__ten. (to work)",
+      "exact": true,
+      "answers": [
+       "arbeiten"
+      ],
+      "why": "It rhymes with eye, so it is ei."
+     },
+     {
+      "id": "hier",
+      "type": "type",
+      "ask": "Write the word with ei or ie: h__r. (here)",
+      "exact": true,
+      "answers": [
+       "hier"
+      ],
+      "why": "A long ee, so it is ie."
+     },
+     {
+      "id": "nein",
+      "type": "type",
+      "ask": "Write the word with ei or ie: n__n. (no)",
+      "exact": true,
+      "answers": [
+       "nein"
+      ],
+      "why": "It rhymes with eye, so it is ei."
+     },
+     {
+      "id": "wohnst",
+      "type": "type",
+      "ask": "Write the verb that is missing: du ___ hier. (you live here)",
+      "exact": true,
+      "answers": [
+       "wohnst"
+      ],
+      "why": "Du takes -st."
+     },
+     {
+      "id": "arbeitet",
+      "type": "type",
+      "ask": "Write the verb that is missing: er ___ heute. (he is working today)",
+      "exact": true,
+      "answers": [
+       "arbeitet"
+      ],
+      "why": "After the t of the stem, -et."
+     },
+     {
+      "id": "lernt",
+      "type": "type",
+      "ask": "Write the verb that is missing: ihr ___ Deutsch. (you are learning German)",
+      "exact": true,
+      "answers": [
+       "lernt"
+      ],
+      "why": "Ihr takes -t."
+     }
+    ]
+   }
+  ]
+ }
+}

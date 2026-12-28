@@ -1,0 +1,717 @@
+{
+ "absent": [],
+ "format": 1,
+ "language": "pt",
+ "sources": [
+  {
+   "id": "wiktionary",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "title": "English Wiktionary, through the kaikki.org extract",
+   "url": "https://kaikki.org/dictionary/Portuguese/"
+  }
+ ],
+ "subjects": {
+  "a gente": [
+   "3SG"
+  ],
+  "ela": [
+   "3SG"
+  ],
+  "elas": [
+   "3PL"
+  ],
+  "ele": [
+   "3SG"
+  ],
+  "eles": [
+   "3PL"
+  ],
+  "eu": [
+   "1SG"
+  ],
+  "nós": [
+   "1PL"
+  ],
+  "quem": [
+   "3SG"
+  ],
+  "tu": [
+   "2SG"
+  ],
+  "você": [
+   "3SG"
+  ],
+  "vocês": [
+   "3PL"
+  ]
+ },
+ "words": {
+  "Ana": {
+   "name": {
+    "glosses": [
+     "Ana, a female given name, equivalent to English Ann, Anna, or Anne"
+    ]
+   }
+  },
+  "Brasil": {
+   "name": {
+    "glosses": [
+     "Brazil (a large Portuguese-speaking country in South America; official name: República Federativa do Brasil; capital: Brasília)",
+     "a surname transferred from the place name"
+    ]
+   }
+  },
+  "França": {
+   "name": {
+    "glosses": [
+     "France (a country located primarily in Western Europe; official name: República Francesa; capital and largest city: Paris)",
+     "a surname"
+    ]
+   }
+  },
+  "Lucas": {
+   "name": {
+    "glosses": [
+     "a male given name from Ancient Greek, equivalent to English Luke or Lucas",
+     "Luke (early Christian evangelist)",
+     "Luke (a book of the New Testament)"
+    ]
+   }
+  },
+  "Portugal": {
+   "name": {
+    "glosses": [
+     "Portugal (a country in Southern Europe, on the Iberian Peninsula; official name: República Portuguesa; capital and largest city: Lisboa)"
+    ]
+   }
+  },
+  "Rio": {
+   "name": {
+    "glosses": [
+     "nickname for Rio de Janeiro: a municipality, the state capital of Rio de Janeiro, Brazil; the former capital of Brazil"
+    ]
+   }
+  },
+  "São Paulo": {
+   "name": {
+    "glosses": [
+     "Paul the Apostle, Paul of Tarsus, Saint Paul",
+     "São Paulo (a state of the Southeast Region, Brazil)",
+     "São Paulo (a municipality, the state capital of São Paulo State, Brazil)"
+    ]
+   }
+  },
+  "a": {
+   "article": {
+    "glosses": []
+   },
+   "character": {
+    "glosses": [
+     "The first letter of the Portuguese alphabet, called á and written in the Latin script."
+    ]
+   },
+   "contraction": {
+    "glosses": []
+   },
+   "intj": {
+    "glosses": []
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [],
+    "plural": [
+     "as"
+    ]
+   },
+   "prep": {
+    "glosses": [
+     "to, introduces the indirect object",
+     "to; towards, indicates destination",
+     "away, indicates a physical distance",
+     "with; by means of, using as an instrument or means"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "her, it (as a direct object; as an indirect object, see lhe; after prepositions, see ela)"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "aqui": {
+   "adv": {
+    "glosses": [
+     "here (in this place)",
+     "hither (to this place)",
+     "here (at this time; at the present situation)",
+     "used in expressions of praise or joy to refer to oneself or a group one is part of"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "here (the present place)",
+     "here (the present situation)"
+    ],
+    "plural": [
+     "aquis"
+    ]
+   }
+  },
+  "centro": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "centre (middle of anything)",
+     "center (point on a line midway between the ends)",
+     "downtown",
+     "An Umbanda house of worship or temple"
+    ],
+    "plural": [
+     "centros"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "da": {
+   "contraction": {
+    "glosses": []
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "de": {
+   "prep": {
+    "glosses": [
+     "of (in relation to)",
+     "of; -en (made or consisting of)",
+     "of (introduces the noun that applies a given adjective or past participle)",
+     "from (born in or coming out of)"
+    ]
+   }
+  },
+  "do": {
+   "contraction": {
+    "glosses": []
+   }
+  },
+  "e": {
+   "character": {
+    "glosses": [
+     "The fifth letter of the Portuguese alphabet, called ê or é and written in the Latin script."
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "and (connects two clauses indicating that the events occurred together, one after the other or without any special implication)",
+     "and (connects the last and penultimate elements in a list)",
+     "what about",
+     "and (connects every element of a list)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "and, conjunction"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "ela": {
+   "pron": {
+    "glosses": [
+     "third-person feminine singular nominative pronoun she; it",
+     "third-person feminine singular prepositional pronoun her",
+     "third-person feminine singular pronoun used in all positions she; it; her"
+    ]
+   }
+  },
+  "elas": {
+   "pron": {
+    "glosses": [
+     "they (a group of people other than the speaker, entirely female)",
+     "third-person feminine plural personal pronoun used in all positions; they; them; it"
+    ]
+   }
+  },
+  "ele": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "The name of the Latin script letter L/l."
+    ],
+    "plural": [
+     "eles"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "third-person masculine singular nominative personal pronoun; he; it",
+     "third-person masculine singular prepositional pronoun; him; it",
+     "third-person masculine singular personal pronoun used in all positions; he; him; it"
+    ]
+   }
+  },
+  "eles": {
+   "noun": {
+    "glosses": []
+   },
+   "pron": {
+    "glosses": [
+     "masculine third-person plural nominative personal pronoun; they",
+     "masculine third-person plural prepositional pronoun; them",
+     "masculine third-person plural personal pronoun used in all positions; they; them"
+    ]
+   }
+  },
+  "em": {
+   "prep": {
+    "glosses": [
+     "in; inside; within (contained by)",
+     "on; on top of (located just above the surface of)",
+     "in; at (located in a location)",
+     "in (part of; a member of)"
+    ]
+   }
+  },
+  "eu": {
+   "intj": {
+    "glosses": [
+     "Used to draw attention to oneself after having their name called."
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "ego; self (individual person as the object of his own reflective consciousness)"
+    ],
+    "plural": [
+     "eus"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "I (first-person singular personal pronoun)",
+     "first-person singular prepositional pronoun; me"
+    ]
+   }
+  },
+  "falar": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "a cant, dialect or regional language"
+    ],
+    "plural": [
+     "falares"
+    ]
+   },
+   "verb": {
+    "glosses": [
+     "to speak; to talk (to say words out loud)",
+     "to communicate by any means",
+     "to say something",
+     "to talk"
+    ],
+    "present": {
+     "1PL": [
+      "falamos"
+     ],
+     "1SG": [
+      "falo"
+     ],
+     "2PL": [
+      "falais"
+     ],
+     "2SG": [
+      "falas"
+     ],
+     "3PL": [
+      "falam"
+     ],
+     "3SG": [
+      "fala"
+     ]
+    }
+   }
+  },
+  "inglês": {
+   "adj": {
+    "glosses": [
+     "English",
+     "British"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "Englishman",
+     "British (a British person)",
+     "English language"
+    ],
+    "plural": [
+     "inglesas",
+     "ingleses"
+    ]
+   }
+  },
+  "mas": {
+   "adv": {
+    "glosses": [
+     "emphasises a previous clause, adverb or adjective; really; and how"
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "but (introduces a clause that contradicts the implications of the previous clause)",
+     "but (introduces the correct information for something that was denied in the previous clause)",
+     "but ... really; of course; no wonder (introduces the cause of the previous clause, with the implication that the result was expected given this cause)",
+     "Emphasises an exclamation."
+    ]
+   },
+   "contraction": {
+    "glosses": []
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "but (an instance of proclaiming an exception)"
+    ]
+   }
+  },
+  "morar": {
+   "verb": {
+    "glosses": [
+     "to live, reside (have permanent residence)"
+    ],
+    "present": {
+     "1PL": [
+      "moramos"
+     ],
+     "1SG": [
+      "moro"
+     ],
+     "2PL": [
+      "morais"
+     ],
+     "2SG": [
+      "moras"
+     ],
+     "3PL": [
+      "moram"
+     ],
+     "3SG": [
+      "mora"
+     ]
+    }
+   }
+  },
+  "na": {
+   "contraction": {
+    "glosses": []
+   },
+   "pron": {
+    "glosses": []
+   }
+  },
+  "no": {
+   "contraction": {
+    "glosses": []
+   },
+   "pron": {
+    "glosses": []
+   }
+  },
+  "não": {
+   "adv": {
+    "glosses": [
+     "not; don't; haven't (negates the meaning of the verb or adverb)",
+     "non- (forms antonyms of adjectives)",
+     "isn't it? right? (tag question)"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "no (used to show disagreement or negation)",
+     "no (used to show agreement with a negative question)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "no (a negative answer)"
+    ],
+    "plural": [
+     "nãos"
+    ]
+   }
+  },
+  "nós": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   },
+   "pron": {
+    "glosses": [
+     "first-person plural nominative personal pronoun: we",
+     "first-person plural prepositional pronoun: us",
+     "first-person plural objective personal pronoun; us"
+    ]
+   }
+  },
+  "o": {
+   "article": {
+    "glosses": [
+     "the (the definite grammatical article that shows that the noun phrase that immediately follows it is definitely identifiable...)",
+     "Makes any phrase into a substantive."
+    ]
+   },
+   "character": {
+    "glosses": [
+     "The fifteenth letter of the Portuguese alphabet, called ó and written in the Latin script."
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "him, it (as a direct object; as an indirect object, see lhe; after prepositions, see ele)"
+    ]
+   }
+  },
+  "oi": {
+   "intj": {
+    "glosses": [
+     "hey",
+     "Oi, Maria!",
+     "Oi, Maria!\nHey, Mary!",
+     "sorry? I beg your pardon? excuse me? (request to repeat a message that wasn’t heard or understood clearly)"
+    ]
+   }
+  },
+  "onde": {
+   "adv": {
+    "glosses": [
+     "where; wherever (in or at what place; in or at a/any/the place that, in what situation)",
+     "where (the place in or at which)",
+     "(to) where; whereto, whither, (to) wherever; (to what place; to a/any/the place that; to which; the place to which)"
+    ]
+   }
+  },
+  "português": {
+   "adj": {
+    "glosses": [
+     "Portuguese (of or relating to the region of Portugal)",
+     "Portuguese (of or relating to the people of Portugal)",
+     "Portuguese (of or relating to the Portuguese language)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "Portuguese (native or inhabitant of Portugal)",
+     "Portuguese language"
+    ],
+    "plural": [
+     "portuguesas",
+     "portugueses"
+    ]
+   }
+  },
+  "praia": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "beach (shore of a body of water, especially when sandy or pebbly)",
+     "one's object or area of interest or fondness"
+    ],
+    "plural": [
+     "praias"
+    ]
+   }
+  },
+  "quem": {
+   "intj": {
+    "glosses": []
+   },
+   "pron": {
+    "glosses": [
+     "who; whom (which person?)",
+     "who; whom; that (the person who[m] or that)",
+     "those who; people who; anyone who; who(m)ever"
+    ]
+   }
+  },
+  "ser": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "being (a living creature)"
+    ],
+    "plural": [
+     "seres"
+    ]
+   },
+   "verb": {
+    "glosses": [
+     "to be (to have the given quality), especially a quality that is intrinsic or not expected to change, contrasting with estar which denotes a temporary quality",
+     "to be (to be an example or type of, or the same as)",
+     "to be; forms the passive voice",
+     "to be; indicates a point in time"
+    ],
+    "present": {
+     "1PL": [
+      "somos"
+     ],
+     "1SG": [
+      "sou"
+     ],
+     "2PL": [
+      "sois"
+     ],
+     "2SG": [
+      "és"
+     ],
+     "3PL": [
+      "são"
+     ],
+     "3SG": [
+      "é"
+     ]
+    }
+   }
+  },
+  "sim": {
+   "adv": {
+    "glosses": [
+     "indeed; do (used for emphasis in affirmative expressions)"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "yes (affirmative answer)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "yes; yea (an affirmative answer)"
+    ],
+    "plural": [
+     "sins"
+    ]
+   }
+  },
+  "também": {
+   "adv": {
+    "glosses": [
+     "too; also (in addition; as well)",
+     "not only … but also"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "of course; no wonder (implying that an outcome was expected)"
+    ]
+   }
+  },
+  "trabalhar": {
+   "verb": {
+    "glosses": [
+     "to work (to do a specific task)"
+    ],
+    "present": {
+     "1PL": [
+      "trabalhamos"
+     ],
+     "1SG": [
+      "trabalho"
+     ],
+     "2PL": [
+      "trabalhais"
+     ],
+     "2SG": [
+      "trabalhas"
+     ],
+     "3PL": [
+      "trabalham"
+     ],
+     "3SG": [
+      "trabalha"
+     ]
+    }
+   }
+  },
+  "tudo bem": {
+   "adv": {
+    "glosses": [
+     "OK, all right"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "how are you?",
+     "I'm fine"
+    ]
+   }
+  },
+  "você": {
+   "pron": {
+    "glosses": [
+     "second-person singular personal pronoun, formal or informal in Brazil, formal or semi-formal in Portugal; you",
+     "indefinite pronoun; you, one"
+    ]
+   }
+  },
+  "vocês": {
+   "pron": {
+    "glosses": [
+     "you (second-person plural personal pronoun)"
+    ]
+   }
+  }
+ },
+ "you": [
+  "2SG",
+  "3SG",
+  "3PL"
+ ]
+}

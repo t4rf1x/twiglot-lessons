@@ -17,13 +17,13 @@ Written by the script: each pack's id, language, name, version, path, and the si
 
 ## languages/
 
-One file per language, `languages/es.json` and `languages/fr.json`, made by `python3 app-release/language_data.py build es fr` from English Wiktionary through the kaikki.org extract (CC BY-SA 4.0). It holds what is true of the language whatever the lesson: for each word a pack uses, by part of speech, its `glosses`, a verb's `present` forms by person (`1SG` to `3PL`), a noun's `gender` and `plural`. Two things in it are written by hand: `subjects`, which person each subject word is, and `you`, the persons English "you" can stand for. `absent` lists the words with no entry.
+One file per language, `languages/es.json`, `languages/fr.json`, `languages/de.json` and `languages/pt.json`, made by `python3 app-release/language_data.py build es fr de pt` from English Wiktionary through the kaikki.org extract (CC BY-SA 4.0). It holds what is true of the language whatever the lesson: for each word a pack uses, by part of speech, its `glosses`, a verb's `present` forms by person (`1SG` to `3PL`), a noun's `gender` and `plural`. Two things in it are written by hand: `subjects`, which person each subject word is, and `you`, the persons English "you" can stand for. `absent` lists the words with no entry.
 
-`check` reads it: every verb form a lesson lists must be a present form there, and wherever a sentence says who does it, in its own subject or in its English, the ending must fit. Sentences a lesson shows as wrong, under `breaks`, are left out. A lesson's words still choose the sense, the slot and the note; the file only says what the language allows. Run `build` again after adding words to a lesson. Mandarin has no file yet.
+`check` reads it: every verb form a lesson lists must be a present form there, and wherever a sentence says who does it, in its own subject or in its English, the ending must fit. The subject is read from slot `s`, or from a slot `m` when something else stands first, as in German. Sentences a lesson shows as wrong, under `breaks`, are left out. A lesson's words still choose the sense, the slot and the note; the file only says what the language allows. Run `build` again after adding words to a lesson. Mandarin has no file yet.
 
 ## pack.json
 
-`format`, `id` (the folder's name), `language` (`zh-Hans`, `es` or `fr`), `name`, `about`, `version`, then:
+`format`, `id` (the folder's name), `language` (`zh-Hans`, `es`, `fr`, `de` or `pt`), `name`, `about`, `version`, then:
 
 - `lessons`: in order, each with `id`, `name`, `title`, `file`, `needs` (the lesson whose test opens it, or null) and `checked` (null until the lesson has been compared with a second source, then `{"against", "by", "on"}`; the app shows which).
 - `planned`: what comes next, by name and title. Shown locked, never loaded.
@@ -31,14 +31,14 @@ One file per language, `languages/es.json` and `languages/fr.json`, made by `pyt
 
 ## A lesson
 
-Top level: `id`, `language`, `name`, `title`, `intro`, `can`, `credit`, `slots`, `words`, `dialogue`, `idea`, `builder`, `grammar`, `writing` with `writingLead` (Mandarin) or `spelling` (Spanish, French), `practiceRef`, `practice`, `test`.
+Top level: `id`, `language`, `name`, `title`, `intro`, `can`, `credit`, `slots`, `words`, `dialogue`, `idea`, `builder`, `grammar`, `writing` with `writingLead` (Mandarin) or `spelling` (the others), `practiceRef`, `practice`, `test`.
 
 - **Can**: one line, at most 140 letters, on what the learner can say after the lesson. The path of lessons is measured by these.
 - **Words a lesson brings**: at most 40 new ones, and from the second lesson on at least 10 from the lessons before it, so that old words keep being used.
 - **Slots**: `[{"key", "name", "about"}]`, in sentence order.
 - **A sentence**: `{"s": ["我"], "a": ["也", "不"], "v": ["知道"], "end": "！", "en": "I don't know either!"}`. One list of tokens per slot, plus `c` (what stands in front of the slots), `x` (a phrase outside them) and `hl` (the slot to mark).
-- **A token**: in Mandarin a word of the list, with its reading after a slash when it differs (`不/bú`). In Spanish and French the word as it stands, marks and capitals included (`¿Trabajan`), with a gloss after a slash when it differs there (`trabaja/you-work`).
-- **A word**: `gl` (gloss), `cue` (how a test asks for it), `pos`, `slot`, `note`; `py` and `alt` readings in Mandarin; `alt` spellings and `forms` in Spanish and French. A form shows where its ending starts: `["trabaj-o", "I-work"]`. A third entry says who the form goes with, where one form serves several people, and the word's page shows it in place of the gloss: `["parl-e", "speak", "je, il, elle, on"]`. A French word that shrinks before a vowel is a token of its own, listed as an `alt` and ending in ’ (`j’`, `n’`): it is written and spoken joined to the next word.
+- **A token**: in Mandarin a word of the list, with its reading after a slash when it differs (`不/bú`). In the other languages the word as it stands, marks and capitals included (`¿Trabajan`), with a gloss after a slash when it differs there (`trabaja/you-work`).
+- **A word**: `gl` (gloss), `cue` (how a test asks for it), `pos`, `slot`, `note`; `py` and `alt` readings in Mandarin; `alt` spellings and `forms` in the other languages. A form shows where its ending starts: `["trabaj-o", "I-work"]`. A third entry says who the form goes with, where one form serves several people, and the word's page shows it in place of the gloss: `["parl-e", "speak", "je, il, elle, on"]`. A French word that shrinks before a vowel is a token of its own, listed as an `alt` and ending in ’ (`j’`, `n’`): it is written and spoken joined to the next word.
 - **Builder**: `controls` (`pick` or `switch`), `start`, `off`, `say` (the first line whose `when` holds), and `rows`: every sentence the controls can make, keyed by their values joined with `|`.
 - **Grammar**: `title`, `idea`, `focus`, `examples`, `notice`, `breaks`, `compare`, and optionally `table` and `nest`.
 - **Writing**: `ch`, and one entry per stroke in `strokes` (an SVG path through the stroke's middle, on a 100 by 100 square), `names` and `hints`. Real stroke outlines go in `outlines` when they come.

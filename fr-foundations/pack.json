@@ -4,7 +4,7 @@
  "language": "fr",
  "name": "French foundations",
  "about": "From the first sentence, for someone who already knows how another Romance language works. The system, built around the verb and its subject.",
- "version": 4,
+ "version": 6,
  "lessons": [
   {
    "id": "fr-1",
@@ -17,13 +17,21 @@
     "by": "Claude (no fluent speaker yet)",
     "on": "2026-12-27"
    }
+  },
+  {
+   "id": "fr-2",
+   "name": "Lesson 2",
+   "title": "Every noun has a gender, and the article shows it",
+   "file": "lesson-2.json",
+   "needs": "fr-1",
+   "checked": {
+    "against": "open dictionary data for genders and verb forms, and open reference grammars",
+    "by": "Claude (no fluent speaker yet)",
+    "on": "2026-12-27"
+   }
   }
  ],
  "planned": [
-  {
-   "name": "Lesson 2",
-   "title": "Every noun has a gender, and the article shows it"
-  },
   {
    "name": "Lesson 3",
    "title": "Être and avoir, the two verbs everything leans on"

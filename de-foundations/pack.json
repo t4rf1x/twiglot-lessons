@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "de-foundations",
+ "language": "de",
+ "name": "German foundations",
+ "about": "From the first sentence. The system, built around the one place the verb never leaves.",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "de-1",
+   "name": "Lesson 1",
+   "title": "The verb is always second",
+   "file": "lesson-1.json",
+   "needs": null,
+   "checked": null
+  }
+ ],
+ "planned": [
+  {
+   "name": "Lesson 2",
+   "title": "Der, die, das: three genders, and kein"
+  },
+  {
+   "name": "Lesson 3",
+   "title": "Sein and haben, and verbs that change their vowel"
+  },
+  {
+   "name": "Lesson 4",
+   "title": "The object shows itself in the article"
+  },
+  {
+   "name": "Lesson 5",
+   "title": "The verb's other half goes to the end"
+  },
+  {
+   "name": "Lesson 6",
+   "title": "Can, must and want send the second verb to the end"
+  },
+  {
+   "name": "Lesson 7",
+   "title": "To whom: the dative"
+  },
+  {
+   "name": "Lesson 8",
+   "title": "The past you speak"
+  },
+  {
+   "name": "Lesson 9",
+   "title": "Weil and dass send the verb to the end"
+  },
+  {
+   "name": "Lesson 10",
+   "title": "Adjectives take endings"
+  }
+ ],
+ "credits": []
+}

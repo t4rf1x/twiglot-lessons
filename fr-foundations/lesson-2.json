@@ -1,0 +1,3738 @@
+{
+ "id": "fr-2",
+ "language": "fr",
+ "name": "Lesson 2",
+ "title": "Every noun has a gender, and the article shows it",
+ "intro": "Lesson 1 kept nouns out of the way: Lyon, français, ici. A French noun almost never stands alone. It is masculine or feminine, and a small word in front of it, the article, says which, and says whether there is one or more. The noun's own ending is mostly silent, so the article is where you hear it.",
+ "can": "Name things with un, une, le, la and les, say what you like and what you are looking for, and say what you are not.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "Subject",
+   "about": "Who does it. Never empty."
+  },
+  {
+   "key": "n",
+   "name": "Ne",
+   "about": "The first half of not."
+  },
+  {
+   "key": "v",
+   "name": "Verb",
+   "about": "The meaning, and an ending that is mostly silent."
+  },
+  {
+   "key": "a",
+   "name": "Adverb",
+   "about": "Pas, aussi, beaucoup or souvent. Right after the verb."
+  },
+  {
+   "key": "o",
+   "name": "Rest",
+   "about": "What or where. A noun brings its article with it."
+  }
+ ],
+ "words": {
+  "je": {
+   "gl": "I",
+   "alt": [
+    "j’"
+   ],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Shrinks to j’ before a vowel sound: j’habite, j’aime. It takes a small letter, unlike English I."
+  },
+  "tu": {
+   "gl": "you",
+   "cue": "you, to one friend",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "For one person you are close to. Its verb ends in a silent -s."
+  },
+  "il": {
+   "gl": "he",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Also it, for a masculine noun. More than one is ils. Before a consonant the two sound the same."
+  },
+  "elle": {
+   "gl": "she",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Also it, for a feminine noun. More than one is elles. Before a consonant the two sound the same."
+  },
+  "on": {
+   "gl": "we",
+   "cue": "we, in everyday speech",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Literally one. In speech it is the usual word for we, and for people in general. It takes the ending of il and elle: on parle."
+  },
+  "nous": {
+   "gl": "we",
+   "cue": "we, in writing and careful speech",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "The we of writing and careful speech. Its ending, -ons, is one of the two you can hear."
+  },
+  "vous": {
+   "gl": "you",
+   "cue": "you, politely or to a group",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "One person you keep a polite distance from, or any group. Its ending, -ez, is heard."
+  },
+  "ils": {
+   "gl": "they",
+   "alt": [
+    "elles"
+   ],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Elles when everyone in the group is a woman. Before a consonant the -s is silent, so ils parlent sounds like il parle. Before a vowel sound it is heard as z and links to the verb: ils aiment."
+  },
+  "qui": {
+   "gl": "who",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Fills the subject slot and takes the ending of il and elle: qui parle ?"
+  },
+  "ne": {
+   "gl": "not…",
+   "cue": "the half of not that comes before the verb",
+   "alt": [
+    "n’"
+   ],
+   "pos": "Negative particle",
+   "slot": "n",
+   "note": "The first half of not, before the verb. It shrinks to n’ before a vowel sound. In fast speech it often drops, and pas carries the meaning alone."
+  },
+  "parler": {
+   "gl": "speak",
+   "cue": "to speak",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The model for most French verbs. A language follows with no article: je parle français.",
+   "forms": [
+    [
+     "parl-e",
+     "speak",
+     "je, il, elle, on"
+    ],
+    [
+     "parl-es",
+     "speak",
+     "tu"
+    ],
+    [
+     "parl-ons",
+     "speak",
+     "nous"
+    ],
+    [
+     "parl-ez",
+     "speak",
+     "vous"
+    ],
+    [
+     "parl-ent",
+     "speak",
+     "ils, elles"
+    ]
+   ]
+  },
+  "habiter": {
+   "gl": "live",
+   "cue": "to live (somewhere)",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The h is silent, so je and ne shrink before it: j’habite, je n’habite pas.",
+   "forms": [
+    [
+     "habit-e",
+     "live",
+     "j’, il, elle, on"
+    ],
+    [
+     "habit-es",
+     "live",
+     "tu"
+    ],
+    [
+     "habit-ons",
+     "live",
+     "nous"
+    ],
+    [
+     "habit-ez",
+     "live",
+     "vous"
+    ],
+    [
+     "habit-ent",
+     "live",
+     "ils, elles"
+    ]
+   ]
+  },
+  "travailler": {
+   "gl": "work",
+   "cue": "to work",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The ill sounds like the y of yes.",
+   "forms": [
+    [
+     "travaill-e",
+     "work",
+     "je, il, elle, on"
+    ],
+    [
+     "travaill-es",
+     "work",
+     "tu"
+    ],
+    [
+     "travaill-ons",
+     "work",
+     "nous"
+    ],
+    [
+     "travaill-ez",
+     "work",
+     "vous"
+    ],
+    [
+     "travaill-ent",
+     "work",
+     "ils, elles"
+    ]
+   ]
+  },
+  "étudier": {
+   "gl": "study",
+   "cue": "to study",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The i of the stem stays before the ending: j’étudie, nous étudions.",
+   "forms": [
+    [
+     "étudi-e",
+     "study",
+     "j’, il, elle, on"
+    ],
+    [
+     "étudi-es",
+     "study",
+     "tu"
+    ],
+    [
+     "étudi-ons",
+     "study",
+     "nous"
+    ],
+    [
+     "étudi-ez",
+     "study",
+     "vous"
+    ],
+    [
+     "étudi-ent",
+     "study",
+     "ils, elles"
+    ]
+   ]
+  },
+  "chercher": {
+   "gl": "look-for",
+   "cue": "to look for",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "For is already inside the verb: je cherche un travail, with nothing between them.",
+   "forms": [
+    [
+     "cherch-e",
+     "look-for",
+     "je, il, elle, on"
+    ],
+    [
+     "cherch-es",
+     "look-for",
+     "tu"
+    ],
+    [
+     "cherch-ons",
+     "look-for",
+     "nous"
+    ],
+    [
+     "cherch-ez",
+     "look-for",
+     "vous"
+    ],
+    [
+     "cherch-ent",
+     "look-for",
+     "ils, elles"
+    ]
+   ]
+  },
+  "aimer": {
+   "gl": "like",
+   "cue": "to like, to love",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "Starts with a vowel, so je and ne shrink: j’aime, je n’aime pas. With beaucoup it is to like a lot.",
+   "forms": [
+    [
+     "aim-e",
+     "like",
+     "j’, il, elle, on"
+    ],
+    [
+     "aim-es",
+     "like",
+     "tu"
+    ],
+    [
+     "aim-ons",
+     "like",
+     "nous"
+    ],
+    [
+     "aim-ez",
+     "like",
+     "vous"
+    ],
+    [
+     "aim-ent",
+     "like",
+     "ils, elles"
+    ]
+   ]
+  },
+  "pas": {
+   "gl": "…not",
+   "cue": "the half of not that follows the verb",
+   "pos": "Negative adverb",
+   "slot": "a",
+   "note": "The second half of not, right after the verb. It is the half you always hear."
+  },
+  "aussi": {
+   "gl": "also",
+   "cue": "also, too",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Right after the verb: je parle aussi anglais. With moi and no verb it is me too: moi aussi."
+  },
+  "beaucoup": {
+   "gl": "a-lot",
+   "cue": "a lot, very much",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Right after the verb: j’aime beaucoup Lyon. English puts it at the end, French does not."
+  },
+  "ici": {
+   "gl": "here",
+   "pos": "Adverb of place",
+   "slot": "o",
+   "note": "Tells where, so it comes after the verb and after pas. In front, with a comma, it sets the scene: ici, on parle français."
+  },
+  "à": {
+   "gl": "in",
+   "cue": "in or at, before a city",
+   "pos": "Preposition",
+   "slot": "o",
+   "note": "In or at, before the name of a city: à Paris, à Lyon. The accent tells it from a, which is has."
+  },
+  "français": {
+   "gl": "French",
+   "cue": "French, the language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Languages take a small letter in French. As a noun it is masculine and takes le, except right after parler: j’étudie le français, je parle français."
+  },
+  "anglais": {
+   "gl": "English",
+   "cue": "English, the language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Languages take a small letter in French. The final s is silent."
+  },
+  "un": {
+   "gl": "a",
+   "pos": "Article",
+   "slot": "o",
+   "note": "A or an, before a masculine noun: un livre. The n is not said; it makes the vowel nasal. Before a vowel sound it is heard and links: un ami."
+  },
+  "travail": {
+   "gl": "job",
+   "cue": "a job, work",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Masculine. The noun beside travailler: un travail is a job, and work in general."
+  },
+  "Paris": {
+   "gl": "Paris",
+   "pos": "Name",
+   "slot": "o",
+   "note": "The final s is silent."
+  },
+  "Lyon": {
+   "gl": "Lyon",
+   "pos": "Name",
+   "slot": "o",
+   "note": "France's third largest city, on the Rhône."
+  },
+  "oui": {
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "After a negative question the yes that contradicts is si, which comes later."
+  },
+  "non": {
+   "gl": "no",
+   "pos": "Answer",
+   "slot": "",
+   "note": "The answer no. It is not the not of a sentence, which is ne and pas."
+  },
+  "et": {
+   "gl": "and",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "The t is never pronounced. It also opens a follow-up question: et vous ?"
+  },
+  "mais": {
+   "gl": "but",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two complete sentences, so it stands in front of the slots."
+  },
+  "toi": {
+   "gl": "you",
+   "cue": "you, to a friend, when no verb follows",
+   "pos": "Pronoun, strong form",
+   "slot": "",
+   "note": "The form of tu that can stand without a verb: et toi ? The one for je is moi."
+  },
+  "Camille": {
+   "gl": "Camille",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the same ending as il and elle."
+  },
+  "Hugo": {
+   "gl": "Hugo",
+   "pos": "Name",
+   "slot": "",
+   "note": "The H is silent. A name takes the same ending as il and elle."
+  },
+  "une": {
+   "gl": "a",
+   "cue": "a or an, before a feminine noun",
+   "pos": "Article",
+   "slot": "o",
+   "note": "A or an, before a feminine noun: une ville. Unlike un, its n is fully said."
+  },
+  "le": {
+   "gl": "the",
+   "cue": "the, before a masculine noun",
+   "pos": "Article",
+   "slot": "o",
+   "note": "The, before a masculine noun: le livre. Also for a thing in general: j’aime le café. Before a vowel sound it shrinks to l’."
+  },
+  "la": {
+   "gl": "the",
+   "cue": "the, before a feminine noun",
+   "pos": "Article",
+   "slot": "o",
+   "note": "The, before a feminine noun: la ville. Also for a thing in general: j’aime la musique. Before a vowel sound it shrinks to l’."
+  },
+  "l’": {
+   "gl": "the",
+   "cue": "the, before a vowel sound",
+   "pos": "Article",
+   "slot": "o",
+   "note": "Le or la before a vowel sound or a silent h: l’ami, l’école, l’hôtel. It no longer shows the gender, so learn these nouns with un or une."
+  },
+  "les": {
+   "gl": "the",
+   "cue": "the, before more than one",
+   "pos": "Article",
+   "slot": "o",
+   "note": "The, for more than one, masculine or feminine. The s is silent before a consonant and is heard as z before a vowel sound: les amis."
+  },
+  "des": {
+   "gl": "some",
+   "cue": "some, the plural of un and une",
+   "pos": "Article",
+   "slot": "o",
+   "note": "The plural of un and une. English often says nothing here: je regarde des films is I watch films."
+  },
+  "de": {
+   "gl": "any",
+   "cue": "what un, une and des become after pas",
+   "alt": [
+    "d’"
+   ],
+   "pos": "Article",
+   "slot": "o",
+   "note": "After ne and pas, un, une and des all become de: pas de travail. It shrinks to d’ before a vowel sound: pas d’appartement."
+  },
+  "livre": {
+   "gl": "book",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Un livre. The plural adds a silent -s: des livres.",
+   "alt": [
+    "livres"
+   ]
+  },
+  "film": {
+   "gl": "film",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Un film. Every letter is said, which is rare for a French word.",
+   "alt": [
+    "films"
+   ]
+  },
+  "café": {
+   "gl": "coffee",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Coffee, and the place that serves it: j’aime le café, je travaille dans un café.",
+   "cue": "coffee, or a café",
+   "alt": [
+    "cafés"
+   ]
+  },
+  "musée": {
+   "gl": "museum",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Un musée. It ends like a feminine word and is masculine, so learn it with un.",
+   "alt": [
+    "musées"
+   ]
+  },
+  "cinéma": {
+   "gl": "cinema",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "The cinema as a place and as an art: j’aime le cinéma.",
+   "cue": "cinema, the movies"
+  },
+  "appartement": {
+   "gl": "flat",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Un appartement. Nouns in -ment are masculine. The final t is silent.",
+   "cue": "a flat, an apartment",
+   "alt": [
+    "appartements"
+   ]
+  },
+  "hôtel": {
+   "gl": "hotel",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Un hôtel. The h is silent, so le shrinks before it: l’hôtel.",
+   "alt": [
+    "hôtels"
+   ]
+  },
+  "ami": {
+   "gl": "friend",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "A friend who is a man: un ami. The plural, amis, also covers a mixed group.",
+   "cue": "a friend (a man)",
+   "alt": [
+    "amis"
+   ]
+  },
+  "amie": {
+   "gl": "friend",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "A friend who is a woman: une amie. It sounds exactly like ami, so only the article tells.",
+   "cue": "a friend (a woman)",
+   "alt": [
+    "amies"
+   ]
+  },
+  "ville": {
+   "gl": "city",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Une ville, a city or a town. The ll is a plain l here, unlike in travailler.",
+   "cue": "a city, a town",
+   "alt": [
+    "villes"
+   ]
+  },
+  "maison": {
+   "gl": "house",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Une maison. À la maison is at home.",
+   "alt": [
+    "maisons"
+   ]
+  },
+  "école": {
+   "gl": "school",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Une école. It starts with a vowel, so la shrinks before it: l’école.",
+   "alt": [
+    "écoles"
+   ]
+  },
+  "musique": {
+   "gl": "music",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "La musique. Qu is a plain k sound."
+  },
+  "regarder": {
+   "gl": "watch",
+   "cue": "to watch, to look at",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "To watch and to look at. As with chercher, nothing goes between the verb and the thing: je regarde un film.",
+   "forms": [
+    [
+     "regard-e",
+     "watch",
+     "je, il, elle, on"
+    ],
+    [
+     "regard-es",
+     "watch",
+     "tu"
+    ],
+    [
+     "regard-ons",
+     "watch",
+     "nous"
+    ],
+    [
+     "regard-ez",
+     "watch",
+     "vous"
+    ],
+    [
+     "regard-ent",
+     "watch",
+     "ils, elles"
+    ]
+   ]
+  },
+  "visiter": {
+   "gl": "visit",
+   "cue": "to visit (a place)",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "For places only: je visite une ville, un musée. Going to see a person is said another way.",
+   "forms": [
+    [
+     "visit-e",
+     "visit",
+     "je, il, elle, on"
+    ],
+    [
+     "visit-es",
+     "visit",
+     "tu"
+    ],
+    [
+     "visit-ons",
+     "visit",
+     "nous"
+    ],
+    [
+     "visit-ez",
+     "visit",
+     "vous"
+    ],
+    [
+     "visit-ent",
+     "visit",
+     "ils, elles"
+    ]
+   ]
+  },
+  "dans": {
+   "gl": "in",
+   "cue": "in, inside a place",
+   "pos": "Preposition",
+   "slot": "o",
+   "note": "In, inside something: dans un café, dans la ville. Before the name of a city it is à. The s is silent."
+  },
+  "avec": {
+   "gl": "with",
+   "pos": "Preposition",
+   "slot": "o",
+   "note": "With: avec une amie. The c is said."
+  },
+  "souvent": {
+   "gl": "often",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Right after the verb, like beaucoup: je regarde souvent des films. The t is silent."
+  },
+  "moi": {
+   "gl": "me",
+   "cue": "me, when no verb follows",
+   "pos": "Pronoun, strong form",
+   "slot": "",
+   "note": "The form of je that can stand without a verb: moi aussi, me too. In front of a sentence it adds weight: moi, j’aime le cinéma."
+  },
+  "bonjour": {
+   "gl": "hello",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Hello and good morning, to anyone, until the end of the afternoon."
+  },
+  "voilà": {
+   "gl": "there-is",
+   "cue": "there is, here is (pointing)",
+   "pos": "Presenter",
+   "slot": "",
+   "note": "Points something out: voilà le musée, there's the museum. It needs no verb and no subject."
+  }
+ },
+ "dialogue": {
+  "title": "Tu aimes la ville ?",
+  "scene": "A week later, Camille finds Hugo outside the café. They say tu to each other now.",
+  "lines": [
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "x": [
+       "Bonjour,",
+       "Hugo"
+      ],
+      "end": " !",
+      "en": "Hello, Hugo!"
+     },
+     {
+      "s": [
+       "Tu"
+      ],
+      "v": [
+       "aimes"
+      ],
+      "o": [
+       "la",
+       "ville"
+      ],
+      "end": " ?",
+      "en": "Do you like the city?"
+     }
+    ]
+   },
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "c": [
+       "Oui,"
+      ],
+      "s": [
+       "j’"
+      ],
+      "v": [
+       "aime"
+      ],
+      "a": [
+       "beaucoup"
+      ],
+      "o": [
+       "la",
+       "ville"
+      ],
+      "end": ".",
+      "en": "Yes, I like the city a lot."
+     },
+     {
+      "s": [
+       "Je"
+      ],
+      "v": [
+       "visite"
+      ],
+      "o": [
+       "les",
+       "musées/museums"
+      ],
+      "end": ".",
+      "en": "I visit the museums."
+     }
+    ]
+   },
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "c": [
+       "Et"
+      ],
+      "s": [
+       "tu"
+      ],
+      "v": [
+       "cherches"
+      ],
+      "o": [
+       "un",
+       "appartement"
+      ],
+      "end": " ?",
+      "en": "And are you looking for a flat?"
+     }
+    ]
+   },
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "c": [
+       "Non,"
+      ],
+      "s": [
+       "je"
+      ],
+      "n": [
+       "ne"
+      ],
+      "v": [
+       "cherche"
+      ],
+      "a": [
+       "pas"
+      ],
+      "o": [
+       "d’",
+       "appartement"
+      ],
+      "end": ".",
+      "en": "No, I'm not looking for a flat."
+     },
+     {
+      "s": [
+       "J’"
+      ],
+      "v": [
+       "habite"
+      ],
+      "o": [
+       "ici,",
+       "à",
+       "l’",
+       "hôtel"
+      ],
+      "end": ".",
+      "en": "I live here, at the hotel."
+     }
+    ]
+   },
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "x": [
+       "À",
+       "l’",
+       "hôtel"
+      ],
+      "end": " !",
+      "en": "At the hotel!"
+     },
+     {
+      "c": [
+       "Et"
+      ],
+      "s": [
+       "tu"
+      ],
+      "v": [
+       "travailles"
+      ],
+      "end": " ?",
+      "en": "And do you work?"
+     }
+    ]
+   },
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "c": [
+       "Oui,"
+      ],
+      "s": [
+       "je"
+      ],
+      "v": [
+       "travaille"
+      ],
+      "o": [
+       "dans",
+       "un",
+       "café"
+      ],
+      "end": ".",
+      "en": "Yes, I work in a café."
+     }
+    ]
+   },
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "x": [
+       "Un",
+       "café"
+      ],
+      "end": " ?",
+      "en": "A café?"
+     },
+     {
+      "s": [
+       "J’"
+      ],
+      "v": [
+       "aime"
+      ],
+      "o": [
+       "les",
+       "cafés/cafés"
+      ],
+      "end": " !",
+      "en": "I like cafés!"
+     }
+    ]
+   },
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "x": [
+       "Et",
+       "toi"
+      ],
+      "end": " ?",
+      "en": "And you?"
+     },
+     {
+      "s": [
+       "Tu"
+      ],
+      "v": [
+       "étudies"
+      ],
+      "o": [
+       "la",
+       "musique"
+      ],
+      "end": " ?",
+      "en": "Do you study music?"
+     }
+    ]
+   },
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "c": [
+       "Oui,"
+      ],
+      "s": [
+       "j’"
+      ],
+      "v": [
+       "étudie"
+      ],
+      "o": [
+       "la",
+       "musique"
+      ],
+      "end": ".",
+      "en": "Yes, I study music."
+     },
+     {
+      "c": [
+       "Et"
+      ],
+      "s": [
+       "je"
+      ],
+      "v": [
+       "regarde"
+      ],
+      "a": [
+       "souvent"
+      ],
+      "o": [
+       "des",
+       "films/films",
+       "avec",
+       "une",
+       "amie"
+      ],
+      "end": ".",
+      "en": "And I often watch films with a friend."
+     }
+    ]
+   },
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "c": [
+       "Moi",
+       "aussi,"
+      ],
+      "s": [
+       "j’"
+      ],
+      "v": [
+       "aime"
+      ],
+      "o": [
+       "le",
+       "cinéma"
+      ],
+      "end": ".",
+      "en": "Me too, I like cinema."
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "s": [
+    "Je"
+   ],
+   "v": [
+    "cherche"
+   ],
+   "o": [
+    "un",
+    "livre"
+   ],
+   "end": ".",
+   "en": "I'm looking for a book.",
+   "hl": "o"
+  },
+  {
+   "s": [
+    "Je"
+   ],
+   "v": [
+    "cherche"
+   ],
+   "o": [
+    "une",
+    "maison"
+   ],
+   "end": ".",
+   "en": "I'm looking for a house.",
+   "hl": "o"
+  },
+  {
+   "s": [
+    "Je"
+   ],
+   "v": [
+    "cherche"
+   ],
+   "o": [
+    "le",
+    "livre"
+   ],
+   "end": ".",
+   "en": "I'm looking for the book.",
+   "hl": "o"
+  },
+  {
+   "s": [
+    "Je"
+   ],
+   "v": [
+    "cherche"
+   ],
+   "o": [
+    "la",
+    "maison"
+   ],
+   "end": ".",
+   "en": "I'm looking for the house.",
+   "hl": "o"
+  }
+ ],
+ "builder": {
+  "title": "Build one",
+  "about": "Change the noun, then make it the, more than one, and not. Watch the small word in front of the noun do all the work.",
+  "controls": [
+   {
+    "key": "noun",
+    "pick": [
+     "livre",
+     "maison",
+     "ami",
+     "école"
+    ]
+   },
+   {
+    "key": "the",
+    "switch": "the"
+   },
+   {
+    "key": "many",
+    "switch": "more than one"
+   },
+   {
+    "key": "neg",
+    "switch": "ne … pas"
+   }
+  ],
+  "start": {
+   "noun": "livre",
+   "the": "0",
+   "many": "0",
+   "neg": "0"
+  },
+  "say": [
+   {
+    "when": {
+     "the": "1",
+     "neg": "1"
+    },
+    "text": "Le, la, l’ and les stay as they are after pas."
+   },
+   {
+    "when": {
+     "neg": "1",
+     "noun": "ami"
+    },
+    "text": "After pas, un and des become de, and de shrinks to d’ before a vowel sound."
+   },
+   {
+    "when": {
+     "neg": "1",
+     "noun": "école"
+    },
+    "text": "After pas, une and des become de, and de shrinks to d’ before a vowel sound."
+   },
+   {
+    "when": {
+     "neg": "1"
+    },
+    "text": "After pas, un, une and des all become de."
+   },
+   {
+    "when": {
+     "the": "1",
+     "many": "1"
+    },
+    "text": "Les for the, masculine or feminine. The -s on the noun is silent, so les is where you hear the plural."
+   },
+   {
+    "when": {
+     "many": "1"
+    },
+    "text": "Des for some. English can leave it out, French cannot. The -s on the noun is silent."
+   },
+   {
+    "when": {
+     "the": "1",
+     "noun": "ami"
+    },
+    "text": "Le shrinks to l’ before a vowel sound, and the gender drops out of view."
+   },
+   {
+    "when": {
+     "the": "1",
+     "noun": "école"
+    },
+    "text": "La shrinks to l’ before a vowel sound, and the gender drops out of view."
+   },
+   {
+    "when": {
+     "the": "1"
+    },
+    "text": "Le for a masculine noun, la for a feminine one."
+   },
+   {
+    "when": {},
+    "text": "Un for a masculine noun, une for a feminine one. Say the two together, as one piece."
+   }
+  ],
+  "rows": {
+   "livre|0|0|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "un",
+     "livre"
+    ],
+    "end": ".",
+    "en": "I'm looking for a book.",
+    "hl": "o"
+   },
+   "livre|0|0|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "de",
+     "livre"
+    ],
+    "end": ".",
+    "en": "I'm not looking for a book.",
+    "hl": "o"
+   },
+   "livre|0|1|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "des",
+     "livres/books"
+    ],
+    "end": ".",
+    "en": "I'm looking for books.",
+    "hl": "o"
+   },
+   "livre|0|1|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "de",
+     "livres/books"
+    ],
+    "end": ".",
+    "en": "I'm not looking for books.",
+    "hl": "o"
+   },
+   "livre|1|0|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "le",
+     "livre"
+    ],
+    "end": ".",
+    "en": "I'm looking for the book.",
+    "hl": "o"
+   },
+   "livre|1|0|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "le",
+     "livre"
+    ],
+    "end": ".",
+    "en": "I'm not looking for the book.",
+    "hl": "o"
+   },
+   "livre|1|1|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "les",
+     "livres/books"
+    ],
+    "end": ".",
+    "en": "I'm looking for the books.",
+    "hl": "o"
+   },
+   "livre|1|1|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "les",
+     "livres/books"
+    ],
+    "end": ".",
+    "en": "I'm not looking for the books.",
+    "hl": "o"
+   },
+   "maison|0|0|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "une",
+     "maison"
+    ],
+    "end": ".",
+    "en": "I'm looking for a house.",
+    "hl": "o"
+   },
+   "maison|0|0|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "de",
+     "maison"
+    ],
+    "end": ".",
+    "en": "I'm not looking for a house.",
+    "hl": "o"
+   },
+   "maison|0|1|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "des",
+     "maisons/houses"
+    ],
+    "end": ".",
+    "en": "I'm looking for houses.",
+    "hl": "o"
+   },
+   "maison|0|1|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "de",
+     "maisons/houses"
+    ],
+    "end": ".",
+    "en": "I'm not looking for houses.",
+    "hl": "o"
+   },
+   "maison|1|0|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "la",
+     "maison"
+    ],
+    "end": ".",
+    "en": "I'm looking for the house.",
+    "hl": "o"
+   },
+   "maison|1|0|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "la",
+     "maison"
+    ],
+    "end": ".",
+    "en": "I'm not looking for the house.",
+    "hl": "o"
+   },
+   "maison|1|1|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "les",
+     "maisons/houses"
+    ],
+    "end": ".",
+    "en": "I'm looking for the houses.",
+    "hl": "o"
+   },
+   "maison|1|1|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "les",
+     "maisons/houses"
+    ],
+    "end": ".",
+    "en": "I'm not looking for the houses.",
+    "hl": "o"
+   },
+   "ami|0|0|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "un",
+     "ami"
+    ],
+    "end": ".",
+    "en": "I'm looking for a friend.",
+    "hl": "o"
+   },
+   "ami|0|0|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "d’",
+     "ami"
+    ],
+    "end": ".",
+    "en": "I'm not looking for a friend.",
+    "hl": "o"
+   },
+   "ami|0|1|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "des",
+     "amis/friends"
+    ],
+    "end": ".",
+    "en": "I'm looking for friends.",
+    "hl": "o"
+   },
+   "ami|0|1|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "d’",
+     "amis/friends"
+    ],
+    "end": ".",
+    "en": "I'm not looking for friends.",
+    "hl": "o"
+   },
+   "ami|1|0|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "l’",
+     "ami"
+    ],
+    "end": ".",
+    "en": "I'm looking for the friend.",
+    "hl": "o"
+   },
+   "ami|1|0|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "l’",
+     "ami"
+    ],
+    "end": ".",
+    "en": "I'm not looking for the friend.",
+    "hl": "o"
+   },
+   "ami|1|1|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "les",
+     "amis/friends"
+    ],
+    "end": ".",
+    "en": "I'm looking for the friends.",
+    "hl": "o"
+   },
+   "ami|1|1|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "les",
+     "amis/friends"
+    ],
+    "end": ".",
+    "en": "I'm not looking for the friends.",
+    "hl": "o"
+   },
+   "école|0|0|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "une",
+     "école"
+    ],
+    "end": ".",
+    "en": "I'm looking for a school.",
+    "hl": "o"
+   },
+   "école|0|0|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "d’",
+     "école"
+    ],
+    "end": ".",
+    "en": "I'm not looking for a school.",
+    "hl": "o"
+   },
+   "école|0|1|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "des",
+     "écoles/schools"
+    ],
+    "end": ".",
+    "en": "I'm looking for schools.",
+    "hl": "o"
+   },
+   "école|0|1|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "d’",
+     "écoles/schools"
+    ],
+    "end": ".",
+    "en": "I'm not looking for schools.",
+    "hl": "o"
+   },
+   "école|1|0|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "l’",
+     "école"
+    ],
+    "end": ".",
+    "en": "I'm looking for the school.",
+    "hl": "o"
+   },
+   "école|1|0|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "l’",
+     "école"
+    ],
+    "end": ".",
+    "en": "I'm not looking for the school.",
+    "hl": "o"
+   },
+   "école|1|1|0": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "les",
+     "écoles/schools"
+    ],
+    "end": ".",
+    "en": "I'm looking for the schools.",
+    "hl": "o"
+   },
+   "école|1|1|1": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "les",
+     "écoles/schools"
+    ],
+    "end": ".",
+    "en": "I'm not looking for the schools.",
+    "hl": "o"
+   }
+  }
+ },
+ "grammar": [
+  {
+   "title": "Un or une: every noun is one or the other",
+   "idea": [
+    "Every French noun is masculine or feminine, things as well as people. A book is masculine and a house is feminine, and nothing about the object tells you why.",
+    "The noun itself rarely shows it. The article does: un before a masculine noun, une before a feminine one. So learn each noun with its article, as one piece: un livre, une maison."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "Je"
+     ],
+     "v": [
+      "cherche"
+     ],
+     "o": [
+      "un",
+      "livre"
+     ],
+     "end": ".",
+     "en": "I'm looking for a book."
+    },
+    {
+     "s": [
+      "Je"
+     ],
+     "v": [
+      "cherche"
+     ],
+     "o": [
+      "une",
+      "maison"
+     ],
+     "end": ".",
+     "en": "I'm looking for a house."
+    },
+    {
+     "s": [
+      "Hugo"
+     ],
+     "v": [
+      "cherche/looks-for"
+     ],
+     "o": [
+      "un",
+      "appartement"
+     ],
+     "end": ".",
+     "en": "Hugo is looking for a flat."
+    },
+    {
+     "s": [
+      "Camille"
+     ],
+     "v": [
+      "cherche/looks-for"
+     ],
+     "o": [
+      "une",
+      "amie"
+     ],
+     "end": ".",
+     "en": "Camille is looking for a friend."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "regardes"
+     ],
+     "o": [
+      "un",
+      "film"
+     ],
+     "end": " ?",
+     "en": "Are you watching a film?"
+    },
+    {
+     "s": [
+      "Nous"
+     ],
+     "v": [
+      "visitons"
+     ],
+     "o": [
+      "une",
+      "ville"
+     ],
+     "end": ".",
+     "en": "We are visiting a city."
+    },
+    {
+     "s": [
+      "Elle"
+     ],
+     "v": [
+      "travaille/works"
+     ],
+     "o": [
+      "dans",
+      "un",
+      "café"
+     ],
+     "end": ".",
+     "en": "She works in a café."
+    }
+   ],
+   "table": {
+    "title": "Endings that usually tell",
+    "head": [
+     "Ending",
+     "Usually",
+     "As in"
+    ],
+    "rows": [
+     [
+      "-ment",
+      "masculine",
+      "un appartement"
+     ],
+     [
+      "-age",
+      "masculine",
+      "un village"
+     ],
+     [
+      "-tion",
+      "feminine",
+      "une question"
+     ],
+     [
+      "-té",
+      "feminine",
+      "une université"
+     ],
+     [
+      "-ette",
+      "feminine",
+      "une baguette"
+     ]
+    ],
+    "note": "These are strong hints and not rules. Un musée ends like a feminine word and is masculine. A final -e on its own tells you little: un livre, une ville."
+   },
+   "notice": "For a person the gender follows the person, and the noun often adds an -e you cannot hear: un ami, une amie. In the dialogue Hugo works dans un café and Camille watches films avec une amie. Spanish does the same with un and una, and the genders mostly match, since both languages come from Latin: un libro, un livre. Mostly is not always.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Je cherche un maison.",
+     "why": "Maison is feminine: une maison."
+    },
+    {
+     "mark": "*",
+     "text": "Je cherche livre.",
+     "why": "A noun you can count does not stand alone. It needs its article: un livre."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "a book, a house",
+     "One article, and nouns have no gender."
+    ],
+    [
+     "French",
+     "un livre, une maison",
+     "Two genders. The article shows which."
+    ],
+    [
+     "Spanish",
+     "un libro, una casa",
+     "The same two genders, and the noun's ending usually shows it too."
+    ],
+    [
+     "Mandarin",
+     "一本书",
+     "No article and no gender. A measure word stands between the number and the noun."
+    ]
+   ]
+  },
+  {
+   "title": "Le, la, l’: the same choice for the",
+   "idea": [
+    "The works the same way: le before a masculine noun, la before a feminine one. Un livre becomes le livre once you both know which book is meant.",
+    "Before a vowel sound, le and la both shrink to l’, just as je shrinks to j’. A silent h counts: l’hôtel. Then the article no longer shows the gender, which is one more reason to learn the noun with un or une."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "Je"
+     ],
+     "v": [
+      "cherche"
+     ],
+     "o": [
+      "le",
+      "livre"
+     ],
+     "end": ".",
+     "en": "I'm looking for the book."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "aimes"
+     ],
+     "o": [
+      "la",
+      "ville"
+     ],
+     "end": " ?",
+     "en": "Do you like the city?"
+    },
+    {
+     "s": [
+      "Hugo"
+     ],
+     "v": [
+      "habite/lives"
+     ],
+     "o": [
+      "à",
+      "l’",
+      "hôtel"
+     ],
+     "end": ".",
+     "en": "Hugo lives at the hotel."
+    },
+    {
+     "s": [
+      "J’"
+     ],
+     "v": [
+      "aime"
+     ],
+     "a": [
+      "beaucoup"
+     ],
+     "o": [
+      "l’",
+      "école"
+     ],
+     "end": ".",
+     "en": "I like the school a lot."
+    },
+    {
+     "s": [
+      "Camille"
+     ],
+     "v": [
+      "regarde/watches"
+     ],
+     "o": [
+      "le",
+      "film"
+     ],
+     "end": ".",
+     "en": "Camille is watching the film."
+    },
+    {
+     "s": [
+      "Nous"
+     ],
+     "v": [
+      "visitons"
+     ],
+     "o": [
+      "la",
+      "maison"
+     ],
+     "end": ".",
+     "en": "We are visiting the house."
+    },
+    {
+     "x": [
+      "Voilà",
+      "l’",
+      "appartement"
+     ],
+     "end": ".",
+     "en": "There's the flat."
+    }
+   ],
+   "table": {
+    "title": "A, the, and the before a vowel sound",
+    "head": [
+     "",
+     "a, an",
+     "the",
+     "before a vowel sound"
+    ],
+    "rows": [
+     [
+      "masculine",
+      "un livre",
+      "le livre",
+      "l’ami, l’hôtel"
+     ],
+     [
+      "feminine",
+      "une ville",
+      "la ville",
+      "l’amie, l’école"
+     ]
+    ],
+    "note": "Un ami and une amie keep the gender in view. L’ami and l’amie do not, in writing or in speech."
+   },
+   "notice": "After à, la and l’ stay as they are: à la maison, à l’hôtel. À and le do not: the two merge into one word, au, which a later lesson takes up. In the dialogue Hugo says j’habite ici, à l’hôtel.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Je cherche la école.",
+     "why": "La shrinks before a vowel sound: l’école."
+    },
+    {
+     "mark": "*",
+     "text": "Hugo habite à le hôtel.",
+     "why": "The h is silent, so le shrinks: à l’hôtel."
+    },
+    {
+     "mark": "*",
+     "text": "Tu regardes la film ?",
+     "why": "Film is masculine: le film."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "the book, the city",
+     "One word for every noun."
+    ],
+    [
+     "French",
+     "le livre, la ville, l’école",
+     "Two genders, and both shrink before a vowel sound."
+    ],
+    [
+     "Spanish",
+     "el libro, la ciudad",
+     "The same choice. Nothing shrinks."
+    ],
+    [
+     "Mandarin",
+     "书",
+     "No word for the. The situation says which book."
+    ]
+   ]
+  },
+  {
+   "title": "Les and des: the article carries the plural",
+   "idea": [
+    "More than one takes -s in writing, and that -s is silent: livre and livres sound the same. So the article has to say it. Les is the, and des is some. Both serve masculine and feminine alike.",
+    "English can leave the article out in the plural: I watch films. French cannot. It says je regarde des films."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "Je"
+     ],
+     "v": [
+      "cherche"
+     ],
+     "o": [
+      "des",
+      "livres/books"
+     ],
+     "end": ".",
+     "en": "I'm looking for books."
+    },
+    {
+     "s": [
+      "Hugo"
+     ],
+     "v": [
+      "visite/visits"
+     ],
+     "o": [
+      "les",
+      "musées/museums"
+     ],
+     "end": ".",
+     "en": "Hugo visits the museums."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "regardes"
+     ],
+     "o": [
+      "des",
+      "films/films"
+     ],
+     "end": " ?",
+     "en": "Do you watch films?"
+    },
+    {
+     "s": [
+      "Camille"
+     ],
+     "v": [
+      "cherche/looks-for"
+     ],
+     "o": [
+      "les",
+      "livres/books"
+     ],
+     "end": ".",
+     "en": "Camille is looking for the books."
+    },
+    {
+     "s": [
+      "Ils"
+     ],
+     "v": [
+      "visitent"
+     ],
+     "o": [
+      "des",
+      "villes/cities"
+     ],
+     "end": ".",
+     "en": "They visit cities."
+    },
+    {
+     "s": [
+      "Vous"
+     ],
+     "v": [
+      "cherchez"
+     ],
+     "o": [
+      "des",
+      "appartements/flats"
+     ],
+     "end": " ?",
+     "en": "Are you looking for flats?"
+    },
+    {
+     "x": [
+      "Voilà",
+      "les",
+      "amis/friends"
+     ],
+     "end": ".",
+     "en": "There are the friends."
+    }
+   ],
+   "table": {
+    "title": "One, and more than one",
+    "head": [
+     "",
+     "one",
+     "more than one"
+    ],
+    "rows": [
+     [
+      "a, some",
+      "un livre, une ville",
+      "des livres, des villes"
+     ],
+     [
+      "the",
+      "le livre, la ville, l’ami",
+      "les livres, les villes, les amis"
+     ]
+    ],
+    "note": "Before a vowel sound the s of les and des is heard as z and links to the noun: les amis, des écoles. Before a consonant it is silent."
+   },
+   "notice": "Listen to the article. Le livre and les livres differ only in le and les, and un film and des films only in un and des. Spanish says its plural -s aloud, libros, so it leans on the article much less.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Je regarde films.",
+     "why": "A plural noun keeps an article too: des films."
+    },
+    {
+     "mark": "*",
+     "text": "Je cherche des livre.",
+     "why": "More than one takes -s in writing, though nobody hears it: des livres."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "books, the books",
+     "The -s is heard, and some can be left out."
+    ],
+    [
+     "French",
+     "des livres, les livres",
+     "The -s is silent. The article says it."
+    ],
+    [
+     "Spanish",
+     "libros, los libros",
+     "The -s is heard, and unos is optional."
+    ],
+    [
+     "Mandarin",
+     "书",
+     "One form for one book or many."
+    ]
+   ]
+  },
+  {
+   "title": "Le, la, les for a thing in general, and de after pas",
+   "idea": [
+    "To speak of a thing in general, French uses le, la or les where English uses nothing: j’aime le café is I like coffee, and j’aime les films is I like films. That is why aimer is nearly always followed by le, la or les.",
+    "After ne and pas, the articles un, une and des all become de, or d’ before a vowel sound: je cherche un travail, je ne cherche pas de travail. Le, la and les never change."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "J’"
+     ],
+     "v": [
+      "aime"
+     ],
+     "o": [
+      "le",
+      "café"
+     ],
+     "end": ".",
+     "en": "I like coffee."
+    },
+    {
+     "s": [
+      "Camille"
+     ],
+     "v": [
+      "aime/likes"
+     ],
+     "a": [
+      "beaucoup"
+     ],
+     "o": [
+      "la",
+      "musique"
+     ],
+     "end": ".",
+     "en": "Camille likes music a lot."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "aimes"
+     ],
+     "o": [
+      "les",
+      "musées/museums"
+     ],
+     "end": " ?",
+     "en": "Do you like museums?"
+    },
+    {
+     "s": [
+      "Je"
+     ],
+     "n": [
+      "n’"
+     ],
+     "v": [
+      "aime"
+     ],
+     "a": [
+      "pas"
+     ],
+     "o": [
+      "le",
+      "cinéma"
+     ],
+     "end": ".",
+     "en": "I don't like cinema."
+    },
+    {
+     "s": [
+      "Je"
+     ],
+     "n": [
+      "ne"
+     ],
+     "v": [
+      "cherche"
+     ],
+     "a": [
+      "pas"
+     ],
+     "o": [
+      "de",
+      "travail"
+     ],
+     "end": ".",
+     "en": "I'm not looking for a job."
+    },
+    {
+     "s": [
+      "Hugo"
+     ],
+     "n": [
+      "ne"
+     ],
+     "v": [
+      "cherche/looks-for"
+     ],
+     "a": [
+      "pas"
+     ],
+     "o": [
+      "d’",
+      "appartement"
+     ],
+     "end": ".",
+     "en": "Hugo isn't looking for a flat."
+    },
+    {
+     "s": [
+      "Nous"
+     ],
+     "n": [
+      "ne"
+     ],
+     "v": [
+      "regardons"
+     ],
+     "a": [
+      "pas"
+     ],
+     "o": [
+      "de",
+      "films/films"
+     ],
+     "end": ".",
+     "en": "We don't watch films."
+    },
+    {
+     "s": [
+      "J’"
+     ],
+     "v": [
+      "étudie"
+     ],
+     "o": [
+      "le",
+      "français"
+     ],
+     "end": ".",
+     "en": "I study French."
+    }
+   ],
+   "notice": "A language is a noun with le: j’aime le français, j’étudie le français. Only right after parler does the article go: je parle français. In the dialogue Hugo says je ne cherche pas d’appartement, and Camille says j’aime les cafés.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "J’aime café.",
+     "why": "A thing in general takes le, la or les: j’aime le café."
+    },
+    {
+     "mark": "*",
+     "text": "Je n’aime pas de café.",
+     "why": "Le, la and les stay after pas: je n’aime pas le café."
+    },
+    {
+     "mark": "?",
+     "text": "Je ne cherche pas un travail.",
+     "why": "Possible only as a contrast: not a job, but something else. The plain not is pas de travail."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I like coffee. I'm not looking for a job.",
+     "No article for a thing in general. A stays after not."
+    ],
+    [
+     "French",
+     "J’aime le café. Je ne cherche pas de travail.",
+     "Le for the general. De after pas."
+    ],
+    [
+     "Spanish",
+     "Me gusta el café. No busco trabajo.",
+     "El for the general too. After no, often no article at all."
+    ],
+    [
+     "Mandarin",
+     "我喜欢咖啡。",
+     "No article anywhere."
+    ]
+   ]
+  }
+ ],
+ "spelling": {
+  "title": "Accents, and the apostrophe",
+  "idea": [
+   "A French accent is part of the spelling, and a word without it is misspelled. On e it also changes the sound: é is always said, even at the end of a word, where a bare e would be silent.",
+   "The apostrophe marks a vowel that was dropped before another vowel sound: le ami becomes l’ami. In writing it is never optional."
+  ],
+  "rules": [
+   {
+    "name": "É",
+    "text": "Always pronounced, wherever it stands. Café ends on its é, and musée on its é too: the e after it is silent.",
+    "words": [
+     "café",
+     "musée",
+     "école",
+     "cinéma"
+    ]
+   },
+   {
+    "name": "The circumflex",
+    "text": "On o it mostly marks an s that older French had and English often kept: hôtel, hostel.",
+    "words": [
+     "hôtel"
+    ]
+   },
+   {
+    "name": "À",
+    "text": "The accent changes no sound. It tells à from a, which is has, and it stays in voilà.",
+    "words": [
+     "à",
+     "voilà"
+    ]
+   },
+   {
+    "name": "The apostrophe",
+    "text": "Le, la, de, je and ne drop their vowel before a vowel sound, and a silent h counts as one.",
+    "words": [
+     "l’ami",
+     "l’école",
+     "l’hôtel",
+     "d’appartement"
+    ]
+   }
+  ],
+  "drillTitle": "Find the silent letters",
+  "drillAbout": "Play the word, then tap the part you do not hear.",
+  "drillMiss": "That part is heard. Play it again and listen for where the sound stops.",
+  "drill": [
+   {
+    "syl": [
+     "livr",
+     "es"
+    ],
+    "strong": 1,
+    "word": "livres",
+    "why": "The plural -s is silent, and so is the e before it. Livre and livres sound the same."
+   },
+   {
+    "syl": [
+     "ami",
+     "s"
+    ],
+    "strong": 1,
+    "word": "amis",
+    "why": "The -s is silent. Ami, amie, amis and amies are one sound."
+   },
+   {
+    "syl": [
+     "appartemen",
+     "t"
+    ],
+    "strong": 1,
+    "word": "appartement",
+    "why": "A final t is usually silent. The en before it is one nasal vowel."
+   },
+   {
+    "syl": [
+     "h",
+     "ôtel"
+    ],
+    "strong": 0,
+    "word": "hôtel",
+    "why": "The h is never pronounced, which is why le shrinks before it: l’hôtel."
+   },
+   {
+    "syl": [
+     "le",
+     "s"
+    ],
+    "strong": 1,
+    "word": "les",
+    "why": "Silent before a consonant: les livres. Before a vowel sound it comes back as z: les amis."
+   },
+   {
+    "syl": [
+     "souven",
+     "t"
+    ],
+    "strong": 1,
+    "word": "souvent",
+    "why": "The final t is silent."
+   },
+   {
+    "syl": [
+     "vill",
+     "e"
+    ],
+    "strong": 1,
+    "word": "ville",
+    "why": "A final e with no accent is silent. The word ends on the l."
+   },
+   {
+    "syl": [
+     "dan",
+     "s"
+    ],
+    "strong": 1,
+    "word": "dans",
+    "why": "The final s is silent. The an is one nasal vowel."
+   }
+  ]
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the French you write. In speech the articles stay, but much around them gets shorter: ne goes, long nouns are clipped, and everyday words replace the dictionary ones.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from country to country. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "Je cherche pas de travail.",
+    "plain": "Je ne cherche pas de travail.",
+    "en": "I'm not looking for a job.",
+    "where": "spoken",
+    "note": "Ne drops in everyday speech, and de stays. Pas de is said as one beat."
+   },
+   {
+    "said": "Le café, j’aime pas.",
+    "plain": "Je n’aime pas le café.",
+    "en": "Coffee, I don't like.",
+    "where": "spoken",
+    "note": "Speech likes to name the thing first and then say something about it. The article comes along with its noun."
+   },
+   {
+    "said": "un appart",
+    "plain": "un appartement",
+    "en": "a flat",
+    "where": "spoken",
+    "note": "Long nouns get clipped. The gender stays with the short form: un appart, masculine like appartement."
+   },
+   {
+    "said": "le ciné",
+    "plain": "le cinéma",
+    "en": "the movies",
+    "where": "spoken",
+    "note": "Clipped the same way. On va au ciné is the usual way to say we're going to the movies."
+   },
+   {
+    "said": "un bouquin",
+    "plain": "un livre",
+    "en": "a book",
+    "where": "slang",
+    "note": "The everyday word for a book. Masculine, like livre."
+   },
+   {
+    "said": "un pote",
+    "plain": "un ami",
+    "en": "a mate, a buddy",
+    "where": "slang",
+    "note": "A friend, said warmly. For a woman only the article changes: une pote."
+   },
+   {
+    "said": "Je kiffe la ville.",
+    "plain": "J’aime beaucoup la ville.",
+    "en": "I love the city.",
+    "where": "slang",
+    "note": "Kiffer is young people's word for liking something a lot. It is a regular -er verb and takes le, la or les just as aimer does."
+   },
+   {
+    "said": "Quel cinéma !",
+    "en": "What a fuss!",
+    "where": "idiom",
+    "note": "Cinéma is also the show someone puts on. Said of a person who is making a scene."
+   },
+   {
+    "said": "jtm",
+    "plain": "Je t’aime.",
+    "en": "I love you.",
+    "where": "texting",
+    "say": "Je t’aime.",
+    "note": "Je t’aime in three letters. Said to a person with nothing after it, aimer means to love."
+   }
+  ]
+ },
+ "practiceRef": {
+  "title": "The article and its noun",
+  "rows": [
+   {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "un",
+     "livre"
+    ],
+    "end": ".",
+    "en": "I'm looking for a book."
+   },
+   {
+    "s": [
+     "J’"
+    ],
+    "v": [
+     "aime"
+    ],
+    "a": [
+     "beaucoup"
+    ],
+    "o": [
+     "la",
+     "ville"
+    ],
+    "end": ".",
+    "en": "I like the city a lot."
+   },
+   {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "de",
+     "livres/books"
+    ],
+    "end": ".",
+    "en": "I'm not looking for books."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "I'm not looking for books.",
+   "tiles": [
+    "pas",
+    "je",
+    "livres",
+    "cherche",
+    "ne",
+    "de"
+   ],
+   "answers": [
+    "je ne cherche pas de livres"
+   ],
+   "rules": [
+    {
+     "before": [
+      "je",
+      "ne"
+     ],
+     "say": "The subject comes first."
+    },
+    {
+     "before": [
+      "ne",
+      "cherche"
+     ],
+     "say": "Ne goes before the verb."
+    },
+    {
+     "before": [
+      "cherche",
+      "pas"
+     ],
+     "say": "Pas comes right after the verb."
+    },
+    {
+     "before": [
+      "pas",
+      "de"
+     ],
+     "say": "After pas, des becomes de."
+    },
+    {
+     "before": [
+      "de",
+      "livres"
+     ],
+     "say": "The article stands right before its noun."
+    }
+   ],
+   "done": "Subject, ne, verb, pas, then de and the noun. After pas, des has become de."
+  },
+  {
+   "type": "choose",
+   "kind": "Pick the article",
+   "ask": "I like music.",
+   "before": [
+    "J’",
+    "aime"
+   ],
+   "after": [
+    "musique"
+   ],
+   "end": ".",
+   "options": [
+    "une",
+    "la",
+    "de"
+   ],
+   "answer": "la",
+   "why": {
+    "une": "Une musique would be one piece of music. Music in general takes la.",
+    "de": "De comes only after pas.",
+    "la": "A thing in general takes le, la or les, and musique is feminine."
+   }
+  },
+  {
+   "type": "write",
+   "kind": "Transform",
+   "ask": "Make it more than one.",
+   "given": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "cherche"
+    ],
+    "o": [
+     "un",
+     "livre"
+    ],
+    "end": ".",
+    "en": "I'm looking for a book.",
+    "hl": "o"
+   },
+   "accept": [
+    "Je cherche des livres"
+   ],
+   "done": "Je cherche des livres. Un becomes des, and livre takes an -s that nobody hears."
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "Je cherche une appartement.",
+     "ok": false,
+     "why": "Appartement is masculine, like most nouns in -ment: un appartement."
+    },
+    {
+     "text": "J’aime les musées.",
+     "ok": true,
+     "why": "Museums in general take les."
+    },
+    {
+     "text": "Hugo habite à l’hôtel.",
+     "ok": true,
+     "why": "Le shrinks before the silent h, and à l’ stays as it is."
+    },
+    {
+     "text": "Je ne regarde pas des films.",
+     "ok": false,
+     "why": "After pas, des becomes de: je ne regarde pas de films."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "She doesn't like coffee.",
+   "accept": [
+    "Elle n’aime pas le café"
+   ],
+   "done": "Elle n’aime pas le café. Coffee in general takes le, and le stays after pas."
+  }
+ ],
+ "test": {
+  "title": "Lesson 2 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 3 opens when all eight are. Everything is typed. Accents are pointed out along the way and count only in the spelling part.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "Léa",
+     "Tu cherches un appartement à Lyon ?"
+    ],
+    [
+     "Hugo",
+     "Non, je ne cherche pas d’appartement. Je cherche une école."
+    ],
+    [
+     "Léa",
+     "Une école ? Tu étudies ?"
+    ],
+    [
+     "Hugo",
+     "Oui, j’étudie la musique. Et j’aime beaucoup la ville."
+    ],
+    [
+     "Léa",
+     "Moi aussi. J’aime les musées et les cafés ici."
+    ]
+   ],
+   "b": [
+    [
+     "Camille",
+     "Bonjour ! Vous cherchez un hôtel ?"
+    ],
+    [
+     "Marc",
+     "Non, nous habitons ici. Nous cherchons le musée."
+    ],
+    [
+     "Camille",
+     "Le musée ? Voilà le musée !"
+    ],
+    [
+     "Marc",
+     "Et vous, vous aimez les musées ?"
+    ],
+    [
+     "Camille",
+     "Non, je n’aime pas beaucoup les musées. J’aime le cinéma."
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "The noun and its article",
+    "how": "What the small word in front of a noun tells you",
+    "ask": 5,
+    "items": [
+     {
+      "id": "tells",
+      "type": "choose",
+      "ask": "What does the article tell you that the noun often cannot?",
+      "options": [
+       "Whether it is a question",
+       "Who does the action",
+       "Its gender, and whether there is one or more",
+       "Nothing, it is decoration"
+      ],
+      "answer": "Its gender, and whether there is one or more",
+      "why": "The noun's own ending is mostly silent, so the article carries gender and number."
+     },
+     {
+      "id": "une",
+      "type": "choose",
+      "ask": "Une maison. What is une telling you?",
+      "options": [
+       "Maison starts with a vowel",
+       "Maison is masculine",
+       "There is more than one",
+       "Maison is feminine"
+      ],
+      "answer": "Maison is feminine",
+      "why": "Une goes before a feminine noun."
+     },
+     {
+      "id": "plural",
+      "type": "choose",
+      "ask": "Livre and livres. How do they differ in speech?",
+      "options": [
+       "The -s is heard",
+       "They don't, the -s is silent",
+       "The stress moves",
+       "Livres is said longer"
+      ],
+      "answer": "They don't, the -s is silent",
+      "why": "Only the article says it: le livre, les livres."
+     },
+     {
+      "id": "learn",
+      "type": "choose",
+      "ask": "What is the best way to learn a new noun?",
+      "options": [
+       "With its plural: villes",
+       "Alone: ville",
+       "With its article, as one piece: une ville",
+       "With l’, to be safe"
+      ],
+      "answer": "With its article, as one piece: une ville",
+      "why": "The article is where the gender lives."
+     },
+     {
+      "id": "un",
+      "type": "choose",
+      "ask": "Which article means a or an before a masculine noun?",
+      "options": [
+       "un",
+       "une",
+       "la",
+       "des"
+      ],
+      "answer": "un",
+      "why": "Un livre, un film, un ami."
+     },
+     {
+      "id": "shrink",
+      "type": "choose",
+      "ask": "Le becomes l’ in l’ami. Why?",
+      "options": [
+       "Ami is plural",
+       "Ami is feminine",
+       "Ami is a person",
+       "Ami starts with a vowel sound"
+      ],
+      "answer": "Ami starts with a vowel sound",
+      "why": "Le and la both shrink before a vowel sound."
+     },
+     {
+      "id": "general",
+      "type": "choose",
+      "ask": "English says I like films. What does French put before films?",
+      "options": [
+       "The word pas",
+       "Nothing",
+       "The word à",
+       "An article: les films"
+      ],
+      "answer": "An article: les films",
+      "why": "A thing in general takes le, la or les: j’aime les films."
+     },
+     {
+      "id": "many",
+      "type": "choose",
+      "ask": "Which one says more than one?",
+      "options": [
+       "un livre",
+       "le livre",
+       "les livres",
+       "l’ami"
+      ],
+      "answer": "les livres",
+      "why": "Les is the, for more than one."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words",
+    "ask": 5,
+    "items": [
+     {
+      "id": "a-looks",
+      "type": "choose",
+      "ask": "What is Hugo looking for?",
+      "text": "a",
+      "options": [
+       "A flat",
+       "A school",
+       "A job",
+       "A hotel"
+      ],
+      "answer": "A school",
+      "why": "Je cherche une école."
+     },
+     {
+      "id": "a-studies",
+      "type": "choose",
+      "ask": "What does Hugo study?",
+      "text": "a",
+      "options": [
+       "Music",
+       "French",
+       "English",
+       "He doesn't study"
+      ],
+      "answer": "Music",
+      "why": "Oui, j’étudie la musique."
+     },
+     {
+      "id": "a-de",
+      "type": "choose",
+      "ask": "Why d’ and not un in pas d’appartement?",
+      "text": "a",
+      "options": [
+       "Appartement is feminine",
+       "After pas, un becomes de, and de shrinks before a vowel sound",
+       "There is more than one flat",
+       "It is short for des"
+      ],
+      "answer": "After pas, un becomes de, and de shrinks before a vowel sound",
+      "why": "Un appartement, pas d’appartement."
+     },
+     {
+      "id": "a-yes",
+      "type": "type",
+      "ask": "Léa asks about a flat. Answer for someone who is looking for one: Yes, I'm looking for a flat.",
+      "text": "a",
+      "answers": [
+       "[Oui,] je cherche un appartement"
+      ],
+      "why": "Without pas, un stays: un appartement."
+     },
+     {
+      "id": "b-looks",
+      "type": "choose",
+      "ask": "What are Marc and his friends looking for?",
+      "text": "b",
+      "options": [
+       "The cinema",
+       "A hotel",
+       "The museum",
+       "A café"
+      ],
+      "answer": "The museum",
+      "why": "Nous cherchons le musée."
+     },
+     {
+      "id": "b-live",
+      "type": "choose",
+      "ask": "Where do they live?",
+      "text": "b",
+      "options": [
+       "In Paris",
+       "In a hotel",
+       "Here, in the city",
+       "They don't say"
+      ],
+      "answer": "Here, in the city",
+      "why": "Non, nous habitons ici."
+     },
+     {
+      "id": "b-likes",
+      "type": "choose",
+      "ask": "What does Camille like?",
+      "text": "b",
+      "options": [
+       "Museums",
+       "Cinema",
+       "Both",
+       "Neither"
+      ],
+      "answer": "Cinema",
+      "why": "Je n’aime pas beaucoup les musées. J’aime le cinéma."
+     },
+     {
+      "id": "b-not",
+      "type": "type",
+      "ask": "Say it more flatly than Camille does: I don't like museums.",
+      "text": "b",
+      "answers": [
+       "Je n’aime pas les musées"
+      ],
+      "why": "Les stays after pas. Only un, une and des become de."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "The words from their meaning, and nouns with their article",
+    "words": [
+     "regarder",
+     "visiter",
+     "une",
+     "des",
+     "dans",
+     "avec",
+     "souvent",
+     "moi",
+     "bonjour",
+     "voilà",
+     "chercher",
+     "aimer",
+     "beaucoup",
+     "aussi"
+    ],
+    "items": [
+     {
+      "id": "ville",
+      "type": "type",
+      "ask": "A city, with the word for a.",
+      "answers": [
+       "une ville"
+      ],
+      "why": "Ville is feminine."
+     },
+     {
+      "id": "appartement",
+      "type": "type",
+      "ask": "A flat, with the word for a.",
+      "answers": [
+       "un appartement"
+      ],
+      "why": "Nouns in -ment are masculine."
+     },
+     {
+      "id": "maison",
+      "type": "type",
+      "ask": "The house.",
+      "answers": [
+       "la maison"
+      ],
+      "why": "Maison is feminine."
+     },
+     {
+      "id": "hotel",
+      "type": "type",
+      "ask": "The hotel.",
+      "answers": [
+       "l’hôtel"
+      ],
+      "why": "Le shrinks before the silent h."
+     },
+     {
+      "id": "musee",
+      "type": "type",
+      "ask": "A museum, with the word for a.",
+      "answers": [
+       "un musée"
+      ],
+      "why": "It ends like a feminine word and is masculine."
+     },
+     {
+      "id": "amie",
+      "type": "type",
+      "ask": "A friend who is a woman, with the word for a.",
+      "answers": [
+       "une amie"
+      ],
+      "why": "It sounds like ami. Only une tells."
+     },
+     {
+      "id": "visiter",
+      "type": "choose",
+      "ask": "Visiter goes with which of these?",
+      "options": [
+       "A film",
+       "A person: une amie",
+       "Either",
+       "A place: une ville, un musée"
+      ],
+      "answer": "A place: une ville, un musée",
+      "why": "Visiter is for places."
+     },
+     {
+      "id": "voila",
+      "type": "choose",
+      "ask": "Voilà le livre. What does it mean?",
+      "options": [
+       "It is a book",
+       "The book is gone",
+       "Look for the book",
+       "There's the book"
+      ],
+      "answer": "There's the book",
+      "why": "Voilà points something out, with no verb."
+     },
+     {
+      "id": "dans",
+      "type": "choose",
+      "ask": "Je travaille dans un café. What does dans say?",
+      "options": [
+       "Often",
+       "With",
+       "In, inside a place",
+       "Near"
+      ],
+      "answer": "In, inside a place",
+      "why": "Dans un café, dans la ville. Before a city's name it is à."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: un and une",
+    "how": "Every noun is one or the other",
+    "ask": 5,
+    "items": [
+     {
+      "id": "book",
+      "type": "type",
+      "ask": "I'm looking for a book.",
+      "answers": [
+       "Je cherche un livre"
+      ],
+      "why": "Livre is masculine: un."
+     },
+     {
+      "id": "house",
+      "type": "type",
+      "ask": "I'm looking for a house.",
+      "answers": [
+       "Je cherche une maison"
+      ],
+      "why": "Maison is feminine: une."
+     },
+     {
+      "id": "cafe",
+      "type": "type",
+      "ask": "She works in a café.",
+      "answers": [
+       "Elle travaille dans un café"
+      ],
+      "why": "Café is masculine: un."
+     },
+     {
+      "id": "film",
+      "type": "type",
+      "ask": "Are you watching a film? (to a friend)",
+      "answers": [
+       "Tu regardes un film ?",
+       "Est-ce que tu regardes un film ?",
+       "Regardes-tu un film ?"
+      ],
+      "why": "Film is masculine: un."
+     },
+     {
+      "id": "city",
+      "type": "type",
+      "ask": "We are visiting a city. (use nous)",
+      "answers": [
+       "Nous visitons une ville"
+      ],
+      "why": "Ville is feminine: une."
+     },
+     {
+      "id": "friend",
+      "type": "type",
+      "ask": "Camille is looking for a friend. (the friend is a woman)",
+      "answers": [
+       "Camille cherche une amie"
+      ],
+      "why": "Une amie. It sounds like un ami but for the article."
+     },
+     {
+      "id": "musee",
+      "type": "choose",
+      "ask": "Musée ends like a feminine word. What is it?",
+      "options": [
+       "Either one",
+       "Feminine: une musée",
+       "Masculine: un musée",
+       "It has no gender"
+      ],
+      "answer": "Masculine: un musée",
+      "why": "Endings are hints. Learn the noun with its article."
+     },
+     {
+      "id": "tion",
+      "type": "choose",
+      "ask": "A new noun ends in -tion. What is the best guess?",
+      "options": [
+       "No guess is possible",
+       "Masculine",
+       "Feminine"
+      ],
+      "answer": "Feminine",
+      "why": "Nouns in -tion are feminine: une question."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: le, la and l’",
+    "how": "The, and what a vowel does to it",
+    "ask": 5,
+    "items": [
+     {
+      "id": "book",
+      "type": "type",
+      "ask": "I'm looking for the book.",
+      "answers": [
+       "Je cherche le livre"
+      ],
+      "why": "Un livre, le livre."
+     },
+     {
+      "id": "city",
+      "type": "type",
+      "ask": "Do you like the city? (to a friend)",
+      "answers": [
+       "Tu aimes la ville ?",
+       "Est-ce que tu aimes la ville ?",
+       "Aimes-tu la ville ?"
+      ],
+      "why": "Une ville, la ville."
+     },
+     {
+      "id": "hotel",
+      "type": "type",
+      "ask": "Hugo lives at the hotel.",
+      "answers": [
+       "Hugo habite à l’hôtel"
+      ],
+      "why": "Le shrinks before the silent h. À l’ stays as it is."
+     },
+     {
+      "id": "school",
+      "type": "type",
+      "ask": "I like the school a lot.",
+      "answers": [
+       "J’aime beaucoup l’école"
+      ],
+      "why": "La shrinks before a vowel sound."
+     },
+     {
+      "id": "film",
+      "type": "type",
+      "ask": "She is watching the film.",
+      "answers": [
+       "Elle regarde le film"
+      ],
+      "why": "Un film, le film."
+     },
+     {
+      "id": "museum",
+      "type": "type",
+      "ask": "We are visiting the museum. (use nous)",
+      "answers": [
+       "Nous visitons le musée"
+      ],
+      "why": "Musée is masculine: le."
+     },
+     {
+      "id": "flat",
+      "type": "type",
+      "ask": "There's the flat. (point to it)",
+      "answers": [
+       "Voilà l’appartement"
+      ],
+      "why": "Voilà needs no verb. Le shrinks before a vowel sound."
+     },
+     {
+      "id": "why",
+      "type": "choose",
+      "ask": "Why l’hôtel and not le hôtel?",
+      "options": [
+       "Hôtel is plural",
+       "Hôtel is feminine",
+       "The h is silent, so the word starts with a vowel sound",
+       "It is a name"
+      ],
+      "answer": "The h is silent, so the word starts with a vowel sound",
+      "why": "A silent h counts as a vowel sound."
+     },
+     {
+      "id": "hides",
+      "type": "choose",
+      "ask": "L’école. What does l’ hide?",
+      "options": [
+       "Nothing",
+       "Whether there is one or more",
+       "Who does the action",
+       "Whether the noun is masculine or feminine"
+      ],
+      "answer": "Whether the noun is masculine or feminine",
+      "why": "L’ stands for le and for la. Une école shows it."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: les and des",
+    "how": "More than one, and where you hear it",
+    "ask": 5,
+    "items": [
+     {
+      "id": "books",
+      "type": "type",
+      "ask": "I'm looking for books.",
+      "answers": [
+       "Je cherche des livres"
+      ],
+      "why": "English drops the article. French says des."
+     },
+     {
+      "id": "museums",
+      "type": "type",
+      "ask": "Hugo visits the museums.",
+      "answers": [
+       "Hugo visite les musées"
+      ],
+      "why": "Les is the, for more than one."
+     },
+     {
+      "id": "films",
+      "type": "type",
+      "ask": "Do you watch films? (to a friend)",
+      "answers": [
+       "Tu regardes des films ?",
+       "Est-ce que tu regardes des films ?",
+       "Regardes-tu des films ?"
+      ],
+      "why": "Des films. The article cannot be left out."
+     },
+     {
+      "id": "flats",
+      "type": "type",
+      "ask": "They are looking for flats.",
+      "answers": [
+       "{Ils|Elles} cherchent des appartements"
+      ],
+      "why": "Des, and a silent -s on the noun."
+     },
+     {
+      "id": "friends",
+      "type": "type",
+      "ask": "There are the friends. (all of them women)",
+      "answers": [
+       "Voilà les amies"
+      ],
+      "why": "Les serves masculine and feminine alike. Amies keeps its e in writing."
+     },
+     {
+      "id": "cities",
+      "type": "type",
+      "ask": "We visit cities. (use nous)",
+      "answers": [
+       "Nous visitons des villes"
+      ],
+      "why": "Des villes."
+     },
+     {
+      "id": "hear",
+      "type": "choose",
+      "ask": "Le livre, les livres. Where do you hear the plural?",
+      "options": [
+       "In the -s of the noun",
+       "In the article",
+       "In the verb",
+       "Nowhere"
+      ],
+      "answer": "In the article",
+      "why": "The -s of livres is silent."
+     },
+     {
+      "id": "link",
+      "type": "choose",
+      "ask": "Les amis. What happens to the s of les?",
+      "options": [
+       "It is heard as z and links to amis",
+       "It stays silent",
+       "It is heard as s",
+       "It moves to the end"
+      ],
+      "answer": "It is heard as z and links to amis",
+      "why": "Before a vowel sound the s comes back as z."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: things in general, and de after pas",
+    "how": "Where French keeps the article, and where it becomes de",
+    "ask": 5,
+    "items": [
+     {
+      "id": "coffee",
+      "type": "type",
+      "ask": "I like coffee.",
+      "answers": [
+       "J’aime le café"
+      ],
+      "why": "A thing in general takes le, la or les."
+     },
+     {
+      "id": "music",
+      "type": "type",
+      "ask": "Camille likes music a lot.",
+      "answers": [
+       "Camille aime beaucoup la musique"
+      ],
+      "why": "La musique, and beaucoup right after the verb."
+     },
+     {
+      "id": "museums",
+      "type": "type",
+      "ask": "Do you like museums? (politely)",
+      "answers": [
+       "Vous aimez les musées ?",
+       "Est-ce que vous aimez les musées ?",
+       "Aimez-vous les musées ?"
+      ],
+      "why": "Museums in general: les."
+     },
+     {
+      "id": "job",
+      "type": "type",
+      "ask": "I'm not looking for a job.",
+      "answers": [
+       "Je ne cherche pas de travail"
+      ],
+      "why": "After pas, un becomes de."
+     },
+     {
+      "id": "flat",
+      "type": "type",
+      "ask": "Hugo isn't looking for a flat.",
+      "answers": [
+       "Hugo ne cherche pas d’appartement"
+      ],
+      "why": "De shrinks to d’ before a vowel sound."
+     },
+     {
+      "id": "films",
+      "type": "type",
+      "ask": "We don't watch films. (use nous)",
+      "answers": [
+       "Nous ne regardons pas de films"
+      ],
+      "why": "After pas, des becomes de."
+     },
+     {
+      "id": "cinema",
+      "type": "type",
+      "ask": "I don't like cinema.",
+      "answers": [
+       "Je n’aime pas le cinéma"
+      ],
+      "why": "Le stays after pas."
+     },
+     {
+      "id": "french",
+      "type": "type",
+      "ask": "I study French.",
+      "answers": [
+       "J’étudie le français"
+      ],
+      "why": "A language takes le, except right after parler."
+     },
+     {
+      "id": "parler",
+      "type": "choose",
+      "ask": "Je parle français, j’aime le français. Why is there no le after parle?",
+      "options": [
+       "Parle is negative",
+       "Français is feminine there",
+       "Right after parler a language takes no article",
+       "It is a slip"
+      ],
+      "answer": "Right after parler a language takes no article",
+      "why": "Parler is the one exception."
+     }
+    ]
+   },
+   {
+    "key": "spelling",
+    "part": "spelling",
+    "name": "Accents and the apostrophe",
+    "how": "One word at a time, accents count",
+    "ask": 6,
+    "items": [
+     {
+      "id": "ecole",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "ecole",
+      "answers": [
+       "école"
+      ],
+      "why": "The é is pronounced. The final e has no accent and is silent."
+     },
+     {
+      "id": "cafe",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "cafe",
+      "answers": [
+       "café"
+      ],
+      "why": "Without the accent the e would be silent."
+     },
+     {
+      "id": "musee",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "musee",
+      "answers": [
+       "musée"
+      ],
+      "why": "The first e takes the accent. The second is silent."
+     },
+     {
+      "id": "hotel",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "hotel",
+      "answers": [
+       "hôtel"
+      ],
+      "why": "The circumflex stands where older French had an s."
+     },
+     {
+      "id": "cinema",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "cinema",
+      "answers": [
+       "cinéma"
+      ],
+      "why": "The é is pronounced."
+     },
+     {
+      "id": "voila",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "voila",
+      "answers": [
+       "voilà"
+      ],
+      "why": "The same à as the word for in."
+     },
+     {
+      "id": "livre",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "livre",
+      "answers": [
+       "livre"
+      ],
+      "why": "No accent. The final e is silent."
+     },
+     {
+      "id": "ville",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "ville",
+      "answers": [
+       "ville"
+      ],
+      "why": "No accent."
+     },
+     {
+      "id": "lecole",
+      "type": "type",
+      "ask": "Write it as French does: la école.",
+      "exact": true,
+      "answers": [
+       "l’école"
+      ],
+      "why": "La drops its a before a vowel sound."
+     },
+     {
+      "id": "lhotel",
+      "type": "type",
+      "ask": "Write it as French does: le hôtel.",
+      "exact": true,
+      "answers": [
+       "l’hôtel"
+      ],
+      "why": "The h is silent, so le drops its e."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,6 +1,8 @@
 {
  "absent": [
+  "d’",
   "j’",
+  "l’",
   "n’"
  ],
  "format": 1,
@@ -109,6 +111,50 @@
     }
    }
   },
+  "ami": {
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "friend (one who is affectionately attached to another)"
+    ],
+    "plural": [
+     "amis"
+    ]
+   }
+  },
+  "amie": {
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "friend"
+    ],
+    "plural": [
+     "amies"
+    ]
+   }
+  },
+  "amies": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": []
+   }
+  },
+  "amis": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   }
+  },
   "anglais": {
    "adj": {
     "glosses": [
@@ -125,6 +171,27 @@
     ]
    }
   },
+  "appartement": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "apartment, flat"
+    ],
+    "plural": [
+     "appartements"
+    ]
+   }
+  },
+  "appartements": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   }
+  },
   "aussi": {
    "adv": {
     "glosses": [
@@ -138,6 +205,18 @@
     ]
    }
   },
+  "avec": {
+   "adv": {
+    "glosses": [
+     "too, also"
+    ]
+   },
+   "prep": {
+    "glosses": [
+     "with"
+    ]
+   }
+  },
   "beaucoup": {
    "adv": {
     "glosses": [
@@ -146,11 +225,59 @@
     ]
    }
   },
+  "bonjour": {
+   "intj": {
+    "glosses": [
+     "good day; good afternoon",
+     "goodbye"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "greetings; hello (general salutation)"
+    ],
+    "plural": [
+     "bonjours"
+    ]
+   }
+  },
   "bonsoir": {
    "intj": {
     "glosses": [
      "good evening"
     ]
+   }
+  },
+  "café": {
+   "adj": {
+    "glosses": [
+     "of the colour of coffee"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "coffee (drink)",
+     "coffee colour",
+     "public house",
+     "cafe, coffee shop"
+    ],
+    "plural": [
+     "cafés"
+    ]
+   }
+  },
+  "cafés": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
    }
   },
   "chercher": {
@@ -181,6 +308,65 @@
       "cherche"
      ]
     }
+   }
+  },
+  "cinéma": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "cinema, filmmaking (the art of making films and movies)",
+     "cinema (the film and movie industry)",
+     "cinema (films or movies as a group)",
+     "cinema (movie theatre)"
+    ],
+    "plural": [
+     "cinémas"
+    ]
+   }
+  },
+  "dans": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   },
+   "prep": {
+    "glosses": [
+     "in, inside (enclosed in a physical space, a group, a state)",
+     "to (indicates direction towards certain large subdivisions, see usage notes)",
+     "in, within (a longer period of time)",
+     "during"
+    ]
+   }
+  },
+  "de": {
+   "article": {
+    "glosses": [
+     "Used in the plural with prepositioned adjectives.",
+     "Used in negated sentences with the grammatical object."
+    ]
+   },
+   "noun": {
+    "glosses": []
+   },
+   "prep": {
+    "glosses": [
+     "from (used to indicate origin)",
+     "of (indicates possession, association or relationship)",
+     "of (used to indicate cause)",
+     "of (indicates an amount)"
+    ]
+   }
+  },
+  "des": {
+   "article": {
+    "glosses": []
+   },
+   "contraction": {
+    "glosses": []
    }
   },
   "elle": {
@@ -230,6 +416,27 @@
     ]
    }
   },
+  "film": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "movie, film"
+    ],
+    "plural": [
+     "films"
+    ]
+   }
+  },
+  "films": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   }
+  },
   "français": {
    "adj": {
     "glosses": [
@@ -274,6 +481,28 @@
     }
    }
   },
+  "hôtel": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "mansion, town house, hotel (in the sense of a town house or mansion)",
+     "hotel (modern sense)"
+    ],
+    "plural": [
+     "hôtels"
+    ]
+   }
+  },
+  "hôtels": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   }
+  },
   "ici": {
    "adv": {
     "glosses": [
@@ -305,6 +534,80 @@
     ]
    }
   },
+  "la": {
+   "article": {
+    "glosses": []
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "la, the note 'A'"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "her, it (direct object)"
+    ]
+   }
+  },
+  "le": {
+   "article": {
+    "glosses": [
+     "the (definite article)",
+     "the; my, your, etc.",
+     "a, an, per",
+     "on"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "him, her, it, them",
+     "replaces the argument of a copular verb, especially être; often not translated in English"
+    ]
+   }
+  },
+  "les": {
+   "article": {
+    "glosses": []
+   },
+   "pron": {
+    "glosses": []
+   }
+  },
+  "livre": {
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "book",
+     "pound (unit of weight)",
+     "pound (unit of currency)",
+     "grade (level)"
+    ],
+    "plural": [
+     "livres"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "livres": {
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": []
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
   "mais": {
    "conj": {
     "glosses": [
@@ -316,6 +619,87 @@
      "an expression of surprise, disbelief, or frustration roughly equivalent to the English well, or sometimes yeah, compare Spanish pero"
     ]
    },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   }
+  },
+  "maison": {
+   "adj": {
+    "glosses": [
+     "homemade",
+     "in-house",
+     "first-rate, top-notch"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "house"
+    ],
+    "plural": [
+     "maisons"
+    ]
+   }
+  },
+  "maisons": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": []
+   }
+  },
+  "moi": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "the ego; the me"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "me (first-person singular disjunctive pronoun)",
+     "me (first-person singular object pronoun of imperative verbs)"
+    ]
+   }
+  },
+  "musique": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "music"
+    ],
+    "plural": [
+     "musiques"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "musée": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "museum (a building or institution dedicated to the acquisition, conservation, study, exhibition, and educational interpretation of objects having scientific, historical, cultural or artistic value)"
+    ],
+    "plural": [
+     "musées"
+    ]
+   }
+  },
+  "musées": {
    "noun": {
     "gender": [
      "masculine"
@@ -477,6 +861,43 @@
     ]
    }
   },
+  "regarder": {
+   "verb": {
+    "glosses": [
+     "to look at",
+     "to watch",
+     "to face",
+     "to concern (be associated with)"
+    ],
+    "present": {
+     "1PL": [
+      "regardons"
+     ],
+     "1SG": [
+      "regarde"
+     ],
+     "2PL": [
+      "regardez"
+     ],
+     "2SG": [
+      "regardes"
+     ],
+     "3PL": [
+      "regardent"
+     ],
+     "3SG": [
+      "regarde"
+     ]
+    }
+   }
+  },
+  "souvent": {
+   "adv": {
+    "glosses": [
+     "often"
+    ]
+   }
+  },
   "toi": {
    "pron": {
     "glosses": [
@@ -574,6 +995,88 @@
     ]
    }
   },
+  "une": {
+   "article": {
+    "glosses": []
+   },
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "front page (of a publication)"
+    ],
+    "plural": [
+     "unes"
+    ]
+   },
+   "num": {
+    "glosses": []
+   }
+  },
+  "ville": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "town, city"
+    ],
+    "plural": [
+     "villes"
+    ]
+   }
+  },
+  "villes": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": []
+   }
+  },
+  "visiter": {
+   "verb": {
+    "glosses": [
+     "to visit (a place)"
+    ],
+    "present": {
+     "1PL": [
+      "visitons"
+     ],
+     "1SG": [
+      "visite"
+     ],
+     "2PL": [
+      "visitez"
+     ],
+     "2SG": [
+      "visites"
+     ],
+     "3PL": [
+      "visitent"
+     ],
+     "3SG": [
+      "visite"
+     ]
+    }
+   }
+  },
+  "voilà": {
+   "prep": {
+    "glosses": [
+     "it has been, ago"
+    ]
+   },
+   "verb": {
+    "glosses": [
+     "there (it) is, there (it) comes",
+     "here (it) is, here (it) comes",
+     "that is (introduces something one has said, whereas voici something one is about to)",
+     "expresses something completed; used with pronouns, can serve as a loose copula"
+    ]
+   }
+  },
   "vous": {
    "pron": {
     "glosses": [
@@ -596,6 +1099,27 @@
      "at (said of a particular time)",
      "to (until)"
     ]
+   }
+  },
+  "école": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "school"
+    ],
+    "plural": [
+     "écoles"
+    ]
+   }
+  },
+  "écoles": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": []
    }
   },
   "étudier": {

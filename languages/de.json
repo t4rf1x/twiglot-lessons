@@ -1,0 +1,563 @@
+{
+ "absent": [],
+ "format": 1,
+ "language": "de",
+ "sources": [
+  {
+   "id": "wiktionary",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "title": "English Wiktionary, through the kaikki.org extract",
+   "url": "https://kaikki.org/dictionary/German/"
+  }
+ ],
+ "subjects": {
+  "du": [
+   "2SG"
+  ],
+  "er": [
+   "3SG"
+  ],
+  "es": [
+   "3SG"
+  ],
+  "ich": [
+   "1SG"
+  ],
+  "ihr": [
+   "2PL"
+  ],
+  "sie": [
+   "3SG",
+   "3PL"
+  ],
+  "wer": [
+   "3SG"
+  ],
+  "wir": [
+   "1PL"
+  ]
+ },
+ "words": {
+  "Arbeit": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "toil, regularly performed work, regularly pursued economic activity, labor, job, employment, occupation",
+     "job, task, assignment",
+     "effort, work, human expenditure",
+     "performance, workmanship, work, the result of effort that might consist in a product or performance itself depending on what is owed"
+    ],
+    "plural": [
+     "Arbeiten"
+    ]
+   }
+  },
+  "Berlin": {
+   "name": {
+    "glosses": [
+     "Berlin (the capital and largest city and state of Germany)",
+     "Berlin (federal government of Germany)"
+    ]
+   }
+  },
+  "Deutsch": {
+   "name": {
+    "glosses": [
+     "German (primary language of Germany and several surrounding countries)"
+    ]
+   }
+  },
+  "Emma": {
+   "name": {
+    "glosses": [
+     "a female given name"
+    ]
+   }
+  },
+  "Englisch": {
+   "name": {
+    "glosses": [
+     "English (language)"
+    ]
+   },
+   "noun": {
+    "glosses": [
+     "A children’s game for three or more participants played with one goal. Players try to reduce the goalkeeper’s points by scoring volley goals. Missing the goal makes the respective player the goalkeeper. The first player to forfeit all their points is the loser."
+    ]
+   }
+  },
+  "Jonas": {
+   "name": {
+    "glosses": [
+     "Jonah (prophet)",
+     "a male given name of biblical origin"
+    ]
+   }
+  },
+  "London": {
+   "name": {
+    "glosses": [
+     "London (the capital city of the United Kingdom; the capital city of England, within Greater London)"
+    ]
+   }
+  },
+  "München": {
+   "name": {
+    "glosses": [
+     "Munich (the capital and largest city of Bavaria, Germany)",
+     "a rural district of the Upper Bavaria region, Bavaria, partially surrounding but not including the city of Munich, which nevertheless serves as its administrative seat"
+    ]
+   }
+  },
+  "aber": {
+   "adv": {
+    "glosses": [
+     "rather; quite; unusually; used with adjectives to express a surprising degree, whether this surprise be real or for effect",
+     "nonetheless, nevertheless"
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "but; however; though"
+    ]
+   }
+  },
+  "arbeiten": {
+   "verb": {
+    "glosses": [
+     "to work (to do a specific task by employing physical or mental powers)",
+     "to work, function, run, operate (to be operative, in action)",
+     "to ferment (to react, using fermentation)",
+     "to work, execute (to set into action)"
+    ],
+    "present": {
+     "1PL": [
+      "arbeiten"
+     ],
+     "1SG": [
+      "arbeite"
+     ],
+     "2PL": [
+      "arbeitet"
+     ],
+     "2SG": [
+      "arbeitest"
+     ],
+     "3PL": [
+      "arbeiten"
+     ],
+     "3SG": [
+      "arbeitet"
+     ]
+    }
+   }
+  },
+  "auch": {
+   "adv": {
+    "glosses": [
+     "also, too, as well (in addition to whatever or whoever has previously been listed)",
+     "Used for emphasis.",
+     "even (implying an extreme example in the case mentioned, as compared to the implied reality)",
+     "ever as in whatever, whenever, however, etc."
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "in answering a yes-no question, used to express that the thing asked about covers part of the truth but not all of it; “yes, and more”"
+    ]
+   }
+  },
+  "aus": {
+   "adj": {
+    "glosses": [
+     "over; finished; done; up",
+     "off",
+     "gone, sold out, out of"
+    ]
+   },
+   "adv": {
+    "glosses": [
+     "out",
+     "ago"
+    ]
+   },
+   "prep": {
+    "glosses": [
+     "out of; from (from the inside of something)",
+     "from (a place; see usage notes below)",
+     "of; made of; out of",
+     "for; out of (because of a feeling or inner quality)"
+    ]
+   }
+  },
+  "du": {
+   "pron": {
+    "glosses": [
+     "you (singular familiar), thou"
+    ]
+   }
+  },
+  "er": {
+   "pron": {
+    "glosses": [
+     "he",
+     "it (when the grammatical gender of the object/article/thing/animal etc., being referred to, is masculine (der))",
+     "she (when the grammatical gender of the noun being referred to and designating a female person, is masculine (der))",
+     "Used in reference to a computer or other machine when personifying it; it"
+    ]
+   }
+  },
+  "gern": {
+   "adv": {
+    "glosses": [
+     "willingly; gladly; with pleasure; usually expressed with a verb in English, as in like, enjoy etc.",
+     "much; a lot",
+     "easily; often",
+     "Used to indicate a preference."
+    ]
+   }
+  },
+  "hallo": {
+   "intj": {
+    "glosses": [
+     "hello"
+    ]
+   }
+  },
+  "heute": {
+   "adv": {
+    "glosses": [
+     "today"
+    ]
+   }
+  },
+  "hier": {
+   "adv": {
+    "glosses": [
+     "here; in this place; refers to an environment one is currently in, or to something within reach",
+     "there; right there; in that place; refers to something that is considered nearby, or can be seen and pointed at",
+     "here (within this context)",
+     "used with the definite article or the determiner dieser (“this, that”) to express proximity (“this”)"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "listen, hey; Used for emphasis or to call for attention, often when broaching a new subject, but not as a greeting"
+    ]
+   }
+  },
+  "ich": {
+   "pron": {
+    "glosses": [
+     "I (first person singular nominative (subject) pronoun)"
+    ]
+   }
+  },
+  "ihr": {
+   "det": {
+    "glosses": [
+     "her (possessive)",
+     "its (when the owning object/article/thing/animal etc., referred to, is feminine)",
+     "their"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "you, ye (plural, familiar)"
+    ]
+   }
+  },
+  "in": {
+   "adj": {
+    "glosses": [
+     "in, popular (in fashion)"
+    ]
+   },
+   "contraction": {
+    "glosses": []
+   },
+   "prep": {
+    "glosses": [
+     "[with dative] in, inside, within, at (inside a building)",
+     "[with dative] in (pertaining to)",
+     "[with dative] in, at, by (at the end of or during a period of time)",
+     "[with accusative] into, to (going inside (of))"
+    ]
+   }
+  },
+  "ja": {
+   "adv": {
+    "glosses": [
+     "obviously; certainly; of course; as you know; as is generally known (indicates and emphasises that one is expressing an established fact)",
+     "under any circumstances, for (absolute) certain (often with the implication of pettiness, insecurity or overblown fear regarding the issue one wants certainty on)"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "yes; yea; yeah; aye"
+    ]
+   }
+  },
+  "jetzt": {
+   "adv": {
+    "glosses": [
+     "now (at this moment, right now)",
+     "now, then (expressing a logical or temporal consequence)",
+     "now (unstressed and expletive, used for minor emphasis)"
+    ]
+   }
+  },
+  "kommen": {
+   "verb": {
+    "glosses": [
+     "to come; to arrive",
+     "to come to; to come over (go somewhere so as to join someone else)",
+     "to get; to make it (go somewhere in a way that implies an obstacle or difficulty to be overcome)",
+     "to go to; to be put in (go somewhere in a way that is predetermined or prearranged)"
+    ],
+    "present": {
+     "1PL": [
+      "kommen"
+     ],
+     "1SG": [
+      "komme"
+     ],
+     "2PL": [
+      "kommt"
+     ],
+     "2SG": [
+      "kommst"
+     ],
+     "3PL": [
+      "kommen"
+     ],
+     "3SG": [
+      "kommt"
+     ]
+    }
+   }
+  },
+  "lernen": {
+   "verb": {
+    "glosses": [
+     "to learn, to acquire knowledge",
+     "to study (revise or review materials)",
+     "to train to become something",
+     "to learn (someone) (i.e. to teach)"
+    ],
+    "present": {
+     "1PL": [
+      "lernen"
+     ],
+     "1SG": [
+      "lerne"
+     ],
+     "2PL": [
+      "lernt"
+     ],
+     "2SG": [
+      "lernst"
+     ],
+     "3PL": [
+      "lernen"
+     ],
+     "3SG": [
+      "lernt"
+     ]
+    }
+   }
+  },
+  "nein": {
+   "intj": {
+    "glosses": [
+     "no"
+    ]
+   }
+  },
+  "nicht": {
+   "adv": {
+    "glosses": [
+     "not, non- (negates the meaning of a verb, adjective, or adverb)"
+    ]
+   },
+   "intj": {
+    "glosses": []
+   }
+  },
+  "sie": {
+   "pron": {
+    "glosses": [
+     "she; her",
+     "it (with grammatically feminine antecedents, i.e. those for which the article die is used)",
+     "he (when a grammatically feminine word is used to refer to a person, regardless of their sex)",
+     "they; them"
+    ]
+   }
+  },
+  "suchen": {
+   "verb": {
+    "glosses": [
+     "to search, to look for",
+     "to seek, to strive, to intend, to try"
+    ],
+    "present": {
+     "1PL": [
+      "suchen"
+     ],
+     "1SG": [
+      "suche"
+     ],
+     "2PL": [
+      "sucht"
+     ],
+     "2SG": [
+      "suchst"
+     ],
+     "3PL": [
+      "suchen"
+     ],
+     "3SG": [
+      "sucht"
+     ]
+    }
+   }
+  },
+  "und": {
+   "conj": {
+    "glosses": [
+     "and",
+     "links two nouns, often a person and an activity, in rhetoric questions to express an opposition between them"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "so?, now?, and?"
+    ]
+   }
+  },
+  "verstehen": {
+   "verb": {
+    "glosses": [
+     "to understand",
+     "to understand oneself, to understand each other, to be understood"
+    ],
+    "present": {
+     "1PL": [
+      "verstehen"
+     ],
+     "1SG": [
+      "verstehe"
+     ],
+     "2PL": [
+      "versteht"
+     ],
+     "2SG": [
+      "verstehst"
+     ],
+     "3PL": [
+      "verstehen"
+     ],
+     "3SG": [
+      "versteht"
+     ]
+    }
+   }
+  },
+  "was": {
+   "adv": {
+    "glosses": [
+     "why, what for; often expressing a personal concern about the matter"
+    ]
+   },
+   "det": {
+    "glosses": []
+   },
+   "intj": {
+    "glosses": [
+     "eh?, huh? (tag question)"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "what",
+     "which; referring to the entire preceding clause",
+     "that, which; referring to das, alles, etwas, nichts, and neuter substantival adjectives",
+     "that, which; referring to neuter singular nouns, instead of standard das"
+    ]
+   }
+  },
+  "wer": {
+   "pron": {
+    "glosses": [
+     "who (what person or people)",
+     "what, which (one) (see usage notes)",
+     "whoever, he who, someone who, the person who, anyone who (whatever person or persons)",
+     "somebody, someone; anybody, anyone (an unspecified person)"
+    ]
+   }
+  },
+  "wir": {
+   "pron": {
+    "glosses": [
+     "we"
+    ]
+   }
+  },
+  "wo": {
+   "adv": {
+    "glosses": [
+     "where (at what place)",
+     "where (at or in which place or situation)",
+     "when, that (on which; at which time)",
+     "somewhere (in or to an uncertain or unspecified location)"
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "when"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "who, whom, which, that"
+    ]
+   }
+  },
+  "wohnen": {
+   "verb": {
+    "glosses": [
+     "to live, reside, dwell (to remain or be settled permanently, or for a considerable time)",
+     "to stay (to remain in a place for a definite or short period of time, though typically for more than a few days)"
+    ],
+    "present": {
+     "1PL": [
+      "wohnen"
+     ],
+     "1SG": [
+      "wohne"
+     ],
+     "2PL": [
+      "wohnt"
+     ],
+     "2SG": [
+      "wohnst"
+     ],
+     "3PL": [
+      "wohnen"
+     ],
+     "3SG": [
+      "wohnt"
+     ]
+    }
+   }
+  }
+ },
+ "you": [
+  "2SG",
+  "2PL",
+  "3PL"
+ ]
+}
