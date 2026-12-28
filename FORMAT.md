@@ -13,7 +13,7 @@ A pack is a folder: `pack.json`, one JSON file per lesson, and later its audio. 
 
 ## index.json
 
-Written by the script: each pack's id, language, name, version, path, and the size and SHA-256 of `pack.json`, of every lesson file and of the pack's sounds file.
+Written by the script: each pack's id, language, name, version, path, and the size and SHA-256 of `pack.json`, of every lesson file, of the pack's sounds file, and of each file a further variety has of its own.
 
 ## languages/
 
@@ -28,6 +28,7 @@ One file per language, `languages/es.json`, `languages/fr.json`, `languages/de.j
 - `lessons`: in order, each with `id`, `name`, `title`, `file`, `needs` (the lesson whose test opens it, or null) and `checked` (null until the lesson has been compared with a second source, then `{"against", "by", "on"}`; the app shows which).
 - `planned`: what comes next, by name and title. Shown locked, never loaded.
 - `sounds` (optional): `"sounds.json"`, the file described under "The sounds of a language". It stands before the first lesson and is open at any time.
+- `varieties` (optional): the standard varieties of the language that the pack teaches, where linguists count them as one language with more than one standard, as with the Portuguese of Brazil and of Portugal. See "Varieties of one language".
 - `credits`: one entry per borrowed source, with every field filled: `id`, `title`, `author`, `license`, `license_url`, `url`, `used_for`, `changes`. Any sentence, word, text or drawing taken from it carries `"src": "<id>"`. One item names one source, so a share-alike text and a noncommercial share-alike text are never blended. No-derivatives licenses are refused. No `src` means the item was written for Twiglot.
 
 ## A lesson
@@ -49,6 +50,19 @@ Top level: `id`, `language`, `name`, `title`, `intro`, `can`, `credit`, `slots`,
 - **Practice**: `order`, `choose`, `judge` or `write`. Never scored.
 - **Test**: `pass` (0.8), `texts`, and `parts` with `key`, `part` (what to review), `name`, `how`, `ask` (how many to draw), `items`, and `words` (asked from their meaning). Questions are `type`, `choose` or `hand`. A Mandarin or Japanese answer is a list of tokens. A Spanish answer can hold choices: `[Yo] vivo {aquí|acá}`. `exact` makes accents count. A part with `ask` holds at least three more questions than it asks: a lesson page asks three of them first (Try it), and the test should still have fresh ones.
 - No question, name or `how` may show its own answer. A character is never shown before it has been written or given up.
+
+## Varieties of one language
+
+Some languages have more than one standard: the same language, written and taught a little differently in two countries. A pack teaches them as one track, and the learner chooses which variety to read and hear. The choice changes the lesson's text, the sounds and the voice. It does not change the path or the learner's progress.
+
+`varieties` in `pack.json` lists two or more, each with a `tag` (the pack's language and a region, such as `pt-BR` and `pt-PT`) and a `name` (the place, such as `Brazil`). The first is the variety the pack's own files are written in, and it names no files. Each of the others names the files it has of its own:
+
+- `lessons`: by lesson id, a file named after the pack's lesson file and the tag, as `lesson-1.pt-PT.json` is to `lesson-1.json`. A lesson the variety does not list is read from the pack's own file.
+- `sounds`: `sounds.<tag>.json`, in the format of the pack's sounds file.
+
+A variety's lesson file is a whole lesson in the format below, with one more field, `variety`, holding its tag. It keeps the pack lesson's `id`, `language` and `title`, and its test has the same parts under the same keys, so a part passed in one variety is passed in the other. A question that asks the same thing keeps its id; one that asks something else has an id of its own. The words a lesson may carry from earlier lessons are those of the variety's own path through the pack.
+
+An app that does not know `varieties` shows the pack's own files and is none the worse.
 
 ## The sounds of a language
 

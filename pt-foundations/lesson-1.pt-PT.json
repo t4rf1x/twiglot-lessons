@@ -1,0 +1,3955 @@
+{
+ "id": "pt-1",
+ "language": "pt",
+ "variety": "pt-PT",
+ "name": "Lesson 1",
+ "title": "Small words fuse with the article",
+ "intro": "Portuguese has small words that will not stand alone. Em, in, and de, from, fuse with the article of the noun that follows: em + o is no, de + a is da. So the gender of every noun shows in the little word before it, countries included. Learn four fusions and five verb endings, and you can say who you are and where.",
+ "can": "Say where you are from, where you live and work and what you speak, ask others the same, and say not.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used. The Portuguese is that of Portugal.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "Subject",
+   "about": "Who does it. Eu, tu and nós can be left out."
+  },
+  {
+   "key": "a",
+   "name": "Adverb",
+   "about": "Não or também. Right before the verb."
+  },
+  {
+   "key": "v",
+   "name": "Verb",
+   "about": "The meaning, and on its end the person."
+  },
+  {
+   "key": "p",
+   "name": "Link",
+   "about": "Em or de, fused with o or a where the noun has one."
+  },
+  {
+   "key": "o",
+   "name": "Rest",
+   "about": "The place, or what."
+  }
+ ],
+ "words": {
+  "eu": {
+   "gl": "I",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -o. It can be left out, because no other subject takes that ending."
+  },
+  "tu": {
+   "gl": "you",
+   "cue": "you, to one person",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "The everyday you of Portugal, to family, friends and people your own age. Its verb ends in -as, and it can be left out, because no other subject takes that ending."
+  },
+  "ele": {
+   "gl": "he",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Shares its ending with ela: ele mora."
+  },
+  "ela": {
+   "gl": "she",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Shares its ending with ele: ela mora."
+  },
+  "nós": {
+   "gl": "we",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -amos, and it can be left out."
+  },
+  "vocês": {
+   "gl": "you",
+   "cue": "you, to several people",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "You, to more than one person. It takes the ending of eles: vocês moram."
+  },
+  "eles": {
+   "gl": "they",
+   "pos": "Pronoun",
+   "slot": "s",
+   "alt": [
+    "elas"
+   ],
+   "note": "Their verb ends in -am. A group of women only is elas."
+  },
+  "quem": {
+   "gl": "who",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Takes the ending of ele and ela: quem fala inglês? The final m only makes the e nasal."
+  },
+  "onde": {
+   "gl": "where",
+   "pos": "Question word",
+   "slot": "",
+   "note": "Stands first: onde moras? With de it asks where from: de onde és?"
+  },
+  "morar": {
+   "gl": "live",
+   "cue": "to live (somewhere)",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "forms": [
+    [
+     "mor-o",
+     "live",
+     "eu"
+    ],
+    [
+     "mor-as",
+     "live",
+     "tu"
+    ],
+    [
+     "mor-a",
+     "live",
+     "ele, ela"
+    ],
+    [
+     "mor-amos",
+     "live",
+     "nós"
+    ],
+    [
+     "mor-am",
+     "live",
+     "vocês, eles, elas"
+    ]
+   ],
+   "note": "Living at an address or in a place: eu moro no Porto. The place follows em, fused with its article."
+  },
+  "falar": {
+   "gl": "speak",
+   "cue": "to speak",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "forms": [
+    [
+     "fal-o",
+     "speak",
+     "eu"
+    ],
+    [
+     "fal-as",
+     "speak",
+     "tu"
+    ],
+    [
+     "fal-a",
+     "speak",
+     "ele, ela"
+    ],
+    [
+     "fal-amos",
+     "speak",
+     "nós"
+    ],
+    [
+     "fal-am",
+     "speak",
+     "vocês, eles, elas"
+    ]
+   ],
+   "note": "A language follows with nothing in between: eu falo português."
+  },
+  "trabalhar": {
+   "gl": "work",
+   "cue": "to work",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "forms": [
+    [
+     "trabalh-o",
+     "work",
+     "eu"
+    ],
+    [
+     "trabalh-as",
+     "work",
+     "tu"
+    ],
+    [
+     "trabalh-a",
+     "work",
+     "ele, ela"
+    ],
+    [
+     "trabalh-amos",
+     "work",
+     "nós"
+    ],
+    [
+     "trabalh-am",
+     "work",
+     "vocês, eles, elas"
+    ]
+   ],
+   "note": "Lh is the lli of million. Eu trabalho is also the noun: o trabalho, work."
+  },
+  "ser": {
+   "gl": "be",
+   "cue": "to be (who you are, where you are from)",
+   "pos": "Verb, irregular",
+   "slot": "v",
+   "forms": [
+    [
+     "s-ou",
+     "am",
+     "eu"
+    ],
+    [
+     "-és",
+     "are",
+     "tu"
+    ],
+    [
+     "-é",
+     "is",
+     "ele, ela"
+    ],
+    [
+     "s-omos",
+     "are",
+     "nós"
+    ],
+    [
+     "s-ão",
+     "are",
+     "vocês, eles, elas"
+    ]
+   ],
+   "note": "Goes its own way: sou, és, é, somos, são. With de it says where someone is from. Portuguese has a second verb to be, estar, which lesson 2 takes up."
+  },
+  "não": {
+   "gl": "not",
+   "cue": "not, and no",
+   "pos": "Negative",
+   "slot": "a",
+   "note": "Right before the verb: eu não falo. It is also the answer no, so não, não falo says it twice."
+  },
+  "também": {
+   "gl": "also",
+   "cue": "also, too",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Before the verb: eu também falo inglês. With eu alone it is me too: eu também."
+  },
+  "sim": {
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "The answer yes. Portugal more often answers by repeating the verb: falas inglês? Falo."
+  },
+  "e": {
+   "gl": "and",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Sounds like ee. It also opens a follow-up question: e tu?"
+  },
+  "mas": {
+   "gl": "but",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two sentences: mas eu trabalho no Porto."
+  },
+  "aqui": {
+   "gl": "here",
+   "pos": "Adverb of place",
+   "slot": "o",
+   "note": "Stressed on the last syllable. No em before it: eu moro aqui."
+  },
+  "em": {
+   "gl": "in",
+   "cue": "in, at (on its own)",
+   "pos": "Preposition",
+   "slot": "p",
+   "note": "In or at a place. It fuses with the article of the next noun: em + o is no, em + a is na. Before a noun with no article it stays em: em Portugal."
+  },
+  "de": {
+   "gl": "from",
+   "cue": "from, of (on its own)",
+   "pos": "Preposition",
+   "slot": "p",
+   "note": "From, and of. It fuses with the article: de + o is do, de + a is da. Before a noun with no article it stays de: de Portugal."
+  },
+  "no": {
+   "gl": "in-the",
+   "cue": "in the, before an o word",
+   "pos": "Em + o",
+   "slot": "p",
+   "note": "Em and o, fused. The two are never written apart: no Brasil, no centro."
+  },
+  "na": {
+   "gl": "in-the",
+   "cue": "in the, before an a word",
+   "pos": "Em + a",
+   "slot": "p",
+   "note": "Em and a, fused: na Suíça, na praia."
+  },
+  "do": {
+   "gl": "from-the",
+   "cue": "from the, before an o word",
+   "pos": "De + o",
+   "slot": "p",
+   "note": "De and o, fused: do Brasil, do Porto."
+  },
+  "da": {
+   "gl": "from-the",
+   "cue": "from the, before an a word",
+   "pos": "De + a",
+   "slot": "p",
+   "note": "De and a, fused: da Suíça, da praia."
+  },
+  "o": {
+   "gl": "the",
+   "cue": "the, before an o word",
+   "pos": "Article, masculine",
+   "slot": "s",
+   "note": "The, before a masculine noun: o centro, o Brasil. Sounds like oo."
+  },
+  "a": {
+   "gl": "the",
+   "cue": "the, before an a word",
+   "pos": "Article, feminine",
+   "slot": "s",
+   "note": "The, before a feminine noun: a praia, a Suíça."
+  },
+  "praia": {
+   "gl": "beach",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "An a word, as most nouns in -a are: a praia, na praia."
+  },
+  "centro": {
+   "gl": "centre",
+   "cue": "centre, downtown",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "An o word, as most nouns in -o are: o centro, no centro. The middle of a city."
+  },
+  "Brasil": {
+   "gl": "Brazil",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "An o word: o Brasil, no Brasil, do Brasil. The final l is a dark l, as in English full, and the stress is on sil."
+  },
+  "Suíça": {
+   "gl": "Switzerland",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "An a word: a Suíça, na Suíça, da Suíça. Ç is always s, and the accent keeps the i apart from the u."
+  },
+  "Portugal": {
+   "gl": "Portugal",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "One of the few countries with no article, so nothing fuses: em Portugal, de Portugal."
+  },
+  "Porto": {
+   "gl": "Porto",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "Cities take no article, but this one keeps one, because porto means port: o Porto, no Porto, do Porto."
+  },
+  "Lisboa": {
+   "gl": "Lisbon",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "No article, like most cities: em Lisboa, de Lisboa. The s before the b sounds like the s of measure."
+  },
+  "português": {
+   "gl": "Portuguese",
+   "cue": "Portuguese, the language",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "No capital letter on a language. The accent marks the stress, on the last syllable."
+  },
+  "inglês": {
+   "gl": "English",
+   "cue": "English, the language",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "No capital letter. The accent marks the stress, on the last syllable."
+  },
+  "olá": {
+   "gl": "hello",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Hello, to anyone. The accent puts the stress on the last syllable."
+  },
+  "tudo bem": {
+   "gl": "all-well",
+   "cue": "all well? (how are you, and its answer)",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Word for word: all well. As a question it is how are you, and the same two words answer it."
+  },
+  "Ana": {
+   "gl": "Ana",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the ending of ele and ela: Ana mora."
+  },
+  "Lucas": {
+   "gl": "Lucas",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the ending of ele and ela: Lucas trabalha."
+  }
+ },
+ "dialogue": {
+  "title": "De onde és?",
+  "scene": "The kitchen of a shared flat in Porto. Lucas has just moved in. Ana has lived there for a year.",
+  "lines": [
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "x": [
+       "Olá"
+      ],
+      "end": "!",
+      "en": "Hello!"
+     },
+     {
+      "x": [
+       "Tudo bem"
+      ],
+      "end": "?",
+      "en": "All well?"
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "x": [
+       "Tudo bem"
+      ],
+      "end": ".",
+      "en": "All well."
+     },
+     {
+      "v": [
+       "És"
+      ],
+      "p": [
+       "do"
+      ],
+      "o": [
+       "Porto"
+      ],
+      "end": "?",
+      "en": "Are you from Porto?"
+     }
+    ]
+   },
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "c": [
+       "Não,"
+      ],
+      "a": [
+       "não"
+      ],
+      "v": [
+       "sou"
+      ],
+      "p": [
+       "do"
+      ],
+      "o": [
+       "Porto"
+      ],
+      "end": ".",
+      "en": "No, I am not from Porto."
+     },
+     {
+      "v": [
+       "Sou"
+      ],
+      "p": [
+       "de"
+      ],
+      "o": [
+       "Lisboa"
+      ],
+      "end": ".",
+      "en": "I am from Lisbon."
+     },
+     {
+      "x": [
+       "E",
+       "tu"
+      ],
+      "end": "?",
+      "en": "And you?"
+     },
+     {
+      "c": [
+       "De",
+       "onde"
+      ],
+      "v": [
+       "és"
+      ],
+      "end": "?",
+      "en": "Where are you from?"
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "v": [
+       "Sou"
+      ],
+      "p": [
+       "da"
+      ],
+      "o": [
+       "Suíça"
+      ],
+      "end": ".",
+      "en": "I am from Switzerland."
+     },
+     {
+      "c": [
+       "Mas"
+      ],
+      "v": [
+       "moro"
+      ],
+      "o": [
+       "aqui"
+      ],
+      "end": ".",
+      "en": "But I live here."
+     }
+    ]
+   },
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "x": [
+       "Da",
+       "Suíça"
+      ],
+      "end": "!",
+      "en": "From Switzerland!"
+     },
+     {
+      "c": [
+       "E"
+      ],
+      "v": [
+       "trabalhas"
+      ],
+      "p": [
+       "no"
+      ],
+      "o": [
+       "Porto"
+      ],
+      "end": "?",
+      "en": "And do you work in Porto?"
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "v": [
+       "Trabalho"
+      ],
+      "end": ".",
+      "en": "I do. (I work.)"
+     },
+     {
+      "v": [
+       "Trabalho"
+      ],
+      "p": [
+       "no"
+      ],
+      "o": [
+       "centro"
+      ],
+      "end": ".",
+      "en": "I work in the centre."
+     }
+    ]
+   },
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "v": [
+       "Falas"
+      ],
+      "o": [
+       "inglês"
+      ],
+      "end": "?",
+      "en": "Do you speak English?"
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "v": [
+       "Falo"
+      ],
+      "end": ".",
+      "en": "I do. (I speak.)"
+     },
+     {
+      "c": [
+       "Mas",
+       "aqui"
+      ],
+      "v": [
+       "falo"
+      ],
+      "o": [
+       "português"
+      ],
+      "end": "!",
+      "en": "But here I speak Portuguese!"
+     }
+    ]
+   },
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "s": [
+       "Eu"
+      ],
+      "a": [
+       "também"
+      ],
+      "v": [
+       "falo"
+      ],
+      "o": [
+       "português"
+      ],
+      "end": "!",
+      "en": "I speak Portuguese too!"
+     }
+    ]
+   }
+  ]
+ },
+ "talks": [
+  {
+   "title": "Falas inglês?",
+   "scene": "The same kitchen, a few days later. Lucas has an email in English that he cannot read.",
+   "lines": [
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "x": [
+        "Olá,",
+        "Ana"
+       ],
+       "end": "!",
+       "en": "Hello, Ana!"
+      },
+      {
+       "v": [
+        "Falas"
+       ],
+       "o": [
+        "inglês"
+       ],
+       "end": "?",
+       "en": "Do you speak English?"
+      }
+     ],
+     "also": [
+      "Olá, Ana! [tu] Falas inglês?"
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "v": [
+        "Falo"
+       ],
+       "end": ".",
+       "en": "I do."
+      },
+      {
+       "v": [
+        "Falo"
+       ],
+       "o": [
+        "inglês",
+        "e",
+        "português"
+       ],
+       "end": ".",
+       "en": "I speak English and Portuguese."
+      },
+      {
+       "x": [
+        "E",
+        "tu"
+       ],
+       "end": "?",
+       "en": "And you?"
+      }
+     ],
+     "also": [
+      "[eu] Falo. [eu] Falo inglês e português. E tu?"
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "a": [
+        "Não"
+       ],
+       "v": [
+        "falo"
+       ],
+       "o": [
+        "inglês"
+       ],
+       "end": ".",
+       "en": "I don't speak English."
+      },
+      {
+       "c": [
+        "Onde"
+       ],
+       "v": [
+        "trabalhas"
+       ],
+       "end": "?",
+       "en": "Where do you work?"
+      },
+      {
+       "x": [
+        "Na",
+        "praia"
+       ],
+       "end": "?",
+       "en": "At the beach?"
+      }
+     ],
+     "also": [
+      "[eu] Não falo inglês. Onde [tu] trabalhas? Na praia?"
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "c": [
+        "Não,"
+       ],
+       "a": [
+        "não"
+       ],
+       "v": [
+        "trabalho"
+       ],
+       "p": [
+        "na"
+       ],
+       "o": [
+        "praia"
+       ],
+       "end": "!",
+       "en": "No, I don't work at the beach!"
+      },
+      {
+       "v": [
+        "Trabalho"
+       ],
+       "p": [
+        "no"
+       ],
+       "o": [
+        "centro"
+       ],
+       "end": ".",
+       "en": "I work in the centre."
+      }
+     ],
+     "also": [
+      "Não, [eu] não trabalho na praia! [eu] Trabalho no centro."
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "s": [
+        "Eu"
+       ],
+       "a": [
+        "também"
+       ],
+       "v": [
+        "trabalho"
+       ],
+       "p": [
+        "no"
+       ],
+       "o": [
+        "centro"
+       ],
+       "end": ".",
+       "en": "I work in the centre too."
+      },
+      {
+       "c": [
+        "Mas"
+       ],
+       "v": [
+        "moro"
+       ],
+       "o": [
+        "aqui"
+       ],
+       "end": ".",
+       "en": "But I live here."
+      }
+     ],
+     "also": [
+      "[Eu] também trabalho no centro. Mas [eu] moro aqui."
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "v": [
+        "És"
+       ],
+       "p": [
+        "do"
+       ],
+       "o": [
+        "Porto"
+       ],
+       "end": "?",
+       "en": "Are you from Porto?"
+      }
+     ],
+     "also": [
+      "[tu] És do Porto?"
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "c": [
+        "Não,"
+       ],
+       "v": [
+        "sou"
+       ],
+       "p": [
+        "de"
+       ],
+       "o": [
+        "Lisboa"
+       ],
+       "end": ".",
+       "en": "No, I am from Lisbon."
+      },
+      {
+       "c": [
+        "E",
+        "tu,"
+       ],
+       "v": [
+        "és"
+       ],
+       "p": [
+        "de"
+       ],
+       "o": [
+        "Portugal"
+       ],
+       "end": "?",
+       "en": "And are you from Portugal?"
+      }
+     ],
+     "also": [
+      "Não, [eu] sou de Lisboa. E tu, [tu] és de Portugal?"
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "c": [
+        "Não,"
+       ],
+       "v": [
+        "sou"
+       ],
+       "p": [
+        "da"
+       ],
+       "o": [
+        "Suíça"
+       ],
+       "end": ".",
+       "en": "No, I am from Switzerland."
+      },
+      {
+       "c": [
+        "Mas"
+       ],
+       "v": [
+        "falo"
+       ],
+       "o": [
+        "português"
+       ],
+       "end": "!",
+       "en": "But I speak Portuguese!"
+      }
+     ],
+     "also": [
+      "Não, [eu] sou da Suíça. Mas [eu] falo português!"
+     ]
+    }
+   ]
+  }
+ ],
+ "idea": [
+  {
+   "s": [
+    "Eu"
+   ],
+   "v": [
+    "moro"
+   ],
+   "p": [
+    "no"
+   ],
+   "o": [
+    "Brasil"
+   ],
+   "end": ".",
+   "en": "I live in Brazil.",
+   "hl": "p"
+  },
+  {
+   "s": [
+    "Ela"
+   ],
+   "v": [
+    "mora/lives"
+   ],
+   "p": [
+    "na"
+   ],
+   "o": [
+    "Suíça"
+   ],
+   "end": ".",
+   "en": "She lives in Switzerland.",
+   "hl": "p"
+  },
+  {
+   "s": [
+    "Eu"
+   ],
+   "v": [
+    "sou"
+   ],
+   "p": [
+    "do"
+   ],
+   "o": [
+    "Brasil"
+   ],
+   "end": ".",
+   "en": "I am from Brazil.",
+   "hl": "p"
+  },
+  {
+   "s": [
+    "Ela"
+   ],
+   "v": [
+    "é"
+   ],
+   "p": [
+    "da"
+   ],
+   "o": [
+    "Suíça"
+   ],
+   "end": ".",
+   "en": "She is from Switzerland.",
+   "hl": "p"
+  },
+  {
+   "s": [
+    "Nós"
+   ],
+   "v": [
+    "moramos"
+   ],
+   "p": [
+    "em"
+   ],
+   "o": [
+    "Portugal"
+   ],
+   "end": ".",
+   "en": "We live in Portugal.",
+   "hl": "p"
+  }
+ ],
+ "builder": {
+  "title": "Build one",
+  "about": "Change the place and watch the little word before it. Then change the verb: morar brings em, and ser brings de.",
+  "controls": [
+   {
+    "key": "who",
+    "pick": [
+     "eu",
+     "ela",
+     "nós",
+     "eles"
+    ]
+   },
+   {
+    "key": "verb",
+    "pick": [
+     "morar",
+     "ser"
+    ]
+   },
+   {
+    "key": "place",
+    "pick": [
+     "Brasil",
+     "Suíça",
+     "Portugal"
+    ]
+   },
+   {
+    "key": "neg",
+    "switch": "não"
+   }
+  ],
+  "start": {
+   "who": "eu",
+   "verb": "morar",
+   "place": "Brasil",
+   "neg": "0"
+  },
+  "say": [
+   {
+    "when": {
+     "place": "Portugal"
+    },
+    "text": "Portugal has no article, so there is nothing to fuse with: em and de stay as they are."
+   },
+   {
+    "when": {
+     "verb": "morar",
+     "place": "Brasil"
+    },
+    "text": "Em + o = no. Brasil is an o word."
+   },
+   {
+    "when": {
+     "verb": "morar",
+     "place": "Suíça"
+    },
+    "text": "Em + a = na. Suíça is an a word."
+   },
+   {
+    "when": {
+     "verb": "ser",
+     "place": "Brasil"
+    },
+    "text": "De + o = do. Brasil is an o word."
+   },
+   {
+    "when": {
+     "verb": "ser",
+     "place": "Suíça"
+    },
+    "text": "De + a = da. Suíça is an a word."
+   },
+   {
+    "when": {},
+    "text": "The little word before the place carries its article."
+   }
+  ],
+  "rows": {
+   "eu|morar|Brasil|0": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "moro"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "I live in Brazil.",
+    "hl": "p"
+   },
+   "eu|morar|Brasil|1": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "moro"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "I do not live in Brazil.",
+    "hl": "p"
+   },
+   "eu|morar|Suíça|0": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "moro"
+    ],
+    "p": [
+     "na"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "I live in Switzerland.",
+    "hl": "p"
+   },
+   "eu|morar|Suíça|1": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "moro"
+    ],
+    "p": [
+     "na"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "I do not live in Switzerland.",
+    "hl": "p"
+   },
+   "eu|morar|Portugal|0": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "moro"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": ".",
+    "en": "I live in Portugal.",
+    "hl": "p"
+   },
+   "eu|morar|Portugal|1": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "moro"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "I do not live in Portugal.",
+    "hl": "p"
+   },
+   "eu|ser|Brasil|0": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "sou"
+    ],
+    "p": [
+     "do"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "I am from Brazil.",
+    "hl": "p"
+   },
+   "eu|ser|Brasil|1": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "sou"
+    ],
+    "p": [
+     "do"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "I am not from Brazil.",
+    "hl": "p"
+   },
+   "eu|ser|Suíça|0": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "sou"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "I am from Switzerland.",
+    "hl": "p"
+   },
+   "eu|ser|Suíça|1": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "sou"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "I am not from Switzerland.",
+    "hl": "p"
+   },
+   "eu|ser|Portugal|0": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "sou"
+    ],
+    "p": [
+     "de"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": ".",
+    "en": "I am from Portugal.",
+    "hl": "p"
+   },
+   "eu|ser|Portugal|1": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "sou"
+    ],
+    "p": [
+     "de"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "I am not from Portugal.",
+    "hl": "p"
+   },
+   "ela|morar|Brasil|0": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "mora/lives"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "She lives in Brazil.",
+    "hl": "p"
+   },
+   "ela|morar|Brasil|1": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "mora/lives"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "She does not live in Brazil.",
+    "hl": "p"
+   },
+   "ela|morar|Suíça|0": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "mora/lives"
+    ],
+    "p": [
+     "na"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "She lives in Switzerland.",
+    "hl": "p"
+   },
+   "ela|morar|Suíça|1": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "mora/lives"
+    ],
+    "p": [
+     "na"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "She does not live in Switzerland.",
+    "hl": "p"
+   },
+   "ela|morar|Portugal|0": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "mora/lives"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": ".",
+    "en": "She lives in Portugal.",
+    "hl": "p"
+   },
+   "ela|morar|Portugal|1": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "mora/lives"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "She does not live in Portugal.",
+    "hl": "p"
+   },
+   "ela|ser|Brasil|0": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "é"
+    ],
+    "p": [
+     "do"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "She is from Brazil.",
+    "hl": "p"
+   },
+   "ela|ser|Brasil|1": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "é"
+    ],
+    "p": [
+     "do"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "She is not from Brazil.",
+    "hl": "p"
+   },
+   "ela|ser|Suíça|0": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "é"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "She is from Switzerland.",
+    "hl": "p"
+   },
+   "ela|ser|Suíça|1": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "é"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "She is not from Switzerland.",
+    "hl": "p"
+   },
+   "ela|ser|Portugal|0": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "é"
+    ],
+    "p": [
+     "de"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": ".",
+    "en": "She is from Portugal.",
+    "hl": "p"
+   },
+   "ela|ser|Portugal|1": {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "é"
+    ],
+    "p": [
+     "de"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "She is not from Portugal.",
+    "hl": "p"
+   },
+   "nós|morar|Brasil|0": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "moramos"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "We live in Brazil.",
+    "hl": "p"
+   },
+   "nós|morar|Brasil|1": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "moramos"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "We do not live in Brazil.",
+    "hl": "p"
+   },
+   "nós|morar|Suíça|0": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "moramos"
+    ],
+    "p": [
+     "na"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "We live in Switzerland.",
+    "hl": "p"
+   },
+   "nós|morar|Suíça|1": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "moramos"
+    ],
+    "p": [
+     "na"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "We do not live in Switzerland.",
+    "hl": "p"
+   },
+   "nós|morar|Portugal|0": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "moramos"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": ".",
+    "en": "We live in Portugal.",
+    "hl": "p"
+   },
+   "nós|morar|Portugal|1": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "moramos"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "We do not live in Portugal.",
+    "hl": "p"
+   },
+   "nós|ser|Brasil|0": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "somos"
+    ],
+    "p": [
+     "do"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "We are from Brazil.",
+    "hl": "p"
+   },
+   "nós|ser|Brasil|1": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "somos"
+    ],
+    "p": [
+     "do"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "We are not from Brazil.",
+    "hl": "p"
+   },
+   "nós|ser|Suíça|0": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "somos"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "We are from Switzerland.",
+    "hl": "p"
+   },
+   "nós|ser|Suíça|1": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "somos"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "We are not from Switzerland.",
+    "hl": "p"
+   },
+   "nós|ser|Portugal|0": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "somos"
+    ],
+    "p": [
+     "de"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": ".",
+    "en": "We are from Portugal.",
+    "hl": "p"
+   },
+   "nós|ser|Portugal|1": {
+    "s": [
+     "Nós"
+    ],
+    "v": [
+     "somos"
+    ],
+    "p": [
+     "de"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "We are not from Portugal.",
+    "hl": "p"
+   },
+   "eles|morar|Brasil|0": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "moram"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "They live in Brazil.",
+    "hl": "p"
+   },
+   "eles|morar|Brasil|1": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "moram"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "They do not live in Brazil.",
+    "hl": "p"
+   },
+   "eles|morar|Suíça|0": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "moram"
+    ],
+    "p": [
+     "na"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "They live in Switzerland.",
+    "hl": "p"
+   },
+   "eles|morar|Suíça|1": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "moram"
+    ],
+    "p": [
+     "na"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "They do not live in Switzerland.",
+    "hl": "p"
+   },
+   "eles|morar|Portugal|0": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "moram"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": ".",
+    "en": "They live in Portugal.",
+    "hl": "p"
+   },
+   "eles|morar|Portugal|1": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "moram"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "They do not live in Portugal.",
+    "hl": "p"
+   },
+   "eles|ser|Brasil|0": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "são"
+    ],
+    "p": [
+     "do"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "They are from Brazil.",
+    "hl": "p"
+   },
+   "eles|ser|Brasil|1": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "são"
+    ],
+    "p": [
+     "do"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "They are not from Brazil.",
+    "hl": "p"
+   },
+   "eles|ser|Suíça|0": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "são"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "They are from Switzerland.",
+    "hl": "p"
+   },
+   "eles|ser|Suíça|1": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "são"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "They are not from Switzerland.",
+    "hl": "p"
+   },
+   "eles|ser|Portugal|0": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "são"
+    ],
+    "p": [
+     "de"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": ".",
+    "en": "They are from Portugal.",
+    "hl": "p"
+   },
+   "eles|ser|Portugal|1": {
+    "s": [
+     "Eles"
+    ],
+    "v": [
+     "são"
+    ],
+    "p": [
+     "de"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "a": [
+     "não"
+    ],
+    "end": ".",
+    "en": "They are not from Portugal.",
+    "hl": "p"
+   }
+  }
+ },
+ "grammar": [
+  {
+   "title": "Five endings, and tu has its own",
+   "idea": [
+    "Take -ar off a verb and the stem is left: mor- is about living. An ending goes back on for the person: -o for eu, -as for tu, -a for ele and ela, -amos for nós, -am for eles.",
+    "Tu is the everyday you of Portugal, to family, friends and people your own age. You to several people is vocês, with the ending of eles."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Eu"
+     ],
+     "v": [
+      "moro"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "I live here."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "moras"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "You live here."
+    },
+    {
+     "s": [
+      "Ela"
+     ],
+     "v": [
+      "mora/lives"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "She lives here."
+    },
+    {
+     "s": [
+      "Nós"
+     ],
+     "v": [
+      "moramos"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "We live here."
+    },
+    {
+     "s": [
+      "Vocês"
+     ],
+     "v": [
+      "moram"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "You live here. (several people)"
+    },
+    {
+     "s": [
+      "Eles"
+     ],
+     "v": [
+      "moram"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "They live here."
+    },
+    {
+     "v": [
+      "Falas"
+     ],
+     "o": [
+      "português"
+     ],
+     "end": "?",
+     "en": "Do you speak Portuguese?"
+    },
+    {
+     "s": [
+      "Ana"
+     ],
+     "v": [
+      "é"
+     ],
+     "p": [
+      "da"
+     ],
+     "o": [
+      "Suíça"
+     ],
+     "end": ".",
+     "en": "Ana is from Switzerland."
+    }
+   ],
+   "table": {
+    "title": "Five endings, and a verb that goes its own way",
+    "head": [
+     "",
+     "morar",
+     "falar",
+     "ser"
+    ],
+    "rows": [
+     [
+      "eu",
+      "mor-o",
+      "fal-o",
+      "sou"
+     ],
+     [
+      "tu",
+      "mor-as",
+      "fal-as",
+      "és"
+     ],
+     [
+      "ele, ela",
+      "mor-a",
+      "fal-a",
+      "é"
+     ],
+     [
+      "nós",
+      "mor-amos",
+      "fal-amos",
+      "somos"
+     ],
+     [
+      "vocês, eles, elas",
+      "mor-am",
+      "fal-am",
+      "são"
+     ]
+    ],
+    "note": "Ser, to be, keeps none of the pattern. It is the most used verb of the language, so its five forms are worth knowing by heart."
+   },
+   "notice": "Eu, tu and nós can be left out, because nothing else takes -o, -as or -amos: falas português? To someone older, or someone you do not know, Portugal avoids tu. It uses the form of ele and ela with no pronoun, or with o senhor and a senhora: fala inglês? Portuguese has one present where English has two: eu moro is I live, and often I am living.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Tu mora aqui.",
+     "why": "Tu takes -as: tu moras."
+    },
+    {
+     "mark": "*",
+     "text": "Eles mora aqui.",
+     "why": "Eles takes -am: eles moram."
+    },
+    {
+     "mark": "?",
+     "text": "Você mora aqui.",
+     "why": "Correct, with the ending of ele and ela. Você is the everyday you of Brazil. In Portugal it keeps a distance, and between friends it can sound cold."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I live, she lives",
+     "One ending is left."
+    ],
+    [
+     "Portuguese",
+     "moro, moras, mora, moramos, moram",
+     "Five endings, each its own."
+    ],
+    [
+     "Spanish",
+     "vivo, vives, vive, vivimos, viven",
+     "The same five."
+    ],
+    [
+     "French",
+     "j’habite, tu habites, il habite",
+     "Three spellings, one sound."
+    ]
+   ]
+  },
+  {
+   "title": "Every noun is an o word or an a word",
+   "idea": [
+    "Portuguese nouns come in two kinds, called masculine and feminine. The word for the shows which: o centro, a praia. Most nouns in -o are o words, and most in -a are a words.",
+    "Countries are nouns too, and most take their article: o Brasil, a Suíça. A few do not, Portugal among them. Cities take none, with rare exceptions like o Porto."
+   ],
+   "focus": "s",
+   "examples": [
+    {
+     "s": [
+      "O",
+      "centro"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "The centre is here."
+    },
+    {
+     "s": [
+      "A",
+      "praia"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "The beach is here."
+    }
+   ],
+   "table": {
+    "title": "With o, with a, with nothing",
+    "head": [
+     "o",
+     "a",
+     "no article"
+    ],
+    "rows": [
+     [
+      "o Brasil",
+      "a Suíça",
+      "Portugal"
+     ],
+     [
+      "o Porto",
+      "a praia",
+      "Lisboa"
+     ],
+     [
+      "o centro",
+      "",
+      ""
+     ]
+    ],
+    "note": "The article is part of the place's name in a sentence: o Brasil é aqui. A dictionary lists it as m or f after the noun."
+   },
+   "notice": "The gender is a fact about the word, not about the thing. Learn each noun with its article, as one piece: a praia, not praia. The next point shows why it matters at once. After em and de, Portugal also drops the article of a handful of countries, France and Spain among them: em França, de Espanha. They are learned one by one.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "A centro é aqui.",
+     "why": "Centro is an o word: o centro."
+    },
+    {
+     "mark": "*",
+     "text": "O Portugal é aqui.",
+     "why": "Portugal takes no article: Portugal é aqui."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "the",
+     "One word for every noun."
+    ],
+    [
+     "Portuguese",
+     "o, a",
+     "Two, and most countries take one."
+    ],
+    [
+     "Spanish",
+     "el, la",
+     "Two, but countries mostly go without."
+    ],
+    [
+     "French",
+     "le, la, l’",
+     "Two, and countries take one: la France."
+    ]
+   ]
+  },
+  {
+   "title": "Em and de fuse with the article",
+   "idea": [
+    "Em is in, and de is from. Before a noun with an article they do not stand alone. They fuse with it into one short word: em + o is no, em + a is na, de + o is do, de + a is da.",
+    "The fusion is not a choice. Em o Brasil is never written or said. Where the noun has no article, there is nothing to fuse with, and em and de stay as they are."
+   ],
+   "focus": "p",
+   "examples": [
+    {
+     "s": [
+      "Eu"
+     ],
+     "v": [
+      "moro"
+     ],
+     "p": [
+      "no"
+     ],
+     "o": [
+      "Brasil"
+     ],
+     "end": ".",
+     "en": "I live in Brazil."
+    },
+    {
+     "s": [
+      "Ela"
+     ],
+     "v": [
+      "mora/lives"
+     ],
+     "p": [
+      "na"
+     ],
+     "o": [
+      "Suíça"
+     ],
+     "end": ".",
+     "en": "She lives in Switzerland."
+    },
+    {
+     "s": [
+      "Nós"
+     ],
+     "v": [
+      "somos"
+     ],
+     "p": [
+      "do"
+     ],
+     "o": [
+      "Brasil"
+     ],
+     "end": ".",
+     "en": "We are from Brazil."
+    },
+    {
+     "s": [
+      "Ele"
+     ],
+     "v": [
+      "é"
+     ],
+     "p": [
+      "da"
+     ],
+     "o": [
+      "Suíça"
+     ],
+     "end": ".",
+     "en": "He is from Switzerland."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "trabalhas"
+     ],
+     "p": [
+      "no"
+     ],
+     "o": [
+      "centro"
+     ],
+     "end": ".",
+     "en": "You work in the centre."
+    },
+    {
+     "s": [
+      "Eles"
+     ],
+     "v": [
+      "moram"
+     ],
+     "p": [
+      "em"
+     ],
+     "o": [
+      "Portugal"
+     ],
+     "end": ".",
+     "en": "They live in Portugal."
+    },
+    {
+     "s": [
+      "Eu"
+     ],
+     "v": [
+      "sou"
+     ],
+     "p": [
+      "de"
+     ],
+     "o": [
+      "Lisboa"
+     ],
+     "end": ".",
+     "en": "I am from Lisbon."
+    }
+   ],
+   "table": {
+    "title": "Four fusions",
+    "head": [
+     "",
+     "+ o",
+     "+ a",
+     "no article"
+    ],
+    "rows": [
+     [
+      "em",
+      "no",
+      "na",
+      "em"
+     ],
+     [
+      "de",
+      "do",
+      "da",
+      "de"
+     ]
+    ],
+    "note": "The last letter of the fused word is the article itself, so it still shows the gender of the noun."
+   },
+   "notice": "This is where gender earns its keep from the first day: you cannot say where you live without knowing whether the place is an o word or an a word. No, in the, has nothing to do with the English no, which is não.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Eu moro em o Brasil.",
+     "why": "Em and o always fuse: no Brasil."
+    },
+    {
+     "mark": "*",
+     "text": "Ela é de a Suíça.",
+     "why": "De and a always fuse: da Suíça."
+    },
+    {
+     "mark": "*",
+     "text": "Eu moro no Portugal.",
+     "why": "Portugal has no article, so there is no o to fuse with: em Portugal."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "in the, from the",
+     "Two words, always."
+    ],
+    [
+     "Portuguese",
+     "no, na, do, da",
+     "One word, always."
+    ],
+    [
+     "Spanish",
+     "del, but en el, de la",
+     "Fuses only de and a with el."
+    ],
+    [
+     "French",
+     "du, but de la, dans le",
+     "Fuses de and à with le and les."
+    ]
+   ]
+  },
+  {
+   "title": "Não before the verb, and a question moves nothing",
+   "idea": [
+    "Não is not. It stands right before the verb, and nothing else changes: eu não falo inglês. Também, also, takes the same place.",
+    "A yes or no question is the statement itself, said with a rising melody: moras aqui? A question word stands first, and the verb follows it: onde moras?"
+   ],
+   "focus": "a",
+   "examples": [
+    {
+     "s": [
+      "Eu"
+     ],
+     "a": [
+      "não"
+     ],
+     "v": [
+      "falo"
+     ],
+     "o": [
+      "inglês"
+     ],
+     "end": ".",
+     "en": "I don't speak English."
+    },
+    {
+     "s": [
+      "Ela"
+     ],
+     "a": [
+      "não"
+     ],
+     "v": [
+      "mora/lives"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "She doesn't live here."
+    },
+    {
+     "s": [
+      "Nós"
+     ],
+     "a": [
+      "também"
+     ],
+     "v": [
+      "trabalhamos"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "We work here too."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "moras"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": "?",
+     "en": "Do you live here?"
+    },
+    {
+     "c": [
+      "Onde"
+     ],
+     "v": [
+      "moras"
+     ],
+     "end": "?",
+     "en": "Where do you live?"
+    },
+    {
+     "c": [
+      "De",
+      "onde"
+     ],
+     "v": [
+      "são"
+     ],
+     "end": "?",
+     "en": "Where are you from? (several people)"
+    },
+    {
+     "s": [
+      "Quem"
+     ],
+     "v": [
+      "fala/speaks"
+     ],
+     "o": [
+      "inglês"
+     ],
+     "end": "?",
+     "en": "Who speaks English?"
+    },
+    {
+     "v": [
+      "Falo"
+     ],
+     "end": ".",
+     "en": "I do. (I speak.)"
+    },
+    {
+     "c": [
+      "Não,"
+     ],
+     "a": [
+      "não"
+     ],
+     "v": [
+      "falo"
+     ],
+     "end": ".",
+     "en": "No, I don't. (I don't speak.)"
+    }
+   ],
+   "notice": "English brings in do for both jobs. Portuguese adds one word for not and nothing at all for a question. The usual yes is the verb itself, in your own form: falas inglês? Falo. The usual no says não twice: once as the answer, once before the verb. After a question word, speech very often adds é que: onde é que moras?",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Eu falo não inglês.",
+     "why": "Não comes before the verb: eu não falo inglês."
+    },
+    {
+     "mark": "?",
+     "text": "Onde tu moras?",
+     "why": "Understood, and the normal order in Brazil. Portugal leaves tu out, or adds é que: onde moras? onde é que tu moras?"
+    },
+    {
+     "mark": "?",
+     "text": "Moras onde?",
+     "why": "Possible in speech, mostly to check something you did not catch."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I don't speak. Do you speak?",
+     "Brings in do for both."
+    ],
+    [
+     "Portuguese",
+     "Eu não falo. Falas?",
+     "One small word, and a melody."
+    ],
+    [
+     "Spanish",
+     "No hablo. ¿Hablas?",
+     "The same, with a mark to open the question."
+    ],
+    [
+     "French",
+     "Je ne parle pas. Tu parles ?",
+     "Two words around the verb."
+    ]
+   ]
+  }
+ ],
+ "spelling": {
+  "title": "Nasal vowels, and vowels that fade",
+  "idea": [
+   "Portuguese is spelled regularly, but several letters do not sound as an English reader expects. These are the sounds of Portugal, where a vowel without stress fades and is often barely said.",
+   "Stress falls on the second to last syllable of a word that ends in a, e, o, m or s, and on the last syllable of one that ends in l, r, z, i or u. A written accent overrides both: olá, também, inglês."
+  ],
+  "rules": [
+   {
+    "name": "Ã and ão",
+    "text": "The wave marks a nasal vowel, said through the nose. Ão is close to the ow of now, through the nose.",
+    "words": [
+     "não",
+     "são"
+    ]
+   },
+   {
+    "name": "M at the end",
+    "text": "A final m is not said as m. It makes the vowel before it nasal.",
+    "words": [
+     "em",
+     "quem",
+     "também",
+     "moram"
+    ]
+   },
+   {
+    "name": "Final o and e",
+    "text": "Without stress, a final o sounds like oo. A final e all but disappears: onde is close to ond, and de to a bare d.",
+    "words": [
+     "moro",
+     "centro",
+     "de",
+     "onde"
+    ]
+   },
+   {
+    "name": "S at the end",
+    "text": "At the end of a word, s is the sh of shoe: moras ends in sh. Before b, d, g or m it is the s of measure, as in Lisboa.",
+    "words": [
+     "moras",
+     "falas",
+     "inglês",
+     "Lisboa"
+    ]
+   },
+   {
+    "name": "R",
+    "text": "Between vowels and beside a consonant, r is one quick tap of the tongue. At the start of a word, and written rr, it is made at the back of the throat.",
+    "words": [
+     "moro",
+     "Porto",
+     "Brasil"
+    ]
+   },
+   {
+    "name": "L at the end",
+    "text": "A final l is a dark l, the l of English full.",
+    "words": [
+     "Brasil",
+     "Portugal"
+    ]
+   },
+   {
+    "name": "Ç and lh",
+    "text": "Ç is always s. Lh is the lli of million.",
+    "words": [
+     "Suíça",
+     "trabalho"
+    ]
+   }
+  ],
+  "drillTitle": "Find the strong syllable",
+  "drillAbout": "Play the word, then tap the part that is said strongest.",
+  "drillMiss": "Another part is stronger. Play it again and listen.",
+  "drill": [
+   {
+    "syl": [
+     "mo",
+     "ro"
+    ],
+    "strong": 0,
+    "word": "moro",
+    "why": "It ends in o, so the second to last."
+   },
+   {
+    "syl": [
+     "tra",
+     "ba",
+     "lho"
+    ],
+    "strong": 1,
+    "word": "trabalho",
+    "why": "It ends in o, so the second to last."
+   },
+   {
+    "syl": [
+     "Bra",
+     "sil"
+    ],
+    "strong": 1,
+    "word": "Brasil",
+    "why": "It ends in l, so the last."
+   },
+   {
+    "syl": [
+     "Por",
+     "tu",
+     "gal"
+    ],
+    "strong": 2,
+    "word": "Portugal",
+    "why": "It ends in l, so the last."
+   },
+   {
+    "syl": [
+     "mo",
+     "rar"
+    ],
+    "strong": 1,
+    "word": "morar",
+    "why": "It ends in r, so the last."
+   },
+   {
+    "syl": [
+     "fa",
+     "la",
+     "mos"
+    ],
+    "strong": 1,
+    "word": "falamos",
+    "why": "It ends in s, so the second to last."
+   },
+   {
+    "syl": [
+     "o",
+     "lá"
+    ],
+    "strong": 1,
+    "word": "olá",
+    "why": "The accent marks it."
+   },
+   {
+    "syl": [
+     "tam",
+     "bém"
+    ],
+    "strong": 1,
+    "word": "também",
+    "why": "It ends in m, but the accent overrides the rule."
+   },
+   {
+    "syl": [
+     "por",
+     "tu",
+     "guês"
+    ],
+    "strong": 2,
+    "word": "português",
+    "why": "The accent marks it."
+   },
+   {
+    "syl": [
+     "a",
+     "qui"
+    ],
+    "strong": 1,
+    "word": "aqui",
+    "why": "It ends in i, so the last."
+   }
+  ]
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the Portuguese you write. Spoken European Portuguese swallows its weak vowels, wraps its questions in é que, and ends its sentences with a tag.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from region to region. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "Onde é que moras?",
+    "plain": "Onde moras?",
+    "en": "Where do you live?",
+    "where": "spoken",
+    "note": "É que, word for word is that, slips in after a question word. It adds rhythm and nothing else, and Portugal uses it all the time."
+   },
+   {
+    "said": "És do Porto, não és?",
+    "en": "You're from Porto, aren't you?",
+    "where": "spoken",
+    "note": "The tag repeats the verb after não. Não é? works after any sentence."
+   },
+   {
+    "said": "Pois.",
+    "en": "Right. Exactly.",
+    "where": "spoken",
+    "note": "The word that shows you are following and agree. Pois é is that's how it is."
+   },
+   {
+    "said": "Boas!",
+    "en": "Hi!",
+    "where": "spoken",
+    "note": "Short for boas tardes and boas noites. A relaxed hello at any hour."
+   },
+   {
+    "said": "Fixe!",
+    "en": "Cool!",
+    "where": "slang",
+    "note": "Said feesh. The all-purpose word for good, nice and agreed."
+   },
+   {
+    "said": "Tá bem.",
+    "plain": "Está bem.",
+    "en": "OK.",
+    "where": "spoken",
+    "note": "Está, from the second verb to be, wears down to tá. Lesson 2 takes up the verb."
+   },
+   {
+    "said": "tb",
+    "plain": "também",
+    "en": "too",
+    "where": "texting",
+    "say": "Também.",
+    "note": "Também in messages. Also written tbm."
+   },
+   {
+    "said": "td bem?",
+    "plain": "Tudo bem?",
+    "en": "all good?",
+    "where": "texting",
+    "say": "Tudo bem?",
+    "note": "Tudo, shortened."
+   },
+   {
+    "said": "ahah",
+    "en": "haha",
+    "where": "texting",
+    "note": "How Portugal laughs in writing. Lol is common too."
+   }
+  ]
+ },
+ "practiceRef": {
+  "title": "The five slots",
+  "rows": [
+   {
+    "s": [
+     "Eu"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "moro"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "I don't live in Brazil."
+   },
+   {
+    "s": [
+     "Ela"
+    ],
+    "v": [
+     "é"
+    ],
+    "p": [
+     "da"
+    ],
+    "o": [
+     "Suíça"
+    ],
+    "end": ".",
+    "en": "She is from Switzerland."
+   },
+   {
+    "s": [
+     "Vocês"
+    ],
+    "v": [
+     "trabalham"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "Portugal"
+    ],
+    "end": "?",
+    "en": "Do you work in Portugal? (several people)"
+   }
+  ]
+ },
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "I don't live in Brazil.",
+   "tiles": [
+    "Brasil",
+    "não",
+    "eu",
+    "no",
+    "moro"
+   ],
+   "answers": [
+    "eu não moro no Brasil"
+   ],
+   "rules": [
+    {
+     "before": [
+      "eu",
+      "não"
+     ],
+     "say": "The subject comes first."
+    },
+    {
+     "before": [
+      "não",
+      "moro"
+     ],
+     "say": "Não stands right before the verb."
+    },
+    {
+     "before": [
+      "moro",
+      "no"
+     ],
+     "say": "The place follows the verb."
+    },
+    {
+     "before": [
+      "no",
+      "Brasil"
+     ],
+     "say": "The fused word stands right before its noun."
+    }
+   ],
+   "done": "Subject, não, verb, then no with its noun."
+  },
+  {
+   "type": "choose",
+   "kind": "Pick the little word",
+   "ask": "She is from Switzerland.",
+   "before": [
+    "Ela",
+    "é"
+   ],
+   "after": [
+    "Suíça"
+   ],
+   "end": ".",
+   "options": [
+    "do",
+    "da",
+    "de"
+   ],
+   "answer": "da",
+   "why": {
+    "do": "Do is de + o, and Suíça is an a word.",
+    "de": "Suíça has an article, so de fuses with it.",
+    "da": "De + a = da."
+   }
+  },
+  {
+   "type": "write",
+   "kind": "Transform",
+   "ask": "Say it of Switzerland.",
+   "given": {
+    "s": [
+     "Eu"
+    ],
+    "v": [
+     "moro"
+    ],
+    "p": [
+     "no"
+    ],
+    "o": [
+     "Brasil"
+    ],
+    "end": ".",
+    "en": "I live in Brazil.",
+    "hl": "p"
+   },
+   "accept": [
+    "Eu moro na Suíça",
+    "Moro na Suíça"
+   ],
+   "done": "Eu moro na Suíça. Suíça is an a word, so em + a gives na."
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "Eu sou do Brasil.",
+     "ok": true,
+     "why": "De + o = do, and Brasil is an o word."
+    },
+    {
+     "text": "Eu moro em o Porto.",
+     "ok": false,
+     "why": "Em and o always fuse: no Porto."
+    },
+    {
+     "text": "Nós moramos em Portugal.",
+     "ok": true,
+     "why": "Portugal has no article, so em stays."
+    },
+    {
+     "text": "Ela não é de a Suíça.",
+     "ok": false,
+     "why": "De and a always fuse: da Suíça."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "We don't work here.",
+   "accept": [
+    "Nós não trabalhamos aqui",
+    "Não trabalhamos aqui"
+   ],
+   "done": "Nós não trabalhamos aqui. Não stands right before the verb."
+  }
+ ],
+ "test": {
+  "title": "Lesson 1 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 2 opens when all eight are. Everything is typed. Capital letters are not marked, and accents count only in the spelling part.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "Bia",
+     "Olá! És do Brasil?"
+    ],
+    [
+     "Tom",
+     "Não, sou da Suíça. Mas moro aqui."
+    ],
+    [
+     "Bia",
+     "Onde moras?"
+    ],
+    [
+     "Tom",
+     "Moro no centro. E tu?"
+    ],
+    [
+     "Bia",
+     "Eu moro na praia. Trabalhas no Porto?"
+    ],
+    [
+     "Tom",
+     "Não, trabalho em Lisboa."
+    ]
+   ],
+   "b": [
+    [
+     "Lucas",
+     "Olá, tudo bem? Vocês são de Portugal?"
+    ],
+    [
+     "Rita",
+     "Não, nós somos do Brasil. Mas moramos em Portugal."
+    ],
+    [
+     "Lucas",
+     "Vocês falam inglês?"
+    ],
+    [
+     "Rita",
+     "Eu falo. Ele não fala. Ele fala português."
+    ],
+    [
+     "Lucas",
+     "E onde trabalham?"
+    ],
+    [
+     "Rita",
+     "Trabalhamos no centro."
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "Words that fuse",
+    "how": "What em and de do before a noun",
+    "ask": 5,
+    "items": [
+     {
+      "id": "fuse",
+      "type": "choose",
+      "ask": "What happens to em before o Brasil?",
+      "options": [
+       "It becomes na Brasil",
+       "Nothing: em o Brasil",
+       "The article drops: em Brasil",
+       "It fuses with o: no Brasil"
+      ],
+      "answer": "It fuses with o: no Brasil",
+      "why": "Em + o = no, always."
+     },
+     {
+      "id": "da",
+      "type": "choose",
+      "ask": "Eu sou ___ Suíça. What fills the gap?",
+      "options": [
+       "da",
+       "do",
+       "de",
+       "na"
+      ],
+      "answer": "da",
+      "why": "De + a = da, and Suíça is an a word."
+     },
+     {
+      "id": "em",
+      "type": "choose",
+      "ask": "Ela mora ___ Portugal. What fills the gap?",
+      "options": [
+       "em",
+       "no",
+       "na",
+       "do"
+      ],
+      "answer": "em",
+      "why": "Portugal has no article, so em stays as it is."
+     },
+     {
+      "id": "letter",
+      "type": "choose",
+      "ask": "No, na, do, da. What does the last letter show?",
+      "options": [
+       "The gender of the noun that follows",
+       "Who does it",
+       "Whether it is a question",
+       "Nothing"
+      ],
+      "answer": "The gender of the noun that follows",
+      "why": "It is the article itself: o or a."
+     },
+     {
+      "id": "do",
+      "type": "choose",
+      "ask": "Do is which two words, fused?",
+      "options": [
+       "de + a",
+       "de + o",
+       "em + o",
+       "do + o"
+      ],
+      "answer": "de + o",
+      "why": "De + o = do."
+     },
+     {
+      "id": "right",
+      "type": "choose",
+      "ask": "Which of these is right?",
+      "options": [
+       "Eu moro do Brasil.",
+       "Eu moro em o Brasil.",
+       "Eu moro na Brasil.",
+       "Eu moro no Brasil."
+      ],
+      "answer": "Eu moro no Brasil.",
+      "why": "Em + o = no, and Brasil is an o word."
+     },
+     {
+      "id": "praia",
+      "type": "choose",
+      "ask": "Eu moro na praia. What kind of word is praia?",
+      "options": [
+       "You cannot tell",
+       "An o word",
+       "Neither",
+       "An a word: na is em + a"
+      ],
+      "answer": "An a word: na is em + a",
+      "why": "Na carries the article a."
+     },
+     {
+      "id": "from",
+      "type": "choose",
+      "ask": "Which little word says from?",
+      "options": [
+       "em",
+       "de",
+       "e",
+       "a"
+      ],
+      "answer": "de",
+      "why": "De is from, and em is in."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words",
+    "ask": 5,
+    "items": [
+     {
+      "id": "a-from",
+      "type": "choose",
+      "ask": "Where is Tom from?",
+      "text": "a",
+      "options": [
+       "Portugal",
+       "Brazil",
+       "Switzerland",
+       "He doesn't say"
+      ],
+      "answer": "Switzerland",
+      "why": "Sou da Suíça."
+     },
+     {
+      "id": "a-lives",
+      "type": "choose",
+      "ask": "Where does Tom live?",
+      "text": "a",
+      "options": [
+       "In Switzerland",
+       "At the beach",
+       "In Lisbon",
+       "In the centre"
+      ],
+      "answer": "In the centre",
+      "why": "Moro no centro."
+     },
+     {
+      "id": "a-bia",
+      "type": "choose",
+      "ask": "Where does Bia live?",
+      "text": "a",
+      "options": [
+       "In Lisbon",
+       "In the centre",
+       "At the beach",
+       "She doesn't say"
+      ],
+      "answer": "At the beach",
+      "why": "Eu moro na praia."
+     },
+     {
+      "id": "a-works",
+      "type": "choose",
+      "ask": "Where does Tom work?",
+      "text": "a",
+      "options": [
+       "In Porto",
+       "In Lisbon",
+       "In the centre",
+       "He doesn't say"
+      ],
+      "answer": "In Lisbon",
+      "why": "Não, trabalho em Lisboa."
+     },
+     {
+      "id": "a-yes",
+      "type": "type",
+      "ask": "Answer Bia's first question for someone who is: Yes, I am from Brazil.",
+      "text": "a",
+      "answers": [
+       "[Sim,] [eu] sou do Brasil"
+      ],
+      "why": "De + o = do."
+     },
+     {
+      "id": "b-who",
+      "type": "choose",
+      "ask": "How many people is Lucas talking to?",
+      "text": "b",
+      "options": [
+       "You cannot tell",
+       "One",
+       "Nobody",
+       "More than one: he says vocês"
+      ],
+      "answer": "More than one: he says vocês",
+      "why": "Vocês, with the ending of eles."
+     },
+     {
+      "id": "b-from",
+      "type": "choose",
+      "ask": "Where are Rita and her friend from?",
+      "text": "b",
+      "options": [
+       "Portugal",
+       "Brazil",
+       "Switzerland",
+       "She doesn't say"
+      ],
+      "answer": "Brazil",
+      "why": "Nós somos do Brasil."
+     },
+     {
+      "id": "b-english",
+      "type": "choose",
+      "ask": "Who speaks English?",
+      "text": "b",
+      "options": [
+       "Rita, but not her friend",
+       "Both of them",
+       "Neither of them",
+       "Only her friend"
+      ],
+      "answer": "Rita, but not her friend",
+      "why": "Eu falo. Ele não fala."
+     },
+     {
+      "id": "b-ask",
+      "type": "type",
+      "ask": "Ask the two of them: Do you work in Portugal?",
+      "text": "b",
+      "answers": [
+       "[Vocês] trabalham em Portugal?"
+      ],
+      "why": "Vocês takes -am, and Portugal has no article."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "The words from their meaning, and how three of them work",
+    "words": [
+     "morar",
+     "falar",
+     "trabalhar",
+     "ser",
+     "eu",
+     "tu",
+     "nós",
+     "eles",
+     "quem",
+     "onde",
+     "também",
+     "aqui",
+     "mas",
+     "sim",
+     "praia",
+     "centro",
+     "português",
+     "inglês",
+     "olá",
+     "em",
+     "de"
+    ],
+    "items": [
+     {
+      "id": "falo",
+      "type": "choose",
+      "ask": "Falas inglês? Falo. What does falo answer?",
+      "options": [
+       "Say that again",
+       "No, I don't",
+       "Yes, I do",
+       "I speak Portuguese"
+      ],
+      "answer": "Yes, I do",
+      "why": "Portugal says yes by repeating the verb."
+     },
+     {
+      "id": "voces",
+      "type": "choose",
+      "ask": "Vocês moram aqui? Who is being asked?",
+      "options": [
+       "Several people",
+       "One person",
+       "People who are not here",
+       "Nobody"
+      ],
+      "answer": "Several people",
+      "why": "Vocês is you, to more than one."
+     },
+     {
+      "id": "tudo",
+      "type": "choose",
+      "ask": "Tudo bem? What is it?",
+      "options": [
+       "A question about a place",
+       "A thank you",
+       "A goodbye",
+       "A greeting: all well?"
+      ],
+      "answer": "A greeting: all well?",
+      "why": "Word for word: all well. The same words answer it."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: the endings",
+    "how": "Five endings, and ser",
+    "ask": 5,
+    "items": [
+     {
+      "id": "i",
+      "type": "type",
+      "ask": "I live here.",
+      "answers": [
+       "[Eu] moro aqui"
+      ],
+      "why": "Eu takes -o."
+     },
+     {
+      "id": "you",
+      "type": "type",
+      "ask": "You speak English. (to a friend)",
+      "answers": [
+       "[Tu] falas inglês"
+      ],
+      "why": "Tu takes -as."
+     },
+     {
+      "id": "she",
+      "type": "type",
+      "ask": "She works here.",
+      "answers": [
+       "Ela trabalha aqui"
+      ],
+      "why": "Ela takes -a."
+     },
+     {
+      "id": "we",
+      "type": "type",
+      "ask": "We speak Portuguese.",
+      "answers": [
+       "[Nós] falamos português"
+      ],
+      "why": "Nós takes -amos."
+     },
+     {
+      "id": "they",
+      "type": "type",
+      "ask": "They live here.",
+      "answers": [
+       "{Eles|Elas} moram aqui"
+      ],
+      "why": "Eles takes -am."
+     },
+     {
+      "id": "yall",
+      "type": "type",
+      "ask": "You work here. (to several people)",
+      "answers": [
+       "[Vocês] trabalham aqui"
+      ],
+      "why": "Vocês takes -am, like eles."
+     },
+     {
+      "id": "you-are",
+      "type": "type",
+      "ask": "You are from Portugal. (to a friend)",
+      "answers": [
+       "[Tu] és de Portugal"
+      ],
+      "why": "Ser goes its own way: és."
+     },
+     {
+      "id": "are",
+      "type": "type",
+      "ask": "We are from Portugal.",
+      "answers": [
+       "[Nós] somos de Portugal"
+      ],
+      "why": "Ser goes its own way: somos."
+     },
+     {
+      "id": "own",
+      "type": "choose",
+      "ask": "Tu falas. Which other subject takes the ending -as?",
+      "options": [
+       "Vocês",
+       "Ele and ela",
+       "Eu",
+       "None: it is tu's own"
+      ],
+      "answer": "None: it is tu's own",
+      "why": "So tu can be left out: falas inglês?"
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: o and a",
+    "how": "Which article a noun takes",
+    "ask": 5,
+    "items": [
+     {
+      "id": "beach",
+      "type": "type",
+      "ask": "The beach is here.",
+      "answers": [
+       "A praia é aqui"
+      ],
+      "why": "Praia is an a word."
+     },
+     {
+      "id": "centre",
+      "type": "type",
+      "ask": "The centre is here.",
+      "answers": [
+       "O centro é aqui"
+      ],
+      "why": "Centro is an o word."
+     },
+     {
+      "id": "show",
+      "type": "choose",
+      "ask": "o Brasil, a Suíça. What do o and a show?",
+      "options": [
+       "Whether it is far away",
+       "Its size",
+       "The gender of the noun",
+       "Nothing"
+      ],
+      "answer": "The gender of the noun",
+      "why": "Every noun is an o word or an a word."
+     },
+     {
+      "id": "none",
+      "type": "choose",
+      "ask": "Which of these takes no article?",
+      "options": [
+       "Brasil",
+       "Portugal",
+       "Suíça",
+       "Porto"
+      ],
+      "answer": "Portugal",
+      "why": "Em Portugal, de Portugal."
+     },
+     {
+      "id": "city",
+      "type": "choose",
+      "ask": "Porto and Lisboa. Which is right?",
+      "options": [
+       "Both take o",
+       "o Porto, and Lisboa with nothing",
+       "Neither takes an article",
+       "Lisboa takes a"
+      ],
+      "answer": "o Porto, and Lisboa with nothing",
+      "why": "Cities take none, with rare exceptions like o Porto."
+     },
+     {
+      "id": "in-o",
+      "type": "choose",
+      "ask": "A noun ends in -o, like centro. What is it most often?",
+      "options": [
+       "An a word",
+       "An o word",
+       "Either, equally",
+       "Neither"
+      ],
+      "answer": "An o word",
+      "why": "O centro."
+     },
+     {
+      "id": "in-a",
+      "type": "choose",
+      "ask": "A noun ends in -a, like praia. What is it most often?",
+      "options": [
+       "Neither",
+       "An o word",
+       "Either, equally",
+       "An a word"
+      ],
+      "answer": "An a word",
+      "why": "A praia."
+     },
+     {
+      "id": "learn",
+      "type": "choose",
+      "ask": "What is the surest way to learn a noun's gender?",
+      "options": [
+       "Guess from its meaning",
+       "Learn the noun with its article",
+       "Ask whether the thing is large",
+       "It never matters"
+      ],
+      "answer": "Learn the noun with its article",
+      "why": "A praia, o centro: one piece."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: no, na, do, da",
+    "how": "Em and de with the article",
+    "ask": 5,
+    "items": [
+     {
+      "id": "brazil",
+      "type": "type",
+      "ask": "I live in Brazil.",
+      "answers": [
+       "[Eu] moro no Brasil"
+      ],
+      "why": "Em + o = no."
+     },
+     {
+      "id": "france",
+      "type": "type",
+      "ask": "She lives in Switzerland.",
+      "answers": [
+       "Ela mora na Suíça"
+      ],
+      "why": "Em + a = na."
+     },
+     {
+      "id": "from-brazil",
+      "type": "type",
+      "ask": "We are from Brazil.",
+      "answers": [
+       "[Nós] somos do Brasil"
+      ],
+      "why": "De + o = do."
+     },
+     {
+      "id": "from-france",
+      "type": "type",
+      "ask": "He is from Switzerland.",
+      "answers": [
+       "Ele é da Suíça"
+      ],
+      "why": "De + a = da."
+     },
+     {
+      "id": "portugal",
+      "type": "type",
+      "ask": "They work in Portugal.",
+      "answers": [
+       "{Eles|Elas} trabalham em Portugal"
+      ],
+      "why": "No article, so em stays."
+     },
+     {
+      "id": "lisboa",
+      "type": "type",
+      "ask": "I am from Lisbon.",
+      "answers": [
+       "[Eu] sou de Lisboa"
+      ],
+      "why": "Cities take no article, so de stays."
+     },
+     {
+      "id": "centre",
+      "type": "type",
+      "ask": "You work in the centre. (to a friend)",
+      "answers": [
+       "[Tu] trabalhas no centro"
+      ],
+      "why": "Em + o = no."
+     },
+     {
+      "id": "porto",
+      "type": "type",
+      "ask": "I live in Porto.",
+      "answers": [
+       "[Eu] moro no Porto"
+      ],
+      "why": "Porto is one of the few cities with an article: o Porto."
+     },
+     {
+      "id": "why",
+      "type": "choose",
+      "ask": "Why is it em Portugal and not no Portugal?",
+      "options": [
+       "Em never fuses",
+       "Portugal is an a word",
+       "Portugal has no article to fuse with",
+       "It is a question"
+      ],
+      "answer": "Portugal has no article to fuse with",
+      "why": "No is em + o, and there is no o here."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: não and questions",
+    "how": "Saying not, and asking",
+    "ask": 5,
+    "items": [
+     {
+      "id": "not",
+      "type": "type",
+      "ask": "I don't speak English.",
+      "answers": [
+       "[Eu] não falo inglês"
+      ],
+      "why": "Não right before the verb."
+     },
+     {
+      "id": "she",
+      "type": "type",
+      "ask": "She doesn't live here.",
+      "answers": [
+       "Ela não mora aqui"
+      ],
+      "why": "Não right before the verb."
+     },
+     {
+      "id": "we",
+      "type": "type",
+      "ask": "We are not from Brazil.",
+      "answers": [
+       "[Nós] não somos do Brasil"
+      ],
+      "why": "Não before somos, and de + o = do."
+     },
+     {
+      "id": "ask",
+      "type": "type",
+      "ask": "Do you live here? (to a friend)",
+      "answers": [
+       "[Tu] moras aqui?"
+      ],
+      "why": "The statement, with a rising melody."
+     },
+     {
+      "id": "where",
+      "type": "type",
+      "ask": "Where do you live? (to a friend)",
+      "answers": [
+       "Onde [tu] moras?",
+       "Onde é que [tu] moras?",
+       "[Tu] moras onde?"
+      ],
+      "why": "The question word first, then the verb."
+     },
+     {
+      "id": "where-from",
+      "type": "type",
+      "ask": "Where are you from? (to a friend)",
+      "answers": [
+       "De onde [tu] és?",
+       "De onde é que [tu] és?",
+       "[Tu] és de onde?"
+      ],
+      "why": "De onde, from where."
+     },
+     {
+      "id": "who",
+      "type": "type",
+      "ask": "Who speaks English?",
+      "answers": [
+       "Quem fala inglês?"
+      ],
+      "why": "Quem takes the ending of ele and ela."
+     },
+     {
+      "id": "yall",
+      "type": "type",
+      "ask": "Do you speak Portuguese? (to several people)",
+      "answers": [
+       "[Vocês] falam português?"
+      ],
+      "why": "Vocês takes -am."
+     },
+     {
+      "id": "makes",
+      "type": "choose",
+      "ask": "Moras aqui? What makes it a question?",
+      "options": [
+       "The word order",
+       "Only the melody, and the question mark",
+       "A word for do",
+       "The word não"
+      ],
+      "answer": "Only the melody, and the question mark",
+      "why": "A question moves nothing."
+     }
+    ]
+   },
+   {
+    "key": "spelling",
+    "part": "spelling",
+    "name": "Spelling",
+    "how": "One word at a time, the accents count",
+    "ask": 6,
+    "items": [
+     {
+      "id": "nao",
+      "type": "type",
+      "ask": "Add the accent or the wave if this word needs one.",
+      "exact": true,
+      "show": "nao",
+      "answers": [
+       "não"
+      ],
+      "why": "The wave makes the a nasal."
+     },
+     {
+      "id": "ola",
+      "type": "type",
+      "ask": "Add the accent or the wave if this word needs one.",
+      "exact": true,
+      "show": "ola",
+      "answers": [
+       "olá"
+      ],
+      "why": "The accent marks the stress on the last syllable."
+     },
+     {
+      "id": "ingles",
+      "type": "type",
+      "ask": "Add the accent or the wave if this word needs one.",
+      "exact": true,
+      "show": "ingles",
+      "answers": [
+       "inglês"
+      ],
+      "why": "The accent marks the stress on the last syllable."
+     },
+     {
+      "id": "moro",
+      "type": "type",
+      "ask": "Add the accent or the wave if this word needs one.",
+      "exact": true,
+      "show": "moro",
+      "answers": [
+       "moro"
+      ],
+      "why": "No mark. It ends in o, and the stress is where the rule puts it."
+     },
+     {
+      "id": "tambem",
+      "type": "type",
+      "ask": "Add the accent or the wave if this word needs one.",
+      "exact": true,
+      "show": "tambem",
+      "answers": [
+       "também"
+      ],
+      "why": "It ends in m, so the stress on the last syllable has to be marked."
+     },
+     {
+      "id": "aqui",
+      "type": "type",
+      "ask": "Add the accent or the wave if this word needs one.",
+      "exact": true,
+      "show": "aqui",
+      "answers": [
+       "aqui"
+      ],
+      "why": "No mark. It ends in i, so the last syllable is strong by rule."
+     },
+     {
+      "id": "suica",
+      "type": "type",
+      "ask": "Write the word with ç or s: Suí_a. (Switzerland)",
+      "exact": true,
+      "answers": [
+       "Suíça"
+      ],
+      "why": "Ç keeps the s sound before a."
+     },
+     {
+      "id": "no",
+      "type": "type",
+      "ask": "Write the word that is missing: Eu moro ___ Brasil. (I live in Brazil.)",
+      "exact": true,
+      "answers": [
+       "no"
+      ],
+      "why": "Em + o = no."
+     },
+     {
+      "id": "da",
+      "type": "type",
+      "ask": "Write the word that is missing: Ela é ___ Suíça. (She is from Switzerland.)",
+      "exact": true,
+      "answers": [
+       "da"
+      ],
+      "why": "De + a = da."
+     }
+    ]
+   }
+  ]
+ }
+}

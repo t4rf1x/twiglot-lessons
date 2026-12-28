@@ -1,0 +1,789 @@
+{
+ "language": "pt",
+ "title": "The sounds of Portuguese",
+ "intro": [
+  "Portuguese has nine vowels said through the mouth and five through the nose. In Portugal a vowel without stress is weakened, and often barely said at all, so the consonants crowd together. That is most of what makes it sound unlike Spanish, and unlike Brazil.",
+  "Tap a sound to hear it in a word. The signs are the International Phonetic Alphabet; under each is how Portuguese spells it. These are the sounds of Portugal, as Lisbon says them."
+ ],
+ "credit": "Written for Twiglot. The symbols are those of the International Phonetic Alphabet, and the sounds listed are the ones open reference grammars of the language agree on. No fluent speaker has checked it yet.",
+ "sections": [
+  {
+   "key": "vowels",
+   "kind": "chart",
+   "name": "Vowels",
+   "title": "Vowels through the mouth",
+   "idea": [
+    "Portuguese has two e sounds and two o sounds, one closed and one open, and the difference can change a word: avô is grandfather, avó is grandmother. An accent shows which: ê and ô are closed, é and ó are open.",
+    "Across the chart is where the tongue is; down it is how open the mouth is. The two in the middle column that English lacks belong to syllables without stress."
+   ],
+   "cols": [
+    "Front",
+    "Middle",
+    "Back"
+   ],
+   "rows": [
+    {
+     "name": "Mouth nearly closed",
+     "cells": [
+      [
+       {
+        "ipa": "i",
+        "sp": "i",
+        "say": "aqui",
+        "word": "aqui",
+        "en": "here",
+        "note": "The ee of see."
+       }
+      ],
+      [
+       {
+        "ipa": "ɨ",
+        "sp": "e",
+        "say": "de",
+        "word": "de",
+        "en": "of, from",
+        "note": "The e of a syllable without stress. The tongue is high and pulled back, the lips flat, and it is so short that it often goes unsaid."
+       }
+      ],
+      [
+       {
+        "ipa": "u",
+        "sp": "u, o",
+        "say": "tu",
+        "word": "tu",
+        "en": "you",
+        "note": "The oo of moon. An o without stress has this sound too."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Half closed",
+     "cells": [
+      [
+       {
+        "ipa": "e",
+        "sp": "e, ê",
+        "say": "mesa",
+        "word": "mesa",
+        "en": "table",
+        "note": "The ay of day without the slide."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "o",
+        "sp": "o, ô",
+        "say": "avô",
+        "word": "avô",
+        "en": "grandfather",
+        "note": "A closed o, with no slide."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Half open",
+     "cells": [
+      [
+       {
+        "ipa": "ɛ",
+        "sp": "e, é",
+        "say": "café",
+        "word": "café",
+        "en": "coffee",
+        "note": "The e of bet."
+       }
+      ],
+      [
+       {
+        "ipa": "ɐ",
+        "sp": "a",
+        "say": "casa",
+        "word": "casa",
+        "en": "house",
+        "note": "An a without stress, close to the a of about: listen to the second a."
+       }
+      ],
+      [
+       {
+        "ipa": "ɔ",
+        "sp": "o, ó",
+        "say": "avó",
+        "word": "avó",
+        "en": "grandmother",
+        "note": "An open o, as in British hot."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Open",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "a",
+        "sp": "a, á",
+        "say": "lá",
+        "word": "lá",
+        "en": "there",
+        "note": "The a of father."
+       }
+      ],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Without stress, a vowel weakens",
+     "text": "An a becomes the weak a of casa, an o is said u, and an e shrinks to the short sound of de or is dropped. So telefone has four written vowels and often one that is clearly heard.",
+     "examples": [
+      {
+       "say": "nome",
+       "word": "nome",
+       "en": "name"
+      },
+      {
+       "say": "livro",
+       "word": "livro",
+       "en": "book"
+      },
+      {
+       "say": "telefone",
+       "word": "telefone",
+       "en": "telephone"
+      },
+      {
+       "say": "obrigado",
+       "word": "obrigado",
+       "en": "thank you"
+      }
+     ]
+    },
+    {
+     "title": "One accent, two tenses",
+     "text": "Portugal keeps the open and the weak a apart under stress, and writes the difference: falamos is we speak, and falámos is we spoke.",
+     "examples": [
+      {
+       "say": "falamos",
+       "word": "falamos",
+       "en": "we speak"
+      },
+      {
+       "say": "falámos",
+       "word": "falámos",
+       "en": "we spoke"
+      }
+     ]
+    }
+   ],
+   "drill": {
+    "title": "Which word?",
+    "about": "Listen, then pick the word you heard. Nothing depends on it.",
+    "items": [
+     {
+      "say": "avó",
+      "options": [
+       "avô, grandfather",
+       "avó, grandmother"
+      ],
+      "answer": "avó, grandmother"
+     },
+     {
+      "say": "avô",
+      "options": [
+       "avô, grandfather",
+       "avó, grandmother"
+      ],
+      "answer": "avô, grandfather"
+     },
+     {
+      "say": "pão",
+      "options": [
+       "pau, stick",
+       "pão, bread"
+      ],
+      "answer": "pão, bread"
+     },
+     {
+      "say": "mau",
+      "options": [
+       "mau, bad",
+       "mão, hand"
+      ],
+      "answer": "mau, bad"
+     },
+     {
+      "say": "lã",
+      "options": [
+       "lá, there",
+       "lã, wool"
+      ],
+      "answer": "lã, wool"
+     },
+     {
+      "say": "carro",
+      "options": [
+       "caro, expensive",
+       "carro, car"
+      ],
+      "answer": "carro, car"
+     },
+     {
+      "say": "caro",
+      "options": [
+       "caro, expensive",
+       "carro, car"
+      ],
+      "answer": "caro, expensive"
+     },
+     {
+      "say": "sim",
+      "options": [
+       "si, oneself",
+       "sim, yes"
+      ],
+      "answer": "sim, yes"
+     }
+    ]
+   }
+  },
+  {
+   "key": "nasals",
+   "kind": "list",
+   "name": "Nasal vowels",
+   "title": "Vowels through the nose",
+   "idea": [
+    "A vowel with a til (ã, õ), or followed by m or n in the same syllable, is said through the nose. The m or n is not pronounced as a consonant: do not close the lips at the end of bom or sim.",
+    "Two nasal vowels can slide together. ão, the most common ending in the language, is one of them."
+   ],
+   "items": [
+    {
+     "ipa": "ɐ̃",
+     "sp": "ã, an, am",
+     "say": "irmã",
+     "word": "irmã",
+     "en": "sister"
+    },
+    {
+     "ipa": "ẽ",
+     "sp": "en, em",
+     "say": "tempo",
+     "word": "tempo",
+     "en": "time, weather"
+    },
+    {
+     "ipa": "ĩ",
+     "sp": "in, im",
+     "say": "sim",
+     "word": "sim",
+     "en": "yes"
+    },
+    {
+     "ipa": "õ",
+     "sp": "on, om",
+     "say": "bom",
+     "word": "bom",
+     "en": "good"
+    },
+    {
+     "ipa": "ũ",
+     "sp": "un, um",
+     "say": "um",
+     "word": "um",
+     "en": "one, a"
+    },
+    {
+     "ipa": "ɐ̃w̃",
+     "sp": "ão, am",
+     "say": "não",
+     "word": "não",
+     "en": "no, not",
+     "note": "Starts as ã and closes towards u, all through the nose. A final -am on a verb is the same sound, unstressed: falam."
+    },
+    {
+     "ipa": "ɐ̃j̃",
+     "sp": "ãe, em",
+     "say": "mãe",
+     "word": "mãe",
+     "en": "mother",
+     "note": "In Lisbon a final -em has this sound too, so bem rhymes with mãe."
+    },
+    {
+     "ipa": "õj̃",
+     "sp": "õe",
+     "say": "põe",
+     "word": "põe",
+     "en": "puts"
+    }
+   ]
+  },
+  {
+   "key": "consonants",
+   "kind": "chart",
+   "name": "Consonants",
+   "title": "The consonants",
+   "idea": [
+    "Across the chart is where in the mouth the sound is made; down it is how. Three things are Portugal's own: an s at the end of a syllable is a sh, an l at the end of a syllable is dark, and the strong r is made at the back of the throat."
+   ],
+   "cols": [
+    "Lips",
+    "Teeth",
+    "Palate",
+    "Back of the mouth"
+   ],
+   "rows": [
+    {
+     "name": "Stop",
+     "cells": [
+      [
+       {
+        "ipa": "p",
+        "sp": "p",
+        "say": "pai",
+        "word": "pai",
+        "en": "father",
+        "note": "No puff of air."
+       },
+       {
+        "ipa": "b",
+        "sp": "b",
+        "say": "bom",
+        "word": "bom",
+        "en": "good"
+       }
+      ],
+      [
+       {
+        "ipa": "t",
+        "sp": "t",
+        "say": "noite",
+        "word": "noite",
+        "en": "night",
+        "note": "Always a plain t, before every vowel."
+       },
+       {
+        "ipa": "d",
+        "sp": "d",
+        "say": "dia",
+        "word": "dia",
+        "en": "day",
+        "note": "Always a plain d. Between vowels it softens towards the th of this."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "k",
+        "sp": "c, qu",
+        "say": "casa",
+        "word": "casa",
+        "en": "house"
+       },
+       {
+        "ipa": "ɡ",
+        "sp": "g, gu",
+        "say": "gato",
+        "word": "gato",
+        "en": "cat"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Hiss",
+     "cells": [
+      [
+       {
+        "ipa": "f",
+        "sp": "f",
+        "say": "falo",
+        "word": "falo",
+        "en": "I speak"
+       },
+       {
+        "ipa": "v",
+        "sp": "v",
+        "say": "vinho",
+        "word": "vinho",
+        "en": "wine"
+       }
+      ],
+      [
+       {
+        "ipa": "s",
+        "sp": "s, ss, c, ç",
+        "say": "sim",
+        "word": "sim",
+        "en": "yes"
+       },
+       {
+        "ipa": "z",
+        "sp": "z, s",
+        "say": "casa",
+        "word": "casa",
+        "en": "house",
+        "note": "One s between two vowels is a z."
+       }
+      ],
+      [
+       {
+        "ipa": "ʃ",
+        "sp": "ch, x, s, z",
+        "say": "inglês",
+        "word": "inglês",
+        "en": "English",
+        "note": "The sh of shoe. An s or z that ends a word or stands before p, t, c or f has this sound: inglês, estou, feliz."
+       },
+       {
+        "ipa": "ʒ",
+        "sp": "j, g, s",
+        "say": "hoje",
+        "word": "hoje",
+        "en": "today",
+        "note": "The s of measure. g has this sound before e and i, and so has an s before b, d, g or m: Lisboa, mesmo."
+       }
+      ],
+      [
+       {
+        "ipa": "ʁ",
+        "sp": "r, rr",
+        "say": "rio",
+        "word": "rio",
+        "en": "river",
+        "note": "The strong r: at the start of a word and written rr. It is made at the back of the throat, like the r of French."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Through the nose",
+     "cells": [
+      [
+       {
+        "ipa": "m",
+        "sp": "m",
+        "say": "mãe",
+        "word": "mãe",
+        "en": "mother"
+       }
+      ],
+      [
+       {
+        "ipa": "n",
+        "sp": "n",
+        "say": "não",
+        "word": "não",
+        "en": "no"
+       }
+      ],
+      [
+       {
+        "ipa": "ɲ",
+        "sp": "nh",
+        "say": "amanhã",
+        "word": "amanhã",
+        "en": "tomorrow",
+        "note": "The ny of canyon, as one sound."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Around the tongue",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "l",
+        "sp": "l",
+        "say": "livro",
+        "word": "livro",
+        "en": "book"
+       },
+       {
+        "ipa": "ɫ",
+        "sp": "l",
+        "say": "Portugal",
+        "word": "Portugal",
+        "en": "Portugal",
+        "note": "An l at the end of a syllable is dark: the l of English full."
+       }
+      ],
+      [
+       {
+        "ipa": "ʎ",
+        "sp": "lh",
+        "say": "trabalho",
+        "word": "trabalho",
+        "en": "work, I work",
+        "note": "The lli of million, as one sound."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "One tap",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "ɾ",
+        "sp": "r",
+        "say": "caro",
+        "word": "caro",
+        "en": "expensive",
+        "note": "One r between vowels or at the end of a word: a quick tap of the tongue, the tt of American butter."
+       }
+      ],
+      [],
+      []
+     ]
+    },
+    {
+     "name": "Glide",
+     "cells": [
+      [
+       {
+        "ipa": "w",
+        "sp": "u",
+        "say": "mau",
+        "word": "mau",
+        "en": "bad"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "j",
+        "sp": "i",
+        "say": "pai",
+        "word": "pai",
+        "en": "father"
+       }
+      ],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "h is silent",
+     "text": "Alone it is never said. It only changes c, l and n: ch, lh, nh.",
+     "examples": [
+      {
+       "say": "hoje",
+       "word": "hoje",
+       "en": "today"
+      },
+      {
+       "say": "hotel",
+       "word": "hotel",
+       "en": "hotel"
+      }
+     ]
+    },
+    {
+     "title": "S changes with its neighbour",
+     "text": "The same written s is four sounds: s at the start of a word, z between vowels, sh at the end, and the s of measure before b, d, g or m.",
+     "examples": [
+      {
+       "say": "sim",
+       "word": "sim",
+       "en": "yes"
+      },
+      {
+       "say": "casa",
+       "word": "casa",
+       "en": "house"
+      },
+      {
+       "say": "português",
+       "word": "português",
+       "en": "Portuguese"
+      },
+      {
+       "say": "Lisboa",
+       "word": "Lisboa",
+       "en": "Lisbon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "stress",
+   "kind": "list",
+   "name": "Stress",
+   "title": "Where the stress falls",
+   "idea": [
+    "A word ending in a, e, o (with or without s) or in m is stressed on the syllable before the last. A word ending in anything else, such as i, u, l, r or z, is stressed on the last. A written accent marks every word that breaks those two rules.",
+    "Stress matters more in Portugal than anywhere else Portuguese is spoken, because only the stressed vowel is said in full."
+   ],
+   "lead": "sp",
+   "items": [
+    {
+     "ipa": "ˈka.zɐ",
+     "sp": "ends in a",
+     "say": "casa",
+     "word": "casa",
+     "en": "house",
+     "note": "Next to last: CA-sa."
+    },
+    {
+     "ipa": "ˈfa.lɐ̃w̃",
+     "sp": "ends in m",
+     "say": "falam",
+     "word": "falam",
+     "en": "they speak",
+     "note": "Next to last: FA-lam."
+    },
+    {
+     "ipa": "fɐ.ˈlaɾ",
+     "sp": "ends in r",
+     "say": "falar",
+     "word": "falar",
+     "en": "to speak",
+     "note": "Last: fa-LAR. The first a has no stress, so it is the weak one."
+    },
+    {
+     "ipa": "puɾ.tu.ˈɡaɫ",
+     "sp": "ends in l",
+     "say": "Portugal",
+     "word": "Portugal",
+     "en": "Portugal",
+     "note": "Last: Por-tu-GAL. The o has no stress, so it is said u."
+    },
+    {
+     "ipa": "kɐ.ˈfɛ",
+     "sp": "written accent",
+     "say": "café",
+     "word": "café",
+     "en": "coffee",
+     "note": "It ends in e but is stressed on the last, so it is marked."
+    }
+   ]
+  },
+  {
+   "key": "words",
+   "kind": "build",
+   "name": "Words",
+   "title": "How Portuguese builds words",
+   "idea": [
+    "A Portuguese word is a stem and an ending. On a verb the ending says who does it and when; on a noun or describing word it says one or many, and masculine or feminine.",
+    "The lessons mark the ending of every such word, so the stem and the ending are always seen apart."
+   ],
+   "pieces": [
+    {
+     "word": "falo",
+     "pieces": [
+      [
+       "fal",
+       "speak"
+      ],
+      [
+       "-o",
+       "I, now"
+      ]
+     ],
+     "en": "I speak"
+    },
+    {
+     "word": "falas",
+     "pieces": [
+      [
+       "fal",
+       "speak"
+      ],
+      [
+       "-as",
+       "you, now"
+      ]
+     ],
+     "en": "you speak",
+     "note": "The ending of tu. It belongs to no other subject, so tu itself is often left out."
+    },
+    {
+     "word": "falamos",
+     "pieces": [
+      [
+       "fal",
+       "speak"
+      ],
+      [
+       "-amos",
+       "we, now"
+      ]
+     ],
+     "en": "we speak"
+    },
+    {
+     "word": "amigas",
+     "pieces": [
+      [
+       "amig",
+       "friend"
+      ],
+      [
+       "-a",
+       "feminine"
+      ],
+      [
+       "-s",
+       "more than one"
+      ]
+     ],
+     "en": "friends (women)"
+    },
+    {
+     "word": "bocadinho",
+     "pieces": [
+      [
+       "bocad",
+       "bit, piece"
+      ],
+      [
+       "-inho",
+       "small, dear"
+      ]
+     ],
+     "en": "a little bit",
+     "note": "-inho makes anything small or fond. Um bocadinho is heard all day in Portugal."
+    },
+    {
+     "word": "pasteleiro",
+     "pieces": [
+      [
+       "pastel",
+       "pastry"
+      ],
+      [
+       "-eiro",
+       "one who makes or sells"
+      ]
+     ],
+     "en": "pastry cook"
+    },
+    {
+     "word": "rapidamente",
+     "pieces": [
+      [
+       "rápida",
+       "quick"
+      ],
+      [
+       "-mente",
+       "-ly"
+      ]
+     ],
+     "en": "quickly"
+    }
+   ]
+  }
+ ]
+}

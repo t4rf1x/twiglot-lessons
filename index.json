@@ -105,9 +105,9 @@
    "id": "pt-foundations",
    "language": "pt",
    "name": "Portuguese foundations",
-   "version": 4,
+   "version": 5,
    "path": "pt-foundations/pack.json",
-   "sha256": "906a87e84735332c2c9e9d791d0d754b8b6a65f32f0a6c1e8575d0dbdbde230e",
+   "sha256": "bf4575bcf63505493c4a00e3a9cf7984437218e80f05993263e9a585fee31c8e",
    "files": [
     {
      "file": "lesson-1.json",
@@ -123,6 +123,21 @@
      "file": "sounds.json",
      "bytes": 14614,
      "sha256": "f97c641561b2ce728d98730b9fa6af47cb145873be15fe6ba8fff00005e295d9"
+    },
+    {
+     "file": "lesson-1.pt-PT.json",
+     "bytes": 72016,
+     "sha256": "2cdb586cfca8f7eab5df2dcef2663edb78e0981a13557b23b39f274c6ac14348"
+    },
+    {
+     "file": "lesson-2.pt-PT.json",
+     "bytes": 76518,
+     "sha256": "17bd1f1ee03410025c55f95add1d0c76aa3e623ae18c392642cbe8576e591984"
+    },
+    {
+     "file": "sounds.pt-PT.json",
+     "bytes": 16786,
+     "sha256": "a05e5c57bf36bd91e20d4d35e6977d2f0cf7ccb1f397de88f693c9fd180294d6"
     }
    ]
   },
