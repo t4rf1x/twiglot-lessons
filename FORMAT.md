@@ -31,7 +31,7 @@ One file per language, `languages/es.json`, `languages/fr.json`, `languages/de.j
 
 ## A lesson
 
-Top level: `id`, `language`, `name`, `title`, `intro`, `can`, `credit`, `slots`, `words`, `dialogue`, `idea`, `builder`, `grammar`, `writing` with `writingLead` (Mandarin, Japanese) or `spelling` (the others), `practiceRef`, `practice`, `test`.
+Top level: `id`, `language`, `name`, `title`, `intro`, `can`, `credit`, `slots`, `words`, `dialogue`, `talks`, `idea`, `builder`, `grammar`, `writing` with `writingLead` (Mandarin, Japanese) or `spelling` (the others), `practiceRef`, `practice`, `test`.
 
 - **Can**: one line, at most 140 letters, on what the learner can say after the lesson. The path of lessons is measured by these.
 - **Words a lesson brings**: at most 40 new ones, and from the second lesson on at least 10 from the lessons before it, so that old words keep being used.
@@ -39,6 +39,7 @@ Top level: `id`, `language`, `name`, `title`, `intro`, `can`, `credit`, `slots`,
 - **A sentence**: `{"s": ["我"], "a": ["也", "不"], "v": ["知道"], "end": "！", "en": "I don't know either!"}`. One list of tokens per slot, plus `c` (what stands in front of the slots), `x` (a phrase outside them) and `hl` (the slot to mark).
 - **A token**: in Mandarin and Japanese a word of the list, with its reading after a slash when it differs (`不/bú`). In the other languages the word as it stands, marks and capitals included (`¿Trabajan`), with a gloss after a slash when it differs there (`trabaja/you-work`).
 - **A word**: `gl` (gloss), `cue` (how a test asks for it), `pos`, `slot`, `note`; `py` (the reading: pinyin in Mandarin, romaji in Japanese) and `alt`, other readings a typed answer may use, such as kana; `alt` spellings and `forms` in the other languages. A form shows where its ending starts: `["trabaj-o", "I-work"]`. A third entry says who the form goes with, where one form serves several people, and the word's page shows it in place of the gloss: `["parl-e", "speak", "je, il, elle, on"]`. A French word that shrinks before a vowel is a token of its own, listed as an `alt` and ending in ’ (`j’`, `n’`): it is written and spoken joined to the next word.
+- **Talks** (optional): `talks` is a list of further dialogues in the lesson's words and those of the lessons before it, each with `title`, `scene` and `lines` as `dialogue` has them, and each between two speakers. They are for the conversation check, where the learner takes one speaker's part: the lesson's pages never show them, and they are never tested. A line of any dialogue may carry `also`, other ways to say it that a conversation takes as right, written as a test's typed answers are: lists of words in Mandarin and Japanese, and in the other languages text in which `[Eu]` marks a word that may be left out.
 - **Builder**: `controls` (`pick` or `switch`), `start`, `off`, `say` (the first line whose `when` holds), and `rows`: every sentence the controls can make, keyed by their values joined with `|`.
 - **Grammar**: `title`, `idea`, `focus`, `examples`, `notice`, `breaks`, `compare`, and optionally `table` and `nest`.
 - **Writing** (Mandarin characters, Japanese kana and kanji): `ch`, and one entry per stroke in `strokes` (an SVG path through the stroke's middle, on a 100 by 100 square), `names` and `hints`. Real stroke outlines go in `outlines` when they come.

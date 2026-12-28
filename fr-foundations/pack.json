@@ -4,7 +4,7 @@
  "language": "fr",
  "name": "French foundations",
  "about": "From the first sentence, for someone who already knows how another Romance language works. The system, built around the verb and its subject.",
- "version": 6,
+ "version": 7,
  "lessons": [
   {
    "id": "fr-1",

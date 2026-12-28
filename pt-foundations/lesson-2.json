@@ -956,6 +956,272 @@
    }
   ]
  },
+ "talks": [
+  {
+   "title": "O professor está aqui?",
+   "scene": "Monday morning at the hotel where Lucas works. Ana walks in with her doctor's bag.",
+   "lines": [
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "x": [
+        "Oi,",
+        "Ana"
+       ],
+       "end": "!",
+       "en": "Hi, Ana!"
+      },
+      {
+       "c": [
+        "Como"
+       ],
+       "s": [
+        "você"
+       ],
+       "v": [
+        "está/are"
+       ],
+       "end": "?",
+       "en": "How are you?"
+      }
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "v": [
+        "Estou"
+       ],
+       "o": [
+        "bem"
+       ],
+       "end": ".",
+       "en": "I am fine."
+      },
+      {
+       "x": [
+        "Obrigada"
+       ],
+       "end": ".",
+       "en": "Thank you."
+      },
+      {
+       "x": [
+        "E",
+        "você"
+       ],
+       "end": "?",
+       "en": "And you?"
+      },
+      {
+       "v": [
+        "Está/are"
+       ],
+       "o": [
+        "ocupado"
+       ],
+       "end": "?",
+       "en": "Are you busy?"
+      }
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "v": [
+        "Estou"
+       ],
+       "o": [
+        "muito",
+        "ocupado"
+       ],
+       "end": ".",
+       "en": "I am very busy."
+      },
+      {
+       "c": [
+        "Hoje"
+       ],
+       "s": [
+        "eu"
+       ],
+       "v": [
+        "trabalho"
+       ],
+       "o": [
+        "muito/a-lot"
+       ],
+       "end": ".",
+       "en": "Today I work a lot."
+      }
+     ],
+     "also": [
+      "Estou muito ocupado. Hoje [eu] trabalho muito."
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "s": [
+        "O",
+        "professor",
+        "francês"
+       ],
+       "v": [
+        "está"
+       ],
+       "o": [
+        "aqui"
+       ],
+       "end": "?",
+       "en": "Is the French teacher here?"
+      }
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "v": [
+        "Está"
+       ],
+       "end": ".",
+       "en": "He is."
+      },
+      {
+       "s": [
+        "Ele"
+       ],
+       "v": [
+        "está"
+       ],
+       "p": [
+        "no"
+       ],
+       "o": [
+        "escritório"
+       ],
+       "end": ".",
+       "en": "He is in the office."
+      }
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "c": [
+        "Onde"
+       ],
+       "v": [
+        "é"
+       ],
+       "o": [
+        "o",
+        "escritório"
+       ],
+       "end": "?",
+       "en": "Where is the office?"
+      }
+     ],
+     "also": [
+      "Onde fica o escritório?"
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "v": [
+        "É"
+       ],
+       "o": [
+        "aqui"
+       ],
+       "end": ".",
+       "en": "It is here."
+      },
+      {
+       "c": [
+        "Mas"
+       ],
+       "s": [
+        "ele"
+       ],
+       "v": [
+        "está"
+       ],
+       "o": [
+        "muito",
+        "nervoso",
+        "hoje"
+       ],
+       "end": ".",
+       "en": "But he is very nervous today."
+      }
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "s": [
+        "Ele"
+       ],
+       "v": [
+        "é"
+       ],
+       "o": [
+        "nervoso"
+       ],
+       "end": ".",
+       "en": "He is a nervous person."
+      },
+      {
+       "c": [
+        "Mas",
+        "hoje"
+       ],
+       "s": [
+        "ele"
+       ],
+       "v": [
+        "está"
+       ],
+       "o": [
+        "doente"
+       ],
+       "end": ",",
+       "en": "But today he is ill,"
+      },
+      {
+       "c": [
+        "e"
+       ],
+       "s": [
+        "eu"
+       ],
+       "v": [
+        "sou"
+       ],
+       "o": [
+        "médica"
+       ],
+       "end": ".",
+       "en": "and I am a doctor."
+      }
+     ],
+     "also": [
+      "Ele é nervoso. Mas hoje ele está doente, e [eu] sou médica."
+     ]
+    }
+   ]
+  }
+ ],
  "idea": [
   {
    "s": [

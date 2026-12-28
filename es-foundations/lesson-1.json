@@ -206,6 +206,245 @@
    }
   ]
  },
+ "talks": [
+  {
+   "title": "¿Usted vive aquí?",
+   "scene": "The same bookshop, a week later. Elena is reading at a table when Diego sits down across from her.",
+   "lines": [
+    {
+     "who": "Diego",
+     "parts": [
+      {
+       "x": [
+        "Buenas tardes"
+       ],
+       "end": ".",
+       "en": "Good afternoon."
+      },
+      {
+       "s": [
+        "¿Usted"
+       ],
+       "v": [
+        "vive/you-live"
+       ],
+       "o": [
+        "aquí"
+       ],
+       "end": "?",
+       "en": "Do you live here?"
+      }
+     ]
+    },
+    {
+     "who": "Elena",
+     "parts": [
+      {
+       "c": [
+        "Sí,"
+       ],
+       "v": [
+        "vivo"
+       ],
+       "o": [
+        "aquí"
+       ],
+       "end": ".",
+       "en": "Yes, I live here."
+      },
+      {
+       "c": [
+        "Y"
+       ],
+       "v": [
+        "estudio"
+       ],
+       "o": [
+        "aquí"
+       ],
+       "end": ".",
+       "en": "And I study here."
+      }
+     ]
+    },
+    {
+     "who": "Diego",
+     "parts": [
+      {
+       "v": [
+        "¿Estudia/you-study"
+       ],
+       "o": [
+        "inglés"
+       ],
+       "end": "?",
+       "en": "Do you study English?"
+      }
+     ]
+    },
+    {
+     "who": "Elena",
+     "parts": [
+      {
+       "c": [
+        "No,/no"
+       ],
+       "a": [
+        "no"
+       ],
+       "v": [
+        "estudio"
+       ],
+       "o": [
+        "inglés"
+       ],
+       "end": ".",
+       "en": "No, I don't study English."
+      },
+      {
+       "v": [
+        "Estudio"
+       ],
+       "o": [
+        "español"
+       ],
+       "end": ".",
+       "en": "I study Spanish."
+      },
+      {
+       "x": [
+        "¿Y",
+        "usted"
+       ],
+       "end": "?",
+       "en": "And you?"
+      }
+     ]
+    },
+    {
+     "who": "Diego",
+     "parts": [
+      {
+       "s": [
+        "Yo"
+       ],
+       "v": [
+        "escribo"
+       ],
+       "o": [
+        "libros"
+       ],
+       "end": ".",
+       "en": "I write books."
+      },
+      {
+       "c": [
+        "Pero"
+       ],
+       "a": [
+        "no"
+       ],
+       "v": [
+        "vendo"
+       ],
+       "end": ".",
+       "en": "But I don't sell."
+      }
+     ],
+     "also": [
+      "[Yo] escribo libros. Pero no vendo."
+     ]
+    },
+    {
+     "who": "Elena",
+     "parts": [
+      {
+       "v": [
+        "¿Escribe/you-write"
+       ],
+       "o": [
+        "libros"
+       ],
+       "end": "?",
+       "en": "You write books?"
+      },
+      {
+       "c": [
+        "¿Y"
+       ],
+       "s": [
+        "quién"
+       ],
+       "v": [
+        "compra"
+       ],
+       "end": "?",
+       "en": "And who buys?"
+      }
+     ]
+    },
+    {
+     "who": "Diego",
+     "parts": [
+      {
+       "s": [
+        "Ellos"
+       ],
+       "a": [
+        "no"
+       ],
+       "v": [
+        "compran"
+       ],
+       "end": ".",
+       "en": "They don't buy."
+      },
+      {
+       "v": [
+        "Leen"
+       ],
+       "o": [
+        "aquí"
+       ],
+       "end": ".",
+       "en": "They read here."
+      }
+     ]
+    },
+    {
+     "who": "Elena",
+     "parts": [
+      {
+       "s": [
+        "Yo"
+       ],
+       "a": [
+        "tampoco"
+       ],
+       "v": [
+        "compro"
+       ],
+       "end": ".",
+       "en": "I don't buy either."
+      },
+      {
+       "c": [
+        "Pero"
+       ],
+       "v": [
+        "leo"
+       ],
+       "end": ".",
+       "en": "But I read."
+      }
+     ],
+     "also": [
+      "[Yo] tampoco compro. Pero leo."
+     ]
+    }
+   ]
+  }
+ ],
  "idea": [
   {"s": ["Yo"], "v": ["trabajo"], "o": ["aquí"], "end": ".", "en": "I work here.", "hl": "s"},
   {"v": ["Trabajo"], "o": ["aquí"], "end": ".", "en": "I work here.", "hl": "v"},

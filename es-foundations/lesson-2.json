@@ -1231,6 +1231,300 @@
    }
   ]
  },
+ "talks": [
+  {
+   "title": "Una casa pequeña",
+   "scene": "Marta is looking for somewhere to live, and Diego knows the city well.",
+   "lines": [
+    {
+     "who": "Marta",
+     "parts": [
+      {
+       "x": [
+        "Hola,",
+        "Diego"
+       ],
+       "end": ".",
+       "en": "Hello, Diego."
+      },
+      {
+       "v": [
+        "Busco"
+       ],
+       "d": [
+        "una"
+       ],
+       "n": [
+        "casa"
+       ],
+       "end": ".",
+       "en": "I'm looking for a house."
+      }
+     ]
+    },
+    {
+     "who": "Diego",
+     "parts": [
+      {
+       "d": [
+        "¿Una"
+       ],
+       "n": [
+        "casa"
+       ],
+       "j": [
+        "grande"
+       ],
+       "end": "",
+       "en": "A big house"
+      },
+      {
+       "c": [
+        "o"
+       ],
+       "d": [
+        "una"
+       ],
+       "n": [
+        "casa"
+       ],
+       "j": [
+        "pequeña"
+       ],
+       "end": "?",
+       "en": "or a small house?"
+      }
+     ]
+    },
+    {
+     "who": "Marta",
+     "parts": [
+      {
+       "d": [
+        "Una"
+       ],
+       "n": [
+        "casa"
+       ],
+       "j": [
+        "pequeña"
+       ],
+       "end": ".",
+       "en": "A small house."
+      },
+      {
+       "v": [
+        "No",
+        "necesito"
+       ],
+       "d": [
+        "una"
+       ],
+       "n": [
+        "casa"
+       ],
+       "j": [
+        "grande"
+       ],
+       "end": ".",
+       "en": "I don't need a big house."
+      }
+     ]
+    },
+    {
+     "who": "Diego",
+     "parts": [
+      {
+       "c": [
+        "Aquí"
+       ],
+       "v": [
+        "hay"
+       ],
+       "d": [
+        "muchas"
+       ],
+       "n": [
+        "casas"
+       ],
+       "j": [
+        "viejas"
+       ],
+       "end": ".",
+       "en": "There are many old houses here."
+      },
+      {
+       "c": [
+        "Pero"
+       ],
+       "v": [
+        "hay"
+       ],
+       "d": [
+        "un"
+       ],
+       "n": [
+        "problema"
+       ],
+       "end": ".",
+       "en": "But there is a problem."
+      }
+     ]
+    },
+    {
+     "who": "Marta",
+     "parts": [
+      {
+       "d": [
+        "¿Un"
+       ],
+       "n": [
+        "problema"
+       ],
+       "end": "?",
+       "en": "A problem?"
+      }
+     ]
+    },
+    {
+     "who": "Diego",
+     "parts": [
+      {
+       "x": [
+        "Sí"
+       ],
+       "end": ".",
+       "en": "Yes."
+      },
+      {
+       "c": [
+        "Aquí"
+       ],
+       "v": [
+        "venden"
+       ],
+       "n": [
+        "casas"
+       ],
+       "j": [
+        "muy",
+        "caras"
+       ],
+       "end": ".",
+       "en": "Here they sell very expensive houses."
+      }
+     ]
+    },
+    {
+     "who": "Marta",
+     "parts": [
+      {
+       "c": [
+        "Entonces"
+       ],
+       "v": [
+        "busco"
+       ],
+       "d": [
+        "una"
+       ],
+       "n": [
+        "casa"
+       ],
+       "j": [
+        "nueva"
+       ],
+       "end": ".",
+       "en": "Then I'm looking for a new house."
+      },
+      {
+       "v": [
+        "¿Hay"
+       ],
+       "n": [
+        "casas"
+       ],
+       "j": [
+        "nuevas"
+       ],
+       "end": "?",
+       "en": "Are there new houses?"
+      }
+     ]
+    },
+    {
+     "who": "Diego",
+     "parts": [
+      {
+       "c": [
+        "Sí,"
+       ],
+       "v": [
+        "hay"
+       ],
+       "d": [
+        "unas"
+       ],
+       "n": [
+        "casas"
+       ],
+       "j": [
+        "nuevas"
+       ],
+       "end": ".",
+       "en": "Yes, there are some new houses."
+      },
+      {
+       "s": [
+        "Un",
+        "amigo"
+       ],
+       "v": [
+        "vende"
+       ],
+       "d": [
+        "una"
+       ],
+       "n": [
+        "casa"
+       ],
+       "j": [
+        "blanca"
+       ],
+       "end": ".",
+       "en": "A friend is selling a white house."
+      }
+     ]
+    },
+    {
+     "who": "Marta",
+     "parts": [
+      {
+       "d": [
+        "¡Una"
+       ],
+       "n": [
+        "casa"
+       ],
+       "j": [
+        "blanca"
+       ],
+       "end": "!",
+       "en": "A white house!"
+      },
+      {
+       "x": [
+        "Gracias,",
+        "Diego"
+       ],
+       "end": ".",
+       "en": "Thank you, Diego."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "idea": [
   {
    "v": [

@@ -1015,6 +1015,270 @@
    }
   ]
  },
+ "talks": [
+  {
+   "title": "On regarde un film ?",
+   "scene": "Saturday morning. Hugo phones Camille from his hotel.",
+   "lines": [
+    {
+     "who": "Hugo",
+     "parts": [
+      {
+       "x": [
+        "Bonjour,",
+        "Camille"
+       ],
+       "end": " !",
+       "en": "Hello, Camille!"
+      },
+      {
+       "s": [
+        "Tu"
+       ],
+       "v": [
+        "aimes"
+       ],
+       "o": [
+        "le",
+        "cinéma"
+       ],
+       "end": " ?",
+       "en": "Do you like the cinema?"
+      }
+     ]
+    },
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "c": [
+        "Oui,"
+       ],
+       "s": [
+        "j’"
+       ],
+       "v": [
+        "aime"
+       ],
+       "a": [
+        "beaucoup"
+       ],
+       "o": [
+        "les",
+        "films/films"
+       ],
+       "end": ".",
+       "en": "Yes, I like films a lot."
+      },
+      {
+       "x": [
+        "Et",
+        "toi"
+       ],
+       "end": " ?",
+       "en": "And you?"
+      }
+     ]
+    },
+    {
+     "who": "Hugo",
+     "parts": [
+      {
+       "x": [
+        "Moi",
+        "aussi"
+       ],
+       "end": ".",
+       "en": "Me too."
+      },
+      {
+       "s": [
+        "Je"
+       ],
+       "v": [
+        "regarde"
+       ],
+       "a": [
+        "souvent"
+       ],
+       "o": [
+        "des",
+        "films/films",
+        "à",
+        "l’",
+        "hôtel"
+       ],
+       "end": ".",
+       "en": "I often watch films at the hotel."
+      }
+     ]
+    },
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "x": [
+        "À",
+        "l’",
+        "hôtel"
+       ],
+       "end": " ?",
+       "en": "At the hotel?"
+      },
+      {
+       "s": [
+        "Tu"
+       ],
+       "n": [
+        "ne"
+       ],
+       "v": [
+        "visites"
+       ],
+       "a": [
+        "pas"
+       ],
+       "o": [
+        "la",
+        "ville"
+       ],
+       "end": " ?",
+       "en": "Don't you visit the city?"
+      }
+     ]
+    },
+    {
+     "who": "Hugo",
+     "parts": [
+      {
+       "s": [
+        "Je"
+       ],
+       "v": [
+        "visite"
+       ],
+       "o": [
+        "la",
+        "ville"
+       ],
+       "end": ",",
+       "en": "I visit the city,"
+      },
+      {
+       "c": [
+        "mais"
+       ],
+       "s": [
+        "je"
+       ],
+       "n": [
+        "n’"
+       ],
+       "v": [
+        "aime"
+       ],
+       "a": [
+        "pas"
+       ],
+       "o": [
+        "les",
+        "musées/museums"
+       ],
+       "end": ".",
+       "en": "but I don't like the museums."
+      }
+     ]
+    },
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "x": [
+        "Voilà"
+       ],
+       "end": " !",
+       "en": "There!"
+      },
+      {
+       "s": [
+        "On"
+       ],
+       "v": [
+        "regarde"
+       ],
+       "o": [
+        "un",
+        "film",
+        "avec",
+        "des",
+        "amis/friends"
+       ],
+       "end": " ?",
+       "en": "Shall we watch a film with some friends?"
+      }
+     ]
+    },
+    {
+     "who": "Hugo",
+     "parts": [
+      {
+       "x": [
+        "Oui"
+       ],
+       "end": " !",
+       "en": "Yes!"
+      },
+      {
+       "x": [
+        "Dans",
+        "un",
+        "cinéma"
+       ],
+       "end": " ?",
+       "en": "In a cinema?"
+      }
+     ]
+    },
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "x": [
+        "Non,",
+        "à",
+        "la",
+        "maison"
+       ],
+       "end": ".",
+       "en": "No, at home."
+      },
+      {
+       "s": [
+        "Je"
+       ],
+       "n": [
+        "n’"
+       ],
+       "v": [
+        "habite"
+       ],
+       "a": [
+        "pas"
+       ],
+       "o": [
+        "à",
+        "l’",
+        "hôtel,",
+        "moi"
+       ],
+       "end": " !",
+       "en": "I don't live at the hotel, me!"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "idea": [
   {
    "s": [

@@ -683,6 +683,258 @@
    }
   ]
  },
+ "talks": [
+  {
+   "title": "Wo arbeitest du?",
+   "scene": "The same party, an hour later. Jonas wants to know more about Emma.",
+   "lines": [
+    {
+     "who": "Jonas",
+     "parts": [
+      {
+       "s": [
+        "Wo"
+       ],
+       "v": [
+        "arbeitest"
+       ],
+       "m": [
+        "du"
+       ],
+       "end": "?",
+       "en": "Where do you work?"
+      }
+     ]
+    },
+    {
+     "who": "Emma",
+     "parts": [
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "arbeite"
+       ],
+       "n": [
+        "nicht"
+       ],
+       "end": ".",
+       "en": "I don't work."
+      },
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "suche"
+       ],
+       "o": [
+        "Arbeit"
+       ],
+       "end": ".",
+       "en": "I am looking for work."
+      }
+     ]
+    },
+    {
+     "who": "Jonas",
+     "parts": [
+      {
+       "x": [
+        "Hier",
+        "in",
+        "Berlin"
+       ],
+       "end": "?",
+       "en": "Here in Berlin?"
+      }
+     ]
+    },
+    {
+     "who": "Emma",
+     "parts": [
+      {
+       "x": [
+        "Ja,",
+        "hier"
+       ],
+       "end": ".",
+       "en": "Yes, here."
+      },
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "wohne"
+       ],
+       "m": [
+        "gern"
+       ],
+       "o": [
+        "in",
+        "Berlin"
+       ],
+       "end": ".",
+       "en": "I like living in Berlin."
+      },
+      {
+       "x": [
+        "Und",
+        "du"
+       ],
+       "end": "?",
+       "en": "And you?"
+      }
+     ]
+    },
+    {
+     "who": "Jonas",
+     "parts": [
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "arbeite"
+       ],
+       "o": [
+        "hier",
+        "in",
+        "Berlin"
+       ],
+       "end": ".",
+       "en": "I work here in Berlin."
+      },
+      {
+       "c": [
+        "Aber"
+       ],
+       "s": [
+        "heute"
+       ],
+       "v": [
+        "arbeite"
+       ],
+       "m": [
+        "ich"
+       ],
+       "n": [
+        "nicht"
+       ],
+       "end": ".",
+       "en": "But today I'm not working."
+      }
+     ]
+    },
+    {
+     "who": "Emma",
+     "parts": [
+      {
+       "v": [
+        "Kommst"
+       ],
+       "m": [
+        "du",
+        "auch"
+       ],
+       "o": [
+        "aus",
+        "Berlin"
+       ],
+       "end": "?",
+       "en": "Do you come from Berlin too?"
+      }
+     ]
+    },
+    {
+     "who": "Jonas",
+     "parts": [
+      {
+       "c": [
+        "Nein,"
+       ],
+       "s": [
+        "ich"
+       ],
+       "v": [
+        "komme"
+       ],
+       "o": [
+        "aus",
+        "München"
+       ],
+       "end": ".",
+       "en": "No, I come from Munich."
+      },
+      {
+       "c": [
+        "Aber"
+       ],
+       "s": [
+        "ich"
+       ],
+       "v": [
+        "wohne"
+       ],
+       "m": [
+        "gern"
+       ],
+       "o": [
+        "hier"
+       ],
+       "end": ".",
+       "en": "But I like living here."
+      }
+     ]
+    },
+    {
+     "who": "Emma",
+     "parts": [
+      {
+       "x": [
+        "Ich",
+        "auch"
+       ],
+       "end": ".",
+       "en": "Me too."
+      },
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "komme"
+       ],
+       "o": [
+        "aus",
+        "London"
+       ],
+       "end": "",
+       "en": "I come from London"
+      },
+      {
+       "c": [
+        "und"
+       ],
+       "v": [
+        "lerne"
+       ],
+       "m": [
+        "jetzt"
+       ],
+       "o": [
+        "Deutsch"
+       ],
+       "end": ".",
+       "en": "and am learning German now."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "idea": [
   {
    "s": [

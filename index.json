@@ -5,19 +5,19 @@
    "id": "de-foundations",
    "language": "de",
    "name": "German foundations",
-   "version": 2,
+   "version": 3,
    "path": "de-foundations/pack.json",
-   "sha256": "d0c1abda0d37ff6b826aa383b36c3ce4577b2f50ff391ccc4fb0225e879fd1e0",
+   "sha256": "90e1c345e28dd8f04d9a5bd9b3bf1942f98705707336282d9aeeceec9558f96c",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 62387,
-     "sha256": "77fde87f34e3f9e2888fcd066eaaf8c6e6a2b5e2cd8bf2f9936ed9b473393daa"
+     "bytes": 65976,
+     "sha256": "59af1e13151748d7216d567f242b1ab0fb39c797f18084a94166f0990456d153"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 73622,
-     "sha256": "ff6d2e5682e87abee2de0440e5e3099fbf0ddb3a50cacdcd5d3af084f1e1cc91"
+     "bytes": 77655,
+     "sha256": "f9daa489159051de4f0123ed3dbaa3eec78d7c2d345b8e3f8f0d2f54f498125a"
     }
    ]
   },
@@ -25,19 +25,19 @@
    "id": "es-foundations",
    "language": "es",
    "name": "Spanish foundations",
-   "version": 5,
+   "version": 6,
    "path": "es-foundations/pack.json",
-   "sha256": "30f423c94944709495231ecb12d3bb7e602acc8525219737a7ba3f1e64f3548c",
+   "sha256": "3e463df1a80da8ae0eefb465d994d591d712d7558fdb137d528d348a6e5ecedd",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 58005,
-     "sha256": "62aaaa7a7c00f8c2a8967f8f9ff0b3e13ea7e51472fdceef0fe4846a049c583b"
+     "bytes": 61520,
+     "sha256": "580091d13fcc9c6d5f58daca830a6fcdd90eaa3c436800674e2ab4b651b4b297"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 82123,
-     "sha256": "d3e5445ba42b2a8530a9b0355730166ac42a00aadadc8de1263d880b1cfc76a9"
+     "bytes": 86338,
+     "sha256": "48084032bf58aaab6bc78e8d15efbcb23072016fc97abed0b19e4e6169e444e2"
     }
    ]
   },
@@ -45,19 +45,19 @@
    "id": "fr-foundations",
    "language": "fr",
    "name": "French foundations",
-   "version": 6,
+   "version": 7,
    "path": "fr-foundations/pack.json",
-   "sha256": "2575965caa9998628204d19eb68dc1a3dbdf2c5f928a65d290cccb00205f896e",
+   "sha256": "2a9c319b03463c38cd719d4653e845d909b3c738d74655a4e1e237b484cf9794",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 71656,
-     "sha256": "cc93e702590b71d0a6d649173936e20b75306d1f2a35610e61ac3b8a21f24933"
+     "bytes": 75453,
+     "sha256": "8e034264fc334ec001ef5088f358b2c0cc9a5689209d3791ce941c2d95c3a027"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 75144,
-     "sha256": "9146e39d8a2513a1dca689750b91dfd4b1d8dde2d7251de8a3f9939a02ccb884"
+     "bytes": 78969,
+     "sha256": "10198460a62ca0807c5bfd86576d712257beaf0bfbb1960d1f5f7ea7231e21f5"
     }
    ]
   },
@@ -65,19 +65,19 @@
    "id": "ja-foundations",
    "language": "ja",
    "name": "Japanese foundations",
-   "version": 2,
+   "version": 3,
    "path": "ja-foundations/pack.json",
-   "sha256": "5652378243048637264f25206354435ab6e4a1f60866ff860f2379386b462883",
+   "sha256": "202d641d640b8c08108c1b6e637160e515136f72f2e0ec08eafcfc41cf032f21",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 69323,
-     "sha256": "248c850129686c4e725a423f7907c22476688d1b2275c7b44a34caf444c13a3c"
+     "bytes": 74760,
+     "sha256": "ff6a7f221646e51bd8c73c71d18755958a2b4445660054e2501ed931b1385a11"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 87738,
-     "sha256": "badc4f4b75d5899f6b1281c645d61d57644cc9ef5cd060f226f87c655906f01f"
+     "bytes": 91927,
+     "sha256": "a5e9513691bffaab7d505dd57629efc318434a798da499a0be02e3e9e02a8fea"
     }
    ]
   },
@@ -85,19 +85,19 @@
    "id": "pt-foundations",
    "language": "pt",
    "name": "Portuguese foundations",
-   "version": 2,
+   "version": 3,
    "path": "pt-foundations/pack.json",
-   "sha256": "913377fba8c09bebd4d7b9a0a91375ec750d4710dbd7540adb3b29ca4c20a0db",
+   "sha256": "26fb4b4d5e25b4aad89c2a5538b2de654aff5157093894963214826ba758977e",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 66772,
-     "sha256": "b43ad8067348910a90f1ddc5e3410c588ab318e1b712c72e1d763518743e769c"
+     "bytes": 71515,
+     "sha256": "185df062871332b7c4ca43d5cabd9ec41ca71c106f32f0819d67b7420f24d37b"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 71097,
-     "sha256": "ec5be2f36e8f8bec4ddde77f9a47952182f754a941c37e895a37141cb5032dae"
+     "bytes": 74999,
+     "sha256": "30028a838b417869b186807675e5c161c09c6f3f79de7bd4cf865462926a804f"
     }
    ]
   },
@@ -105,19 +105,19 @@
    "id": "zh-foundations",
    "language": "zh-Hans",
    "name": "Mandarin foundations",
-   "version": 8,
+   "version": 9,
    "path": "zh-foundations/pack.json",
-   "sha256": "de55c50716c6086d11d304b88db450ce975b4fbce3fac79a2822b9595d35fe8a",
+   "sha256": "2166402d4469df6d5c89c44d04de938a7129333f212a707e0e28b778edcf2239",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 45961,
-     "sha256": "2ecb7ef3b315490a075be9b1c48539613c93933b76b0c7a144451119086a09ce"
+     "bytes": 49558,
+     "sha256": "81dd4e6aa13146e2e636b5b1e9ac630464e30bbe9d1cafa86c5258028317c984"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 74399,
-     "sha256": "9a7ad553220c63b3bcbd8c0c9606d9d70974d599a7ac61f7bb062444c64ca276"
+     "bytes": 78433,
+     "sha256": "f16576ea79fd1b4aa90cc200e82a5bf7310af6e7b9a25b58c1c7932168840c20"
     }
    ]
   }

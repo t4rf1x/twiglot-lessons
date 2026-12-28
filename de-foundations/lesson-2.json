@@ -1008,6 +1008,273 @@
    }
   ]
  },
+ "talks": [
+  {
+   "title": "Ein Buch oder eine Zeitung?",
+   "scene": "A bookshop near the university. Emma wants something to read, and Jonas works there on Saturdays.",
+   "lines": [
+    {
+     "who": "Jonas",
+     "parts": [
+      {
+       "x": [
+        "Hallo,",
+        "Emma"
+       ],
+       "end": "!",
+       "en": "Hello, Emma!"
+      },
+      {
+       "s": [
+        "Was"
+       ],
+       "v": [
+        "suchst"
+       ],
+       "m": [
+        "du"
+       ],
+       "end": "?",
+       "en": "What are you looking for?"
+      }
+     ]
+    },
+    {
+     "who": "Emma",
+     "parts": [
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "suche"
+       ],
+       "o": [
+        "ein",
+        "Buch"
+       ],
+       "end": ".",
+       "en": "I am looking for a book."
+      },
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "brauche"
+       ],
+       "o": [
+        "kein",
+        "Buch"
+       ],
+       "end": ",",
+       "en": "I don't need a book,"
+      },
+      {
+       "c": [
+        "aber"
+       ],
+       "s": [
+        "ich"
+       ],
+       "v": [
+        "kaufe"
+       ],
+       "m": [
+        "gern"
+       ],
+       "o": [
+        "Bücher"
+       ],
+       "end": ".",
+       "en": "but I like buying books."
+      }
+     ]
+    },
+    {
+     "who": "Jonas",
+     "parts": [
+      {
+       "v": [
+        "Kennst"
+       ],
+       "m": [
+        "du"
+       ],
+       "o": [
+        "das",
+        "Buch",
+        "hier"
+       ],
+       "end": "?",
+       "en": "Do you know this book here?"
+      }
+     ]
+    },
+    {
+     "who": "Emma",
+     "parts": [
+      {
+       "x": [
+        "Nein"
+       ],
+       "end": ".",
+       "en": "No."
+      },
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "kenne"
+       ],
+       "m": [
+        "das",
+        "Buch"
+       ],
+       "n": [
+        "nicht"
+       ],
+       "end": ".",
+       "en": "I don't know the book."
+      }
+     ],
+     "also": [
+      "Nein. Das Buch kenne ich nicht."
+     ]
+    },
+    {
+     "who": "Jonas",
+     "parts": [
+      {
+       "s": [
+        "Viele",
+        "Kinder"
+       ],
+       "v": [
+        "kaufen"
+       ],
+       "o": [
+        "das",
+        "Buch"
+       ],
+       "end": ".",
+       "en": "Many children buy the book."
+      },
+      {
+       "s": [
+        "Die",
+        "Lehrer/teachers"
+       ],
+       "v": [
+        "kaufen"
+       ],
+       "m": [
+        "das",
+        "Buch",
+        "auch"
+       ],
+       "end": ".",
+       "en": "The teachers buy the book too."
+      }
+     ],
+     "also": [
+      "Viele Kinder kaufen das Buch. Die Lehrer kaufen auch das Buch."
+     ]
+    },
+    {
+     "who": "Emma",
+     "parts": [
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "kaufe"
+       ],
+       "m": [
+        "das",
+        "Buch"
+       ],
+       "n": [
+        "nicht"
+       ],
+       "end": ".",
+       "en": "I'm not buying the book."
+      },
+      {
+       "s": [
+        "Ich"
+       ],
+       "v": [
+        "brauche"
+       ],
+       "o": [
+        "eine",
+        "Zeitung"
+       ],
+       "end": ".",
+       "en": "I need a newspaper."
+      }
+     ]
+    },
+    {
+     "who": "Jonas",
+     "parts": [
+      {
+       "x": [
+        "Eine",
+        "Zeitung",
+        "oder",
+        "zwei"
+       ],
+       "end": "?",
+       "en": "One newspaper or two?"
+      },
+      {
+       "s": [
+        "Die",
+        "Zeitungen"
+       ],
+       "v": [
+        "kommen"
+       ],
+       "o": [
+        "aus",
+        "Berlin",
+        "und",
+        "aus",
+        "München"
+       ],
+       "end": ".",
+       "en": "The newspapers come from Berlin and from Munich."
+      }
+     ]
+    },
+    {
+     "who": "Emma",
+     "parts": [
+      {
+       "x": [
+        "Zwei,",
+        "bitte"
+       ],
+       "end": ".",
+       "en": "Two, please."
+      },
+      {
+       "x": [
+        "Danke,",
+        "Jonas"
+       ],
+       "end": "!",
+       "en": "Thank you, Jonas!"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "idea": [
   {
    "s": [

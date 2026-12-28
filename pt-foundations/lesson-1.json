@@ -669,6 +669,322 @@
    }
   ]
  },
+ "talks": [
+  {
+   "title": "Você fala inglês?",
+   "scene": "The same kitchen, a few days later. Lucas has an email in English that he cannot read.",
+   "lines": [
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "x": [
+        "Oi,",
+        "Ana"
+       ],
+       "end": "!",
+       "en": "Hi, Ana!"
+      },
+      {
+       "s": [
+        "Você"
+       ],
+       "v": [
+        "fala"
+       ],
+       "o": [
+        "inglês"
+       ],
+       "end": "?",
+       "en": "Do you speak English?"
+      }
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "v": [
+        "Falo"
+       ],
+       "end": ".",
+       "en": "I do."
+      },
+      {
+       "s": [
+        "Eu"
+       ],
+       "v": [
+        "falo"
+       ],
+       "o": [
+        "inglês",
+        "e",
+        "português"
+       ],
+       "end": ".",
+       "en": "I speak English and Portuguese."
+      },
+      {
+       "x": [
+        "E",
+        "você"
+       ],
+       "end": "?",
+       "en": "And you?"
+      }
+     ],
+     "also": [
+      "Falo. [Eu] falo inglês e português. E você?"
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "s": [
+        "Eu"
+       ],
+       "a": [
+        "não"
+       ],
+       "v": [
+        "falo"
+       ],
+       "o": [
+        "inglês"
+       ],
+       "end": ".",
+       "en": "I don't speak English."
+      },
+      {
+       "c": [
+        "Onde"
+       ],
+       "s": [
+        "você"
+       ],
+       "v": [
+        "trabalha"
+       ],
+       "end": "?",
+       "en": "Where do you work?"
+      },
+      {
+       "x": [
+        "Na",
+        "praia"
+       ],
+       "end": "?",
+       "en": "At the beach?"
+      }
+     ],
+     "also": [
+      "[Eu] não falo inglês. Onde você trabalha? Na praia?"
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "c": [
+        "Não,"
+       ],
+       "s": [
+        "eu"
+       ],
+       "a": [
+        "não"
+       ],
+       "v": [
+        "trabalho"
+       ],
+       "p": [
+        "na"
+       ],
+       "o": [
+        "praia"
+       ],
+       "end": "!",
+       "en": "No, I don't work at the beach!"
+      },
+      {
+       "s": [
+        "Eu"
+       ],
+       "v": [
+        "trabalho"
+       ],
+       "p": [
+        "no"
+       ],
+       "o": [
+        "centro"
+       ],
+       "end": ".",
+       "en": "I work in the centre."
+      }
+     ],
+     "also": [
+      "Não, [eu] não trabalho na praia! [Eu] trabalho no centro."
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "s": [
+        "Eu"
+       ],
+       "a": [
+        "também"
+       ],
+       "v": [
+        "trabalho"
+       ],
+       "p": [
+        "no"
+       ],
+       "o": [
+        "centro"
+       ],
+       "end": ".",
+       "en": "I work in the centre too."
+      },
+      {
+       "c": [
+        "Mas"
+       ],
+       "s": [
+        "eu"
+       ],
+       "v": [
+        "moro"
+       ],
+       "o": [
+        "aqui"
+       ],
+       "end": ".",
+       "en": "But I live here."
+      }
+     ],
+     "also": [
+      "[Eu] também trabalho no centro. Mas [eu] moro aqui."
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "s": [
+        "Você"
+       ],
+       "v": [
+        "é/are"
+       ],
+       "p": [
+        "do"
+       ],
+       "o": [
+        "Rio"
+       ],
+       "end": "?",
+       "en": "Are you from Rio?"
+      }
+     ]
+    },
+    {
+     "who": "Lucas",
+     "parts": [
+      {
+       "c": [
+        "Não,"
+       ],
+       "s": [
+        "eu"
+       ],
+       "v": [
+        "sou"
+       ],
+       "p": [
+        "de"
+       ],
+       "o": [
+        "São Paulo"
+       ],
+       "end": ".",
+       "en": "No, I am from São Paulo."
+      },
+      {
+       "c": [
+        "E"
+       ],
+       "s": [
+        "você"
+       ],
+       "v": [
+        "é/are"
+       ],
+       "p": [
+        "de"
+       ],
+       "o": [
+        "Portugal"
+       ],
+       "end": "?",
+       "en": "And are you from Portugal?"
+      }
+     ],
+     "also": [
+      "Não, [eu] sou de São Paulo. E você é de Portugal?"
+     ]
+    },
+    {
+     "who": "Ana",
+     "parts": [
+      {
+       "c": [
+        "Não,"
+       ],
+       "s": [
+        "eu"
+       ],
+       "v": [
+        "sou"
+       ],
+       "p": [
+        "da"
+       ],
+       "o": [
+        "França"
+       ],
+       "end": ".",
+       "en": "No, I am from France."
+      },
+      {
+       "c": [
+        "Mas"
+       ],
+       "s": [
+        "eu"
+       ],
+       "v": [
+        "falo"
+       ],
+       "o": [
+        "português"
+       ],
+       "end": "!",
+       "en": "But I speak Portuguese!"
+      }
+     ],
+     "also": [
+      "Não, [eu] sou da França. Mas [eu] falo português!"
+     ]
+    }
+   ]
+  }
+ ],
  "idea": [
   {
    "s": [

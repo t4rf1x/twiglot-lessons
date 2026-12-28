@@ -702,6 +702,273 @@
    }
   ]
  },
+ "talks": [
+  {
+   "title": "Vous habitez à Lyon ?",
+   "scene": "The same evening, an hour later. Now Camille asks the questions.",
+   "lines": [
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "s": [
+        "Vous"
+       ],
+       "v": [
+        "habitez"
+       ],
+       "o": [
+        "à",
+        "Lyon"
+       ],
+       "end": " ?",
+       "en": "Do you live in Lyon?"
+      }
+     ]
+    },
+    {
+     "who": "Hugo",
+     "parts": [
+      {
+       "c": [
+        "Non,"
+       ],
+       "s": [
+        "je"
+       ],
+       "n": [
+        "n’"
+       ],
+       "v": [
+        "habite"
+       ],
+       "a": [
+        "pas"
+       ],
+       "o": [
+        "ici"
+       ],
+       "end": ".",
+       "en": "No, I don't live here."
+      },
+      {
+       "s": [
+        "J’"
+       ],
+       "v": [
+        "habite"
+       ],
+       "o": [
+        "à",
+        "Paris"
+       ],
+       "end": ".",
+       "en": "I live in Paris."
+      }
+     ]
+    },
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "c": [
+        "Et"
+       ],
+       "s": [
+        "vous"
+       ],
+       "v": [
+        "travaillez"
+       ],
+       "o": [
+        "à",
+        "Paris"
+       ],
+       "end": " ?",
+       "en": "And do you work in Paris?"
+      }
+     ]
+    },
+    {
+     "who": "Hugo",
+     "parts": [
+      {
+       "c": [
+        "Non,"
+       ],
+       "s": [
+        "je"
+       ],
+       "n": [
+        "ne"
+       ],
+       "v": [
+        "travaille"
+       ],
+       "a": [
+        "pas"
+       ],
+       "end": ".",
+       "en": "No, I don't work."
+      },
+      {
+       "s": [
+        "Je"
+       ],
+       "v": [
+        "cherche"
+       ],
+       "o": [
+        "un",
+        "travail"
+       ],
+       "end": ".",
+       "en": "I'm looking for a job."
+      }
+     ]
+    },
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "s": [
+        "Vous"
+       ],
+       "v": [
+        "cherchez"
+       ],
+       "o": [
+        "un",
+        "travail",
+        "ici"
+       ],
+       "end": " ?",
+       "en": "You are looking for a job here?"
+      }
+     ]
+    },
+    {
+     "who": "Hugo",
+     "parts": [
+      {
+       "x": [
+        "Oui"
+       ],
+       "end": ".",
+       "en": "Yes."
+      },
+      {
+       "s": [
+        "J’"
+       ],
+       "v": [
+        "aime"
+       ],
+       "a": [
+        "beaucoup"
+       ],
+       "o": [
+        "Lyon"
+       ],
+       "end": ".",
+       "en": "I like Lyon a lot."
+      }
+     ]
+    },
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "c": [
+        "Est-ce que"
+       ],
+       "s": [
+        "vous"
+       ],
+       "v": [
+        "parlez"
+       ],
+       "o": [
+        "anglais"
+       ],
+       "end": " ?",
+       "en": "Do you speak English?"
+      }
+     ],
+     "also": [
+      "Vous parlez anglais ?"
+     ]
+    },
+    {
+     "who": "Hugo",
+     "parts": [
+      {
+       "c": [
+        "Oui,"
+       ],
+       "s": [
+        "je"
+       ],
+       "v": [
+        "parle"
+       ],
+       "o": [
+        "anglais"
+       ],
+       "end": ".",
+       "en": "Yes, I speak English."
+      },
+      {
+       "x": [
+        "Et",
+        "vous"
+       ],
+       "end": " ?",
+       "en": "And you?"
+      }
+     ]
+    },
+    {
+     "who": "Camille",
+     "parts": [
+      {
+       "s": [
+        "Je"
+       ],
+       "v": [
+        "parle"
+       ],
+       "a": [
+        "aussi"
+       ],
+       "o": [
+        "anglais"
+       ],
+       "end": ".",
+       "en": "I speak English too."
+      },
+      {
+       "c": [
+        "Mais",
+        "ici,"
+       ],
+       "s": [
+        "on"
+       ],
+       "v": [
+        "parle"
+       ],
+       "o": [
+        "français"
+       ],
+       "end": " !",
+       "en": "But here, we speak French!"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "idea": [
   {
    "s": [
