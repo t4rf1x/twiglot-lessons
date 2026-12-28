@@ -1,0 +1,3796 @@
+{
+ "id": "pt-2",
+ "language": "pt",
+ "name": "Lesson 2",
+ "title": "Ser and estar divide being",
+ "intro": "English has one verb to be. Portuguese has two, and it will not let you blur them. Ser says what someone is: a doctor, Brazilian, a happy person. Estar says where they are and how they are right now: at home, tired, happy today. The choice of verb carries meaning that English leaves to the situation.",
+ "can": "Say where you are and how you are, say what you do and what you are like, and tell a passing state from a lasting trait.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "Subject",
+   "about": "Who it is about. Eu and nós can be left out."
+  },
+  {
+   "key": "a",
+   "name": "Adverb",
+   "about": "Não or também. Right before the verb."
+  },
+  {
+   "key": "v",
+   "name": "Verb",
+   "about": "Ser for what someone is. Estar for where and how they are now."
+  },
+  {
+   "key": "p",
+   "name": "Link",
+   "about": "Em or de, fused with o or a where the noun has one."
+  },
+  {
+   "key": "o",
+   "name": "Rest",
+   "about": "The place, or the word that describes."
+  }
+ ],
+ "words": {
+  "eu": {
+   "gl": "I",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -o. It can be left out, because no other subject takes that ending."
+  },
+  "você": {
+   "gl": "you",
+   "cue": "you, to one person",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "The everyday you of Brazil. It takes the ending of ele and ela, so it is usually said."
+  },
+  "ele": {
+   "gl": "he",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Shares its ending with ela and você: ele mora."
+  },
+  "ela": {
+   "gl": "she",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Shares its ending with ele and você: ela mora."
+  },
+  "nós": {
+   "gl": "we",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -amos, and it can be left out. Everyday speech often says a gente instead."
+  },
+  "vocês": {
+   "gl": "you",
+   "cue": "you, to several people",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "You, to more than one person. It takes the ending of eles: vocês moram."
+  },
+  "eles": {
+   "gl": "they",
+   "pos": "Pronoun",
+   "slot": "s",
+   "alt": [
+    "elas"
+   ],
+   "note": "Their verb ends in -am. A group of women only is elas."
+  },
+  "quem": {
+   "gl": "who",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Takes the ending of ele and ela: quem fala inglês? The final m only makes the e nasal."
+  },
+  "onde": {
+   "gl": "where",
+   "pos": "Question word",
+   "slot": "",
+   "note": "Stands first, and nothing else moves: onde você mora? With de it asks where from: de onde você é?"
+  },
+  "morar": {
+   "gl": "live",
+   "cue": "to live (somewhere)",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "forms": [
+    [
+     "mor-o",
+     "live",
+     "eu"
+    ],
+    [
+     "mor-a",
+     "live",
+     "você, ele, ela"
+    ],
+    [
+     "mor-amos",
+     "live",
+     "nós"
+    ],
+    [
+     "mor-am",
+     "live",
+     "vocês, eles, elas"
+    ]
+   ],
+   "note": "Living at an address or in a place: eu moro no Rio. The place follows em, fused with its article."
+  },
+  "falar": {
+   "gl": "speak",
+   "cue": "to speak",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "forms": [
+    [
+     "fal-o",
+     "speak",
+     "eu"
+    ],
+    [
+     "fal-a",
+     "speak",
+     "você, ele, ela"
+    ],
+    [
+     "fal-amos",
+     "speak",
+     "nós"
+    ],
+    [
+     "fal-am",
+     "speak",
+     "vocês, eles, elas"
+    ]
+   ],
+   "note": "A language follows with nothing in between: eu falo português."
+  },
+  "trabalhar": {
+   "gl": "work",
+   "cue": "to work",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "forms": [
+    [
+     "trabalh-o",
+     "work",
+     "eu"
+    ],
+    [
+     "trabalh-a",
+     "work",
+     "você, ele, ela"
+    ],
+    [
+     "trabalh-amos",
+     "work",
+     "nós"
+    ],
+    [
+     "trabalh-am",
+     "work",
+     "vocês, eles, elas"
+    ]
+   ],
+   "note": "Lh is the lli of million. Eu trabalho is also the noun: o trabalho, work."
+  },
+  "ser": {
+   "gl": "be",
+   "cue": "to be (what you are, what you are like, where you are from)",
+   "pos": "Verb, irregular",
+   "slot": "v",
+   "forms": [
+    [
+     "s-ou",
+     "am",
+     "eu"
+    ],
+    [
+     "-é",
+     "is",
+     "você, ele, ela"
+    ],
+    [
+     "s-omos",
+     "are",
+     "nós"
+    ],
+    [
+     "s-ão",
+     "are",
+     "vocês, eles, elas"
+    ]
+   ],
+   "note": "Goes its own way: sou, é, somos, são. With de it says where someone is from. Portuguese has a second verb to be, estar, which lesson 2 takes up."
+  },
+  "não": {
+   "gl": "not",
+   "cue": "not, and no",
+   "pos": "Negative",
+   "slot": "a",
+   "note": "Right before the verb: eu não falo. It is also the answer no, so não, não falo says it twice."
+  },
+  "também": {
+   "gl": "also",
+   "cue": "also, too",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Before the verb: eu também falo inglês. With eu alone it is me too: eu também."
+  },
+  "sim": {
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "The answer yes. Brazil more often answers by repeating the verb: você fala inglês? Falo."
+  },
+  "e": {
+   "gl": "and",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Sounds like ee. It also opens a follow-up question: e você?"
+  },
+  "mas": {
+   "gl": "but",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two sentences: mas eu trabalho no Rio."
+  },
+  "aqui": {
+   "gl": "here",
+   "pos": "Adverb of place",
+   "slot": "o",
+   "note": "Stressed on the last syllable. No em before it: eu moro aqui."
+  },
+  "em": {
+   "gl": "in",
+   "cue": "in, at (on its own)",
+   "pos": "Preposition",
+   "slot": "p",
+   "note": "In or at a place. It fuses with the article of the next noun: em + o is no, em + a is na. Before a noun with no article it stays em: em Portugal."
+  },
+  "de": {
+   "gl": "from",
+   "cue": "from, of (on its own)",
+   "pos": "Preposition",
+   "slot": "p",
+   "note": "From, and of. It fuses with the article: de + o is do, de + a is da. Before a noun with no article it stays de: de Portugal."
+  },
+  "no": {
+   "gl": "in-the",
+   "cue": "in the, before an o word",
+   "pos": "Em + o",
+   "slot": "p",
+   "note": "Em and o, fused. The two are never written apart: no Brasil, no centro."
+  },
+  "na": {
+   "gl": "in-the",
+   "cue": "in the, before an a word",
+   "pos": "Em + a",
+   "slot": "p",
+   "note": "Em and a, fused: na França, na praia."
+  },
+  "do": {
+   "gl": "from-the",
+   "cue": "from the, before an o word",
+   "pos": "De + o",
+   "slot": "p",
+   "note": "De and o, fused: do Brasil, do Rio."
+  },
+  "da": {
+   "gl": "from-the",
+   "cue": "from the, before an a word",
+   "pos": "De + a",
+   "slot": "p",
+   "note": "De and a, fused: da França, da praia."
+  },
+  "o": {
+   "gl": "the",
+   "cue": "the, before an o word",
+   "pos": "Article, masculine",
+   "slot": "s",
+   "note": "The, before a masculine noun: o centro, o Brasil. Sounds like oo."
+  },
+  "a": {
+   "gl": "the",
+   "cue": "the, before an a word",
+   "pos": "Article, feminine",
+   "slot": "s",
+   "note": "The, before a feminine noun: a praia, a França."
+  },
+  "praia": {
+   "gl": "beach",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "An a word, as most nouns in -a are: a praia, na praia."
+  },
+  "centro": {
+   "gl": "centre",
+   "cue": "centre, downtown",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "An o word, as most nouns in -o are: o centro, no centro. The middle of a city."
+  },
+  "Brasil": {
+   "gl": "Brazil",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "An o word: o Brasil, no Brasil, do Brasil. The final l sounds like w, and the stress is on sil."
+  },
+  "França": {
+   "gl": "France",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "An a word: a França, na França, da França. Ç is always s."
+  },
+  "Portugal": {
+   "gl": "Portugal",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "One of the few countries with no article, so nothing fuses: em Portugal, de Portugal."
+  },
+  "Rio": {
+   "gl": "Rio",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "Rio de Janeiro. Cities take no article, but this one keeps one: o Rio, no Rio. Rio means river. The R is a breathy h."
+  },
+  "São Paulo": {
+   "gl": "São Paulo",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "No article, like most cities: em São Paulo, de São Paulo. Ão is a nasal ow."
+  },
+  "português": {
+   "gl": "Portuguese",
+   "cue": "Portuguese, the language",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "No capital letter on a language. The accent marks the stress, on the last syllable."
+  },
+  "inglês": {
+   "gl": "English",
+   "cue": "English, the language",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "No capital letter. The accent marks the stress, on the last syllable."
+  },
+  "oi": {
+   "gl": "hi",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "The everyday hello of Brazil, to anyone."
+  },
+  "tudo bem": {
+   "gl": "all-well",
+   "cue": "all well? (how are you, and its answer)",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Word for word: all well. As a question it is how are you, and the same two words answer it."
+  },
+  "Ana": {
+   "gl": "Ana",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the ending of ele and ela: Ana mora."
+  },
+  "Lucas": {
+   "gl": "Lucas",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the ending of ele and ela: Lucas trabalha."
+  },
+  "estar": {
+   "gl": "be",
+   "cue": "to be (where you are, how you are right now)",
+   "pos": "Verb, irregular",
+   "slot": "v",
+   "note": "To be, for where someone is and how they are at the moment. The stress is on the last syllable in every form but estamos.",
+   "forms": [
+    [
+     "est-ou",
+     "am",
+     "eu"
+    ],
+    [
+     "est-á",
+     "is",
+     "você, ele, ela"
+    ],
+    [
+     "est-amos",
+     "are",
+     "nós"
+    ],
+    [
+     "est-ão",
+     "are",
+     "vocês, eles, elas"
+    ]
+   ]
+  },
+  "cansado": {
+   "gl": "tired",
+   "pos": "Adjective",
+   "slot": "o",
+   "note": "Tired. A state, so it goes with estar. A woman is cansada.",
+   "forms": [
+    [
+     "cansad-o",
+     "tired",
+     "ele"
+    ],
+    [
+     "cansad-a",
+     "tired",
+     "ela"
+    ]
+   ]
+  },
+  "ocupado": {
+   "gl": "busy",
+   "pos": "Adjective",
+   "slot": "o",
+   "note": "Busy. With estar, busy right now. With ser, a busy person. A woman is ocupada.",
+   "forms": [
+    [
+     "ocupad-o",
+     "busy",
+     "ele"
+    ],
+    [
+     "ocupad-a",
+     "busy",
+     "ela"
+    ]
+   ]
+  },
+  "nervoso": {
+   "gl": "nervous",
+   "pos": "Adjective",
+   "slot": "o",
+   "note": "Nervous, on edge. With estar it is a mood, and with ser a temperament. A woman is nervosa.",
+   "forms": [
+    [
+     "nervos-o",
+     "nervous",
+     "ele"
+    ],
+    [
+     "nervos-a",
+     "nervous",
+     "ela"
+    ]
+   ]
+  },
+  "doente": {
+   "gl": "ill",
+   "cue": "ill, sick",
+   "pos": "Adjective",
+   "slot": "o",
+   "note": "Ill. It ends in e, so it is the same for a man and a woman. The final te sounds like chee."
+  },
+  "feliz": {
+   "gl": "happy",
+   "pos": "Adjective",
+   "slot": "o",
+   "note": "Happy. It ends in a consonant, so it is the same for a man and a woman. The stress is on the last syllable."
+  },
+  "brasileiro": {
+   "gl": "Brazilian",
+   "pos": "Adjective",
+   "slot": "o",
+   "note": "Brazilian. Nationalities take a small letter and go with ser. A woman is brasileira.",
+   "forms": [
+    [
+     "brasileir-o",
+     "Brazilian",
+     "ele"
+    ],
+    [
+     "brasileir-a",
+     "Brazilian",
+     "ela"
+    ]
+   ]
+  },
+  "francês": {
+   "gl": "French",
+   "pos": "Adjective",
+   "slot": "o",
+   "note": "French. A woman is francesa, and the accent goes, because the stress no longer breaks the rule.",
+   "forms": [
+    [
+     "francês",
+     "French",
+     "ele"
+    ],
+    [
+     "frances-a",
+     "French",
+     "ela"
+    ]
+   ]
+  },
+  "médico": {
+   "gl": "doctor",
+   "pos": "Noun for a person",
+   "slot": "o",
+   "note": "A doctor. A woman is médica. After ser a profession takes no article: ela é médica.",
+   "forms": [
+    [
+     "médic-o",
+     "doctor",
+     "ele"
+    ],
+    [
+     "médic-a",
+     "doctor",
+     "ela"
+    ]
+   ]
+  },
+  "professor": {
+   "gl": "teacher",
+   "pos": "Noun for a person",
+   "slot": "o",
+   "note": "A teacher. A woman is professora: a word ending in a consonant adds -a.",
+   "forms": [
+    [
+     "professor",
+     "teacher",
+     "ele"
+    ],
+    [
+     "professor-a",
+     "teacher",
+     "ela"
+    ]
+   ]
+  },
+  "estudante": {
+   "gl": "student",
+   "pos": "Noun for a person",
+   "slot": "o",
+   "note": "A student. It ends in e, so it is the same for a man and a woman."
+  },
+  "casa": {
+   "gl": "house",
+   "cue": "house, home",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "A house, an a word. Em casa, with no article, is at home. Na casa is in the house."
+  },
+  "escritório": {
+   "gl": "office",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "An office, an o word: no escritório."
+  },
+  "hotel": {
+   "gl": "hotel",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "A hotel, an o word: no hotel. The h is silent, and the final l sounds like w."
+  },
+  "bem": {
+   "gl": "well",
+   "cue": "well, fine",
+   "pos": "Adverb",
+   "slot": "o",
+   "note": "Well. Estou bem is I am fine. You know it from tudo bem."
+  },
+  "muito": {
+   "gl": "very",
+   "cue": "very, and a lot",
+   "pos": "Adverb",
+   "slot": "o",
+   "note": "Very, before a describing word: muito cansado. After a verb it is a lot: você trabalha muito."
+  },
+  "hoje": {
+   "gl": "today",
+   "pos": "Adverb of time",
+   "slot": "o",
+   "note": "Today. The h is silent."
+  },
+  "agora": {
+   "gl": "now",
+   "pos": "Adverb of time",
+   "slot": "o",
+   "note": "Now."
+  },
+  "como": {
+   "gl": "how",
+   "pos": "Question word",
+   "slot": "",
+   "note": "How. Como você está? is how are you."
+  },
+  "obrigado": {
+   "gl": "thank-you",
+   "cue": "thank you",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Thank you. Word for word obliged, so it matches the speaker: a man says obrigado, and a woman obrigada.",
+   "forms": [
+    [
+     "obrigad-o",
+     "thank-you",
+     "said by a man"
+    ],
+    [
+     "obrigad-a",
+     "thank-you",
+     "said by a woman"
+    ]
+   ]
+  },
+  "ou": {
+   "gl": "or",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Or, between two choices."
+  }
+ },
+ "dialogue": {
+  "title": "Onde você está?",
+  "scene": "A Saturday morning in Rio, some weeks later. Lucas phones Ana, who was meant to meet him.",
+  "lines": [
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "x": [
+       "Oi,",
+       "Ana"
+      ],
+      "end": "!",
+      "en": "Hi, Ana!"
+     },
+     {
+      "x": [
+       "Tudo bem"
+      ],
+      "end": "?",
+      "en": "All well?"
+     },
+     {
+      "c": [
+       "Onde"
+      ],
+      "s": [
+       "você"
+      ],
+      "v": [
+       "está/are"
+      ],
+      "end": "?",
+      "en": "Where are you?"
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "x": [
+       "Oi,",
+       "Lucas"
+      ],
+      "end": ".",
+      "en": "Hi, Lucas."
+     },
+     {
+      "s": [
+       "Eu"
+      ],
+      "v": [
+       "estou"
+      ],
+      "p": [
+       "em"
+      ],
+      "o": [
+       "casa"
+      ],
+      "end": ".",
+      "en": "I am at home."
+     }
+    ]
+   },
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "x": [
+       "Em",
+       "casa"
+      ],
+      "end": "?",
+      "en": "At home?"
+     },
+     {
+      "s": [
+       "Você"
+      ],
+      "v": [
+       "está/are"
+      ],
+      "o": [
+       "doente"
+      ],
+      "end": "?",
+      "en": "Are you ill?"
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "c": [
+       "Não,"
+      ],
+      "a": [
+       "não"
+      ],
+      "v": [
+       "estou"
+      ],
+      "o": [
+       "doente"
+      ],
+      "end": ".",
+      "en": "No, I'm not ill."
+     },
+     {
+      "c": [
+       "Mas"
+      ],
+      "v": [
+       "estou"
+      ],
+      "o": [
+       "muito",
+       "cansada"
+      ],
+      "end": ".",
+      "en": "But I am very tired."
+     }
+    ]
+   },
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "s": [
+       "Você"
+      ],
+      "v": [
+       "trabalha/work"
+      ],
+      "o": [
+       "muito/a-lot"
+      ],
+      "end": ".",
+      "en": "You work a lot."
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "s": [
+       "Eu"
+      ],
+      "v": [
+       "sou"
+      ],
+      "o": [
+       "médica"
+      ],
+      "end": ".",
+      "en": "I am a doctor."
+     },
+     {
+      "x": [
+       "E",
+       "você"
+      ],
+      "end": "?",
+      "en": "And you?"
+     },
+     {
+      "v": [
+       "Está/are"
+      ],
+      "p": [
+       "no"
+      ],
+      "o": [
+       "escritório"
+      ],
+      "end": "?",
+      "en": "Are you at the office?"
+     }
+    ]
+   },
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "c": [
+       "Não,"
+      ],
+      "s": [
+       "eu"
+      ],
+      "a": [
+       "não"
+      ],
+      "v": [
+       "estou"
+      ],
+      "p": [
+       "no"
+      ],
+      "o": [
+       "escritório"
+      ],
+      "end": ".",
+      "en": "No, I'm not at the office."
+     },
+     {
+      "s": [
+       "Eu"
+      ],
+      "v": [
+       "estou"
+      ],
+      "p": [
+       "na"
+      ],
+      "o": [
+       "praia"
+      ],
+      "end": ".",
+      "en": "I am at the beach."
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "x": [
+       "Na",
+       "praia"
+      ],
+      "end": "!",
+      "en": "At the beach!"
+     },
+     {
+      "s": [
+       "Você"
+      ],
+      "a": [
+       "não"
+      ],
+      "v": [
+       "está/are"
+      ],
+      "o": [
+       "ocupado",
+       "hoje"
+      ],
+      "end": "?",
+      "en": "Aren't you busy today?"
+     }
+    ]
+   },
+   {
+    "who": "Lucas",
+    "parts": [
+     {
+      "x": [
+       "Não"
+      ],
+      "end": ".",
+      "en": "No."
+     },
+     {
+      "c": [
+       "Hoje"
+      ],
+      "s": [
+       "eu"
+      ],
+      "v": [
+       "estou"
+      ],
+      "o": [
+       "muito",
+       "feliz"
+      ],
+      "end": ".",
+      "en": "Today I am very happy."
+     }
+    ]
+   },
+   {
+    "who": "Ana",
+    "parts": [
+     {
+      "s": [
+       "Você"
+      ],
+      "v": [
+       "é/are"
+      ],
+      "o": [
+       "muito",
+       "feliz"
+      ],
+      "end": ".",
+      "en": "You are a very happy person."
+     },
+     {
+      "s": [
+       "Eu"
+      ],
+      "v": [
+       "sou"
+      ],
+      "o": [
+       "médica"
+      ],
+      "end": "!",
+      "en": "I am a doctor!"
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "s": [
+    "Ana"
+   ],
+   "v": [
+    "é"
+   ],
+   "o": [
+    "médica"
+   ],
+   "end": ".",
+   "en": "Ana is a doctor.",
+   "hl": "v"
+  },
+  {
+   "s": [
+    "Ana"
+   ],
+   "v": [
+    "está"
+   ],
+   "p": [
+    "em"
+   ],
+   "o": [
+    "casa"
+   ],
+   "end": ".",
+   "en": "Ana is at home.",
+   "hl": "v"
+  },
+  {
+   "s": [
+    "Lucas"
+   ],
+   "v": [
+    "é"
+   ],
+   "o": [
+    "feliz"
+   ],
+   "end": ".",
+   "en": "Lucas is a happy person.",
+   "hl": "v"
+  },
+  {
+   "s": [
+    "Lucas"
+   ],
+   "v": [
+    "está"
+   ],
+   "o": [
+    "feliz",
+    "hoje"
+   ],
+   "end": ".",
+   "en": "Lucas is happy today.",
+   "hl": "v"
+  }
+ ],
+ "builder": {
+  "title": "Build one",
+  "about": "Change the person and the word, then switch between what they are like and how they are right now. Watch the verb, and the end of the describing word.",
+  "controls": [
+   {
+    "key": "who",
+    "pick": [
+     "Lucas",
+     "Ana"
+    ]
+   },
+   {
+    "key": "w",
+    "pick": [
+     "feliz",
+     "nervoso",
+     "ocupado"
+    ]
+   },
+   {
+    "key": "now",
+    "switch": "right now"
+   },
+   {
+    "key": "very",
+    "switch": "muito"
+   },
+   {
+    "key": "neg",
+    "switch": "não"
+   }
+  ],
+  "start": {
+   "who": "Lucas",
+   "w": "feliz",
+   "now": "0",
+   "very": "0",
+   "neg": "0"
+  },
+  "say": [
+   {
+    "when": {
+     "now": "1"
+    },
+    "text": "Está: how the person is at this moment. Tomorrow it may be different."
+   },
+   {
+    "when": {
+     "neg": "1"
+    },
+    "text": "Não goes right before the verb, as in lesson 1."
+   },
+   {
+    "when": {
+     "very": "1"
+    },
+    "text": "Muito stands right before the word it strengthens."
+   },
+   {
+    "when": {
+     "who": "Ana",
+     "w": "nervoso"
+    },
+    "text": "É: what the person is like. The word matches Ana: nervosa."
+   },
+   {
+    "when": {
+     "who": "Ana",
+     "w": "ocupado"
+    },
+    "text": "É: what the person is like. The word matches Ana: ocupada."
+   },
+   {
+    "when": {
+     "w": "feliz"
+    },
+    "text": "É: what the person is like. Feliz has one form for everyone."
+   },
+   {
+    "when": {},
+    "text": "É: what the person is like, today and tomorrow."
+   }
+  ],
+  "rows": {
+   "Lucas|feliz|0|0|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "feliz"
+    ],
+    "en": "Lucas is a happy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|feliz|0|0|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "feliz"
+    ],
+    "en": "Lucas is not a happy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|feliz|0|1|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "feliz"
+    ],
+    "en": "Lucas is a very happy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|feliz|0|1|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "feliz"
+    ],
+    "en": "Lucas is not a very happy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|feliz|1|0|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "feliz"
+    ],
+    "en": "Lucas is happy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|feliz|1|0|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "feliz"
+    ],
+    "en": "Lucas is not happy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|feliz|1|1|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "feliz"
+    ],
+    "en": "Lucas is very happy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|feliz|1|1|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "feliz"
+    ],
+    "en": "Lucas is not very happy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|nervoso|0|0|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "nervoso"
+    ],
+    "en": "Lucas is a nervous person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|nervoso|0|0|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "nervoso"
+    ],
+    "en": "Lucas is not a nervous person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|nervoso|0|1|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "nervoso"
+    ],
+    "en": "Lucas is a very nervous person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|nervoso|0|1|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "nervoso"
+    ],
+    "en": "Lucas is not a very nervous person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|nervoso|1|0|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "nervoso"
+    ],
+    "en": "Lucas is nervous right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|nervoso|1|0|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "nervoso"
+    ],
+    "en": "Lucas is not nervous right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|nervoso|1|1|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "nervoso"
+    ],
+    "en": "Lucas is very nervous right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|nervoso|1|1|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "nervoso"
+    ],
+    "en": "Lucas is not very nervous right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|ocupado|0|0|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "ocupado"
+    ],
+    "en": "Lucas is a busy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|ocupado|0|0|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "ocupado"
+    ],
+    "en": "Lucas is not a busy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|ocupado|0|1|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "ocupado"
+    ],
+    "en": "Lucas is a very busy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|ocupado|0|1|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "ocupado"
+    ],
+    "en": "Lucas is not a very busy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|ocupado|1|0|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "ocupado"
+    ],
+    "en": "Lucas is busy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|ocupado|1|0|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "ocupado"
+    ],
+    "en": "Lucas is not busy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|ocupado|1|1|0": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "ocupado"
+    ],
+    "en": "Lucas is very busy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Lucas|ocupado|1|1|1": {
+    "s": [
+     "Lucas"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "ocupado"
+    ],
+    "en": "Lucas is not very busy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|feliz|0|0|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "feliz"
+    ],
+    "en": "Ana is a happy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|feliz|0|0|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "feliz"
+    ],
+    "en": "Ana is not a happy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|feliz|0|1|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "feliz"
+    ],
+    "en": "Ana is a very happy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|feliz|0|1|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "feliz"
+    ],
+    "en": "Ana is not a very happy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|feliz|1|0|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "feliz"
+    ],
+    "en": "Ana is happy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|feliz|1|0|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "feliz"
+    ],
+    "en": "Ana is not happy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|feliz|1|1|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "feliz"
+    ],
+    "en": "Ana is very happy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|feliz|1|1|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "feliz"
+    ],
+    "en": "Ana is not very happy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|nervoso|0|0|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "nervosa"
+    ],
+    "en": "Ana is a nervous person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|nervoso|0|0|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "nervosa"
+    ],
+    "en": "Ana is not a nervous person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|nervoso|0|1|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "nervosa"
+    ],
+    "en": "Ana is a very nervous person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|nervoso|0|1|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "nervosa"
+    ],
+    "en": "Ana is not a very nervous person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|nervoso|1|0|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "nervosa"
+    ],
+    "en": "Ana is nervous right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|nervoso|1|0|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "nervosa"
+    ],
+    "en": "Ana is not nervous right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|nervoso|1|1|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "nervosa"
+    ],
+    "en": "Ana is very nervous right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|nervoso|1|1|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "nervosa"
+    ],
+    "en": "Ana is not very nervous right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|ocupado|0|0|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "ocupada"
+    ],
+    "en": "Ana is a busy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|ocupado|0|0|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "ocupada"
+    ],
+    "en": "Ana is not a busy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|ocupado|0|1|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "ocupada"
+    ],
+    "en": "Ana is a very busy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|ocupado|0|1|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "muito",
+     "ocupada"
+    ],
+    "en": "Ana is not a very busy person.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|ocupado|1|0|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "ocupada"
+    ],
+    "en": "Ana is busy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|ocupado|1|0|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "ocupada"
+    ],
+    "en": "Ana is not busy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|ocupado|1|1|0": {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "ocupada"
+    ],
+    "en": "Ana is very busy right now.",
+    "end": ".",
+    "hl": "v"
+   },
+   "Ana|ocupado|1|1|1": {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "ocupada"
+    ],
+    "en": "Ana is not very busy right now.",
+    "end": ".",
+    "hl": "v"
+   }
+  }
+ },
+ "grammar": [
+  {
+   "title": "Estar says where someone is",
+   "idea": [
+    "Portuguese has two verbs where English has to be. Lesson 1 gave ser. The second is estar, and it says where a person is right now: eu estou em casa.",
+    "Estar has the four persons of every verb, with forms of its own. The place follows with em, fused as in lesson 1: no hotel, na praia."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Eu"
+     ],
+     "v": [
+      "estou"
+     ],
+     "p": [
+      "em"
+     ],
+     "o": [
+      "casa"
+     ],
+     "end": ".",
+     "en": "I am at home."
+    },
+    {
+     "s": [
+      "Você"
+     ],
+     "v": [
+      "está/are"
+     ],
+     "p": [
+      "no"
+     ],
+     "o": [
+      "Rio"
+     ],
+     "end": "?",
+     "en": "Are you in Rio?"
+    },
+    {
+     "s": [
+      "Ela"
+     ],
+     "v": [
+      "está"
+     ],
+     "p": [
+      "na"
+     ],
+     "o": [
+      "praia"
+     ],
+     "end": ".",
+     "en": "She is at the beach."
+    },
+    {
+     "s": [
+      "Nós"
+     ],
+     "v": [
+      "estamos"
+     ],
+     "p": [
+      "no"
+     ],
+     "o": [
+      "hotel"
+     ],
+     "end": ".",
+     "en": "We are in the hotel."
+    },
+    {
+     "s": [
+      "Eles"
+     ],
+     "v": [
+      "estão"
+     ],
+     "p": [
+      "no"
+     ],
+     "o": [
+      "escritório"
+     ],
+     "end": ".",
+     "en": "They are in the office."
+    },
+    {
+     "s": [
+      "Lucas"
+     ],
+     "a": [
+      "não"
+     ],
+     "v": [
+      "está"
+     ],
+     "o": [
+      "aqui"
+     ],
+     "end": ".",
+     "en": "Lucas is not here."
+    },
+    {
+     "c": [
+      "Onde"
+     ],
+     "s": [
+      "vocês"
+     ],
+     "v": [
+      "estão"
+     ],
+     "end": "?",
+     "en": "Where are you all?"
+    }
+   ],
+   "table": {
+    "title": "Two verbs for to be",
+    "head": [
+     "",
+     "ser",
+     "estar"
+    ],
+    "rows": [
+     [
+      "eu",
+      "sou",
+      "estou"
+     ],
+     [
+      "você, ele, ela",
+      "é",
+      "está"
+     ],
+     [
+      "nós",
+      "somos",
+      "estamos"
+     ],
+     [
+      "vocês, eles, elas",
+      "são",
+      "estão"
+     ]
+    ],
+    "note": "Estou rhymes with sou, and estão with são. The accent on está is part of the word: esta, without it, means this."
+   },
+   "notice": "Em casa has no article, and it means at home. With the article, na casa, it is in the house, some house already spoken of. As with every verb, eu and nós can be left out: estou em casa.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Eu sou em casa.",
+     "why": "Where a person is takes estar: eu estou em casa."
+    },
+    {
+     "mark": "*",
+     "text": "Nós está no hotel.",
+     "why": "Nós takes estamos."
+    },
+    {
+     "mark": "?",
+     "text": "Eu estou na casa.",
+     "why": "Good grammar, but it says in the house. At home is em casa, with no article."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I am at home. I am a doctor.",
+     "One verb for both."
+    ],
+    [
+     "Portuguese",
+     "Estou em casa. Sou médica.",
+     "Estar for where, ser for what."
+    ],
+    [
+     "Spanish",
+     "Estoy en casa. Soy médica.",
+     "The same two verbs, divided the same way here."
+    ],
+    [
+     "Mandarin",
+     "我在家。我是医生。",
+     "在 for where, 是 for what."
+    ]
+   ]
+  },
+  {
+   "title": "Ser says what someone is",
+   "idea": [
+    "Ser names what a person is: a profession, a nationality, where they are from. These are answers to who are you, and they do not change from one day to the next.",
+    "After ser a profession takes no article: ela é médica, not a doctor but simply doctor. Words for people match the person: -o for a man and -a for a woman, and a word ending in a consonant adds -a."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Eu"
+     ],
+     "v": [
+      "sou"
+     ],
+     "o": [
+      "médica"
+     ],
+     "end": ".",
+     "en": "I am a doctor."
+    },
+    {
+     "s": [
+      "Ele"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "professor"
+     ],
+     "end": ".",
+     "en": "He is a teacher."
+    },
+    {
+     "s": [
+      "Ela"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "professora"
+     ],
+     "end": ".",
+     "en": "She is a teacher."
+    },
+    {
+     "s": [
+      "Você"
+     ],
+     "v": [
+      "é/are"
+     ],
+     "o": [
+      "estudante"
+     ],
+     "end": "?",
+     "en": "Are you a student?"
+    },
+    {
+     "s": [
+      "Lucas"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "brasileiro"
+     ],
+     "end": ".",
+     "en": "Lucas is Brazilian."
+    },
+    {
+     "s": [
+      "Ana"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "francesa"
+     ],
+     "end": ".",
+     "en": "Ana is French."
+    },
+    {
+     "s": [
+      "Nós"
+     ],
+     "v": [
+      "somos"
+     ],
+     "p": [
+      "do"
+     ],
+     "o": [
+      "Brasil"
+     ],
+     "end": ".",
+     "en": "We are from Brazil."
+    }
+   ],
+   "table": {
+    "title": "He and she",
+    "head": [
+     "A man",
+     "A woman",
+     "What changes"
+    ],
+    "rows": [
+     [
+      "médico",
+      "médica",
+      "-o to -a"
+     ],
+     [
+      "brasileiro",
+      "brasileira",
+      "-o to -a"
+     ],
+     [
+      "professor",
+      "professora",
+      "adds -a"
+     ],
+     [
+      "francês",
+      "francesa",
+      "adds -a, loses the accent"
+     ],
+     [
+      "estudante",
+      "estudante",
+      "nothing"
+     ]
+    ],
+    "note": "Words in -e are the same for everyone. Nationalities take a small letter."
+   },
+   "notice": "Ana says eu sou médica about herself, with -a. The word matches the person it describes, whoever is speaking. There are two ways to say where someone is from: ela é da França, and ela é francesa.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Ela está médica.",
+     "why": "What someone is takes ser: ela é médica."
+    },
+    {
+     "mark": "*",
+     "text": "Ana é brasileiro.",
+     "why": "The word matches Ana: brasileira."
+    },
+    {
+     "mark": "?",
+     "text": "Ela é uma médica.",
+     "why": "A bare profession takes no article: ela é médica."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "She is a doctor.",
+     "The article is needed."
+    ],
+    [
+     "Portuguese",
+     "Ela é médica.",
+     "No article, and the noun matches her."
+    ],
+    [
+     "Spanish",
+     "Es médica.",
+     "No article, and the noun matches her."
+    ],
+    [
+     "Mandarin",
+     "她是医生。",
+     "No article, and nothing matches."
+    ]
+   ]
+  },
+  {
+   "title": "Estar says how someone is right now",
+   "idea": [
+    "A state that comes and goes takes estar: tired, ill, busy, fine. Eu estou cansado is true today and may not be tomorrow.",
+    "The describing word matches the person: cansado for a man, cansada for a woman. Words ending in e or a consonant do not change: doente, feliz. Muito, very, goes right before the word."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "Eu"
+     ],
+     "v": [
+      "estou"
+     ],
+     "o": [
+      "cansado"
+     ],
+     "end": ".",
+     "en": "I am tired."
+    },
+    {
+     "s": [
+      "Ana"
+     ],
+     "v": [
+      "está"
+     ],
+     "o": [
+      "cansada"
+     ],
+     "end": ".",
+     "en": "Ana is tired."
+    },
+    {
+     "s": [
+      "Você"
+     ],
+     "v": [
+      "está/are"
+     ],
+     "o": [
+      "doente"
+     ],
+     "end": "?",
+     "en": "Are you ill?"
+    },
+    {
+     "s": [
+      "Ela"
+     ],
+     "v": [
+      "está"
+     ],
+     "o": [
+      "muito",
+      "ocupada"
+     ],
+     "end": ".",
+     "en": "She is very busy."
+    },
+    {
+     "s": [
+      "Ele"
+     ],
+     "a": [
+      "não"
+     ],
+     "v": [
+      "está"
+     ],
+     "o": [
+      "feliz",
+      "hoje"
+     ],
+     "end": ".",
+     "en": "He is not happy today."
+    },
+    {
+     "c": [
+      "Como"
+     ],
+     "s": [
+      "você"
+     ],
+     "v": [
+      "está/are"
+     ],
+     "end": "?",
+     "en": "How are you?"
+    },
+    {
+     "v": [
+      "Estou"
+     ],
+     "o": [
+      "bem"
+     ],
+     "end": ".",
+     "en": "I am fine."
+    }
+   ],
+   "notice": "Como você está? asks about right now, so it is always estar, and so is the answer: estou bem. When eu is the subject, the ending tells whether a man or a woman is speaking: estou cansado, estou cansada.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Eu sou cansado.",
+     "why": "A state of the moment takes estar: eu estou cansado."
+    },
+    {
+     "mark": "*",
+     "text": "Ana está cansado.",
+     "why": "The word matches Ana: cansada."
+    },
+    {
+     "mark": "*",
+     "text": "Ela está ocupada muito.",
+     "why": "Muito goes before the word it strengthens: muito ocupada."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I am tired.",
+     "The same verb as I am a doctor."
+    ],
+    [
+     "Portuguese",
+     "Estou cansado.",
+     "Estar, and the word matches the speaker."
+    ],
+    [
+     "Spanish",
+     "Estoy cansado.",
+     "Estar, and the word matches the speaker."
+    ],
+    [
+     "Mandarin",
+     "我很累。",
+     "No verb to be at all."
+    ]
+   ]
+  },
+  {
+   "title": "The same word with ser and with estar, and places that cannot move",
+   "idea": [
+    "Many describing words take either verb, and the verb changes what is said. Ele é nervoso is about his nature: he is a nervous person. Ele está nervoso is about this moment: he is nervous now.",
+    "Estar says where a person or a thing that moves is. A building or a town cannot move, and where it stands is part of what it is, so Brazil uses ser: o hotel é no centro."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Lucas"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "feliz"
+     ],
+     "end": ".",
+     "en": "Lucas is a happy person."
+    },
+    {
+     "s": [
+      "Lucas"
+     ],
+     "v": [
+      "está"
+     ],
+     "o": [
+      "feliz",
+      "hoje"
+     ],
+     "end": ".",
+     "en": "Lucas is happy today."
+    },
+    {
+     "s": [
+      "Ele"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "nervoso"
+     ],
+     "end": ".",
+     "en": "He is a nervous person."
+    },
+    {
+     "s": [
+      "Ele"
+     ],
+     "v": [
+      "está"
+     ],
+     "o": [
+      "nervoso",
+      "agora"
+     ],
+     "end": ".",
+     "en": "He is nervous now."
+    },
+    {
+     "s": [
+      "O",
+      "hotel"
+     ],
+     "v": [
+      "é"
+     ],
+     "p": [
+      "no"
+     ],
+     "o": [
+      "centro"
+     ],
+     "end": ".",
+     "en": "The hotel is in the centre."
+    },
+    {
+     "s": [
+      "Ana"
+     ],
+     "v": [
+      "está"
+     ],
+     "p": [
+      "no"
+     ],
+     "o": [
+      "hotel"
+     ],
+     "end": ".",
+     "en": "Ana is in the hotel."
+    },
+    {
+     "c": [
+      "Onde"
+     ],
+     "v": [
+      "é"
+     ],
+     "o": [
+      "o",
+      "escritório"
+     ],
+     "end": "?",
+     "en": "Where is the office?"
+    }
+   ],
+   "notice": "Words like hoje and agora point to estar, because they fence the fact into a moment. For a place that cannot move you will also hear another verb, ficar: o hotel fica no centro. É is always right.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Ana é no hotel.",
+     "why": "A person can move, so where she is takes estar: Ana está no hotel."
+    },
+    {
+     "mark": "?",
+     "text": "O hotel está no centro.",
+     "why": "Understood, but for a place that cannot move Brazil says é, or fica."
+    },
+    {
+     "mark": "?",
+     "text": "Ele é nervoso hoje.",
+     "why": "Hoje makes it a passing state, and that is estar: ele está nervoso hoje."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "He is nervous.",
+     "One verb. Only the situation says which is meant."
+    ],
+    [
+     "Portuguese",
+     "Ele é nervoso. Ele está nervoso.",
+     "The verb says which. A fixed place takes ser: o hotel é no centro."
+    ],
+    [
+     "Spanish",
+     "Es nervioso. Está nervioso.",
+     "The same split. But every place takes estar: el hotel está en el centro."
+    ],
+    [
+     "Mandarin",
+     "他很紧张。",
+     "No verb to be, and no split."
+    ]
+   ]
+  }
+ ],
+ "spelling": {
+  "title": "The accent picks the word",
+  "idea": [
+   "A written accent is never optional in Portuguese, and sometimes it is all that separates two words. E is and, and é is is. Esta is this, and está is is.",
+   "Lesson 1 gave the rule for stress. An accent is written where a word breaks that rule, and it also shows whether the vowel is open or closed."
+  ],
+  "rules": [
+   {
+    "name": "É and e",
+    "text": "É, with the stroke, is the verb, and its vowel is open like the e of bed. E, without it, is and, and sounds like ee.",
+    "words": [
+     "é",
+     "e"
+    ]
+   },
+   {
+    "name": "Está",
+    "text": "The stress is on the last syllable, against the rule for words in a, so the accent is written. Estou and estamos need none.",
+    "words": [
+     "está",
+     "estou",
+     "estamos"
+    ]
+   },
+   {
+    "name": "Third from the end",
+    "text": "A word stressed on the third syllable from its end always carries an accent.",
+    "words": [
+     "médico",
+     "médica"
+    ]
+   },
+   {
+    "name": "The stroke and the roof",
+    "text": "The stroke marks an open vowel, and the roof a closed one, close to the ay of day cut short.",
+    "words": [
+     "é",
+     "médico",
+     "francês",
+     "você"
+    ]
+   },
+   {
+    "name": "The accent can leave",
+    "text": "Francês is stressed on its last syllable and needs the roof. Francesa ends in a, the stress falls where the rule puts it, and the accent is gone.",
+    "words": [
+     "francês",
+     "francesa"
+    ]
+   },
+   {
+    "name": "S between vowels",
+    "text": "A single s between two vowels is said z.",
+    "words": [
+     "casa",
+     "francesa",
+     "nervoso",
+     "brasileiro"
+    ]
+   },
+   {
+    "name": "H, and final te",
+    "text": "H at the start of a word is silent. A final te sounds like chee in most of Brazil.",
+    "words": [
+     "hoje",
+     "hotel",
+     "doente",
+     "estudante"
+    ]
+   }
+  ],
+  "drillTitle": "Find the strong syllable",
+  "drillAbout": "Play the word, then tap the part that is said strongest.",
+  "drillMiss": "Another part is stronger. Play it again and listen.",
+  "drill": [
+   {
+    "syl": [
+     "mé",
+     "di",
+     "co"
+    ],
+    "strong": 0,
+    "word": "médico",
+    "why": "Third from the end, so it has to carry an accent."
+   },
+   {
+    "syl": [
+     "es",
+     "tá"
+    ],
+    "strong": 1,
+    "word": "está",
+    "why": "The accent puts it on the last syllable."
+   },
+   {
+    "syl": [
+     "es",
+     "ta",
+     "mos"
+    ],
+    "strong": 1,
+    "word": "estamos",
+    "why": "It ends in s, so the second to last."
+   },
+   {
+    "syl": [
+     "ho",
+     "tel"
+    ],
+    "strong": 1,
+    "word": "hotel",
+    "why": "It ends in l, so the last."
+   },
+   {
+    "syl": [
+     "fe",
+     "liz"
+    ],
+    "strong": 1,
+    "word": "feliz",
+    "why": "It ends in z, so the last."
+   },
+   {
+    "syl": [
+     "can",
+     "sa",
+     "do"
+    ],
+    "strong": 1,
+    "word": "cansado",
+    "why": "It ends in o, so the second to last."
+   },
+   {
+    "syl": [
+     "fran",
+     "ce",
+     "sa"
+    ],
+    "strong": 1,
+    "word": "francesa",
+    "why": "It ends in a, so the second to last, and no accent is needed."
+   },
+   {
+    "syl": [
+     "es",
+     "cri",
+     "tó",
+     "rio"
+    ],
+    "strong": 2,
+    "word": "escritório",
+    "why": "The accent shows it."
+   },
+   {
+    "syl": [
+     "a",
+     "go",
+     "ra"
+    ],
+    "strong": 1,
+    "word": "agora",
+    "why": "It ends in a, so the second to last."
+   }
+  ]
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the Portuguese you write. In speech estar loses its first syllable almost every time: estou is tô, and está is tá.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from region to region. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "Tô em casa.",
+    "plain": "Estou em casa.",
+    "en": "I'm home.",
+    "where": "spoken",
+    "note": "Estou wears down to tô, in speech and in messages."
+   },
+   {
+    "said": "Cê tá bem?",
+    "plain": "Você está bem?",
+    "en": "You OK?",
+    "where": "spoken",
+    "note": "Está becomes tá, next to the cê of lesson 1."
+   },
+   {
+    "said": "Tá bom.",
+    "en": "OK. All right.",
+    "where": "spoken",
+    "note": "Word for word: it is good. The everyday way to agree. Often just tá."
+   },
+   {
+    "said": "Tô morto.",
+    "plain": "Estou muito cansado.",
+    "en": "I'm dead tired.",
+    "where": "slang",
+    "note": "Morto is dead. A woman says tô morta."
+   },
+   {
+    "said": "E aí?",
+    "en": "What's up?",
+    "where": "spoken",
+    "note": "Word for word: and there? A greeting between friends, often followed by tudo bem."
+   },
+   {
+    "said": "Beleza?",
+    "plain": "Tudo bem?",
+    "en": "All good?",
+    "where": "slang",
+    "note": "Beleza is beauty. It is both the question and its answer."
+   },
+   {
+    "said": "Valeu!",
+    "plain": "Obrigado!",
+    "en": "Thanks!",
+    "where": "spoken",
+    "note": "From valer, to be worth. The same for men and women."
+   },
+   {
+    "said": "vc tá onde?",
+    "plain": "Onde você está?",
+    "en": "where are u?",
+    "where": "texting",
+    "say": "Você tá onde?",
+    "note": "Vc is você. In casual speech the question word often goes last."
+   },
+   {
+    "said": "obg",
+    "plain": "Obrigado.",
+    "en": "thx",
+    "where": "texting",
+    "say": "Obrigado.",
+    "note": "The short form of obrigado and obrigada in messages."
+   }
+  ]
+ },
+ "practiceRef": {
+  "title": "Ser and estar, side by side",
+  "rows": [
+   {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "é"
+    ],
+    "o": [
+     "médica"
+    ],
+    "end": ".",
+    "en": "Ana is a doctor.",
+    "hl": "v"
+   },
+   {
+    "s": [
+     "Ana"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "muito",
+     "cansada"
+    ],
+    "end": ".",
+    "en": "Ana is very tired.",
+    "hl": "v"
+   },
+   {
+    "s": [
+     "Ana"
+    ],
+    "a": [
+     "não"
+    ],
+    "v": [
+     "está"
+    ],
+    "p": [
+     "em"
+    ],
+    "o": [
+     "casa"
+    ],
+    "end": ".",
+    "en": "Ana is not at home.",
+    "hl": "v"
+   }
+  ]
+ },
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "Ana is not at home.",
+   "tiles": [
+    "casa",
+    "não",
+    "Ana",
+    "em",
+    "está"
+   ],
+   "answers": [
+    "Ana não está em casa"
+   ],
+   "rules": [
+    {
+     "before": [
+      "Ana",
+      "não"
+     ],
+     "say": "The subject comes first."
+    },
+    {
+     "before": [
+      "não",
+      "está"
+     ],
+     "say": "Não stands right before the verb."
+    },
+    {
+     "before": [
+      "está",
+      "em"
+     ],
+     "say": "The place follows the verb."
+    },
+    {
+     "before": [
+      "em",
+      "casa"
+     ],
+     "say": "Em casa: at home, with no article."
+    }
+   ],
+   "done": "Subject, não, estar, then em casa."
+  },
+  {
+   "type": "choose",
+   "kind": "Pick the verb",
+   "ask": "She is a doctor.",
+   "before": [
+    "Ela"
+   ],
+   "after": [
+    "médica"
+   ],
+   "end": ".",
+   "options": [
+    "é",
+    "está",
+    "são"
+   ],
+   "answer": "é",
+   "why": {
+    "é": "What someone is takes ser.",
+    "está": "Estar is for where she is and how she is right now.",
+    "são": "São goes with vocês, eles and elas."
+   }
+  },
+  {
+   "type": "write",
+   "kind": "Transform",
+   "ask": "Say it of Ana.",
+   "given": {
+    "s": [
+     "Lucas"
+    ],
+    "v": [
+     "está"
+    ],
+    "o": [
+     "cansado"
+    ],
+    "end": ".",
+    "en": "Lucas is tired.",
+    "hl": "o"
+   },
+   "accept": [
+    "Ana está cansada"
+   ],
+   "done": "Ana está cansada. The describing word matches the person."
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "Eu estou em casa.",
+     "ok": true,
+     "why": "Where a person is takes estar."
+    },
+    {
+     "text": "Ela está médica.",
+     "ok": false,
+     "why": "What someone is takes ser: ela é médica."
+    },
+    {
+     "text": "O hotel é no centro.",
+     "ok": true,
+     "why": "A hotel cannot move, so its place takes ser."
+    },
+    {
+     "text": "Ana está cansado.",
+     "ok": false,
+     "why": "The word matches Ana: cansada."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "I am very busy today. (a man is speaking)",
+   "accept": [
+    "Eu estou muito ocupado hoje",
+    "Estou muito ocupado hoje",
+    "Hoje eu estou muito ocupado",
+    "Hoje estou muito ocupado"
+   ],
+   "done": "Estou muito ocupado hoje. Busy today is a passing state, so estar, and muito goes before ocupado."
+  }
+ ],
+ "test": {
+  "title": "Lesson 2 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 3 opens when all eight are. Everything is typed. Capital letters are not marked, and accents count only in the spelling part.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "Bia",
+     "Oi, Tom! Tudo bem? Onde você está?"
+    ],
+    [
+     "Tom",
+     "Eu estou no hotel. O hotel é na praia."
+    ],
+    [
+     "Bia",
+     "Você está cansado?"
+    ],
+    [
+     "Tom",
+     "Não, eu estou bem. Mas Rita está doente."
+    ],
+    [
+     "Bia",
+     "Ela também está no hotel?"
+    ],
+    [
+     "Tom",
+     "Não, ela está em casa."
+    ]
+   ],
+   "b": [
+    [
+     "Lucas",
+     "Oi! Você é professora?"
+    ],
+    [
+     "Rita",
+     "Não, eu sou estudante. Ele é professor."
+    ],
+    [
+     "Lucas",
+     "Ele é brasileiro?"
+    ],
+    [
+     "Rita",
+     "Não, ele é francês. Mas mora aqui."
+    ],
+    [
+     "Lucas",
+     "Ele está no escritório agora?"
+    ],
+    [
+     "Rita",
+     "Não. Hoje ele está muito ocupado, e trabalha em casa."
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "Two verbs for to be",
+    "how": "Which verb says what",
+    "ask": 5,
+    "items": [
+     {
+      "id": "two",
+      "type": "choose",
+      "ask": "How many verbs does Portuguese have for am, is and are?",
+      "options": [
+       "None",
+       "One",
+       "Three",
+       "Two"
+      ],
+      "answer": "Two",
+      "why": "Ser and estar."
+     },
+     {
+      "id": "what",
+      "type": "choose",
+      "ask": "Which verb says what someone is: a doctor, Brazilian?",
+      "options": [
+       "ser",
+       "estar",
+       "morar",
+       "Either one"
+      ],
+      "answer": "ser",
+      "why": "Ser names what a person is."
+     },
+     {
+      "id": "where",
+      "type": "choose",
+      "ask": "Which verb says where a person is right now?",
+      "options": [
+       "morar",
+       "ser",
+       "estar",
+       "Either one"
+      ],
+      "answer": "estar",
+      "why": "Eu estou em casa."
+     },
+     {
+      "id": "now",
+      "type": "choose",
+      "ask": "Ela está feliz. What does está tell you?",
+      "options": [
+       "She is a happy person",
+       "She is happy at the moment",
+       "She lives happily",
+       "She is from a happy place"
+      ],
+      "answer": "She is happy at the moment",
+      "why": "Estar fences the fact into a moment."
+     },
+     {
+      "id": "always",
+      "type": "choose",
+      "ask": "Ele é nervoso. What kind of fact is this?",
+      "options": [
+       "How he is right now",
+       "What he is like",
+       "Where he is",
+       "What he does"
+      ],
+      "answer": "What he is like",
+      "why": "Ser is about his nature."
+     },
+     {
+      "id": "nos",
+      "type": "choose",
+      "ask": "Which form of estar goes with nós?",
+      "options": [
+       "estão",
+       "estamos",
+       "está",
+       "estou"
+      ],
+      "answer": "estamos",
+      "why": "Nós estamos."
+     },
+     {
+      "id": "turn",
+      "type": "type",
+      "ask": "Say it of this moment only: change the verb.",
+      "show": "Lucas é feliz.",
+      "answers": [
+       "Lucas está feliz"
+      ],
+      "why": "Está for how he is right now."
+     },
+     {
+      "id": "home",
+      "type": "type",
+      "ask": "Now say where she is: at home.",
+      "show": "Ana é médica.",
+      "answers": [
+       "Ana está em casa"
+      ],
+      "why": "Where a person is takes estar, and at home is em casa."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words",
+    "ask": 5,
+    "items": [
+     {
+      "id": "a-where",
+      "type": "choose",
+      "ask": "Where is Tom?",
+      "text": "a",
+      "options": [
+       "At home",
+       "In the hotel",
+       "In the office",
+       "In the centre"
+      ],
+      "answer": "In the hotel",
+      "why": "Eu estou no hotel."
+     },
+     {
+      "id": "a-hotel",
+      "type": "choose",
+      "ask": "Where is the hotel?",
+      "text": "a",
+      "options": [
+       "In São Paulo",
+       "In the centre",
+       "At the beach",
+       "He doesn't say"
+      ],
+      "answer": "At the beach",
+      "why": "O hotel é na praia."
+     },
+     {
+      "id": "a-ill",
+      "type": "choose",
+      "ask": "Who is ill?",
+      "text": "a",
+      "options": [
+       "Tom",
+       "Rita",
+       "Bia",
+       "Nobody"
+      ],
+      "answer": "Rita",
+      "why": "Mas Rita está doente."
+     },
+     {
+      "id": "a-rita",
+      "type": "type",
+      "ask": "Answer for Rita: I am at home.",
+      "text": "a",
+      "answers": [
+       "[Eu] estou em casa"
+      ],
+      "why": "Estou for eu, and em casa with no article."
+     },
+     {
+      "id": "b-rita",
+      "type": "choose",
+      "ask": "What is Rita?",
+      "text": "b",
+      "options": [
+       "A teacher",
+       "A student",
+       "A doctor",
+       "She doesn't say"
+      ],
+      "answer": "A student",
+      "why": "Eu sou estudante."
+     },
+     {
+      "id": "b-from",
+      "type": "choose",
+      "ask": "Where is the teacher from?",
+      "text": "b",
+      "options": [
+       "Brazil",
+       "France",
+       "Portugal",
+       "Rio"
+      ],
+      "answer": "France",
+      "why": "Ele é francês."
+     },
+     {
+      "id": "b-why",
+      "type": "choose",
+      "ask": "Why is the teacher not in the office?",
+      "text": "b",
+      "options": [
+       "He does not work",
+       "He is ill",
+       "He is at the beach",
+       "He is working at home"
+      ],
+      "answer": "He is working at home",
+      "why": "Hoje ele está muito ocupado, e trabalha em casa."
+     },
+     {
+      "id": "b-not",
+      "type": "type",
+      "ask": "Say of the teacher: He is not Brazilian.",
+      "text": "b",
+      "answers": [
+       "Ele não é brasileiro"
+      ],
+      "why": "Não before the verb, and ser for a nationality."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "The words from their meaning, and how three of them work",
+    "words": [
+     "estar",
+     "bem",
+     "cansado",
+     "ocupado",
+     "doente",
+     "feliz",
+     "nervoso",
+     "brasileiro",
+     "francês",
+     "médico",
+     "professor",
+     "estudante",
+     "casa",
+     "escritório",
+     "hotel",
+     "hoje",
+     "agora",
+     "muito",
+     "como",
+     "ou"
+    ],
+    "items": [
+     {
+      "id": "emcasa",
+      "type": "choose",
+      "ask": "Estou em casa. Where am I?",
+      "options": [
+       "In the office",
+       "In some house or other",
+       "At home",
+       "In the centre"
+      ],
+      "answer": "At home",
+      "why": "Em casa, with no article, is at home."
+     },
+     {
+      "id": "obrigada",
+      "type": "choose",
+      "ask": "Who says obrigada?",
+      "options": [
+       "A man",
+       "A woman",
+       "Anyone",
+       "Nobody: it is always obrigado"
+      ],
+      "answer": "A woman",
+      "why": "The word matches the speaker."
+     },
+     {
+      "id": "professora",
+      "type": "choose",
+      "ask": "A woman who teaches is a",
+      "options": [
+       "professoro",
+       "professor",
+       "professora",
+       "professore"
+      ],
+      "answer": "professora",
+      "why": "A word ending in a consonant adds -a."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: where someone is",
+    "how": "Estar and a place",
+    "ask": 5,
+    "items": [
+     {
+      "id": "home",
+      "type": "type",
+      "ask": "I am at home.",
+      "answers": [
+       "[Eu] estou em casa"
+      ],
+      "why": "Estou, and em casa with no article."
+     },
+     {
+      "id": "beach",
+      "type": "type",
+      "ask": "She is at the beach.",
+      "answers": [
+       "Ela está na praia"
+      ],
+      "why": "Em + a = na."
+     },
+     {
+      "id": "hotel",
+      "type": "type",
+      "ask": "We are in the hotel.",
+      "answers": [
+       "[Nós] estamos no hotel"
+      ],
+      "why": "Nós takes estamos, and em + o = no."
+     },
+     {
+      "id": "office",
+      "type": "type",
+      "ask": "They are in the office.",
+      "answers": [
+       "Eles estão no escritório",
+       "Elas estão no escritório"
+      ],
+      "why": "Eles takes estão."
+     },
+     {
+      "id": "rio",
+      "type": "type",
+      "ask": "Are you in Rio? (to one person)",
+      "answers": [
+       "Você está no Rio?"
+      ],
+      "why": "A question moves nothing."
+     },
+     {
+      "id": "here",
+      "type": "type",
+      "ask": "Lucas is not here.",
+      "answers": [
+       "[O] Lucas não está aqui"
+      ],
+      "why": "Não right before the verb."
+     },
+     {
+      "id": "all",
+      "type": "type",
+      "ask": "Where are you? (to several people)",
+      "answers": [
+       "Onde vocês estão?",
+       "Onde estão vocês?"
+      ],
+      "why": "Vocês takes estão."
+     },
+     {
+      "id": "form",
+      "type": "choose",
+      "ask": "Eu ___ em casa. Which form fits?",
+      "options": [
+       "está",
+       "estou",
+       "sou",
+       "estão"
+      ],
+      "answer": "estou",
+      "why": "Where a person is takes estar, and eu takes estou."
+     },
+     {
+      "id": "article",
+      "type": "choose",
+      "ask": "Why is there no a after em in estou em casa?",
+      "options": [
+       "Em casa is a fixed phrase: at home",
+       "Casa is an o word",
+       "It is a slip",
+       "Em never fuses"
+      ],
+      "answer": "Em casa is a fixed phrase: at home",
+      "why": "Na casa would be in the house."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: what someone is",
+    "how": "Ser, and words that match the person",
+    "ask": 5,
+    "items": [
+     {
+      "id": "doctor",
+      "type": "type",
+      "ask": "I am a doctor. (a woman is speaking)",
+      "answers": [
+       "[Eu] sou médica"
+      ],
+      "why": "Ser, no article, and -a for a woman."
+     },
+     {
+      "id": "he",
+      "type": "type",
+      "ask": "He is a teacher.",
+      "answers": [
+       "Ele é professor"
+      ],
+      "why": "No article after ser."
+     },
+     {
+      "id": "she",
+      "type": "type",
+      "ask": "She is a teacher.",
+      "answers": [
+       "Ela é professora"
+      ],
+      "why": "Professor adds -a."
+     },
+     {
+      "id": "student",
+      "type": "type",
+      "ask": "Are you a student? (to one person)",
+      "answers": [
+       "Você é estudante?"
+      ],
+      "why": "Estudante is the same for everyone."
+     },
+     {
+      "id": "lucas",
+      "type": "type",
+      "ask": "Lucas is Brazilian.",
+      "answers": [
+       "[O] Lucas é brasileiro"
+      ],
+      "why": "A nationality takes ser."
+     },
+     {
+      "id": "ana",
+      "type": "type",
+      "ask": "Ana is French.",
+      "answers": [
+       "[A] Ana é francesa"
+      ],
+      "why": "Francês becomes francesa."
+     },
+     {
+      "id": "missing",
+      "type": "choose",
+      "ask": "Ela é médica. What does English have that Portuguese leaves out here?",
+      "options": [
+       "Nothing",
+       "The verb",
+       "The subject",
+       "The word a"
+      ],
+      "answer": "The word a",
+      "why": "A bare profession takes no article."
+     },
+     {
+      "id": "verb",
+      "type": "choose",
+      "ask": "Which verb goes with a profession?",
+      "options": [
+       "Neither",
+       "estar",
+       "Either one",
+       "ser"
+      ],
+      "answer": "ser",
+      "why": "What someone is takes ser."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: how someone is",
+    "how": "Estar and a passing state",
+    "ask": 5,
+    "items": [
+     {
+      "id": "man",
+      "type": "type",
+      "ask": "I am tired. (a man is speaking)",
+      "answers": [
+       "[Eu] estou cansado"
+      ],
+      "why": "A state takes estar, and -o for a man."
+     },
+     {
+      "id": "ana",
+      "type": "type",
+      "ask": "Ana is tired.",
+      "answers": [
+       "[A] Ana está cansada"
+      ],
+      "why": "The word matches Ana."
+     },
+     {
+      "id": "ill",
+      "type": "type",
+      "ask": "Are you ill? (to one person)",
+      "answers": [
+       "Você está doente?"
+      ],
+      "why": "Doente is the same for everyone."
+     },
+     {
+      "id": "busy",
+      "type": "type",
+      "ask": "She is very busy.",
+      "answers": [
+       "Ela está muito ocupada"
+      ],
+      "why": "Muito before the word, and -a for her."
+     },
+     {
+      "id": "today",
+      "type": "type",
+      "ask": "He is not happy today.",
+      "answers": [
+       "Ele não está feliz hoje",
+       "Hoje ele não está feliz"
+      ],
+      "why": "Hoje makes it a passing state: estar."
+     },
+     {
+      "id": "how",
+      "type": "type",
+      "ask": "How are you? (to one person)",
+      "answers": [
+       "Como você está?",
+       "Como está você?",
+       "Como está?"
+      ],
+      "why": "It asks about right now, so estar."
+     },
+     {
+      "id": "ending",
+      "type": "choose",
+      "ask": "Ana está ___. Which word fits?",
+      "options": [
+       "cansada",
+       "cansado",
+       "cansade",
+       "cansa"
+      ],
+      "answer": "cansada",
+      "why": "The word matches Ana."
+     },
+     {
+      "id": "muito",
+      "type": "choose",
+      "ask": "Where does muito go when it means very?",
+      "options": [
+       "Right before the describing word",
+       "Right after it",
+       "Before the verb",
+       "At the end"
+      ],
+      "answer": "Right before the describing word",
+      "why": "Muito cansado, muito feliz."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: one word, two verbs",
+    "how": "A nature or a moment, and places that cannot move",
+    "ask": 5,
+    "items": [
+     {
+      "id": "nature",
+      "type": "type",
+      "ask": "Lucas is a happy person. (it is his nature)",
+      "answers": [
+       "[O] Lucas é feliz"
+      ],
+      "why": "What he is like takes ser."
+     },
+     {
+      "id": "moment",
+      "type": "type",
+      "ask": "Lucas is happy today.",
+      "answers": [
+       "[O] Lucas está feliz hoje",
+       "Hoje [o] Lucas está feliz"
+      ],
+      "why": "Today only: estar."
+     },
+     {
+      "id": "fixed",
+      "type": "type",
+      "ask": "The hotel is in the centre. (a hotel cannot move)",
+      "answers": [
+       "O hotel é no centro",
+       "O hotel fica no centro"
+      ],
+      "why": "A place that cannot move takes ser."
+     },
+     {
+      "id": "moves",
+      "type": "type",
+      "ask": "Ana is in the hotel.",
+      "answers": [
+       "[A] Ana está no hotel"
+      ],
+      "why": "A person can move: estar."
+     },
+     {
+      "id": "whereis",
+      "type": "type",
+      "ask": "Where is the office?",
+      "answers": [
+       "Onde é o escritório?",
+       "Onde fica o escritório?"
+      ],
+      "why": "An office cannot move: ser."
+     },
+     {
+      "id": "now",
+      "type": "type",
+      "ask": "He is nervous now.",
+      "answers": [
+       "Ele está nervoso agora",
+       "Agora ele está nervoso"
+      ],
+      "why": "Agora makes it a passing state."
+     },
+     {
+      "id": "which",
+      "type": "choose",
+      "ask": "Which sentence is about today only?",
+      "options": [
+       "Ela é nervosa.",
+       "Ela está nervosa.",
+       "Both",
+       "Neither"
+      ],
+      "answer": "Ela está nervosa.",
+      "why": "Estar is the mood, and ser the temperament."
+     },
+     {
+      "id": "why",
+      "type": "choose",
+      "ask": "Why é in o hotel é no centro, and está in Ana está no hotel?",
+      "options": [
+       "Hotel is an o word",
+       "A hotel cannot move, and Ana can",
+       "Ana is a name",
+       "There is no reason"
+      ],
+      "answer": "A hotel cannot move, and Ana can",
+      "why": "Where a fixed thing stands is part of what it is."
+     }
+    ]
+   },
+   {
+    "key": "spelling",
+    "part": "spelling",
+    "name": "Spelling",
+    "how": "One word at a time, the accents count",
+    "ask": 6,
+    "items": [
+     {
+      "id": "medico",
+      "type": "type",
+      "ask": "Add the accent if this word needs one.",
+      "exact": true,
+      "show": "medico",
+      "answers": [
+       "médico"
+      ],
+      "why": "Stressed third from the end, so it carries an accent."
+     },
+     {
+      "id": "escritorio",
+      "type": "type",
+      "ask": "Add the accent if this word needs one.",
+      "exact": true,
+      "show": "escritorio",
+      "answers": [
+       "escritório"
+      ],
+      "why": "The stroke marks the strong, open o."
+     },
+     {
+      "id": "frances",
+      "type": "type",
+      "ask": "Add the accent if this word needs one.",
+      "exact": true,
+      "show": "frances",
+      "answers": [
+       "francês"
+      ],
+      "why": "The roof marks the stress on the last syllable."
+     },
+     {
+      "id": "francesa",
+      "type": "type",
+      "ask": "Add the accent if this word needs one.",
+      "exact": true,
+      "show": "francesa",
+      "answers": [
+       "francesa"
+      ],
+      "why": "No mark. It ends in a, and the stress is where the rule puts it."
+     },
+     {
+      "id": "hotel",
+      "type": "type",
+      "ask": "Add the accent if this word needs one.",
+      "exact": true,
+      "show": "hotel",
+      "answers": [
+       "hotel"
+      ],
+      "why": "No mark. It ends in l, so the last syllable is strong by rule."
+     },
+     {
+      "id": "feliz",
+      "type": "type",
+      "ask": "Add the accent if this word needs one.",
+      "exact": true,
+      "show": "feliz",
+      "answers": [
+       "feliz"
+      ],
+      "why": "No mark. It ends in z, so the last syllable is strong by rule."
+     },
+     {
+      "id": "cansado",
+      "type": "type",
+      "ask": "Add the accent if this word needs one.",
+      "exact": true,
+      "show": "cansado",
+      "answers": [
+       "cansado"
+      ],
+      "why": "No mark. It ends in o, and the stress is where the rule puts it."
+     },
+     {
+      "id": "esta",
+      "type": "type",
+      "ask": "Write the form of estar that goes with ela.",
+      "exact": true,
+      "answers": [
+       "está"
+      ],
+      "why": "With its accent. Without it, esta means this."
+     },
+     {
+      "id": "e",
+      "type": "type",
+      "ask": "Write the form of ser that goes with ela.",
+      "exact": true,
+      "answers": [
+       "é"
+      ],
+      "why": "With its accent. Without it, e means and."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -143,6 +143,33 @@
     "glosses": []
    }
   },
+  "agora": {
+   "adv": {
+    "glosses": [
+     "now; right now (at the present time)",
+     "now; any more (differently from the past)",
+     "just now (very recently)",
+     "this (in the current or next [date])"
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "on the other hand; whereas; while (introduces an example that is the opposite of the previous example)",
+     "sometimes … sometimes"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "now (the present time)"
+    ],
+    "plural": [
+     "agoras"
+    ]
+   }
+  },
   "aqui": {
    "adv": {
     "glosses": [
@@ -165,6 +192,87 @@
     ]
    }
   },
+  "bem": {
+   "adv": {
+    "glosses": [
+     "well; accurately; competently",
+     "well; fairly; rather (to a significant degree)",
+     "very; really (to a high degree)",
+     "well; all right; fine; OK (healthy; not wounded or sick)"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "Used to express approval.",
+     "well (used to introduce a new sentence, idea or line of thought)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "good (the ensemble of forces that conspire for good, as opposed to evil)",
+     "good; well-being",
+     "a good deed",
+     "good; property (item that is owned by a person)"
+    ],
+    "plural": [
+     "bens"
+    ]
+   }
+  },
+  "brasileiro": {
+   "adj": {
+    "glosses": [
+     "Brazilian (of or relating to Brazil)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "Brazilian (person from Brazil)",
+     "one who works with brazilwood",
+     "Brazilian Portuguese (Portuguese spoken and written in Brazil)"
+    ],
+    "plural": [
+     "brasileiras",
+     "brasileiros"
+    ]
+   }
+  },
+  "cansado": {
+   "adj": {
+    "glosses": [
+     "sleepy, tired",
+     "fed up, irritated, annoyed, frustrated, disappointed"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "casa": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "house",
+     "home (one’s own dwelling place)",
+     "a cell which may be occupied by a piece (such as a square in a chessboard)",
+     "a digit position"
+    ],
+    "plural": [
+     "casas"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
   "centro": {
    "noun": {
     "gender": [
@@ -178,6 +286,37 @@
     ],
     "plural": [
      "centros"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "como": {
+   "adv": {
+    "glosses": [
+     "how (in what way, manner)",
+     "why; how could (for what cause, reason, or purpose), when the action is considered reproachful",
+     "such as; like; for example: introduces an example or list of examples",
+     "like; just alike; similarly to"
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "but also; as well as (introduces an exceptional characteristic)",
+     "like; as (in the same way that; according to what)",
+     "as; because; since (introduces a reason or motive)",
+     "how to; a way of"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "what? sorry? pardon? (used as a request for someone to repeat something not heard or understood clearly)"
+    ]
+   },
+   "prep": {
+    "glosses": [
+     "as (in the role of)"
     ]
    },
    "verb": {
@@ -205,6 +344,29 @@
   "do": {
    "contraction": {
     "glosses": []
+   }
+  },
+  "doente": {
+   "adj": {
+    "glosses": [
+     "sick (in poor health)",
+     "weak",
+     "sad",
+     "mad, crazy"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "a sick person",
+     "a crazy or mad person"
+    ],
+    "plural": [
+     "doentes"
+    ]
    }
   },
   "e": {
@@ -292,6 +454,71 @@
     ]
    }
   },
+  "escritório": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "office (building or room)",
+     "ministry; secretariat; bureau",
+     "writing desk"
+    ],
+    "plural": [
+     "escritórios"
+    ]
+   }
+  },
+  "estar": {
+   "verb": {
+    "glosses": [
+     "to be (indicates location in space)",
+     "to be (denotes a transient quality; a quality expected to change)",
+     "to be; forms the progressive aspect",
+     "to look, to appear (to give an appearance of being)"
+    ],
+    "present": {
+     "1PL": [
+      "estamos",
+      "tamos"
+     ],
+     "1SG": [
+      "estou",
+      "tou"
+     ],
+     "2PL": [
+      "estais",
+      "tais"
+     ],
+     "2SG": [
+      "estás",
+      "tás"
+     ],
+     "3PL": [
+      "estão",
+      "tão"
+     ],
+     "3SG": [
+      "está",
+      "tá"
+     ]
+    }
+   }
+  },
+  "estudante": {
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "student (person who studies an academic subject)"
+    ],
+    "plural": [
+     "estudantes"
+    ]
+   }
+  },
   "eu": {
    "intj": {
     "glosses": [
@@ -355,6 +582,55 @@
       "fala"
      ]
     }
+   }
+  },
+  "feliz": {
+   "adj": {
+    "glosses": [
+     "happy",
+     "fortunate"
+    ]
+   }
+  },
+  "francês": {
+   "adj": {
+    "glosses": [
+     "French (of or relating to France)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "Frenchman (person from France)",
+     "French (Romance language spoken in France, Belgium, Switzerland and former colonies of France)"
+    ],
+    "plural": [
+     "francesas",
+     "franceses"
+    ]
+   }
+  },
+  "hoje": {
+   "adv": {
+    "glosses": [
+     "today (in the current day)",
+     "nowadays (in the current era)"
+    ]
+   }
+  },
+  "hotel": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "hotel"
+    ],
+    "plural": [
+     "hotéis"
+    ]
    }
   },
   "inglês": {
@@ -432,12 +708,75 @@
     }
    }
   },
+  "muito": {
+   "adv": {
+    "glosses": [
+     "very; a lot; very much (to a great extent or degree)"
+    ]
+   },
+   "det": {
+    "glosses": [
+     "much; many; a lot of; lots of",
+     "too much; too many (an excessive amount of)"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "much; many; a lot; lots",
+     "too much; too many"
+    ]
+   }
+  },
+  "médico": {
+   "adj": {
+    "glosses": [
+     "medical"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "doctor, physician"
+    ],
+    "plural": [
+     "médicas",
+     "médicos"
+    ]
+   }
+  },
   "na": {
    "contraction": {
     "glosses": []
    },
    "pron": {
     "glosses": []
+   }
+  },
+  "nervoso": {
+   "adj": {
+    "glosses": [
+     "nervous (easily agitated)",
+     "nervous; anxious",
+     "nervous (relating to the nerves)",
+     "needlessly angry"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "a person who is often nervous",
+     "a person who is often needlessly angry",
+     "a nervous feeling"
+    ],
+    "plural": [
+     "metaphonic",
+     "nervosas",
+     "nervosos"
+    ]
    }
   },
   "no": {
@@ -507,6 +846,45 @@
     ]
    }
   },
+  "obrigado": {
+   "adj": {
+    "glosses": [
+     "obligatory; mandatory (required or commanded by authority)",
+     "grateful, thankful"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "thanks; thank you"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "someone bound by a legal obligation",
+     "a thank you (instance of expressing gratitude)"
+    ],
+    "plural": [
+     "obrigadas",
+     "obrigados"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "ocupado": {
+   "adj": {
+    "glosses": [
+     "busy"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
   "oi": {
    "intj": {
     "glosses": [
@@ -523,6 +901,26 @@
      "where; wherever (in or at what place; in or at a/any/the place that, in what situation)",
      "where (the place in or at which)",
      "(to) where; whereto, whither, (to) wherever; (to what place; to a/any/the place that; to which; the place to which)"
+    ]
+   }
+  },
+  "ou": {
+   "conj": {
+    "glosses": [
+     "or (connects at least two alternative words, phrases, clauses, sentences, etc. each of which could make a passage true)",
+     "or (connects two equivalent names)",
+     "either … or"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "inclusive or (connective which yields true when at least one of the predicates is true)"
+    ],
+    "plural": [
+     "ous"
     ]
    }
   },
@@ -559,6 +957,22 @@
     ],
     "plural": [
      "praias"
+    ]
+   }
+  },
+  "professor": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "teacher (a person who teaches professionally)",
+     "coach",
+     "referee"
+    ],
+    "plural": [
+     "professoras",
+     "professores"
     ]
    }
   },

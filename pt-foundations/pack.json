@@ -4,7 +4,7 @@
  "language": "pt",
  "name": "Portuguese foundations",
  "about": "From the first sentence, in the Portuguese of Brazil. The system, starting with the small words that fuse.",
- "version": 1,
+ "version": 2,
  "lessons": [
   {
    "id": "pt-1",
@@ -13,13 +13,17 @@
    "file": "lesson-1.json",
    "needs": null,
    "checked": null
+  },
+  {
+   "id": "pt-2",
+   "name": "Lesson 2",
+   "title": "Ser and estar divide being",
+   "file": "lesson-2.json",
+   "needs": "pt-1",
+   "checked": {"against": "the lesson checker and the Wiktionary language file", "by": "Claude (no fluent speaker yet)", "on": "2026-12-28"}
   }
  ],
  "planned": [
-  {
-   "name": "Lesson 2",
-   "title": "Ser and estar divide being"
-  },
   {
    "name": "Lesson 3",
    "title": "Agreement runs through the noun phrase"
