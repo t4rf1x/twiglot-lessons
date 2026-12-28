@@ -67,10 +67,65 @@
     ]
    }
   },
+  "Marta": {
+   "name": {
+    "glosses": [
+     "a female given name, equivalent to English Martha",
+     "Martha (biblical character)"
+    ]
+   }
+  },
+  "amigo": {
+   "intj": {
+    "glosses": [
+     "Said when realizing something."
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "friend",
+     "penis"
+    ],
+    "plural": [
+     "amigas",
+     "amigos"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
   "aquí": {
    "adv": {
     "glosses": [
      "here (in the speaker's location)"
+    ]
+   }
+  },
+  "blanco": {
+   "adj": {
+    "glosses": [
+     "white",
+     "white (of light skin)",
+     "argent"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "white (color)",
+     "target, bullseye",
+     "a white person; a person of European descent",
+     "a person of any light-skinned group of people"
+    ],
+    "plural": [
+     "blancos"
     ]
    }
   },
@@ -112,6 +167,64 @@
     }
    }
   },
+  "caro": {
+   "adj": {
+    "glosses": [
+     "dear (loved)",
+     "expensive"
+    ]
+   },
+   "adv": {
+    "glosses": [
+     "costly"
+    ]
+   }
+  },
+  "carta": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "letter (document)",
+     "map",
+     "menu (list of dishes in a restaurant)",
+     "playing card"
+    ],
+    "plural": [
+     "cartas"
+    ]
+   }
+  },
+  "casa": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "house"
+    ],
+    "plural": [
+     "casas"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "ciudad": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "city"
+    ],
+    "plural": [
+     "ciudades"
+    ]
+   }
+  },
   "comprar": {
    "verb": {
     "glosses": [
@@ -138,6 +251,24 @@
       "compra"
      ]
     }
+   }
+  },
+  "difícil": {
+   "adj": {
+    "glosses": [
+     "difficult, hard, tough, challenging, rough, tricky, trying, arduous, testing",
+     "unlikely (i.e. improbable)",
+     "awkward (e.g. situation or position)",
+     "rocky, bumpy (e.g. start, road)"
+    ]
+   }
+  },
+  "el": {
+   "article": {
+    "glosses": [
+     "masculine singular definite article; the",
+     "feminine singular definite article used before nouns which start with a stressed /a/"
+    ]
    }
   },
   "ella": {
@@ -220,6 +351,26 @@
     ]
    }
   },
+  "estudiante": {
+   "adj": {
+    "glosses": [
+     "that studies, who studies"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "student (a person who studies or learns about a particular subject)",
+     "student (a person who is formally enrolled at a school, university or other educational institution)"
+    ],
+    "plural": [
+     "estudiantes"
+    ]
+   }
+  },
   "estudiar": {
    "verb": {
     "glosses": [
@@ -246,6 +397,43 @@
       "estudia"
      ]
     }
+   }
+  },
+  "gracias": {
+   "intj": {
+    "glosses": [
+     "thank you, thanks"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "thanks"
+    ]
+   }
+  },
+  "grande": {
+   "adj": {
+    "glosses": [
+     "big, large",
+     "great, grand",
+     "aged, old"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "grandee",
+     "adult, grown-up"
+    ],
+    "plural": [
+     "grandes"
+    ]
    }
   },
   "hablar": {
@@ -277,6 +465,24 @@
     }
    }
   },
+  "hay": {
+   "adv": {
+    "glosses": []
+   },
+   "intj": {
+    "glosses": []
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "hola": {
+   "intj": {
+    "glosses": [
+     "hello, hi, hey"
+    ]
+   }
+  },
   "inglés": {
    "adj": {
     "glosses": [
@@ -295,6 +501,55 @@
     "plural": [
      "inglesas",
      "ingleses"
+    ]
+   }
+  },
+  "interesante": {
+   "adj": {
+    "glosses": [
+     "interesting"
+    ]
+   }
+  },
+  "la": {
+   "article": {
+    "glosses": [
+     "feminine singular definite article; the"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "la (sixth note of the scale)",
+     "A (the musical note or key)"
+    ],
+    "plural": [
+     "las"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "impersonal neuter pronoun (accusative) in certain colloquial phrases: it, this"
+    ]
+   }
+  },
+  "las": {
+   "article": {
+    "glosses": [
+     "feminine plural definite article; the"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   },
+   "pron": {
+    "glosses": [
+     "feminine plural pronoun"
     ]
    }
   },
@@ -325,6 +580,20 @@
     }
    }
   },
+  "librería": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "bookshop, bookstore",
+     "bookcase, bookshelf (piece of furniture for the storage and display of books)"
+    ],
+    "plural": [
+     "librerías"
+    ]
+   }
+  },
   "libro": {
    "noun": {
     "gender": [
@@ -339,6 +608,88 @@
    },
    "verb": {
     "glosses": []
+   }
+  },
+  "los": {
+   "article": {
+    "glosses": []
+   },
+   "pron": {
+    "glosses": [
+     "plural masculine or neuter pronoun"
+    ]
+   }
+  },
+  "mesa": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "table",
+     "dinner table",
+     "mesa",
+     "desk (in an office)"
+    ],
+    "plural": [
+     "mesas"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "mucho": {
+   "adv": {
+    "glosses": [
+     "much, a lot, far, way, many times",
+     "very",
+     "long (a long time)"
+    ]
+   },
+   "det": {
+    "glosses": [
+     "much, a lot of",
+     "many, a lot of"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "a lot, much",
+     "many (many people)"
+    ]
+   }
+  },
+  "muy": {
+   "adv": {
+    "glosses": []
+   }
+  },
+  "necesitar": {
+   "verb": {
+    "glosses": [
+     "to need"
+    ],
+    "present": {
+     "1PL": [
+      "necesitamos"
+     ],
+     "1SG": [
+      "necesito"
+     ],
+     "2PL": [
+      "necesitáis"
+     ],
+     "2SG": [
+      "necesitas"
+     ],
+     "3PL": [
+      "necesitan"
+     ],
+     "3SG": [
+      "necesita"
+     ]
+    }
    }
   },
   "no": {
@@ -388,6 +739,47 @@
     ]
    }
   },
+  "nuevo": {
+   "adj": {
+    "glosses": [
+     "new",
+     "brand new, all-new",
+     "fresh"
+    ]
+   }
+  },
+  "o": {
+   "adv": {
+    "glosses": []
+   },
+   "character": {
+    "glosses": [
+     "The sixteenth letter of the Spanish alphabet, called o and written in the Latin script."
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "or",
+     "either … or"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [],
+    "plural": [
+     "oes"
+    ]
+   }
+  },
+  "pequeño": {
+   "adj": {
+    "glosses": [
+     "small; little"
+    ]
+   }
+  },
   "pero": {
    "conj": {
     "glosses": [
@@ -412,6 +804,14 @@
     "glosses": []
    }
   },
+  "por favor": {
+   "intj": {
+    "glosses": [
+     "please",
+     "you're welcome"
+    ]
+   }
+  },
   "por qué": {
    "adv": {
     "glosses": [
@@ -423,6 +823,38 @@
      "masculine"
     ],
     "glosses": []
+   }
+  },
+  "problema": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "problem, issue, challenge (a difficulty or obstacle that has to be dealt with)",
+     "trouble (in the singular or in the plural)",
+     "question, dilemma, conundrum",
+     "condition (illness)"
+    ],
+    "plural": [
+     "problemas"
+    ]
+   }
+  },
+  "profesor": {
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "professor (a faculty member)",
+     "teacher"
+    ],
+    "plural": [
+     "profesoras",
+     "profesores"
+    ]
    }
   },
   "quién": {
@@ -529,6 +961,64 @@
     "glosses": []
    }
   },
+  "una": {
+   "article": {
+    "glosses": []
+   },
+   "det": {
+    "glosses": []
+   },
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [],
+    "plural": [
+     "unas"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "one (an indefinite plural pronoun using a singular feminine item, used for females)"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "unas": {
+   "article": {
+    "glosses": []
+   },
+   "det": {
+    "glosses": []
+   },
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": []
+   },
+   "pron": {
+    "glosses": []
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "unos": {
+   "article": {
+    "glosses": []
+   },
+   "det": {
+    "glosses": [
+     "about, approximately"
+    ]
+   },
+   "pron": {
+    "glosses": []
+   }
+  },
   "usted": {
    "pron": {
     "glosses": [
@@ -571,6 +1061,32 @@
       "vende"
      ]
     }
+   }
+  },
+  "viejo": {
+   "adj": {
+    "glosses": [
+     "old (having existed for a long time)",
+     "old (having lived for many years)",
+     "old (former, previous)",
+     "stale (no longer novel or interesting)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "old person",
+     "old man (one's father)",
+     "guy or man, especially an adult or a male close to adulthood",
+     "substitute for a male name (sweetheart, honey)"
+    ],
+    "plural": [
+     "viejas",
+     "viejos"
+    ]
    }
   },
   "vivir": {

@@ -20,14 +20,19 @@
    "id": "es-foundations",
    "language": "es",
    "name": "Spanish foundations",
-   "version": 4,
+   "version": 5,
    "path": "es-foundations/pack.json",
-   "sha256": "45e239b3f8a42c18a5719d83278d35b142e347a9dd2defd04058970ebb68d2d9",
+   "sha256": "30f423c94944709495231ecb12d3bb7e602acc8525219737a7ba3f1e64f3548c",
    "files": [
     {
      "file": "lesson-1.json",
      "bytes": 58005,
      "sha256": "62aaaa7a7c00f8c2a8967f8f9ff0b3e13ea7e51472fdceef0fe4846a049c583b"
+    },
+    {
+     "file": "lesson-2.json",
+     "bytes": 82123,
+     "sha256": "d3e5445ba42b2a8530a9b0355730166ac42a00aadadc8de1263d880b1cfc76a9"
     }
    ]
   },

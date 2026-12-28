@@ -1,0 +1,4289 @@
+{
+ "id": "es-2",
+ "language": "es",
+ "name": "Lesson 2",
+ "title": "Agreement spreads across the noun phrase",
+ "intro": "Lesson 1 was about the verb, and its nouns stayed bare: libros, español. A Spanish noun has a gender and a number, and it hands both to every word that goes with it. Learn to hear one ending run through the phrase, and three words become one piece.",
+ "can": "Name things, say what they are like, and say many, very and the old one.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "Subject",
+   "about": "Who does it. Often empty."
+  },
+  {
+   "key": "v",
+   "name": "Verb",
+   "about": "The verb, with no or también right before it."
+  },
+  {
+   "key": "d",
+   "name": "Article",
+   "about": "Un, el, mucho and their forms. It shows the noun's gender and number."
+  },
+  {
+   "key": "n",
+   "name": "Noun",
+   "about": "The thing. It decides the endings around it."
+  },
+  {
+   "key": "j",
+   "name": "Adjective",
+   "about": "What the thing is like. After the noun, in the noun's form."
+  }
+ ],
+ "words": {
+  "yo": {
+   "gl": "I",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Say it for contrast, not by habit: the -o already means I."
+  },
+  "tú": {
+   "gl": "you",
+   "cue": "you, to a friend",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "The accent matters: tú is you, tu is your."
+  },
+  "usted": {
+   "gl": "you",
+   "cue": "you, politely, to one person",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Means you, but takes the ending of he and she: usted habla."
+  },
+  "él": {
+   "gl": "he",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "The accent matters: él is he, el is the."
+  },
+  "ella": {
+   "gl": "she",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "More than one is ellas."
+  },
+  "nosotros": {
+   "gl": "we",
+   "alt": [
+    "nosotras"
+   ],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Nosotras when everyone in the group is a woman. The ending already says we, so it is usually left out."
+  },
+  "ustedes": {
+   "gl": "you-all",
+   "cue": "you, to more than one person",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Takes the ending of they: ustedes hablan. In Latin America it serves friends and strangers alike."
+  },
+  "ellos": {
+   "gl": "they",
+   "alt": [
+    "ellas"
+   ],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Ellas when everyone in the group is a woman."
+  },
+  "no": {
+   "gl": "not",
+   "pos": "Adverb",
+   "slot": "v",
+   "note": "Stands right before the verb, in the verb's own slot. The same word is also the answer no: No, no compro libros."
+  },
+  "también": {
+   "gl": "also",
+   "cue": "also, too",
+   "pos": "Adverb",
+   "slot": "v",
+   "note": "Before the verb is the safe place. It can also close the sentence, like too."
+  },
+  "buscar": {
+   "gl": "look-for",
+   "cue": "to look for",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "For is already inside the verb: busco un libro, with nothing between them.",
+   "forms": [
+    [
+     "busc-o",
+     "I-look-for"
+    ],
+    [
+     "busc-as",
+     "you-look-for"
+    ],
+    [
+     "busc-a",
+     "he/she-looks-for"
+    ],
+    [
+     "busc-amos",
+     "we-look-for"
+    ],
+    [
+     "busc-an",
+     "they-look-for"
+    ]
+   ]
+  },
+  "comprar": {
+   "gl": "buy",
+   "cue": "to buy",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "A regular -ar verb, like hablar.",
+   "forms": [
+    [
+     "compr-o",
+     "I-buy"
+    ],
+    [
+     "compr-as",
+     "you-buy"
+    ],
+    [
+     "compr-a",
+     "he/she-buys"
+    ],
+    [
+     "compr-amos",
+     "we-buy"
+    ],
+    [
+     "compr-an",
+     "they-buy"
+    ]
+   ]
+  },
+  "vender": {
+   "gl": "sell",
+   "cue": "to sell",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The other side of comprar.",
+   "forms": [
+    [
+     "vend-o",
+     "I-sell"
+    ],
+    [
+     "vend-es",
+     "you-sell"
+    ],
+    [
+     "vend-e",
+     "he/she-sells"
+    ],
+    [
+     "vend-emos",
+     "we-sell"
+    ],
+    [
+     "vend-en",
+     "they-sell"
+    ]
+   ]
+  },
+  "leer": {
+   "gl": "read",
+   "cue": "to read",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The stem is le-, so the endings sit beside another e: lees, lee, leemos, leen.",
+   "forms": [
+    [
+     "le-o",
+     "I-read"
+    ],
+    [
+     "le-es",
+     "you-read"
+    ],
+    [
+     "le-e",
+     "he/she-reads"
+    ],
+    [
+     "le-emos",
+     "we-read"
+    ],
+    [
+     "le-en",
+     "they-read"
+    ]
+   ]
+  },
+  "escribir": {
+   "gl": "write",
+   "cue": "to write",
+   "pos": "Verb, -ir",
+   "slot": "v",
+   "note": "No Spanish word starts with s plus a consonant, so an e goes first: escribir, español, estudiar.",
+   "forms": [
+    [
+     "escrib-o",
+     "I-write"
+    ],
+    [
+     "escrib-es",
+     "you-write"
+    ],
+    [
+     "escrib-e",
+     "he/she-writes"
+    ],
+    [
+     "escrib-imos",
+     "we-write"
+    ],
+    [
+     "escrib-en",
+     "they-write"
+    ]
+   ]
+  },
+  "estudiar": {
+   "gl": "study",
+   "cue": "to study",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "The i of the stem stays: estudio, estudias.",
+   "forms": [
+    [
+     "estudi-o",
+     "I-study"
+    ],
+    [
+     "estudi-as",
+     "you-study"
+    ],
+    [
+     "estudi-a",
+     "he/she-studies"
+    ],
+    [
+     "estudi-amos",
+     "we-study"
+    ],
+    [
+     "estudi-an",
+     "they-study"
+    ]
+   ]
+  },
+  "un": {
+   "gl": "a",
+   "pos": "Article",
+   "slot": "d",
+   "note": "A or an, before a masculine noun: un libro. Before a feminine noun it is una.",
+   "cue": "a or an, before a masculine noun"
+  },
+  "libro": {
+   "gl": "book",
+   "pos": "Noun, masculine",
+   "slot": "n",
+   "note": "Un libro, el libro. It ends in -o, as most masculine nouns do. More than one adds -s: libros.",
+   "forms": [
+    [
+     "libro-s",
+     "books"
+    ]
+   ]
+  },
+  "español": {
+   "gl": "Spanish",
+   "pos": "Adjective and noun",
+   "slot": "j",
+   "note": "As a noun it is the language: estudio español. As an adjective it follows its noun and copies it. It ends in a consonant and still adds -a, as nationalities do: una amiga española.",
+   "cue": "Spanish (the language, or from Spain)",
+   "forms": [
+    [
+     "español",
+     "Spanish",
+     "el, un"
+    ],
+    [
+     "español-a",
+     "Spanish",
+     "la, una"
+    ],
+    [
+     "español-es",
+     "Spanish",
+     "los, unos"
+    ],
+    [
+     "español-as",
+     "Spanish",
+     "las, unas"
+    ]
+   ]
+  },
+  "inglés": {
+   "gl": "English",
+   "pos": "Adjective and noun",
+   "slot": "j",
+   "note": "The language, and the adjective: un libro inglés. Only inglés carries the accent. Add a syllable and the rule no longer needs it: inglesa, ingleses, inglesas.",
+   "cue": "English (the language, or from England)",
+   "forms": [
+    [
+     "inglés",
+     "English",
+     "el, un"
+    ],
+    [
+     "ingles-a",
+     "English",
+     "la, una"
+    ],
+    [
+     "ingles-es",
+     "English",
+     "los, unos"
+    ],
+    [
+     "ingles-as",
+     "English",
+     "las, unas"
+    ]
+   ]
+  },
+  "aquí": {
+   "gl": "here",
+   "pos": "Adverb of place",
+   "slot": "",
+   "note": "Tells where. It can open the sentence: aquí hay muchos libros. Acá is common in much of Latin America."
+  },
+  "sí": {
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "The accent matters: sí is yes, si is if."
+  },
+  "y": {
+   "gl": "and",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Also opens a follow-up question: ¿Y ella? is And what about her?"
+  },
+  "pero": {
+   "gl": "but",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two complete sentences, so it stands in front of the slots."
+  },
+  "entonces": {
+   "gl": "then",
+   "cue": "then, in that case",
+   "pos": "Connector",
+   "slot": "",
+   "note": "Then in the sense of so, in that case."
+  },
+  "no importa": {
+   "gl": "it-doesn't-matter",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "A whole sentence with no word for it. The -a of importa covers that."
+  },
+  "Diego": {
+   "gl": "Diego",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the same ending as él."
+  },
+  "Elena": {
+   "gl": "Elena",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the same ending as ella."
+  },
+  "una": {
+   "gl": "a",
+   "cue": "a or an, before a feminine noun",
+   "pos": "Article",
+   "slot": "d",
+   "note": "A or an, before a feminine noun: una casa. It is also the number one."
+  },
+  "el": {
+   "gl": "the",
+   "cue": "the, before a masculine noun",
+   "pos": "Article",
+   "slot": "d",
+   "note": "The, before one masculine noun: el libro. With an accent, él, it is he."
+  },
+  "la": {
+   "gl": "the",
+   "cue": "the, before a feminine noun",
+   "pos": "Article",
+   "slot": "d",
+   "note": "The, before one feminine noun: la casa."
+  },
+  "los": {
+   "gl": "the",
+   "cue": "the, before more than one (masculine)",
+   "pos": "Article",
+   "slot": "d",
+   "note": "The, before more than one masculine noun: los libros. Also for a mixed group: los amigos can be men and women."
+  },
+  "las": {
+   "gl": "the",
+   "cue": "the, before more than one (feminine)",
+   "pos": "Article",
+   "slot": "d",
+   "note": "The, before more than one feminine noun: las casas."
+  },
+  "unos": {
+   "gl": "some",
+   "cue": "some, before more than one (masculine)",
+   "pos": "Article",
+   "slot": "d",
+   "note": "The plural of un: unos libros, some books. It can be left out: busco libros."
+  },
+  "unas": {
+   "gl": "some",
+   "cue": "some, before more than one (feminine)",
+   "pos": "Article",
+   "slot": "d",
+   "note": "The plural of una: unas casas, some houses. It can be left out: busco casas."
+  },
+  "mucho": {
+   "gl": "much",
+   "cue": "much, many",
+   "pos": "Quantity word, four forms",
+   "slot": "d",
+   "note": "Much and many. It stands where the article would and copies its noun like an adjective: muchos libros, muchas casas.",
+   "forms": [
+    [
+     "much-o",
+     "much",
+     "el"
+    ],
+    [
+     "much-a",
+     "much",
+     "la"
+    ],
+    [
+     "much-os",
+     "many",
+     "los"
+    ],
+    [
+     "much-as",
+     "many",
+     "las"
+    ]
+   ]
+  },
+  "casa": {
+   "gl": "house",
+   "pos": "Noun, feminine",
+   "slot": "n",
+   "note": "Una casa, la casa. It ends in -a, as most feminine nouns do. Also home.",
+   "forms": [
+    [
+     "casa-s",
+     "houses"
+    ]
+   ],
+   "cue": "a house, a home"
+  },
+  "mesa": {
+   "gl": "table",
+   "pos": "Noun, feminine",
+   "slot": "n",
+   "note": "Una mesa, la mesa.",
+   "forms": [
+    [
+     "mesa-s",
+     "tables"
+    ]
+   ]
+  },
+  "carta": {
+   "gl": "letter",
+   "pos": "Noun, feminine",
+   "slot": "n",
+   "note": "A letter you write and send: una carta. The same word is a restaurant's menu.",
+   "forms": [
+    [
+     "carta-s",
+     "letters"
+    ]
+   ],
+   "cue": "a letter (that you send)"
+  },
+  "librería": {
+   "gl": "bookshop",
+   "pos": "Noun, feminine",
+   "slot": "n",
+   "note": "A shop that sells books: una librería. It looks like library and is not one. The í is strong and stands apart from the a: li-bre-rí-a.",
+   "forms": [
+    [
+     "librería-s",
+     "bookshops"
+    ]
+   ],
+   "cue": "a bookshop"
+  },
+  "ciudad": {
+   "gl": "city",
+   "pos": "Noun, feminine",
+   "slot": "n",
+   "note": "Una ciudad, la ciudad. Nouns in -dad are feminine. After a consonant the plural is -es: ciudades.",
+   "forms": [
+    [
+     "ciudad-es",
+     "cities"
+    ]
+   ]
+  },
+  "amigo": {
+   "gl": "friend",
+   "pos": "Noun, masculine",
+   "slot": "n",
+   "note": "A friend: un amigo, una amiga. The plural amigos also covers a mixed group.",
+   "forms": [
+    [
+     "amig-a",
+     "friend"
+    ],
+    [
+     "amig-os",
+     "friends"
+    ],
+    [
+     "amig-as",
+     "friends"
+    ]
+   ]
+  },
+  "profesor": {
+   "gl": "teacher",
+   "pos": "Noun, masculine",
+   "slot": "n",
+   "note": "A teacher, at a school or a university: el profesor, la profesora. The plural adds -es: profesores.",
+   "forms": [
+    [
+     "profesor-a",
+     "teacher"
+    ],
+    [
+     "profesor-es",
+     "teachers"
+    ],
+    [
+     "profesor-as",
+     "teachers"
+    ]
+   ]
+  },
+  "estudiante": {
+   "gl": "student",
+   "pos": "Noun, masculine and feminine",
+   "slot": "n",
+   "note": "One form for a man and a woman. Only the article tells: el estudiante, la estudiante.",
+   "forms": [
+    [
+     "estudiante-s",
+     "students"
+    ]
+   ]
+  },
+  "problema": {
+   "gl": "problem",
+   "pos": "Noun, masculine",
+   "slot": "n",
+   "note": "Un problema, el problema. It ends in -a and is masculine, like many words in -ma that came from Greek.",
+   "forms": [
+    [
+     "problema-s",
+     "problems"
+    ]
+   ]
+  },
+  "nuevo": {
+   "gl": "new",
+   "pos": "Adjective, four forms",
+   "slot": "j",
+   "note": "After its noun: un libro nuevo. Before the noun it shifts to another, new to you: un nuevo libro.",
+   "forms": [
+    [
+     "nuev-o",
+     "new",
+     "el, un"
+    ],
+    [
+     "nuev-a",
+     "new",
+     "la, una"
+    ],
+    [
+     "nuev-os",
+     "new",
+     "los, unos"
+    ],
+    [
+     "nuev-as",
+     "new",
+     "las, unas"
+    ]
+   ]
+  },
+  "viejo": {
+   "gl": "old",
+   "pos": "Adjective, four forms",
+   "slot": "j",
+   "note": "Old, of things: un libro viejo. Of a person it can sound blunt.",
+   "forms": [
+    [
+     "viej-o",
+     "old",
+     "el, un"
+    ],
+    [
+     "viej-a",
+     "old",
+     "la, una"
+    ],
+    [
+     "viej-os",
+     "old",
+     "los, unos"
+    ],
+    [
+     "viej-as",
+     "old",
+     "las, unas"
+    ]
+   ]
+  },
+  "pequeño": {
+   "gl": "small",
+   "pos": "Adjective, four forms",
+   "slot": "j",
+   "note": "Small, little: una casa pequeña. The ñ is its own letter, said like the ny of canyon.",
+   "forms": [
+    [
+     "pequeñ-o",
+     "small",
+     "el, un"
+    ],
+    [
+     "pequeñ-a",
+     "small",
+     "la, una"
+    ],
+    [
+     "pequeñ-os",
+     "small",
+     "los, unos"
+    ],
+    [
+     "pequeñ-as",
+     "small",
+     "las, unas"
+    ]
+   ]
+  },
+  "caro": {
+   "gl": "expensive",
+   "pos": "Adjective, four forms",
+   "slot": "j",
+   "note": "Expensive: un libro caro, una casa cara.",
+   "forms": [
+    [
+     "car-o",
+     "expensive",
+     "el, un"
+    ],
+    [
+     "car-a",
+     "expensive",
+     "la, una"
+    ],
+    [
+     "car-os",
+     "expensive",
+     "los, unos"
+    ],
+    [
+     "car-as",
+     "expensive",
+     "las, unas"
+    ]
+   ]
+  },
+  "blanco": {
+   "gl": "white",
+   "pos": "Adjective, four forms",
+   "slot": "j",
+   "note": "White: una casa blanca. Colors come after the noun.",
+   "forms": [
+    [
+     "blanc-o",
+     "white",
+     "el, un"
+    ],
+    [
+     "blanc-a",
+     "white",
+     "la, una"
+    ],
+    [
+     "blanc-os",
+     "white",
+     "los, unos"
+    ],
+    [
+     "blanc-as",
+     "white",
+     "las, unas"
+    ]
+   ]
+  },
+  "grande": {
+   "gl": "big",
+   "pos": "Adjective, two forms",
+   "slot": "j",
+   "note": "Big. It ends in -e, so it has one form for el and la and only adds -s: una casa grande, casas grandes.",
+   "forms": [
+    [
+     "grande",
+     "big",
+     "el, la"
+    ],
+    [
+     "grande-s",
+     "big",
+     "los, las"
+    ]
+   ]
+  },
+  "interesante": {
+   "gl": "interesting",
+   "pos": "Adjective, two forms",
+   "slot": "j",
+   "note": "It ends in -e, so one form serves el and la: un libro interesante, una carta interesante.",
+   "forms": [
+    [
+     "interesante",
+     "interesting",
+     "el, la"
+    ],
+    [
+     "interesante-s",
+     "interesting",
+     "los, las"
+    ]
+   ]
+  },
+  "difícil": {
+   "gl": "difficult",
+   "pos": "Adjective, two forms",
+   "slot": "j",
+   "note": "It ends in a consonant, so one form serves el and la, and the plural adds -es: libros difíciles.",
+   "forms": [
+    [
+     "difícil",
+     "difficult",
+     "el, la"
+    ],
+    [
+     "difícil-es",
+     "difficult",
+     "los, las"
+    ]
+   ]
+  },
+  "necesitar": {
+   "gl": "need",
+   "cue": "to need",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "A regular -ar verb. The thing needed follows with nothing in between: necesito una mesa.",
+   "forms": [
+    [
+     "necesit-o",
+     "I-need"
+    ],
+    [
+     "necesit-as",
+     "you-need"
+    ],
+    [
+     "necesit-a",
+     "he/she-needs"
+    ],
+    [
+     "necesit-amos",
+     "we-need"
+    ],
+    [
+     "necesit-an",
+     "they-need"
+    ]
+   ]
+  },
+  "hay": {
+   "gl": "there-is",
+   "cue": "there is, there are",
+   "pos": "Presenter",
+   "slot": "v",
+   "note": "There is and there are, in one form that never changes: hay un libro, hay muchos libros. The h is silent."
+  },
+  "muy": {
+   "gl": "very",
+   "pos": "Adverb",
+   "slot": "j",
+   "note": "Right before an adjective: muy caro. It is not an adjective itself, so it never changes: muy caras."
+  },
+  "o": {
+   "gl": "or",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Or, between two choices: ¿el nuevo o el viejo?"
+  },
+  "hola": {
+   "gl": "hello",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Hello, at any hour and to anyone. The h is silent."
+  },
+  "gracias": {
+   "gl": "thank-you",
+   "cue": "thank you",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Thank you, and thanks. Muchas gracias is many thanks: gracias is feminine and plural."
+  },
+  "por favor": {
+   "gl": "please",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Please. It usually comes at the end, after a comma: el viejo, por favor."
+  },
+  "Marta": {
+   "gl": "Marta",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the same ending as ella."
+  }
+ },
+ "dialogue": {
+  "title": "¿El nuevo o el viejo?",
+  "scene": "Diego is back in the bookshop from lesson 1, this time to buy. Marta is behind the counter.",
+  "lines": [
+   {
+    "who": "Diego",
+    "parts": [
+     {
+      "x": [
+       "Hola"
+      ],
+      "end": ".",
+      "en": "Hello."
+     },
+     {
+      "v": [
+       "Busco"
+      ],
+      "d": [
+       "un"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "pequeño"
+      ],
+      "end": ".",
+      "en": "I'm looking for a small book."
+     }
+    ]
+   },
+   {
+    "who": "Marta",
+    "parts": [
+     {
+      "c": [
+       "Aquí"
+      ],
+      "v": [
+       "hay"
+      ],
+      "d": [
+       "muchos"
+      ],
+      "n": [
+       "libros"
+      ],
+      "j": [
+       "pequeños"
+      ],
+      "end": ".",
+      "en": "There are many small books here."
+     },
+     {
+      "v": [
+       "¿Busca/you-look-for"
+      ],
+      "d": [
+       "un"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "nuevo"
+      ],
+      "end": "",
+      "en": "Are you looking for a new book"
+     },
+     {
+      "c": [
+       "o"
+      ],
+      "d": [
+       "un"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "viejo"
+      ],
+      "end": "?",
+      "en": "or an old book?"
+     }
+    ]
+   },
+   {
+    "who": "Diego",
+    "parts": [
+     {
+      "d": [
+       "Un"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "viejo"
+      ],
+      "end": ".",
+      "en": "An old book."
+     },
+     {
+      "v": [
+       "No",
+       "compro"
+      ],
+      "n": [
+       "libros"
+      ],
+      "j": [
+       "caros"
+      ],
+      "end": ".",
+      "en": "I don't buy expensive books."
+     }
+    ]
+   },
+   {
+    "who": "Marta",
+    "parts": [
+     {
+      "v": [
+       "Vendemos"
+      ],
+      "d": [
+       "muchos"
+      ],
+      "n": [
+       "libros"
+      ],
+      "j": [
+       "viejos"
+      ],
+      "end": ".",
+      "en": "We sell many old books."
+     },
+     {
+      "d": [
+       "¿Un"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "español"
+      ],
+      "end": "",
+      "en": "A Spanish book"
+     },
+     {
+      "c": [
+       "o"
+      ],
+      "d": [
+       "un"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "inglés"
+      ],
+      "end": "?",
+      "en": "or an English book?"
+     }
+    ]
+   },
+   {
+    "who": "Diego",
+    "parts": [
+     {
+      "d": [
+       "Un"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "español"
+      ],
+      "end": ".",
+      "en": "A Spanish book."
+     },
+     {
+      "v": [
+       "Estudio"
+      ],
+      "n": [
+       "español"
+      ],
+      "end": ",",
+      "en": "I study Spanish,"
+     },
+     {
+      "c": [
+       "y"
+      ],
+      "v": [
+       "no",
+       "leo"
+      ],
+      "n": [
+       "libros"
+      ],
+      "j": [
+       "difíciles"
+      ],
+      "end": ".",
+      "en": "and I don't read difficult books."
+     }
+    ]
+   },
+   {
+    "who": "Marta",
+    "parts": [
+     {
+      "c": [
+       "Entonces"
+      ],
+      "v": [
+       "necesita/you-need"
+      ],
+      "d": [
+       "un"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "pequeño"
+      ],
+      "end": "",
+      "en": "Then you need a small book"
+     },
+     {
+      "c": [
+       "y"
+      ],
+      "d": [
+       "una"
+      ],
+      "n": [
+       "amiga"
+      ],
+      "j": [
+       "española"
+      ],
+      "end": ".",
+      "en": "and a Spanish friend."
+     }
+    ]
+   },
+   {
+    "who": "Diego",
+    "parts": [
+     {
+      "s": [
+       "Usted"
+      ],
+      "v": [
+       "no",
+       "vende/you-sell"
+      ],
+      "n": [
+       "amigas"
+      ],
+      "end": ".",
+      "en": "You don't sell friends."
+     },
+     {
+      "v": [
+       "Compro"
+      ],
+      "d": [
+       "el"
+      ],
+      "n": [
+       "libro"
+      ],
+      "j": [
+       "pequeño"
+      ],
+      "end": ".",
+      "en": "I'll buy the small book."
+     }
+    ]
+   },
+   {
+    "who": "Marta",
+    "parts": [
+     {
+      "d": [
+       "¿El"
+      ],
+      "j": [
+       "nuevo"
+      ],
+      "end": "",
+      "en": "The new one"
+     },
+     {
+      "c": [
+       "o"
+      ],
+      "d": [
+       "el"
+      ],
+      "j": [
+       "viejo"
+      ],
+      "end": "?",
+      "en": "or the old one?"
+     }
+    ]
+   },
+   {
+    "who": "Diego",
+    "parts": [
+     {
+      "d": [
+       "El"
+      ],
+      "j": [
+       "viejo"
+      ],
+      "end": ",",
+      "en": "The old one,"
+     },
+     {
+      "x": [
+       "por favor"
+      ],
+      "end": ".",
+      "en": "please."
+     }
+    ]
+   },
+   {
+    "who": "Marta",
+    "parts": [
+     {
+      "x": [
+       "Gracias"
+      ],
+      "end": ".",
+      "en": "Thank you."
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "v": [
+    "Busco"
+   ],
+   "d": [
+    "un"
+   ],
+   "n": [
+    "libro"
+   ],
+   "j": [
+    "nuevo"
+   ],
+   "end": ".",
+   "en": "I'm looking for a new book.",
+   "hl": "j"
+  },
+  {
+   "v": [
+    "Busco"
+   ],
+   "d": [
+    "una"
+   ],
+   "n": [
+    "casa"
+   ],
+   "j": [
+    "nueva"
+   ],
+   "end": ".",
+   "en": "I'm looking for a new house.",
+   "hl": "j"
+  },
+  {
+   "v": [
+    "Busco"
+   ],
+   "d": [
+    "unos"
+   ],
+   "n": [
+    "libros"
+   ],
+   "j": [
+    "nuevos"
+   ],
+   "end": ".",
+   "en": "I'm looking for some new books.",
+   "hl": "j"
+  },
+  {
+   "v": [
+    "Busco"
+   ],
+   "d": [
+    "unas"
+   ],
+   "n": [
+    "casas"
+   ],
+   "j": [
+    "nuevas"
+   ],
+   "end": ".",
+   "en": "I'm looking for some new houses.",
+   "hl": "j"
+  }
+ ],
+ "builder": {
+  "title": "Build one",
+  "about": "Change the noun, make it the, make it more than one, and change the adjective. Watch the same ending run through the phrase.",
+  "controls": [
+   {
+    "key": "noun",
+    "pick": [
+     "libro",
+     "casa",
+     "ciudad",
+     "problema"
+    ]
+   },
+   {
+    "key": "the",
+    "switch": "the"
+   },
+   {
+    "key": "many",
+    "switch": "more than one"
+   },
+   {
+    "key": "adj",
+    "pick": [
+     "nuevo",
+     "grande",
+     "pequeño"
+    ]
+   }
+  ],
+  "start": {
+   "noun": "libro",
+   "the": "0",
+   "many": "0",
+   "adj": "nuevo"
+  },
+  "say": [
+   {
+    "when": {
+     "noun": "problema",
+     "adj": "grande"
+    },
+    "text": "Problema is masculine, whatever its -a says. Grande cannot show it, so only the article does."
+   },
+   {
+    "when": {
+     "noun": "problema"
+    },
+    "text": "Problema ends in -a and is masculine. The article and the adjective follow the noun's gender and not its last letter."
+   },
+   {
+    "when": {
+     "noun": "ciudad",
+     "many": "1"
+    },
+    "text": "After a consonant the plural is -es: ciudades. The article and the adjective go plural with it."
+   },
+   {
+    "when": {
+     "adj": "grande",
+     "many": "1"
+    },
+    "text": "Grande has one form for both genders. In the plural it only adds -s."
+   },
+   {
+    "when": {
+     "adj": "grande"
+    },
+    "text": "Grande ends in -e, so it is the same after a masculine and a feminine noun."
+   },
+   {
+    "when": {
+     "noun": "ciudad"
+    },
+    "text": "Ciudad shows no gender in its ending. Nouns in -dad are feminine, and the words around it say so."
+   },
+   {
+    "when": {
+     "the": "0",
+     "many": "1"
+    },
+    "text": "Unos and unas are some. They can be left out: busco libros nuevos."
+   },
+   {
+    "when": {
+     "the": "1",
+     "many": "1"
+    },
+    "text": "Los for masculine nouns and las for feminine ones. Three words, and the plural is heard on each."
+   },
+   {
+    "when": {
+     "the": "1"
+    },
+    "text": "El for a masculine noun, la for a feminine one."
+   },
+   {
+    "when": {},
+    "text": "Un for a masculine noun, una for a feminine one. The adjective comes after the noun and copies it."
+   }
+  ],
+  "rows": {
+   "libro|0|0|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "un"
+    ],
+    "n": [
+     "libro"
+    ],
+    "j": [
+     "nuevo"
+    ],
+    "end": ".",
+    "en": "I'm looking for a new book.",
+    "hl": "j"
+   },
+   "libro|0|0|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "un"
+    ],
+    "n": [
+     "libro"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for a big book.",
+    "hl": "j"
+   },
+   "libro|0|0|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "un"
+    ],
+    "n": [
+     "libro"
+    ],
+    "j": [
+     "pequeño"
+    ],
+    "end": ".",
+    "en": "I'm looking for a small book.",
+    "hl": "j"
+   },
+   "libro|0|1|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unos"
+    ],
+    "n": [
+     "libros"
+    ],
+    "j": [
+     "nuevos"
+    ],
+    "end": ".",
+    "en": "I'm looking for some new books.",
+    "hl": "j"
+   },
+   "libro|0|1|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unos"
+    ],
+    "n": [
+     "libros"
+    ],
+    "j": [
+     "grandes"
+    ],
+    "end": ".",
+    "en": "I'm looking for some big books.",
+    "hl": "j"
+   },
+   "libro|0|1|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unos"
+    ],
+    "n": [
+     "libros"
+    ],
+    "j": [
+     "pequeños"
+    ],
+    "end": ".",
+    "en": "I'm looking for some small books.",
+    "hl": "j"
+   },
+   "libro|1|0|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "el"
+    ],
+    "n": [
+     "libro"
+    ],
+    "j": [
+     "nuevo"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new book.",
+    "hl": "j"
+   },
+   "libro|1|0|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "el"
+    ],
+    "n": [
+     "libro"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big book.",
+    "hl": "j"
+   },
+   "libro|1|0|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "el"
+    ],
+    "n": [
+     "libro"
+    ],
+    "j": [
+     "pequeño"
+    ],
+    "end": ".",
+    "en": "I'm looking for the small book.",
+    "hl": "j"
+   },
+   "libro|1|1|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "los"
+    ],
+    "n": [
+     "libros"
+    ],
+    "j": [
+     "nuevos"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new books.",
+    "hl": "j"
+   },
+   "libro|1|1|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "los"
+    ],
+    "n": [
+     "libros"
+    ],
+    "j": [
+     "grandes"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big books.",
+    "hl": "j"
+   },
+   "libro|1|1|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "los"
+    ],
+    "n": [
+     "libros"
+    ],
+    "j": [
+     "pequeños"
+    ],
+    "end": ".",
+    "en": "I'm looking for the small books.",
+    "hl": "j"
+   },
+   "casa|0|0|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "una"
+    ],
+    "n": [
+     "casa"
+    ],
+    "j": [
+     "nueva"
+    ],
+    "end": ".",
+    "en": "I'm looking for a new house.",
+    "hl": "j"
+   },
+   "casa|0|0|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "una"
+    ],
+    "n": [
+     "casa"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for a big house.",
+    "hl": "j"
+   },
+   "casa|0|0|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "una"
+    ],
+    "n": [
+     "casa"
+    ],
+    "j": [
+     "pequeña"
+    ],
+    "end": ".",
+    "en": "I'm looking for a small house.",
+    "hl": "j"
+   },
+   "casa|0|1|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unas"
+    ],
+    "n": [
+     "casas"
+    ],
+    "j": [
+     "nuevas"
+    ],
+    "end": ".",
+    "en": "I'm looking for some new houses.",
+    "hl": "j"
+   },
+   "casa|0|1|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unas"
+    ],
+    "n": [
+     "casas"
+    ],
+    "j": [
+     "grandes"
+    ],
+    "end": ".",
+    "en": "I'm looking for some big houses.",
+    "hl": "j"
+   },
+   "casa|0|1|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unas"
+    ],
+    "n": [
+     "casas"
+    ],
+    "j": [
+     "pequeñas"
+    ],
+    "end": ".",
+    "en": "I'm looking for some small houses.",
+    "hl": "j"
+   },
+   "casa|1|0|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "la"
+    ],
+    "n": [
+     "casa"
+    ],
+    "j": [
+     "nueva"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new house.",
+    "hl": "j"
+   },
+   "casa|1|0|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "la"
+    ],
+    "n": [
+     "casa"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big house.",
+    "hl": "j"
+   },
+   "casa|1|0|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "la"
+    ],
+    "n": [
+     "casa"
+    ],
+    "j": [
+     "pequeña"
+    ],
+    "end": ".",
+    "en": "I'm looking for the small house.",
+    "hl": "j"
+   },
+   "casa|1|1|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "las"
+    ],
+    "n": [
+     "casas"
+    ],
+    "j": [
+     "nuevas"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new houses.",
+    "hl": "j"
+   },
+   "casa|1|1|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "las"
+    ],
+    "n": [
+     "casas"
+    ],
+    "j": [
+     "grandes"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big houses.",
+    "hl": "j"
+   },
+   "casa|1|1|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "las"
+    ],
+    "n": [
+     "casas"
+    ],
+    "j": [
+     "pequeñas"
+    ],
+    "end": ".",
+    "en": "I'm looking for the small houses.",
+    "hl": "j"
+   },
+   "ciudad|0|0|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "una"
+    ],
+    "n": [
+     "ciudad"
+    ],
+    "j": [
+     "nueva"
+    ],
+    "end": ".",
+    "en": "I'm looking for a new city.",
+    "hl": "j"
+   },
+   "ciudad|0|0|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "una"
+    ],
+    "n": [
+     "ciudad"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for a big city.",
+    "hl": "j"
+   },
+   "ciudad|0|0|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "una"
+    ],
+    "n": [
+     "ciudad"
+    ],
+    "j": [
+     "pequeña"
+    ],
+    "end": ".",
+    "en": "I'm looking for a small city.",
+    "hl": "j"
+   },
+   "ciudad|0|1|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unas"
+    ],
+    "n": [
+     "ciudades"
+    ],
+    "j": [
+     "nuevas"
+    ],
+    "end": ".",
+    "en": "I'm looking for some new cities.",
+    "hl": "j"
+   },
+   "ciudad|0|1|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unas"
+    ],
+    "n": [
+     "ciudades"
+    ],
+    "j": [
+     "grandes"
+    ],
+    "end": ".",
+    "en": "I'm looking for some big cities.",
+    "hl": "j"
+   },
+   "ciudad|0|1|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unas"
+    ],
+    "n": [
+     "ciudades"
+    ],
+    "j": [
+     "pequeñas"
+    ],
+    "end": ".",
+    "en": "I'm looking for some small cities.",
+    "hl": "j"
+   },
+   "ciudad|1|0|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "la"
+    ],
+    "n": [
+     "ciudad"
+    ],
+    "j": [
+     "nueva"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new city.",
+    "hl": "j"
+   },
+   "ciudad|1|0|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "la"
+    ],
+    "n": [
+     "ciudad"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big city.",
+    "hl": "j"
+   },
+   "ciudad|1|0|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "la"
+    ],
+    "n": [
+     "ciudad"
+    ],
+    "j": [
+     "pequeña"
+    ],
+    "end": ".",
+    "en": "I'm looking for the small city.",
+    "hl": "j"
+   },
+   "ciudad|1|1|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "las"
+    ],
+    "n": [
+     "ciudades"
+    ],
+    "j": [
+     "nuevas"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new cities.",
+    "hl": "j"
+   },
+   "ciudad|1|1|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "las"
+    ],
+    "n": [
+     "ciudades"
+    ],
+    "j": [
+     "grandes"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big cities.",
+    "hl": "j"
+   },
+   "ciudad|1|1|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "las"
+    ],
+    "n": [
+     "ciudades"
+    ],
+    "j": [
+     "pequeñas"
+    ],
+    "end": ".",
+    "en": "I'm looking for the small cities.",
+    "hl": "j"
+   },
+   "problema|0|0|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "un"
+    ],
+    "n": [
+     "problema"
+    ],
+    "j": [
+     "nuevo"
+    ],
+    "end": ".",
+    "en": "I'm looking for a new problem.",
+    "hl": "j"
+   },
+   "problema|0|0|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "un"
+    ],
+    "n": [
+     "problema"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for a big problem.",
+    "hl": "j"
+   },
+   "problema|0|0|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "un"
+    ],
+    "n": [
+     "problema"
+    ],
+    "j": [
+     "pequeño"
+    ],
+    "end": ".",
+    "en": "I'm looking for a small problem.",
+    "hl": "j"
+   },
+   "problema|0|1|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unos"
+    ],
+    "n": [
+     "problemas"
+    ],
+    "j": [
+     "nuevos"
+    ],
+    "end": ".",
+    "en": "I'm looking for some new problems.",
+    "hl": "j"
+   },
+   "problema|0|1|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unos"
+    ],
+    "n": [
+     "problemas"
+    ],
+    "j": [
+     "grandes"
+    ],
+    "end": ".",
+    "en": "I'm looking for some big problems.",
+    "hl": "j"
+   },
+   "problema|0|1|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "unos"
+    ],
+    "n": [
+     "problemas"
+    ],
+    "j": [
+     "pequeños"
+    ],
+    "end": ".",
+    "en": "I'm looking for some small problems.",
+    "hl": "j"
+   },
+   "problema|1|0|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "el"
+    ],
+    "n": [
+     "problema"
+    ],
+    "j": [
+     "nuevo"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new problem.",
+    "hl": "j"
+   },
+   "problema|1|0|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "el"
+    ],
+    "n": [
+     "problema"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big problem.",
+    "hl": "j"
+   },
+   "problema|1|0|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "el"
+    ],
+    "n": [
+     "problema"
+    ],
+    "j": [
+     "pequeño"
+    ],
+    "end": ".",
+    "en": "I'm looking for the small problem.",
+    "hl": "j"
+   },
+   "problema|1|1|nuevo": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "los"
+    ],
+    "n": [
+     "problemas"
+    ],
+    "j": [
+     "nuevos"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new problems.",
+    "hl": "j"
+   },
+   "problema|1|1|grande": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "los"
+    ],
+    "n": [
+     "problemas"
+    ],
+    "j": [
+     "grandes"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big problems.",
+    "hl": "j"
+   },
+   "problema|1|1|pequeño": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "los"
+    ],
+    "n": [
+     "problemas"
+    ],
+    "j": [
+     "pequeños"
+    ],
+    "end": ".",
+    "en": "I'm looking for the small problems.",
+    "hl": "j"
+   }
+  }
+ },
+ "grammar": [
+  {
+   "title": "Every noun has a gender, and the article shows it",
+   "idea": [
+    "Every Spanish noun is masculine or feminine, things as well as people. The article in front says which: un and el before a masculine noun, una and la before a feminine one.",
+    "The noun's ending is a strong hint. Most nouns in -o are masculine and most in -a are feminine. Where the ending says nothing, or misleads, the article still tells you, so learn each noun with its article: la ciudad, el problema."
+   ],
+   "focus": "d",
+   "examples": [
+    {
+     "v": [
+      "Busco"
+     ],
+     "d": [
+      "un"
+     ],
+     "n": [
+      "libro"
+     ],
+     "end": ".",
+     "en": "I'm looking for a book."
+    },
+    {
+     "v": [
+      "Busco"
+     ],
+     "d": [
+      "una"
+     ],
+     "n": [
+      "casa"
+     ],
+     "end": ".",
+     "en": "I'm looking for a house."
+    },
+    {
+     "s": [
+      "Diego"
+     ],
+     "v": [
+      "compra"
+     ],
+     "d": [
+      "el"
+     ],
+     "n": [
+      "libro"
+     ],
+     "end": ".",
+     "en": "Diego buys the book."
+    },
+    {
+     "v": [
+      "Necesitamos"
+     ],
+     "d": [
+      "la"
+     ],
+     "n": [
+      "mesa"
+     ],
+     "end": ".",
+     "en": "We need the table."
+    },
+    {
+     "s": [
+      "Ella"
+     ],
+     "v": [
+      "escribe"
+     ],
+     "d": [
+      "una"
+     ],
+     "n": [
+      "carta"
+     ],
+     "end": ".",
+     "en": "She writes a letter."
+    },
+    {
+     "v": [
+      "Hay"
+     ],
+     "d": [
+      "un"
+     ],
+     "n": [
+      "problema"
+     ],
+     "end": ".",
+     "en": "There is a problem."
+    },
+    {
+     "s": [
+      "Marta"
+     ],
+     "v": [
+      "busca"
+     ],
+     "d": [
+      "la"
+     ],
+     "n": [
+      "librería"
+     ],
+     "end": ".",
+     "en": "Marta is looking for the bookshop."
+    },
+    {
+     "c": [
+      "Aquí"
+     ],
+     "v": [
+      "hay"
+     ],
+     "d": [
+      "una"
+     ],
+     "n": [
+      "estudiante"
+     ],
+     "end": ".",
+     "en": "There is a student here."
+    }
+   ],
+   "table": {
+    "title": "Endings that usually tell",
+    "head": [
+     "Ending",
+     "Usually",
+     "As in"
+    ],
+    "rows": [
+     [
+      "-o",
+      "masculine",
+      "el libro, el amigo"
+     ],
+     [
+      "-a",
+      "feminine",
+      "la casa, la mesa"
+     ],
+     [
+      "-dad, -ción",
+      "feminine",
+      "la ciudad, la canción"
+     ],
+     [
+      "-ma",
+      "often masculine",
+      "el problema, el sistema"
+     ],
+     [
+      "-e, or a consonant",
+      "either",
+      "el profesor, la ciudad"
+     ]
+    ],
+    "note": "These are hints and not rules. La mano, the hand, ends in -o and is feminine. El día, the day, ends in -a and is masculine."
+   },
+   "notice": "For a person the gender follows the person: un amigo, una amiga, el profesor, la profesora. Estudiante has one form for both, so only the article tells: el estudiante, la estudiante. In the dialogue Marta says Diego needs una amiga española.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Busco un casa.",
+     "why": "Casa is feminine: una casa."
+    },
+    {
+     "mark": "*",
+     "text": "Hay una problema.",
+     "why": "Problema ends in -a and is masculine: un problema."
+    },
+    {
+     "mark": "*",
+     "text": "Necesitamos el mesa.",
+     "why": "Mesa is feminine: la mesa."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "a book, the house",
+     "One a and one the, and nouns have no gender."
+    ],
+    [
+     "Spanish",
+     "un libro, la casa",
+     "Two genders. The article shows which, and the ending often does too."
+    ],
+    [
+     "French",
+     "un livre, la maison",
+     "The same two genders, mostly on the same nouns. The ending tells much less."
+    ],
+    [
+     "Mandarin",
+     "一本书",
+     "No article and no gender. A measure word stands between the number and the noun."
+    ]
+   ]
+  },
+  {
+   "title": "More than one: -s or -es, and the article follows",
+   "idea": [
+    "More than one adds -s after a vowel and -es after a consonant: libro, libros and ciudad, ciudades. Unlike French, the ending is said aloud.",
+    "The article follows its noun into the plural: el becomes los, and la becomes las. Un and una become unos and unas, some, which can be left out. Hay never changes: it is there is and there are."
+   ],
+   "focus": "n",
+   "examples": [
+    {
+     "v": [
+      "Leo"
+     ],
+     "d": [
+      "los"
+     ],
+     "n": [
+      "libros"
+     ],
+     "end": ".",
+     "en": "I read the books."
+    },
+    {
+     "s": [
+      "Ellos"
+     ],
+     "v": [
+      "buscan"
+     ],
+     "d": [
+      "las"
+     ],
+     "n": [
+      "mesas"
+     ],
+     "end": ".",
+     "en": "They are looking for the tables."
+    },
+    {
+     "v": [
+      "Compro"
+     ],
+     "d": [
+      "unos"
+     ],
+     "n": [
+      "libros"
+     ],
+     "end": ".",
+     "en": "I'm buying some books."
+    },
+    {
+     "s": [
+      "Ella"
+     ],
+     "v": [
+      "escribe"
+     ],
+     "d": [
+      "unas"
+     ],
+     "n": [
+      "cartas"
+     ],
+     "end": ".",
+     "en": "She writes some letters."
+    },
+    {
+     "v": [
+      "Vendemos"
+     ],
+     "n": [
+      "casas"
+     ],
+     "end": ".",
+     "en": "We sell houses."
+    },
+    {
+     "v": [
+      "Hay"
+     ],
+     "n": [
+      "problemas"
+     ],
+     "end": ".",
+     "en": "There are problems."
+    },
+    {
+     "c": [
+      "Aquí"
+     ],
+     "v": [
+      "hay"
+     ],
+     "n": [
+      "profesores"
+     ],
+     "end": ".",
+     "en": "There are teachers here."
+    },
+    {
+     "s": [
+      "Diego"
+     ],
+     "v": [
+      "lee"
+     ],
+     "d": [
+      "las"
+     ],
+     "n": [
+      "cartas"
+     ],
+     "end": ".",
+     "en": "Diego reads the letters."
+    },
+    {
+     "v": [
+      "Hay"
+     ],
+     "n": [
+      "ciudades"
+     ],
+     "end": ".",
+     "en": "There are cities."
+    }
+   ],
+   "table": {
+    "title": "One, and more than one",
+    "head": [
+     "",
+     "one",
+     "more than one"
+    ],
+    "rows": [
+     [
+      "the, masculine",
+      "el libro",
+      "los libros"
+     ],
+     [
+      "the, feminine",
+      "la ciudad",
+      "las ciudades"
+     ],
+     [
+      "a and some, masculine",
+      "un profesor",
+      "unos profesores"
+     ],
+     [
+      "a and some, feminine",
+      "una casa",
+      "unas casas"
+     ]
+    ],
+    "note": "A group of men and women takes the masculine plural: los amigos, los profesores, los estudiantes."
+   },
+   "notice": "With no article at all, a plural noun speaks of the kind of thing and not of particular ones: vendemos casas, we sell houses. Lesson 1 already did this with vendo libros. In the dialogue Diego says no compro libros caros.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Busco las ciudads.",
+     "why": "After a consonant the plural is -es: las ciudades."
+    },
+    {
+     "mark": "*",
+     "text": "Leo los libro.",
+     "why": "Los goes with more than one, and the noun shows it too: los libros."
+    },
+    {
+     "mark": "*",
+     "text": "Compro unos cartas.",
+     "why": "Carta is feminine, and so is its article in the plural: unas cartas."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "the book, the books",
+     "The noun changes. The stays as it is."
+    ],
+    [
+     "Spanish",
+     "el libro, los libros",
+     "The noun and its article both change, and both are heard."
+    ],
+    [
+     "French",
+     "le livre, les livres",
+     "Both change in writing. Only the article is heard."
+    ],
+    [
+     "Mandarin",
+     "书",
+     "One form for one book or many."
+    ]
+   ]
+  },
+  {
+   "title": "The adjective comes after the noun and copies it",
+   "idea": [
+    "A describing word follows its noun: un libro nuevo, a book new. Then it copies the noun's gender and number, so the same ending runs through the whole phrase: unas casas nuevas.",
+    "An adjective in -o has four forms: nuevo, nueva, nuevos, nuevas. One that ends in -e or in a consonant has two, since it has no -o to turn into -a: grande, grandes and difícil, difíciles."
+   ],
+   "focus": "j",
+   "examples": [
+    {
+     "v": [
+      "Busco"
+     ],
+     "d": [
+      "un"
+     ],
+     "n": [
+      "libro"
+     ],
+     "j": [
+      "nuevo"
+     ],
+     "end": ".",
+     "en": "I'm looking for a new book."
+    },
+    {
+     "v": [
+      "Busco"
+     ],
+     "d": [
+      "una"
+     ],
+     "n": [
+      "casa"
+     ],
+     "j": [
+      "nueva"
+     ],
+     "end": ".",
+     "en": "I'm looking for a new house."
+    },
+    {
+     "v": [
+      "Compramos"
+     ],
+     "n": [
+      "libros"
+     ],
+     "j": [
+      "viejos"
+     ],
+     "end": ".",
+     "en": "We buy old books."
+    },
+    {
+     "s": [
+      "Ellos"
+     ],
+     "v": [
+      "venden"
+     ],
+     "n": [
+      "mesas"
+     ],
+     "j": [
+      "blancas"
+     ],
+     "end": ".",
+     "en": "They sell white tables."
+    },
+    {
+     "v": [
+      "Necesito"
+     ],
+     "d": [
+      "una"
+     ],
+     "n": [
+      "mesa"
+     ],
+     "j": [
+      "grande"
+     ],
+     "end": ".",
+     "en": "I need a big table."
+    },
+    {
+     "v": [
+      "Hay"
+     ],
+     "n": [
+      "ciudades"
+     ],
+     "j": [
+      "grandes"
+     ],
+     "end": ".",
+     "en": "There are big cities."
+    },
+    {
+     "s": [
+      "Ella"
+     ],
+     "v": [
+      "lee"
+     ],
+     "d": [
+      "un"
+     ],
+     "n": [
+      "libro"
+     ],
+     "j": [
+      "difícil"
+     ],
+     "end": ".",
+     "en": "She reads a difficult book."
+    },
+    {
+     "v": [
+      "No",
+      "escribo"
+     ],
+     "n": [
+      "cartas"
+     ],
+     "j": [
+      "difíciles"
+     ],
+     "end": ".",
+     "en": "I don't write difficult letters."
+    }
+   ],
+   "table": {
+    "title": "Four forms, or two",
+    "head": [
+     "",
+     "one",
+     "more than one"
+    ],
+    "rows": [
+     [
+      "ends in -o",
+      "nuevo, nueva",
+      "nuevos, nuevas"
+     ],
+     [
+      "ends in -e",
+      "grande",
+      "grandes"
+     ],
+     [
+      "ends in a consonant",
+      "difícil",
+      "difíciles"
+     ],
+     [
+      "a nationality",
+      "español, española",
+      "españoles, españolas"
+     ]
+    ],
+    "note": "Nationalities are the exception among the consonant words: they add -a for the feminine. Inglés does the same and loses its accent on the way: inglesa, ingleses, inglesas."
+   },
+   "notice": "The noun decides and the adjective follows, even when the noun's ending misleads: un problema nuevo, una ciudad nueva. In the dialogue every adjective comes after its noun: un libro pequeño, libros caros, una amiga española.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Busco una casa nuevo.",
+     "why": "Casa is feminine, so the adjective is too: una casa nueva."
+    },
+    {
+     "mark": "*",
+     "text": "Compramos libros viejo.",
+     "why": "More than one book, so more than one on the adjective: libros viejos."
+    },
+    {
+     "mark": "*",
+     "text": "Necesito una mesa granda.",
+     "why": "Grande has no feminine form. It ends in -e for both: una mesa grande."
+    },
+    {
+     "mark": "?",
+     "text": "Busco un nuevo libro.",
+     "why": "Possible, with a shift. Before the noun, nuevo means another one, new to you. To describe the book, say un libro nuevo."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "a new house, new houses",
+     "The adjective comes first and never changes."
+    ],
+    [
+     "Spanish",
+     "una casa nueva, casas nuevas",
+     "After the noun, with the noun's gender and number."
+    ],
+    [
+     "French",
+     "une maison neuve, des maisons neuves",
+     "Mostly after the noun too, and it agrees, though often silently."
+    ],
+    [
+     "Mandarin",
+     "新的房子",
+     "Before the noun, tied to it by 的. Nothing agrees."
+    ]
+   ]
+  },
+  {
+   "title": "The noun rules the phrase, even when it is left out",
+   "idea": [
+    "Mucho, much and many, stands where the article would and agrees like an adjective: muchos libros, muchas casas. Muy, very, stands before an adjective and never changes, because it describes the adjective and not the noun: muy caro, muy caras.",
+    "Once the noun is known, leave it out. The article and the adjective stay, still in the noun's gender and number: el viejo is the old one, las nuevas is the new ones. Spanish needs no word for one."
+   ],
+   "focus": "d",
+   "examples": [
+    {
+     "v": [
+      "Leo"
+     ],
+     "d": [
+      "muchos"
+     ],
+     "n": [
+      "libros"
+     ],
+     "end": ".",
+     "en": "I read many books."
+    },
+    {
+     "v": [
+      "Hay"
+     ],
+     "d": [
+      "muchas"
+     ],
+     "n": [
+      "casas"
+     ],
+     "end": ".",
+     "en": "There are many houses."
+    },
+    {
+     "v": [
+      "No",
+      "compro"
+     ],
+     "n": [
+      "libros"
+     ],
+     "j": [
+      "muy",
+      "caros"
+     ],
+     "end": ".",
+     "en": "I don't buy very expensive books."
+    },
+    {
+     "v": [
+      "Necesitamos"
+     ],
+     "d": [
+      "una"
+     ],
+     "n": [
+      "mesa"
+     ],
+     "j": [
+      "muy",
+      "grande"
+     ],
+     "end": ".",
+     "en": "We need a very big table."
+    },
+    {
+     "v": [
+      "Compro"
+     ],
+     "d": [
+      "el"
+     ],
+     "j": [
+      "viejo"
+     ],
+     "end": ".",
+     "en": "I'll buy the old one."
+    },
+    {
+     "v": [
+      "Vendemos"
+     ],
+     "d": [
+      "las"
+     ],
+     "j": [
+      "nuevas"
+     ],
+     "end": ".",
+     "en": "We sell the new ones."
+    },
+    {
+     "s": [
+      "Diego"
+     ],
+     "v": [
+      "busca"
+     ],
+     "d": [
+      "una"
+     ],
+     "j": [
+      "pequeña"
+     ],
+     "end": ".",
+     "en": "Diego is looking for a small one."
+    },
+    {
+     "v": [
+      "Hay"
+     ],
+     "d": [
+      "muchos"
+     ],
+     "j": [
+      "interesantes"
+     ],
+     "end": ".",
+     "en": "There are many interesting ones."
+    }
+   ],
+   "table": {
+    "title": "With the noun, and without it",
+    "head": [
+     "With the noun",
+     "Without it",
+     "In English"
+    ],
+    "rows": [
+     [
+      "el libro viejo",
+      "el viejo",
+      "the old one"
+     ],
+     [
+      "la casa nueva",
+      "la nueva",
+      "the new one"
+     ],
+     [
+      "los libros pequeños",
+      "los pequeños",
+      "the small ones"
+     ],
+     [
+      "las mesas blancas",
+      "las blancas",
+      "the white ones"
+     ]
+    ],
+    "note": "Un is the one article that changes when its noun goes: un libro viejo, but uno viejo. Una, unos and unas stay as they are."
+   },
+   "notice": "This is why the ending matters. In the dialogue Marta asks ¿el nuevo o el viejo? and never says libro: el and the -o already point at it. Had Diego been buying a table, she would have asked ¿la nueva o la vieja?",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Leo muchos cartas.",
+     "why": "Carta is feminine: muchas cartas."
+    },
+    {
+     "mark": "*",
+     "text": "No compro libros muys caros.",
+     "why": "Muy never changes. Only the adjective copies the noun: muy caros."
+    },
+    {
+     "mark": "*",
+     "text": "Compro el viejo uno.",
+     "why": "Spanish has no word for one here. The article and the adjective are enough: el viejo."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "the old one, many books",
+     "Needs one to stand in for the noun."
+    ],
+    [
+     "Spanish",
+     "el viejo, muchos libros",
+     "The article and the ending point at the noun."
+    ],
+    [
+     "French",
+     "le vieux, beaucoup de livres",
+     "Drops the noun the same way. Beaucoup never agrees."
+    ],
+    [
+     "Mandarin",
+     "旧的，很多书",
+     "的 stands in for the missing noun."
+    ]
+   ]
+  }
+ ],
+ "spelling": {
+  "title": "What a plural does to the accent",
+  "idea": [
+   "Lesson 1 gave the rule: a word ending in a vowel, n or s is strong on the next to last syllable, any other word on the last, and an accent is written only where a word breaks the rule.",
+   "A plural in -es adds a syllable, and the strong syllable does not move. So the count from the end changes, and an accent can vanish or appear. The same happens when an adjective adds -a."
+  ],
+  "rules": [
+   {
+    "name": "The accent goes",
+    "text": "Inglés breaks the rule and needs its accent. Ingleses and inglesa follow the rule and need none.",
+    "words": [
+     "in-GLÉS",
+     "in-GLE-ses",
+     "in-GLE-sa"
+    ]
+   },
+   {
+    "name": "The accent stays",
+    "text": "Difícil is strong on fi. So is difíciles, which now breaks the rule another way.",
+    "words": [
+     "di-FÍ-cil",
+     "di-FÍ-ci-les"
+    ]
+   },
+   {
+    "name": "No accent before or after",
+    "text": "Ciudad and profesor follow the rule, and so do their plurals.",
+    "words": [
+     "ciu-DAD",
+     "ciu-DA-des",
+     "pro-fe-SO-res"
+    ]
+   },
+   {
+    "name": "The accent splits two vowels",
+    "text": "In librería the í is strong and keeps apart from the a. Without the accent, ia would be one syllable, as in gracias.",
+    "words": [
+     "li-bre-RÍ-a",
+     "GRA-cias"
+    ]
+   }
+  ],
+  "drillTitle": "Find the strong syllable",
+  "drillAbout": "Play the word, then tap its strong syllable. You then see whether it needs its accent.",
+  "drill": [
+   {
+    "syl": [
+     "ciu",
+     "da",
+     "des"
+    ],
+    "strong": 1,
+    "word": "ciudades",
+    "why": "Ends in s, strong on the next to last. That is the rule, so no accent."
+   },
+   {
+    "syl": [
+     "in",
+     "gle",
+     "ses"
+    ],
+    "strong": 1,
+    "word": "ingleses",
+    "why": "Ends in s, strong on the next to last. The accent of inglés is no longer needed."
+   },
+   {
+    "syl": [
+     "di",
+     "fi",
+     "ci",
+     "les"
+    ],
+    "strong": 1,
+    "word": "difíciles",
+    "why": "Ends in s, so the rule expects ci. It is strong on fi, so the accent is written."
+   },
+   {
+    "syl": [
+     "li",
+     "bre",
+     "ri",
+     "a"
+    ],
+    "strong": 2,
+    "word": "librería",
+    "why": "The accent keeps í and a apart and marks í as the strong one."
+   },
+   {
+    "syl": [
+     "pro",
+     "fe",
+     "so",
+     "res"
+    ],
+    "strong": 2,
+    "word": "profesores",
+    "why": "Ends in s, strong on the next to last. No accent."
+   },
+   {
+    "syl": [
+     "pro",
+     "ble",
+     "ma"
+    ],
+    "strong": 1,
+    "word": "problema",
+    "why": "Ends in a vowel, strong on the next to last. No accent."
+   },
+   {
+    "syl": [
+     "es",
+     "pa",
+     "ño",
+     "las"
+    ],
+    "strong": 2,
+    "word": "españolas",
+    "why": "Ends in s, strong on the next to last. No accent. The mark on ñ is not an accent: ñ is a letter of its own."
+   },
+   {
+    "syl": [
+     "gra",
+     "cias"
+    ],
+    "strong": 0,
+    "word": "gracias",
+    "why": "Two syllables only: the i and a of -cias share one. Ends in s, strong on the next to last. No accent."
+   }
+  ]
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the Spanish you write. In speech the endings all stay, and agreement is never dropped. What changes is the words: long ones are clipped and everyday ones replace them.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from country to country. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "Porfa.",
+    "plain": "Por favor.",
+    "en": "Please.",
+    "where": "spoken",
+    "note": "The short please, between friends and family."
+   },
+   {
+    "said": "el profe, la profe",
+    "plain": "el profesor, la profesora",
+    "en": "the teacher",
+    "where": "spoken",
+    "note": "Clipped the way students say it. The short form is the same for a man and a woman, so only the article tells."
+   },
+   {
+    "said": "un montón de libros",
+    "plain": "muchos libros",
+    "en": "a heap of books",
+    "where": "spoken",
+    "note": "Un montón de is the everyday many. Montón is a noun, a pile, so it does not agree: un montón de casas."
+   },
+   {
+    "said": "¡Mil gracias!",
+    "plain": "Muchas gracias.",
+    "en": "Thanks a million!",
+    "where": "spoken",
+    "note": "A thousand thanks. Warmer than gracias alone."
+   },
+   {
+    "said": "¡Qué caro!",
+    "en": "How expensive!",
+    "where": "spoken",
+    "note": "Qué before an adjective is how. The adjective still copies the thing you mean: of a house, ¡qué cara!"
+   },
+   {
+    "said": "un libro guay",
+    "plain": "un libro muy interesante",
+    "en": "a cool book",
+    "where": "slang",
+    "note": "Guay is cool in Spain. Mexico says padre or chido, and Argentina copado. Guay has one form for el and la."
+   },
+   {
+    "said": "xfa",
+    "plain": "por favor",
+    "en": "pls",
+    "where": "texting",
+    "say": "por favor",
+    "note": "The x stands for por, as in the multiplication sign, said por."
+   },
+   {
+    "said": "grax",
+    "plain": "gracias",
+    "en": "thx",
+    "where": "texting",
+    "say": "gracias",
+    "note": "Gracias cut short."
+   },
+   {
+    "said": "amig@s",
+    "plain": "amigos y amigas",
+    "en": "friends, men and women",
+    "where": "texting",
+    "say": "amigos y amigas",
+    "note": "The @ looks like an o and an a at once, so it writes both genders in one word. It cannot be said aloud."
+   }
+  ]
+ },
+ "practiceRef": {
+  "title": "One ending through the phrase",
+  "rows": [
+   {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "un"
+    ],
+    "n": [
+     "libro"
+    ],
+    "j": [
+     "nuevo"
+    ],
+    "end": ".",
+    "en": "I'm looking for a new book."
+   },
+   {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "las"
+    ],
+    "n": [
+     "casas"
+    ],
+    "j": [
+     "nuevas"
+    ],
+    "end": ".",
+    "en": "I'm looking for the new houses."
+   },
+   {
+    "v": [
+     "Compro"
+    ],
+    "d": [
+     "el"
+    ],
+    "j": [
+     "viejo"
+    ],
+    "end": ".",
+    "en": "I'll buy the old one."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "I don't buy the expensive books.",
+   "tiles": [
+    "libros",
+    "compro",
+    "caros",
+    "no",
+    "los"
+   ],
+   "answers": [
+    "no compro los libros caros"
+   ],
+   "rules": [
+    {
+     "before": [
+      "no",
+      "compro"
+     ],
+     "say": "No stands right before the verb."
+    },
+    {
+     "before": [
+      "compro",
+      "los"
+     ],
+     "say": "The verb comes before what you buy."
+    },
+    {
+     "before": [
+      "los",
+      "libros"
+     ],
+     "say": "The article stands before its noun."
+    },
+    {
+     "before": [
+      "libros",
+      "caros"
+     ],
+     "say": "The adjective follows its noun."
+    }
+   ],
+   "done": "No and the verb, then the article, the noun and the adjective. Los, libros and caros all end the same way."
+  },
+  {
+   "type": "choose",
+   "kind": "Pick the adjective",
+   "ask": "We need a white table.",
+   "before": [
+    "Necesitamos",
+    "una",
+    "mesa"
+   ],
+   "after": [],
+   "end": ".",
+   "options": [
+    "blanco",
+    "blanca",
+    "blancas"
+   ],
+   "answer": "blanca",
+   "why": {
+    "blanco": "Mesa is feminine, so the adjective ends in -a.",
+    "blancas": "There is one table, so no -s.",
+    "blanca": "One feminine noun, so the adjective ends in -a."
+   }
+  },
+  {
+   "type": "write",
+   "kind": "Transform",
+   "ask": "Make it more than one.",
+   "given": {
+    "v": [
+     "Busco"
+    ],
+    "d": [
+     "la"
+    ],
+    "n": [
+     "ciudad"
+    ],
+    "j": [
+     "grande"
+    ],
+    "end": ".",
+    "en": "I'm looking for the big city.",
+    "hl": "n"
+   },
+   "accept": [
+    "[Yo] busco las ciudades grandes"
+   ],
+   "done": "Busco las ciudades grandes. La becomes las, ciudad takes -es after its consonant, and grande adds -s."
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "Hay un problema grande.",
+     "ok": true,
+     "why": "Problema is masculine, so un. Grande is the same for both genders."
+    },
+    {
+     "text": "Busco una casa blanco.",
+     "ok": false,
+     "why": "Casa is feminine: una casa blanca."
+    },
+    {
+     "text": "Compro las pequeñas.",
+     "ok": true,
+     "why": "The noun is left out. Las and -as still say feminine and more than one."
+    },
+    {
+     "text": "Leo libros muys difíciles.",
+     "ok": false,
+     "why": "Muy never changes: muy difíciles."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "There are many old houses.",
+   "accept": [
+    "Hay muchas casas viejas"
+   ],
+   "done": "Hay muchas casas viejas. Hay does not change, and muchas, casas and viejas all end the same way."
+  }
+ ],
+ "test": {
+  "title": "Lesson 2 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 3 opens when all eight are. Everything is typed. Accents are pointed out along the way and count only in the spelling part.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "Elena",
+     "Hola, Diego. ¿Buscas una casa nueva?"
+    ],
+    [
+     "Diego",
+     "Sí. Busco una casa grande, pero no una casa cara."
+    ],
+    [
+     "Elena",
+     "Aquí hay muchas casas viejas, y no hay casas nuevas."
+    ],
+    [
+     "Diego",
+     "No importa. Entonces compro una casa vieja y una mesa nueva."
+    ]
+   ],
+   "b": [
+    [
+     "Marta",
+     "Hola. ¿Busca un libro?"
+    ],
+    [
+     "Elena",
+     "Sí, busco unos libros ingleses. Los estudiantes necesitan libros pequeños."
+    ],
+    [
+     "Marta",
+     "Aquí hay muchos. ¿Y libros difíciles?"
+    ],
+    [
+     "Elena",
+     "No. Los estudiantes nuevos no leen libros difíciles."
+    ],
+    [
+     "Marta",
+     "Entonces necesita los pequeños. Y aquí no vendemos libros caros."
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "One ending through the phrase",
+    "how": "What the words around a noun copy from it",
+    "ask": 5,
+    "items": [
+     {
+      "id": "copy",
+      "type": "choose",
+      "ask": "What do the article and the adjective copy from their noun?",
+      "options": [
+       "Nothing",
+       "Its meaning",
+       "Its first letter",
+       "Its gender and its number"
+      ],
+      "answer": "Its gender and its number",
+      "why": "Unas casas nuevas: feminine and plural, three times."
+     },
+     {
+      "id": "where",
+      "type": "choose",
+      "ask": "Where does a describing word usually go?",
+      "options": [
+       "At the end of the sentence",
+       "Before its noun",
+       "Before the article",
+       "After its noun"
+      ],
+      "answer": "After its noun",
+      "why": "Un libro nuevo: a book new."
+     },
+     {
+      "id": "una",
+      "type": "choose",
+      "ask": "Una mesa. What is una telling you?",
+      "options": [
+       "Mesa is feminine",
+       "Mesa is masculine",
+       "There is more than one",
+       "Mesa is a person"
+      ],
+      "answer": "Mesa is feminine",
+      "why": "Una goes before a feminine noun."
+     },
+     {
+      "id": "heard",
+      "type": "choose",
+      "ask": "Libro and libros. Is the plural heard?",
+      "options": [
+       "Only in questions",
+       "No, it is silent",
+       "Only before a vowel",
+       "Yes, the -s is said"
+      ],
+      "answer": "Yes, the -s is said",
+      "why": "Spanish says its plural -s aloud."
+     },
+     {
+      "id": "hint",
+      "type": "choose",
+      "ask": "A new noun ends in -o. What is the best guess?",
+      "options": [
+       "No guess is possible",
+       "Feminine",
+       "Masculine"
+      ],
+      "answer": "Masculine",
+      "why": "Most nouns in -o are masculine: el libro."
+     },
+     {
+      "id": "which",
+      "type": "choose",
+      "ask": "Which phrase holds together?",
+      "options": [
+       "una casas nuevas",
+       "unos casas nuevas",
+       "unas casas nuevos",
+       "unas casas nuevas"
+      ],
+      "answer": "unas casas nuevas",
+      "why": "Feminine and plural on all three words."
+     },
+     {
+      "id": "learn",
+      "type": "choose",
+      "ask": "What is the safest way to learn a new noun?",
+      "options": [
+       "Alone: ciudad",
+       "With its article: la ciudad",
+       "With its plural only",
+       "With an adjective"
+      ],
+      "answer": "With its article: la ciudad",
+      "why": "The article always shows the gender, even where the ending does not."
+     },
+     {
+      "id": "house",
+      "type": "type",
+      "ask": "Change the noun to casa.",
+      "show": "Busco un libro nuevo.",
+      "answers": [
+       "[Yo] busco una casa nueva"
+      ],
+      "why": "Casa is feminine, so un and nuevo both change."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words",
+    "ask": 5,
+    "items": [
+     {
+      "id": "a-looks",
+      "type": "choose",
+      "ask": "What kind of house is Diego looking for?",
+      "text": "a",
+      "options": [
+       "A big one that is not expensive",
+       "A new one",
+       "A small one",
+       "A white one"
+      ],
+      "answer": "A big one that is not expensive",
+      "why": "Busco una casa grande, pero no una casa cara."
+     },
+     {
+      "id": "a-many",
+      "type": "choose",
+      "ask": "What is there a lot of?",
+      "text": "a",
+      "options": [
+       "Big tables",
+       "New houses",
+       "Old houses",
+       "Expensive houses"
+      ],
+      "answer": "Old houses",
+      "why": "Aquí hay muchas casas viejas."
+     },
+     {
+      "id": "a-buys",
+      "type": "choose",
+      "ask": "What does Diego decide to buy?",
+      "text": "a",
+      "options": [
+       "An old house and a new table",
+       "A new house and an old table",
+       "Only a table",
+       "Nothing"
+      ],
+      "answer": "An old house and a new table",
+      "why": "Compro una casa vieja y una mesa nueva."
+     },
+     {
+      "id": "a-yes",
+      "type": "type",
+      "ask": "Elena asks about a new house. Answer for someone who is: Yes, I'm looking for a new house.",
+      "text": "a",
+      "answers": [
+       "[Sí,] [yo] busco una casa nueva"
+      ],
+      "why": "Busco, with the -o of I."
+     },
+     {
+      "id": "b-looks",
+      "type": "choose",
+      "ask": "What is Elena looking for?",
+      "text": "b",
+      "options": [
+       "Some students",
+       "A Spanish book",
+       "Some English books",
+       "A big book"
+      ],
+      "answer": "Some English books",
+      "why": "Busco unos libros ingleses."
+     },
+     {
+      "id": "b-who",
+      "type": "choose",
+      "ask": "Who needs the books?",
+      "text": "b",
+      "options": [
+       "Elena's friends",
+       "Marta",
+       "The teachers",
+       "The students"
+      ],
+      "answer": "The students",
+      "why": "Los estudiantes necesitan libros pequeños."
+     },
+     {
+      "id": "b-ones",
+      "type": "choose",
+      "ask": "Marta says los pequeños. What is left out?",
+      "text": "b",
+      "options": [
+       "libros",
+       "estudiantes",
+       "casas",
+       "Nothing"
+      ],
+      "answer": "libros",
+      "why": "Los and -os point back at libros."
+     },
+     {
+      "id": "b-not",
+      "type": "type",
+      "ask": "Marta's shop sells no expensive books. Say of yourself: I don't buy expensive books.",
+      "text": "b",
+      "answers": [
+       "[Yo] no compro libros caros"
+      ],
+      "why": "No before the verb, and caros after its noun."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "The words from their meaning, and nouns with their article",
+    "words": [
+     "necesitar",
+     "hay",
+     "muy",
+     "mucho",
+     "o",
+     "hola",
+     "gracias",
+     "por favor",
+     "nuevo",
+     "viejo",
+     "pequeño",
+     "grande",
+     "caro",
+     "blanco",
+     "interesante",
+     "difícil"
+    ],
+    "items": [
+     {
+      "id": "casa",
+      "type": "type",
+      "ask": "A house, with the word for a.",
+      "answers": [
+       "una casa"
+      ],
+      "why": "Casa is feminine."
+     },
+     {
+      "id": "ciudad",
+      "type": "type",
+      "ask": "The city.",
+      "answers": [
+       "la ciudad"
+      ],
+      "why": "Nouns in -dad are feminine."
+     },
+     {
+      "id": "problema",
+      "type": "type",
+      "ask": "A problem, with the word for a.",
+      "answers": [
+       "un problema"
+      ],
+      "why": "It ends in -a and is masculine."
+     },
+     {
+      "id": "amiga",
+      "type": "type",
+      "ask": "A friend who is a woman, with the word for a.",
+      "answers": [
+       "una amiga"
+      ],
+      "why": "Amigo becomes amiga, and un becomes una."
+     },
+     {
+      "id": "profesores",
+      "type": "type",
+      "ask": "The teachers. (men and women)",
+      "answers": [
+       "los profesores"
+      ],
+      "why": "A mixed group takes the masculine plural. After the r the plural is -es."
+     },
+     {
+      "id": "carta",
+      "type": "type",
+      "ask": "A letter, with the word for a.",
+      "answers": [
+       "una carta"
+      ],
+      "why": "Carta is feminine."
+     },
+     {
+      "id": "libreria",
+      "type": "choose",
+      "ask": "What is una librería?",
+      "options": [
+       "A small book",
+       "A place that lends books",
+       "A book fair",
+       "A shop that sells books"
+      ],
+      "answer": "A shop that sells books",
+      "why": "It looks like library and is a bookshop."
+     },
+     {
+      "id": "estudiante",
+      "type": "choose",
+      "ask": "El estudiante, la estudiante. What changes?",
+      "options": [
+       "Only the article",
+       "The ending of the noun",
+       "Nothing",
+       "The meaning"
+      ],
+      "answer": "Only the article",
+      "why": "Estudiante has one form for a man and a woman."
+     },
+     {
+      "id": "hay",
+      "type": "choose",
+      "ask": "Hay muchos libros. What does hay mean here?",
+      "options": [
+       "Here",
+       "There is not",
+       "They have",
+       "There are"
+      ],
+      "answer": "There are",
+      "why": "Hay is there is and there are, in one form."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: gender and the article",
+    "how": "Un or una, el or la",
+    "ask": 5,
+    "items": [
+     {
+      "id": "book",
+      "type": "type",
+      "ask": "Diego buys the book.",
+      "answers": [
+       "Diego compra el libro"
+      ],
+      "why": "Libro is masculine: el."
+     },
+     {
+      "id": "house",
+      "type": "type",
+      "ask": "I'm looking for a house.",
+      "answers": [
+       "[Yo] busco una casa"
+      ],
+      "why": "Casa is feminine: una."
+     },
+     {
+      "id": "table",
+      "type": "type",
+      "ask": "We need the table.",
+      "answers": [
+       "[Nosotros|Nosotras] necesitamos la mesa"
+      ],
+      "why": "Mesa is feminine: la."
+     },
+     {
+      "id": "letter",
+      "type": "type",
+      "ask": "She writes a letter.",
+      "answers": [
+       "[Ella] escribe una carta"
+      ],
+      "why": "Carta is feminine: una."
+     },
+     {
+      "id": "problem",
+      "type": "type",
+      "ask": "There is a problem.",
+      "answers": [
+       "Hay un problema"
+      ],
+      "why": "Problema is masculine, whatever its -a says."
+     },
+     {
+      "id": "city",
+      "type": "type",
+      "ask": "They are looking for the city.",
+      "answers": [
+       "[Ellos|Ellas] buscan la ciudad"
+      ],
+      "why": "Ciudad is feminine, like other nouns in -dad."
+     },
+     {
+      "id": "dad",
+      "type": "choose",
+      "ask": "A new noun ends in -dad. What is the best guess?",
+      "options": [
+       "Feminine",
+       "Masculine",
+       "No guess is possible"
+      ],
+      "answer": "Feminine",
+      "why": "La ciudad, la universidad."
+     },
+     {
+      "id": "ma",
+      "type": "choose",
+      "ask": "Why el problema and not la problema?",
+      "options": [
+       "It is plural",
+       "Many nouns in -ma are masculine",
+       "It names a person",
+       "It is a slip"
+      ],
+      "answer": "Many nouns in -ma are masculine",
+      "why": "El problema, el sistema, el tema."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: more than one",
+    "how": "The noun's plural, and the article's",
+    "ask": 5,
+    "items": [
+     {
+      "id": "books",
+      "type": "type",
+      "ask": "I read the books.",
+      "answers": [
+       "[Yo] leo los libros"
+      ],
+      "why": "El becomes los, and libro adds -s."
+     },
+     {
+      "id": "tables",
+      "type": "type",
+      "ask": "They are looking for the tables.",
+      "answers": [
+       "[Ellos|Ellas] buscan las mesas"
+      ],
+      "why": "La becomes las."
+     },
+     {
+      "id": "cities",
+      "type": "type",
+      "ask": "Diego is looking for the cities. (on a map)",
+      "answers": [
+       "Diego busca las ciudades"
+      ],
+      "why": "After a consonant the plural is -es."
+     },
+     {
+      "id": "some",
+      "type": "type",
+      "ask": "I'm buying some books. (say some)",
+      "answers": [
+       "[Yo] compro unos libros"
+      ],
+      "why": "Un becomes unos."
+     },
+     {
+      "id": "letters",
+      "type": "type",
+      "ask": "She writes some letters. (say some)",
+      "answers": [
+       "[Ella] escribe unas cartas"
+      ],
+      "why": "Una becomes unas."
+     },
+     {
+      "id": "problems",
+      "type": "type",
+      "ask": "There are problems.",
+      "answers": [
+       "Hay problemas"
+      ],
+      "why": "Hay does not change for more than one."
+     },
+     {
+      "id": "es",
+      "type": "choose",
+      "ask": "Why profesores and not profesors?",
+      "options": [
+       "The stress moves",
+       "Profesor is feminine",
+       "It is a person",
+       "After a consonant the plural is -es"
+      ],
+      "answer": "After a consonant the plural is -es",
+      "why": "Ciudad, ciudades. Profesor, profesores."
+     },
+     {
+      "id": "mixed",
+      "type": "choose",
+      "ask": "Three women and one man, all friends. Which is it?",
+      "options": [
+       "los amigas",
+       "las amigas",
+       "las amigos",
+       "los amigos"
+      ],
+      "answer": "los amigos",
+      "why": "A mixed group takes the masculine plural."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: the adjective",
+    "how": "After the noun, and in its form",
+    "ask": 5,
+    "items": [
+     {
+      "id": "new-book",
+      "type": "type",
+      "ask": "I'm looking for a new book.",
+      "answers": [
+       "[Yo] busco un libro nuevo"
+      ],
+      "why": "The adjective follows its noun."
+     },
+     {
+      "id": "new-house",
+      "type": "type",
+      "ask": "I'm looking for a new house.",
+      "answers": [
+       "[Yo] busco una casa nueva"
+      ],
+      "why": "Casa is feminine: nueva."
+     },
+     {
+      "id": "old-books",
+      "type": "type",
+      "ask": "We buy old books.",
+      "answers": [
+       "[Nosotros|Nosotras] compramos libros viejos"
+      ],
+      "why": "More than one: viejos."
+     },
+     {
+      "id": "white-tables",
+      "type": "type",
+      "ask": "They sell white tables.",
+      "answers": [
+       "[Ellos|Ellas] venden mesas blancas"
+      ],
+      "why": "Feminine and plural: blancas."
+     },
+     {
+      "id": "big-table",
+      "type": "type",
+      "ask": "I need a big table.",
+      "answers": [
+       "[Yo] necesito una mesa grande"
+      ],
+      "why": "Grande is the same for el and la."
+     },
+     {
+      "id": "hard-letters",
+      "type": "type",
+      "ask": "I don't write difficult letters.",
+      "answers": [
+       "[Yo] no escribo cartas difíciles"
+      ],
+      "why": "Difícil adds -es after its consonant."
+     },
+     {
+      "id": "spanish-student",
+      "type": "type",
+      "ask": "There is a Spanish student here. (a woman)",
+      "answers": [
+       "Aquí hay una estudiante española",
+       "Hay una estudiante española aquí",
+       "Hay aquí una estudiante española"
+      ],
+      "why": "Estudiante does not change, and a nationality adds -a: española."
+     },
+     {
+      "id": "forms",
+      "type": "choose",
+      "ask": "How many forms does interesante have?",
+      "options": [
+       "One",
+       "Four",
+       "Two: interesante, interesantes",
+       "Three"
+      ],
+      "answer": "Two: interesante, interesantes",
+      "why": "It ends in -e, so there is no separate feminine."
+     },
+     {
+      "id": "problema",
+      "type": "choose",
+      "ask": "Un problema ___. Which form of nuevo fits?",
+      "options": [
+       "nuevos",
+       "nueva",
+       "nuevo",
+       "nuevas"
+      ],
+      "answer": "nuevo",
+      "why": "The adjective follows the noun's gender, and problema is masculine."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: many, very, and the old one",
+    "how": "Mucho, muy, and leaving the noun out",
+    "ask": 5,
+    "items": [
+     {
+      "id": "many-books",
+      "type": "type",
+      "ask": "I read many books.",
+      "answers": [
+       "[Yo] leo muchos libros"
+      ],
+      "why": "Mucho copies its noun: muchos libros."
+     },
+     {
+      "id": "many-houses",
+      "type": "type",
+      "ask": "There are many houses.",
+      "answers": [
+       "Hay muchas casas"
+      ],
+      "why": "Casas is feminine and plural: muchas."
+     },
+     {
+      "id": "very",
+      "type": "type",
+      "ask": "I don't buy very expensive books.",
+      "answers": [
+       "[Yo] no compro libros muy caros"
+      ],
+      "why": "Muy never changes. Caros does."
+     },
+     {
+      "id": "old-one",
+      "type": "type",
+      "ask": "I'll buy the old one. (a book)",
+      "answers": [
+       "[Yo] compro el viejo"
+      ],
+      "why": "The noun is left out. El and -o point at libro."
+     },
+     {
+      "id": "new-ones",
+      "type": "type",
+      "ask": "We sell the new ones. (houses)",
+      "answers": [
+       "[Nosotros|Nosotras] vendemos las nuevas"
+      ],
+      "why": "Las and -as point at casas."
+     },
+     {
+      "id": "small-one",
+      "type": "type",
+      "ask": "Diego is looking for a small one. (a table)",
+      "answers": [
+       "Diego busca una pequeña"
+      ],
+      "why": "Una and -a point at mesa."
+     },
+     {
+      "id": "muy",
+      "type": "choose",
+      "ask": "Casas muy caras. Why does muy not end in -as?",
+      "options": [
+       "It is a slip",
+       "It is masculine",
+       "It is a verb",
+       "It describes the adjective, not the noun"
+      ],
+      "answer": "It describes the adjective, not the noun",
+      "why": "Only words that describe the noun copy it."
+     },
+     {
+      "id": "one",
+      "type": "choose",
+      "ask": "The old one, of a book. Which is right?",
+      "options": [
+       "el viejo",
+       "el viejo uno",
+       "viejo uno",
+       "el uno viejo"
+      ],
+      "answer": "el viejo",
+      "why": "Spanish needs no word for one."
+     }
+    ]
+   },
+   {
+    "key": "spelling",
+    "part": "spelling",
+    "name": "Spelling and accents",
+    "how": "One word at a time, accents count",
+    "ask": 6,
+    "items": [
+     {
+      "id": "dificiles",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "dificiles",
+      "answers": [
+       "difíciles"
+      ],
+      "why": "Strong on fi, the third syllable from the end, so the accent is written."
+     },
+     {
+      "id": "ingleses",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "ingleses",
+      "answers": [
+       "ingleses"
+      ],
+      "why": "Ends in s, strong on the next to last. The accent of inglés is gone."
+     },
+     {
+      "id": "libreria",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "libreria",
+      "answers": [
+       "librería"
+      ],
+      "why": "The accent keeps í apart from a."
+     },
+     {
+      "id": "ciudades",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "ciudades",
+      "answers": [
+       "ciudades"
+      ],
+      "why": "It follows the rule. No accent."
+     },
+     {
+      "id": "pequena",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "pequena",
+      "answers": [
+       "pequeña"
+      ],
+      "why": "The ñ is a letter of its own."
+     },
+     {
+      "id": "inglesa",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "inglesa",
+      "answers": [
+       "inglesa"
+      ],
+      "why": "Ends in a vowel, strong on the next to last. No accent."
+     },
+     {
+      "id": "profesores",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "profesores",
+      "answers": [
+       "profesores"
+      ],
+      "why": "It follows the rule. No accent."
+     },
+     {
+      "id": "pl-ciudad",
+      "type": "type",
+      "ask": "Write the plural: ciudad.",
+      "exact": true,
+      "answers": [
+       "ciudades"
+      ],
+      "why": "After a consonant the plural is -es."
+     },
+     {
+      "id": "pl-ingles",
+      "type": "type",
+      "ask": "Write the plural: inglés.",
+      "exact": true,
+      "answers": [
+       "ingleses"
+      ],
+      "why": "It adds -es and loses its accent."
+     },
+     {
+      "id": "pl-dificil",
+      "type": "type",
+      "ask": "Write the plural: difícil.",
+      "exact": true,
+      "answers": [
+       "difíciles"
+      ],
+      "why": "It adds -es and keeps its accent."
+     }
+    ]
+   }
+  ]
+ }
+}
