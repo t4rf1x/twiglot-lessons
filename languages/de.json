@@ -63,6 +63,28 @@
     ]
    }
   },
+  "Buch": {
+   "name": {
+    "glosses": [
+     "a municipality of Vorarlberg, Austria",
+     "a municipality of Bavaria, Germany",
+     "either of two municipalities in the Rhineland-Palatinate, Germany"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "neuter"
+    ],
+    "glosses": [
+     "book (collection of sheets of paper bound together to hinge at one edge; long work fit for publication)",
+     "books (accounting records)"
+    ],
+    "plural": [
+     "Bücher",
+     "Büchern"
+    ]
+   }
+  },
   "Deutsch": {
    "name": {
     "glosses": [
@@ -84,8 +106,27 @@
     ]
    },
    "noun": {
+    "gender": [
+     "neuter"
+    ],
     "glosses": [
      "A children’s game for three or more participants played with one goal. Players try to reduce the goalkeeper’s points by scoring volley goals. Missing the goal makes the respective player the goalkeeper. The first player to forfeit all their points is the loser."
+    ]
+   }
+  },
+  "Frau": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "woman (adult female human)",
+     "wife (married woman, especially in relation to her spouse)",
+     "a title of courtesy, equivalent to Mrs/Ms, which has nearly replaced Fräulein in the function of Miss",
+     "madam (polite form of address for a woman or lady)"
+    ],
+    "plural": [
+     "Frauen"
     ]
    }
   },
@@ -97,10 +138,65 @@
     ]
    }
   },
+  "Kind": {
+   "noun": {
+    "gender": [
+     "neuter"
+    ],
+    "glosses": [
+     "kid; child (young person)",
+     "child; offspring (person with regard to his or her parents; also a baby animal or young animal, especially as the second component in numerous compound nouns)"
+    ],
+    "plural": [
+     "Kinder",
+     "Kindern"
+    ]
+   }
+  },
+  "Lehrer": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [],
+    "plural": [
+     "Lehrer",
+     "Lehrern"
+    ]
+   }
+  },
+  "Lehrerin": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [],
+    "plural": [
+     "Lehrerinnen"
+    ]
+   }
+  },
   "London": {
    "name": {
     "glosses": [
      "London (the capital city of the United Kingdom; the capital city of England, within Greater London)"
+    ]
+   }
+  },
+  "Mann": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "man, male human being",
+     "husband"
+    ],
+    "plural": [
+     "Mann",
+     "Mannen",
+     "Männer",
+     "Männern"
     ]
    }
   },
@@ -109,6 +205,106 @@
     "glosses": [
      "Munich (the capital and largest city of Bavaria, Germany)",
      "a rural district of the Upper Bavaria region, Bavaria, partially surrounding but not including the city of Munich, which nevertheless serves as its administrative seat"
+    ]
+   }
+  },
+  "Problem": {
+   "noun": {
+    "gender": [
+     "neuter"
+    ],
+    "glosses": [
+     "problem"
+    ],
+    "plural": [
+     "Probleme",
+     "Problemen"
+    ]
+   }
+  },
+  "Stadt": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "city (a large settlement)",
+     "town (a settlement larger than a village)",
+     "city center (a central business area of a city)",
+     "city, town, town council, city council (a governing body of people elected to oversee management of a municipality)"
+    ],
+    "plural": [
+     "Städte",
+     "Städten"
+    ]
+   }
+  },
+  "Wohnung": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "domicile; dwelling; lodging; abode; accommodation (any place someone lives in for a span of time longer than a holiday)",
+     "flat; apartment (such a place when it occupies only part of a building)"
+    ],
+    "plural": [
+     "Wohnungen"
+    ]
+   }
+  },
+  "Zeitung": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": [
+     "newspaper"
+    ],
+    "plural": [
+     "Zeitungen"
+    ]
+   }
+  },
+  "Zimmer": {
+   "name": {
+    "glosses": [
+     "a surname"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "neuter"
+    ],
+    "glosses": [
+     "room (separate part of a building, enclosed by walls, a floor and a ceiling)"
+    ],
+    "plural": [
+     "Zimmer",
+     "Zimmern"
+    ]
+   }
+  },
+  "Zug": {
+   "name": {
+    "glosses": [
+     "Zug (a canton of Switzerland)",
+     "Zug (the capital city of Zug canton, Switzerland)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "procession (larger group moving together along a common route)",
+     "pull (force that pulls in a specific direction)",
+     "pull, yank (singular pulling action)",
+     "feature, trait"
+    ],
+    "plural": [
+     "Züge",
+     "Zügen"
     ]
    }
   },
@@ -193,10 +389,132 @@
     ]
    }
   },
+  "bitte": {
+   "adv": {
+    "glosses": [
+     "please, if you please (used to make a polite request or affirm an offer)"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "you're welcome (acknowledgement of thanks)",
+     "excuse me, sorry (request to repeat information)",
+     "here you are (when handing something over to someone)",
+     "OK then, well then, all right (indication of mock acquiescence to someone's apparent demanding attitude)"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "brauchen": {
+   "verb": {
+    "glosses": [
+     "to need, to be in need of, to require",
+     "to need to, to have to"
+    ],
+    "present": {
+     "1PL": [
+      "brauchen"
+     ],
+     "1SG": [
+      "brauche"
+     ],
+     "2PL": [
+      "braucht"
+     ],
+     "2SG": [
+      "brauchst"
+     ],
+     "3PL": [
+      "brauchen"
+     ],
+     "3SG": [
+      "braucht"
+     ]
+    }
+   }
+  },
+  "danke": {
+   "intj": {
+    "glosses": [
+     "thanks, thank you"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "das": {
+   "article": {
+    "glosses": []
+   },
+   "conj": {
+    "glosses": []
+   },
+   "pron": {
+    "glosses": [
+     "nominative/accusative neuter singular of der"
+    ]
+   }
+  },
+  "der": {
+   "article": {
+    "glosses": [
+     "nominative masculine singular definite article, the"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "who; that; which",
+     "that",
+     "him, he (in informal speech not necessarily emphasizing anything)",
+     "the one, him"
+    ]
+   }
+  },
+  "die": {
+   "article": {
+    "glosses": []
+   },
+   "pron": {
+    "glosses": []
+   }
+  },
+  "drei": {
+   "num": {
+    "glosses": [
+     "three (numerical value represented by the Arabic numeral 3; or describing a set with three elements)"
+    ]
+   }
+  },
   "du": {
    "pron": {
     "glosses": [
      "you (singular familiar), thou"
+    ]
+   }
+  },
+  "ein": {
+   "adj": {
+    "glosses": [
+     "on"
+    ]
+   },
+   "adv": {
+    "glosses": [
+     "indicating (concrete or abstract/metaphorical) motion into something"
+    ]
+   },
+   "article": {
+    "glosses": [
+     "a, an"
+    ]
+   },
+   "num": {
+    "glosses": [
+     "one",
+     "the same"
     ]
    }
   },
@@ -310,6 +628,68 @@
     ]
    }
   },
+  "kaufen": {
+   "verb": {
+    "glosses": [
+     "to buy, to purchase",
+     "to buy, to purchase for someone"
+    ],
+    "present": {
+     "1PL": [
+      "kaufen"
+     ],
+     "1SG": [
+      "kaufe"
+     ],
+     "2PL": [
+      "kauft"
+     ],
+     "2SG": [
+      "kaufst"
+     ],
+     "3PL": [
+      "kaufen"
+     ],
+     "3SG": [
+      "kauft"
+     ]
+    }
+   }
+  },
+  "kein": {
+   "pron": {
+    "glosses": [
+     "no; not a(n); not one; not any"
+    ]
+   }
+  },
+  "kennen": {
+   "verb": {
+    "glosses": [
+     "to know; to be acquainted with; to be familiar with"
+    ],
+    "present": {
+     "1PL": [
+      "kennen"
+     ],
+     "1SG": [
+      "kenne"
+     ],
+     "2PL": [
+      "kennt"
+     ],
+     "2SG": [
+      "kennst"
+     ],
+     "3PL": [
+      "kennen"
+     ],
+     "3SG": [
+      "kennt"
+     ]
+    }
+   }
+  },
   "kommen": {
    "verb": {
     "glosses": [
@@ -385,6 +765,18 @@
    },
    "intj": {
     "glosses": []
+   }
+  },
+  "oder": {
+   "conj": {
+    "glosses": [
+     "or"
+    ]
+   },
+   "particle": {
+    "glosses": [
+     "right?; is it?; is it not?"
+    ]
    }
   },
   "sie": {
@@ -464,6 +856,11 @@
       "versteht"
      ]
     }
+   }
+  },
+  "viele": {
+   "adj": {
+    "glosses": []
    }
   },
   "was": {
@@ -552,6 +949,13 @@
       "wohnt"
      ]
     }
+   }
+  },
+  "zwei": {
+   "num": {
+    "glosses": [
+     "two (numerical value represented by the Arabic numeral 2; or describing a set with two components)"
+    ]
    }
   }
  },

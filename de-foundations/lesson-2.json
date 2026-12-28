@@ -1,0 +1,3780 @@
+{
+ "id": "de-2",
+ "language": "de",
+ "name": "Lesson 2",
+ "title": "Der, die, das: three genders, and kein",
+ "intro": "Lesson 1 kept nouns out of the way: Berlin, Deutsch, Arbeit. A German noun brings a small word with it, and that word shows one of three genders, says whether there is one or more, and is where not a is said. Learn the noun and its article as one piece.",
+ "can": "Name people and things with der, die, das and ein, say there are several, and say you have, need or know none.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "First",
+   "about": "One piece, and only one. Often the subject, with its article."
+  },
+  {
+   "key": "v",
+   "name": "Verb",
+   "about": "Always the second piece of a statement. Its ending says who."
+  },
+  {
+   "key": "m",
+   "name": "Middle",
+   "about": "The subject, when something else stands first. Then when, also, and a thing already named."
+  },
+  {
+   "key": "n",
+   "name": "Nicht",
+   "about": "Not. Before the piece it denies, or last."
+  },
+  {
+   "key": "o",
+   "name": "Rest",
+   "about": "What, where, where from. A noun brings its article with it."
+  }
+ ],
+ "words": {
+  "ich": {
+   "gl": "I",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -e. It takes a small letter, unlike English I."
+  },
+  "du": {
+   "gl": "you",
+   "cue": "you, to one friend",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "For one person you are close to. Its verb ends in -st."
+  },
+  "er": {
+   "gl": "he",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -t. Also it, for a masculine noun."
+  },
+  "sie": {
+   "gl": "she",
+   "cue": "she, or they",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Three words in one spelling. With -t on the verb it is she: sie wohnt. With -en it is they: sie wohnen. With -en and a capital letter it is the polite you: Sie wohnen."
+  },
+  "wir": {
+   "gl": "we",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Its verb ends in -en, which is the dictionary form itself. The w sounds like English v."
+  },
+  "ihr": {
+   "gl": "you",
+   "cue": "you, to several friends",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "For several people you would each call du. Its verb ends in -t, like the form for er."
+  },
+  "wer": {
+   "gl": "who",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Takes first place and the ending of er: wer wohnt hier? It looks like where and means who."
+  },
+  "was": {
+   "gl": "what",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Takes first place, and the verb follows at once: was lernst du?"
+  },
+  "wo": {
+   "gl": "where",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Takes first place: wo wohnst du? It looks like who and means where."
+  },
+  "wohnen": {
+   "gl": "live",
+   "cue": "to live (somewhere)",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "Living at an address or in a city: ich wohne in Berlin. The h is silent and makes the o long.",
+   "forms": [
+    [
+     "wohn-e",
+     "live",
+     "ich"
+    ],
+    [
+     "wohn-st",
+     "live",
+     "du"
+    ],
+    [
+     "wohn-t",
+     "live",
+     "er, sie, es, ihr"
+    ],
+    [
+     "wohn-en",
+     "live",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "lernen": {
+   "gl": "learn",
+   "cue": "to learn, to study",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "Learning a language or a skill, and studying for school: ich lerne Deutsch.",
+   "forms": [
+    [
+     "lern-e",
+     "learn",
+     "ich"
+    ],
+    [
+     "lern-st",
+     "learn",
+     "du"
+    ],
+    [
+     "lern-t",
+     "learn",
+     "er, sie, es, ihr"
+    ],
+    [
+     "lern-en",
+     "learn",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "kommen": {
+   "gl": "come",
+   "cue": "to come",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "With aus it says where you are from: ich komme aus London.",
+   "forms": [
+    [
+     "komm-e",
+     "come",
+     "ich"
+    ],
+    [
+     "komm-st",
+     "come",
+     "du"
+    ],
+    [
+     "komm-t",
+     "come",
+     "er, sie, es, ihr"
+    ],
+    [
+     "komm-en",
+     "come",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "verstehen": {
+   "gl": "understand",
+   "cue": "to understand",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "The stress is on steh, and st is said sht. A language follows with nothing in between: ich verstehe Englisch.",
+   "forms": [
+    [
+     "versteh-e",
+     "understand",
+     "ich"
+    ],
+    [
+     "versteh-st",
+     "understand",
+     "du"
+    ],
+    [
+     "versteh-t",
+     "understand",
+     "er, sie, es, ihr"
+    ],
+    [
+     "versteh-en",
+     "understand",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "suchen": {
+   "gl": "look-for",
+   "cue": "to look for",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "For is already inside the verb: ich suche Arbeit, with nothing between them.",
+   "forms": [
+    [
+     "such-e",
+     "look-for",
+     "ich"
+    ],
+    [
+     "such-st",
+     "look-for",
+     "du"
+    ],
+    [
+     "such-t",
+     "look-for",
+     "er, sie, es, ihr"
+    ],
+    [
+     "such-en",
+     "look-for",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "arbeiten": {
+   "gl": "work",
+   "cue": "to work",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "The stem ends in t, so an extra e goes in before -st and -t: du arbeitest, er arbeitet. Ei rhymes with eye.",
+   "forms": [
+    [
+     "arbeit-e",
+     "work",
+     "ich"
+    ],
+    [
+     "arbeit-est",
+     "work",
+     "du"
+    ],
+    [
+     "arbeit-et",
+     "work",
+     "er, sie, es, ihr"
+    ],
+    [
+     "arbeit-en",
+     "work",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "heute": {
+   "gl": "today",
+   "pos": "Adverb of time",
+   "slot": "m",
+   "note": "In the middle, right after the verb or the subject. Or in first place, and then the subject steps behind the verb. Eu sounds like oy."
+  },
+  "jetzt": {
+   "gl": "now",
+   "pos": "Adverb of time",
+   "slot": "m",
+   "note": "Like heute, it often takes first place: jetzt wohne ich hier. J sounds like y and z like ts."
+  },
+  "auch": {
+   "gl": "also",
+   "cue": "also, too",
+   "pos": "Adverb",
+   "slot": "m",
+   "note": "In the middle, before what it adds: ich verstehe auch Englisch. With ich and no verb it is me too: ich auch."
+  },
+  "gern": {
+   "gl": "gladly",
+   "cue": "gladly: with a verb, like doing it",
+   "pos": "Adverb",
+   "slot": "m",
+   "note": "German says like doing with a verb and gern: ich lerne gern Deutsch is I like learning German."
+  },
+  "nicht": {
+   "gl": "not",
+   "pos": "Negative particle",
+   "slot": "n",
+   "note": "Stands before the piece it denies: nicht hier. When it denies the whole sentence it goes to the end: ich arbeite nicht."
+  },
+  "hier": {
+   "gl": "here",
+   "pos": "Adverb of place",
+   "slot": "o",
+   "note": "Tells where, so it comes late in the sentence, after nicht. In first place it sets the scene: hier arbeitet Jonas."
+  },
+  "in": {
+   "gl": "in",
+   "pos": "Preposition",
+   "slot": "o",
+   "note": "In a city or a country: in Berlin."
+  },
+  "aus": {
+   "gl": "from",
+   "cue": "from, out of",
+   "pos": "Preposition",
+   "slot": "o",
+   "note": "Where someone is from: ich komme aus London."
+  },
+  "Deutsch": {
+   "gl": "German",
+   "cue": "German, the language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Every noun takes a capital letter, languages included. Eu sounds like oy, and tsch like the ch of church."
+  },
+  "Englisch": {
+   "gl": "English",
+   "cue": "English, the language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A capital letter, as on every noun. Sch is the sh of ship."
+  },
+  "Arbeit": {
+   "gl": "work",
+   "cue": "work, a job",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Work, and a job: die Arbeit. Without an article it is work in general: ich suche Arbeit."
+  },
+  "Berlin": {
+   "gl": "Berlin",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "Stressed on the last syllable, unlike most German words."
+  },
+  "München": {
+   "gl": "Munich",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "Munich. The ü is ee said with rounded lips, and the ch is the soft hiss of ich."
+  },
+  "London": {
+   "gl": "London",
+   "pos": "Place name",
+   "slot": "o",
+   "note": "Spelled as in English. Both o's are short."
+  },
+  "ja": {
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "J sounds like English y. With its comma it stands in front of the sentence and takes no place in it."
+  },
+  "nein": {
+   "gl": "no",
+   "pos": "Answer",
+   "slot": "",
+   "note": "The answer no. It is not the not of a sentence, which is nicht. Ei rhymes with eye."
+  },
+  "und": {
+   "gl": "and",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two sentences and takes no place in either. It also opens a follow-up question: und du?"
+  },
+  "aber": {
+   "gl": "but",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two sentences and stands in front of the slots, so the verb is still second after it: aber ich arbeite hier."
+  },
+  "hallo": {
+   "gl": "hello",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "To anyone, at any time of day. Stressed on the first syllable."
+  },
+  "Emma": {
+   "gl": "Emma",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the ending of er and sie: Emma lernt."
+  },
+  "Jonas": {
+   "gl": "Jonas",
+   "pos": "Name",
+   "slot": "",
+   "note": "The J sounds like English y. A name takes the ending of er and sie: Jonas arbeitet."
+  },
+  "der": {
+   "gl": "the",
+   "cue": "the, before a masculine noun",
+   "pos": "Article",
+   "slot": "o",
+   "note": "The, before a masculine noun: der Mann, der Zug. In this lesson it only stands with a subject."
+  },
+  "die": {
+   "gl": "the",
+   "cue": "the, before a feminine noun, and before more than one",
+   "pos": "Article",
+   "slot": "o",
+   "note": "The, before a feminine noun: die Frau, die Stadt. Also the for more than one, whatever the gender: die Kinder."
+  },
+  "das": {
+   "gl": "the",
+   "cue": "the, before a neuter noun",
+   "pos": "Article",
+   "slot": "o",
+   "note": "The, before a neuter noun: das Kind, das Buch."
+  },
+  "ein": {
+   "gl": "a",
+   "cue": "a or an",
+   "pos": "Article",
+   "slot": "o",
+   "note": "A or an. Ein before a masculine or a neuter noun, eine before a feminine one: ein Mann, ein Kind, eine Frau. It has no plural.",
+   "forms": [
+    [
+     "ein",
+     "a",
+     "der, das"
+    ],
+    [
+     "ein-e",
+     "a",
+     "die"
+    ]
+   ]
+  },
+  "kein": {
+   "gl": "no",
+   "cue": "no, not a",
+   "pos": "Article",
+   "slot": "o",
+   "note": "Not a, not any. It is ein with a k in front and takes the same endings: kein Mann, keine Frau. Unlike ein it has a plural: keine Kinder.",
+   "forms": [
+    [
+     "kein",
+     "no",
+     "der, das"
+    ],
+    [
+     "kein-e",
+     "no",
+     "die, and more than one"
+    ]
+   ]
+  },
+  "Mann": {
+   "gl": "man",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Der Mann. Also a husband. The plural changes the vowel and adds -er: die Männer.",
+   "forms": [
+    [
+     "Männer",
+     "men"
+    ]
+   ]
+  },
+  "Frau": {
+   "gl": "woman",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Die Frau. Also a wife, and the title before a woman's family name: Frau Kaya. The plural adds -en: die Frauen.",
+   "forms": [
+    [
+     "Frau-en",
+     "women"
+    ]
+   ]
+  },
+  "Kind": {
+   "gl": "child",
+   "pos": "Noun, neuter",
+   "slot": "o",
+   "note": "Das Kind, whether a boy or a girl. The final d is said as t. The plural adds -er: die Kinder.",
+   "forms": [
+    [
+     "Kind-er",
+     "children"
+    ]
+   ]
+  },
+  "Buch": {
+   "gl": "book",
+   "pos": "Noun, neuter",
+   "slot": "o",
+   "note": "Das Buch. The plural changes the vowel and adds -er: die Bücher.",
+   "forms": [
+    [
+     "Bücher",
+     "books"
+    ]
+   ]
+  },
+  "Stadt": {
+   "gl": "city",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Die Stadt, a city or a town. St is said sht. The plural changes the vowel and adds -e: die Städte.",
+   "forms": [
+    [
+     "Städte",
+     "cities"
+    ]
+   ],
+   "cue": "a city, a town"
+  },
+  "Wohnung": {
+   "gl": "flat",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Die Wohnung, from wohnen. Every noun in -ung is feminine. The plural adds -en: die Wohnungen.",
+   "forms": [
+    [
+     "Wohnung-en",
+     "flats"
+    ]
+   ],
+   "cue": "a flat, an apartment"
+  },
+  "Zimmer": {
+   "gl": "room",
+   "pos": "Noun, neuter",
+   "slot": "o",
+   "note": "Das Zimmer. Z is said ts. The plural is the same word: die Zimmer."
+  },
+  "Zeitung": {
+   "gl": "newspaper",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Die Zeitung. It ends in -ung, so it is feminine. The plural adds -en: die Zeitungen.",
+   "forms": [
+    [
+     "Zeitung-en",
+     "newspapers"
+    ]
+   ]
+  },
+  "Zug": {
+   "gl": "train",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Der Zug. The plural changes the vowel and adds -e: die Züge.",
+   "forms": [
+    [
+     "Züge",
+     "trains"
+    ]
+   ]
+  },
+  "Lehrer": {
+   "gl": "teacher",
+   "pos": "Noun, masculine",
+   "slot": "o",
+   "note": "Der Lehrer, a teacher who is a man. Nouns in -er for a person who does something are masculine. The plural is the same word: die Lehrer.",
+   "cue": "a teacher (a man)"
+  },
+  "Lehrerin": {
+   "gl": "teacher",
+   "pos": "Noun, feminine",
+   "slot": "o",
+   "note": "Die Lehrerin, a teacher who is a woman. Adding -in makes the feminine. The plural doubles the n: die Lehrerinnen.",
+   "forms": [
+    [
+     "Lehrerin-nen",
+     "teachers"
+    ]
+   ],
+   "cue": "a teacher (a woman)"
+  },
+  "Problem": {
+   "gl": "problem",
+   "pos": "Noun, neuter",
+   "slot": "o",
+   "note": "Das Problem. The second syllable is the strong one. Kein Problem is no problem. The plural adds -e: die Probleme.",
+   "forms": [
+    [
+     "Problem-e",
+     "problems"
+    ]
+   ]
+  },
+  "kaufen": {
+   "gl": "buy",
+   "cue": "to buy",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "Regular. Au is said like the ow of now.",
+   "forms": [
+    [
+     "kauf-e",
+     "buy",
+     "ich"
+    ],
+    [
+     "kauf-st",
+     "buy",
+     "du"
+    ],
+    [
+     "kauf-t",
+     "buy",
+     "er, sie, es, ihr"
+    ],
+    [
+     "kauf-en",
+     "buy",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "brauchen": {
+   "gl": "need",
+   "cue": "to need",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "Regular. The thing needed follows with nothing in between: ich brauche ein Zimmer.",
+   "forms": [
+    [
+     "brauch-e",
+     "need",
+     "ich"
+    ],
+    [
+     "brauch-st",
+     "need",
+     "du"
+    ],
+    [
+     "brauch-t",
+     "need",
+     "er, sie, es, ihr"
+    ],
+    [
+     "brauch-en",
+     "need",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "kennen": {
+   "gl": "know",
+   "cue": "to know (a person or a place)",
+   "pos": "Verb, regular",
+   "slot": "v",
+   "note": "To know a person, a place or a thing because you have met it: ich kenne die Stadt. Knowing a fact is another verb.",
+   "forms": [
+    [
+     "kenn-e",
+     "know",
+     "ich"
+    ],
+    [
+     "kenn-st",
+     "know",
+     "du"
+    ],
+    [
+     "kenn-t",
+     "know",
+     "er, sie, es, ihr"
+    ],
+    [
+     "kenn-en",
+     "know",
+     "wir, sie, Sie"
+    ]
+   ]
+  },
+  "viele": {
+   "gl": "many",
+   "pos": "Quantity word",
+   "slot": "o",
+   "note": "Many, before more than one: viele Kinder. V is said f."
+  },
+  "zwei": {
+   "gl": "two",
+   "pos": "Number",
+   "slot": "o",
+   "note": "Two. Z is said ts, and w like English v: tsvy."
+  },
+  "drei": {
+   "gl": "three",
+   "pos": "Number",
+   "slot": "o",
+   "note": "Three. Ei rhymes with eye."
+  },
+  "oder": {
+   "gl": "or",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Or, between two choices: ein Zimmer oder eine Wohnung?"
+  },
+  "danke": {
+   "gl": "thank-you",
+   "cue": "thank you",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Thank you, and thanks."
+  },
+  "bitte": {
+   "gl": "please",
+   "cue": "please, and you're welcome",
+   "pos": "Phrase",
+   "slot": "",
+   "note": "Please. It is also the answer to danke: you're welcome."
+  }
+ },
+ "dialogue": {
+  "title": "Suchst du ein Zimmer?",
+  "scene": "A week after the party. Emma is reading the flat ads in a café when Jonas walks in.",
+  "lines": [
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "x": [
+       "Hallo,",
+       "Emma"
+      ],
+      "end": "!",
+      "en": "Hello, Emma!"
+     },
+     {
+      "s": [
+       "Was"
+      ],
+      "v": [
+       "suchst"
+      ],
+      "m": [
+       "du"
+      ],
+      "end": "?",
+      "en": "What are you looking for?"
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "s": [
+       "Ich"
+      ],
+      "v": [
+       "suche"
+      ],
+      "o": [
+       "ein",
+       "Zimmer"
+      ],
+      "end": ".",
+      "en": "I am looking for a room."
+     },
+     {
+      "c": [
+       "Aber"
+      ],
+      "s": [
+       "ich"
+      ],
+      "v": [
+       "verstehe"
+      ],
+      "m": [
+       "die",
+       "Zeitung"
+      ],
+      "n": [
+       "nicht"
+      ],
+      "end": ".",
+      "en": "But I don't understand the newspaper."
+     }
+    ]
+   },
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "x": [
+       "Ein",
+       "Zimmer"
+      ],
+      "end": "?",
+      "en": "A room?"
+     },
+     {
+      "v": [
+       "Suchst"
+      ],
+      "m": [
+       "du"
+      ],
+      "o": [
+       "keine",
+       "Wohnung"
+      ],
+      "end": "?",
+      "en": "Aren't you looking for a flat?"
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "c": [
+       "Nein,"
+      ],
+      "s": [
+       "eine",
+       "Wohnung"
+      ],
+      "v": [
+       "brauche"
+      ],
+      "m": [
+       "ich"
+      ],
+      "n": [
+       "nicht"
+      ],
+      "end": ".",
+      "en": "No, a flat I don't need."
+     },
+     {
+      "s": [
+       "Ich"
+      ],
+      "v": [
+       "brauche"
+      ],
+      "o": [
+       "ein",
+       "Zimmer"
+      ],
+      "end": ".",
+      "en": "I need a room."
+     }
+    ]
+   },
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "s": [
+       "Ich"
+      ],
+      "v": [
+       "kenne"
+      ],
+      "o": [
+       "eine",
+       "Lehrerin"
+      ],
+      "end": ".",
+      "en": "I know a teacher."
+     },
+     {
+      "s": [
+       "Die",
+       "Lehrerin"
+      ],
+      "v": [
+       "sucht"
+      ],
+      "m": [
+       "auch"
+      ],
+      "o": [
+       "ein",
+       "Zimmer"
+      ],
+      "end": ".",
+      "en": "The teacher is looking for a room too."
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "x": [
+       "Und"
+      ],
+      "end": "?",
+      "en": "And?"
+     }
+    ]
+   },
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "s": [
+       "Ihr"
+      ],
+      "v": [
+       "braucht"
+      ],
+      "o": [
+       "kein",
+       "Zimmer"
+      ],
+      "end": ".",
+      "en": "You two don't need a room."
+     },
+     {
+      "s": [
+       "Ihr"
+      ],
+      "v": [
+       "braucht"
+      ],
+      "o": [
+       "eine",
+       "Wohnung"
+      ],
+      "end": "!",
+      "en": "You need a flat!"
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "c": [
+       "Aber"
+      ],
+      "s": [
+       "ich"
+      ],
+      "v": [
+       "kenne"
+      ],
+      "m": [
+       "die",
+       "Lehrerin"
+      ],
+      "n": [
+       "nicht"
+      ],
+      "end": ".",
+      "en": "But I don't know the teacher."
+     }
+    ]
+   },
+   {
+    "who": "Jonas",
+    "parts": [
+     {
+      "x": [
+       "Kein",
+       "Problem"
+      ],
+      "end": ".",
+      "en": "No problem."
+     },
+     {
+      "s": [
+       "Sie"
+      ],
+      "v": [
+       "kommt"
+      ],
+      "m": [
+       "heute"
+      ],
+      "end": ".",
+      "en": "She is coming today."
+     }
+    ]
+   },
+   {
+    "who": "Emma",
+    "parts": [
+     {
+      "x": [
+       "Heute"
+      ],
+      "end": "?",
+      "en": "Today?"
+     },
+     {
+      "x": [
+       "Danke,",
+       "Jonas"
+      ],
+      "end": "!",
+      "en": "Thank you, Jonas!"
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "s": [
+    "Der",
+    "Mann"
+   ],
+   "v": [
+    "wohnt"
+   ],
+   "o": [
+    "hier"
+   ],
+   "end": ".",
+   "en": "The man lives here.",
+   "hl": "s"
+  },
+  {
+   "s": [
+    "Die",
+    "Frau"
+   ],
+   "v": [
+    "wohnt"
+   ],
+   "o": [
+    "hier"
+   ],
+   "end": ".",
+   "en": "The woman lives here.",
+   "hl": "s"
+  },
+  {
+   "s": [
+    "Das",
+    "Kind"
+   ],
+   "v": [
+    "wohnt"
+   ],
+   "o": [
+    "hier"
+   ],
+   "end": ".",
+   "en": "The child lives here.",
+   "hl": "s"
+  },
+  {
+   "s": [
+    "Die",
+    "Kinder"
+   ],
+   "v": [
+    "wohnen"
+   ],
+   "o": [
+    "hier"
+   ],
+   "end": ".",
+   "en": "The children live here.",
+   "hl": "s"
+  }
+ ],
+ "builder": {
+  "title": "Build one",
+  "about": "Change the noun, then make it the, more than one, and not. Watch the small word in front of the noun, and the end of the verb.",
+  "controls": [
+   {
+    "key": "noun",
+    "pick": [
+     "Mann",
+     "Frau",
+     "Kind",
+     "Zug"
+    ]
+   },
+   {
+    "key": "the",
+    "switch": "the"
+   },
+   {
+    "key": "many",
+    "switch": "more than one"
+   },
+   {
+    "key": "neg",
+    "switch": "not"
+   }
+  ],
+  "start": {
+   "noun": "Mann",
+   "the": "0",
+   "many": "0",
+   "neg": "0"
+  },
+  "say": [
+   {
+    "when": {
+     "the": "1",
+     "neg": "1"
+    },
+    "text": "With der, die or das the noun is denied by nicht, and here nicht comes last."
+   },
+   {
+    "when": {
+     "neg": "1",
+     "many": "1"
+    },
+    "text": "Keine for more than one, whatever the gender. Ein has no plural, but kein does."
+   },
+   {
+    "when": {
+     "neg": "1",
+     "noun": "Frau"
+    },
+    "text": "Keine before a feminine noun, like eine."
+   },
+   {
+    "when": {
+     "neg": "1"
+    },
+    "text": "Kein is ein with a k in front: not a, in one word."
+   },
+   {
+    "when": {
+     "the": "1",
+     "many": "1"
+    },
+    "text": "Die for more than one, whatever the gender, and the verb takes -en."
+   },
+   {
+    "when": {
+     "many": "1"
+    },
+    "text": "Ein has no plural, so a number or nothing stands there. The noun has its own plural, and the verb takes -en."
+   },
+   {
+    "when": {
+     "the": "1",
+     "noun": "Kind"
+    },
+    "text": "Das for a neuter noun."
+   },
+   {
+    "when": {
+     "the": "1",
+     "noun": "Frau"
+    },
+    "text": "Die for a feminine noun."
+   },
+   {
+    "when": {
+     "the": "1"
+    },
+    "text": "Der for a masculine noun."
+   },
+   {
+    "when": {
+     "noun": "Frau"
+    },
+    "text": "Eine before a feminine noun."
+   },
+   {
+    "when": {},
+    "text": "Ein before a masculine or a neuter noun. It does not tell the two apart."
+   }
+  ],
+  "rows": {
+   "Mann|0|0|0": {
+    "s": [
+     "Ein",
+     "Mann"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "A man is coming today.",
+    "hl": "s"
+   },
+   "Mann|0|0|1": {
+    "s": [
+     "Kein",
+     "Mann"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "No man is coming today.",
+    "hl": "s"
+   },
+   "Mann|0|1|0": {
+    "s": [
+     "Zwei",
+     "Männer"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "Two men are coming today.",
+    "hl": "s"
+   },
+   "Mann|0|1|1": {
+    "s": [
+     "Keine",
+     "Männer"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "No men are coming today.",
+    "hl": "s"
+   },
+   "Mann|1|0|0": {
+    "s": [
+     "Der",
+     "Mann"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "The man is coming today.",
+    "hl": "s"
+   },
+   "Mann|1|0|1": {
+    "s": [
+     "Der",
+     "Mann"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "The man is not coming today.",
+    "hl": "s"
+   },
+   "Mann|1|1|0": {
+    "s": [
+     "Die",
+     "Männer"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "The men are coming today.",
+    "hl": "s"
+   },
+   "Mann|1|1|1": {
+    "s": [
+     "Die",
+     "Männer"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "The men are not coming today.",
+    "hl": "s"
+   },
+   "Frau|0|0|0": {
+    "s": [
+     "Eine",
+     "Frau"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "A woman is coming today.",
+    "hl": "s"
+   },
+   "Frau|0|0|1": {
+    "s": [
+     "Keine",
+     "Frau"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "No woman is coming today.",
+    "hl": "s"
+   },
+   "Frau|0|1|0": {
+    "s": [
+     "Zwei",
+     "Frauen"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "Two women are coming today.",
+    "hl": "s"
+   },
+   "Frau|0|1|1": {
+    "s": [
+     "Keine",
+     "Frauen"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "No women are coming today.",
+    "hl": "s"
+   },
+   "Frau|1|0|0": {
+    "s": [
+     "Die",
+     "Frau"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "The woman is coming today.",
+    "hl": "s"
+   },
+   "Frau|1|0|1": {
+    "s": [
+     "Die",
+     "Frau"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "The woman is not coming today.",
+    "hl": "s"
+   },
+   "Frau|1|1|0": {
+    "s": [
+     "Die",
+     "Frauen"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "The women are coming today.",
+    "hl": "s"
+   },
+   "Frau|1|1|1": {
+    "s": [
+     "Die",
+     "Frauen"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "The women are not coming today.",
+    "hl": "s"
+   },
+   "Kind|0|0|0": {
+    "s": [
+     "Ein",
+     "Kind"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "A child is coming today.",
+    "hl": "s"
+   },
+   "Kind|0|0|1": {
+    "s": [
+     "Kein",
+     "Kind"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "No child is coming today.",
+    "hl": "s"
+   },
+   "Kind|0|1|0": {
+    "s": [
+     "Zwei",
+     "Kinder"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "Two children are coming today.",
+    "hl": "s"
+   },
+   "Kind|0|1|1": {
+    "s": [
+     "Keine",
+     "Kinder"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "No children are coming today.",
+    "hl": "s"
+   },
+   "Kind|1|0|0": {
+    "s": [
+     "Das",
+     "Kind"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "The child is coming today.",
+    "hl": "s"
+   },
+   "Kind|1|0|1": {
+    "s": [
+     "Das",
+     "Kind"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "The child is not coming today.",
+    "hl": "s"
+   },
+   "Kind|1|1|0": {
+    "s": [
+     "Die",
+     "Kinder"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "The children are coming today.",
+    "hl": "s"
+   },
+   "Kind|1|1|1": {
+    "s": [
+     "Die",
+     "Kinder"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "The children are not coming today.",
+    "hl": "s"
+   },
+   "Zug|0|0|0": {
+    "s": [
+     "Ein",
+     "Zug"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "A train is coming today.",
+    "hl": "s"
+   },
+   "Zug|0|0|1": {
+    "s": [
+     "Kein",
+     "Zug"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "No train is coming today.",
+    "hl": "s"
+   },
+   "Zug|0|1|0": {
+    "s": [
+     "Zwei",
+     "Züge"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "Two trains are coming today.",
+    "hl": "s"
+   },
+   "Zug|0|1|1": {
+    "s": [
+     "Keine",
+     "Züge"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "No trains are coming today.",
+    "hl": "s"
+   },
+   "Zug|1|0|0": {
+    "s": [
+     "Der",
+     "Zug"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "The train is coming today.",
+    "hl": "s"
+   },
+   "Zug|1|0|1": {
+    "s": [
+     "Der",
+     "Zug"
+    ],
+    "v": [
+     "kommt"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "The train is not coming today.",
+    "hl": "s"
+   },
+   "Zug|1|1|0": {
+    "s": [
+     "Die",
+     "Züge"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "end": ".",
+    "en": "The trains are coming today.",
+    "hl": "s"
+   },
+   "Zug|1|1|1": {
+    "s": [
+     "Die",
+     "Züge"
+    ],
+    "v": [
+     "kommen"
+    ],
+    "m": [
+     "heute"
+    ],
+    "n": [
+     "nicht"
+    ],
+    "end": ".",
+    "en": "The trains are not coming today.",
+    "hl": "s"
+   }
+  }
+ },
+ "grammar": [
+  {
+   "title": "Der, die, das: every noun has one of three genders",
+   "idea": [
+    "Every German noun is masculine, feminine or neuter, and the word for the shows which: der Mann, die Frau, das Kind. Things have a gender too, and nothing about the thing tells you why: der Zug, die Stadt, das Buch.",
+    "So learn each noun with its article, as one piece. Every noun is written with a capital letter, which makes nouns easy to find in a sentence."
+   ],
+   "focus": "s",
+   "examples": [
+    {
+     "s": [
+      "Der",
+      "Mann"
+     ],
+     "v": [
+      "wohnt"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "The man lives here."
+    },
+    {
+     "s": [
+      "Die",
+      "Frau"
+     ],
+     "v": [
+      "kommt"
+     ],
+     "o": [
+      "aus",
+      "London"
+     ],
+     "end": ".",
+     "en": "The woman comes from London."
+    },
+    {
+     "s": [
+      "Das",
+      "Kind"
+     ],
+     "v": [
+      "lernt"
+     ],
+     "o": [
+      "Englisch"
+     ],
+     "end": ".",
+     "en": "The child is learning English."
+    },
+    {
+     "s": [
+      "Der",
+      "Zug"
+     ],
+     "v": [
+      "kommt"
+     ],
+     "o": [
+      "aus",
+      "München"
+     ],
+     "end": ".",
+     "en": "The train comes from Munich."
+    },
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "suche"
+     ],
+     "o": [
+      "das",
+      "Buch"
+     ],
+     "end": ".",
+     "en": "I am looking for the book."
+    },
+    {
+     "s": [
+      "Emma"
+     ],
+     "v": [
+      "kennt"
+     ],
+     "o": [
+      "die",
+      "Stadt"
+     ],
+     "end": ".",
+     "en": "Emma knows the city."
+    },
+    {
+     "v": [
+      "Verstehst"
+     ],
+     "m": [
+      "du"
+     ],
+     "o": [
+      "die",
+      "Zeitung"
+     ],
+     "end": "?",
+     "en": "Do you understand the newspaper?"
+    },
+    {
+     "s": [
+      "Jonas"
+     ],
+     "v": [
+      "kauft"
+     ],
+     "o": [
+      "das",
+      "Buch"
+     ],
+     "end": ".",
+     "en": "Jonas is buying the book."
+    }
+   ],
+   "table": {
+    "title": "Endings that usually tell",
+    "head": [
+     "Ending",
+     "Gender",
+     "As in"
+    ],
+    "rows": [
+     [
+      "-ung",
+      "feminine",
+      "die Wohnung, die Zeitung"
+     ],
+     [
+      "-in",
+      "feminine",
+      "die Lehrerin"
+     ],
+     [
+      "-er, for a person",
+      "masculine",
+      "der Lehrer"
+     ],
+     [
+      "-chen",
+      "neuter",
+      "das Mädchen"
+     ]
+    ],
+    "note": "Most nouns give no hint. Das Zimmer ends in -er and is neuter, because a room is not a person. Das Mädchen, the girl, is neuter because of its -chen."
+   },
+   "notice": "In this lesson a masculine noun always stands first, as the subject: der Mann wohnt hier. As an object its article changes, and that is lesson 4. Feminine and neuter nouns look the same in both places: ich suche das Buch, Emma kennt die Stadt.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Die Kind lernt Englisch.",
+     "why": "Kind is neuter: das Kind."
+    },
+    {
+     "mark": "*",
+     "text": "Der Frau kommt aus London.",
+     "why": "Frau is feminine: die Frau."
+    },
+    {
+     "mark": "*",
+     "text": "Ich suche Buch.",
+     "why": "A noun you can count does not stand alone. It needs an article: das Buch, or ein Buch."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "the man, the woman, the child",
+     "One word for the, and nouns have no gender."
+    ],
+    [
+     "German",
+     "der Mann, die Frau, das Kind",
+     "Three genders. The article shows which."
+    ],
+    [
+     "Spanish",
+     "el hombre, la mujer, el niño",
+     "Two genders, and the noun's ending often shows it."
+    ],
+    [
+     "Mandarin",
+     "男人, 女人, 孩子",
+     "No article and no gender."
+    ]
+   ]
+  },
+  {
+   "title": "Ein and eine: a",
+   "idea": [
+    "A is ein before a masculine or a neuter noun, and eine before a feminine one: ein Mann, ein Kind, eine Frau. So ein does not tell masculine from neuter. Der and das do.",
+    "The first time something is mentioned it takes ein. Once both speakers know which one is meant, it takes der, die or das. English does the same with a and the."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "Ein",
+      "Mann"
+     ],
+     "v": [
+      "sucht"
+     ],
+     "o": [
+      "Arbeit"
+     ],
+     "end": ".",
+     "en": "A man is looking for work."
+    },
+    {
+     "s": [
+      "Eine",
+      "Frau"
+     ],
+     "v": [
+      "wohnt"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "A woman lives here."
+    },
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "suche"
+     ],
+     "o": [
+      "ein",
+      "Zimmer"
+     ],
+     "end": ".",
+     "en": "I am looking for a room."
+    },
+    {
+     "s": [
+      "Emma"
+     ],
+     "v": [
+      "braucht"
+     ],
+     "o": [
+      "eine",
+      "Wohnung"
+     ],
+     "end": ".",
+     "en": "Emma needs a flat."
+    },
+    {
+     "v": [
+      "Kaufst"
+     ],
+     "m": [
+      "du"
+     ],
+     "o": [
+      "ein",
+      "Buch"
+     ],
+     "end": "?",
+     "en": "Are you buying a book?"
+    },
+    {
+     "s": [
+      "Hier"
+     ],
+     "v": [
+      "wohnt"
+     ],
+     "m": [
+      "ein",
+      "Kind"
+     ],
+     "end": ".",
+     "en": "A child lives here."
+    },
+    {
+     "s": [
+      "Wir"
+     ],
+     "v": [
+      "kennen"
+     ],
+     "o": [
+      "eine",
+      "Lehrerin"
+     ],
+     "end": ".",
+     "en": "We know a teacher."
+    },
+    {
+     "s": [
+      "Heute"
+     ],
+     "v": [
+      "kommt"
+     ],
+     "m": [
+      "ein",
+      "Zug"
+     ],
+     "o": [
+      "aus",
+      "Berlin"
+     ],
+     "end": ".",
+     "en": "Today a train is coming from Berlin."
+    }
+   ],
+   "table": {
+    "title": "The, and a",
+    "head": [
+     "",
+     "the",
+     "a"
+    ],
+    "rows": [
+     [
+      "masculine",
+      "der Mann",
+      "ein Mann"
+     ],
+     [
+      "feminine",
+      "die Frau",
+      "eine Frau"
+     ],
+     [
+      "neuter",
+      "das Kind",
+      "ein Kind"
+     ]
+    ],
+    "note": "Eine has two syllables: the final e is said. Ein and eine are also the number one."
+   },
+   "notice": "In the dialogue Jonas says ich kenne eine Lehrerin, and in his next sentence she is die Lehrerin. The rule of lesson 1 still holds with a noun in first place: hier wohnt ein Kind keeps the verb second, and the subject follows it.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Ein Frau wohnt hier.",
+     "why": "Frau is feminine: eine Frau."
+    },
+    {
+     "mark": "*",
+     "text": "Ich suche eine Zimmer.",
+     "why": "Zimmer is neuter: ein Zimmer."
+    },
+    {
+     "mark": "*",
+     "text": "Wir kennen ein Lehrerin.",
+     "why": "Lehrerin is feminine, like every noun in -in: eine Lehrerin."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "a man, a woman, a child",
+     "One a for everything."
+    ],
+    [
+     "German",
+     "ein Mann, eine Frau, ein Kind",
+     "Two forms for three genders."
+    ],
+    [
+     "Spanish",
+     "un hombre, una mujer",
+     "Two forms for two genders."
+    ],
+    [
+     "Mandarin",
+     "一个人",
+     "The number one and a measure word. No article."
+    ]
+   ]
+  },
+  {
+   "title": "More than one: die for all, and each noun has its own plural",
+   "idea": [
+    "For more than one, the is die, whatever the gender: der Mann, die Männer and das Kind, die Kinder. The verb takes -en, the ending of they.",
+    "The noun itself forms its plural in one of several ways, and you learn it with the noun. Some add an ending, some also change their vowel, and some do not change at all. Ein has no plural, so some books is just Bücher."
+   ],
+   "focus": "s",
+   "examples": [
+    {
+     "s": [
+      "Die",
+      "Kinder"
+     ],
+     "v": [
+      "lernen"
+     ],
+     "o": [
+      "Deutsch"
+     ],
+     "end": ".",
+     "en": "The children are learning German."
+    },
+    {
+     "s": [
+      "Die",
+      "Frauen"
+     ],
+     "v": [
+      "kommen"
+     ],
+     "o": [
+      "aus",
+      "London"
+     ],
+     "end": ".",
+     "en": "The women come from London."
+    },
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "suche"
+     ],
+     "o": [
+      "die",
+      "Bücher"
+     ],
+     "end": ".",
+     "en": "I am looking for the books."
+    },
+    {
+     "s": [
+      "Emma"
+     ],
+     "v": [
+      "kauft"
+     ],
+     "o": [
+      "zwei",
+      "Bücher"
+     ],
+     "end": ".",
+     "en": "Emma is buying two books."
+    },
+    {
+     "v": [
+      "Kennst"
+     ],
+     "m": [
+      "du"
+     ],
+     "o": [
+      "die",
+      "Städte"
+     ],
+     "end": "?",
+     "en": "Do you know the cities?"
+    },
+    {
+     "s": [
+      "Wir"
+     ],
+     "v": [
+      "brauchen"
+     ],
+     "o": [
+      "drei",
+      "Zimmer/rooms"
+     ],
+     "end": ".",
+     "en": "We need three rooms."
+    },
+    {
+     "s": [
+      "Hier"
+     ],
+     "v": [
+      "wohnen"
+     ],
+     "m": [
+      "viele",
+      "Lehrer/teachers"
+     ],
+     "end": ".",
+     "en": "Many teachers live here."
+    },
+    {
+     "s": [
+      "Die",
+      "Züge"
+     ],
+     "v": [
+      "kommen"
+     ],
+     "m": [
+      "heute"
+     ],
+     "n": [
+      "nicht"
+     ],
+     "end": ".",
+     "en": "The trains are not coming today."
+    }
+   ],
+   "table": {
+    "title": "How the nouns of this lesson form their plural",
+    "head": [
+     "One",
+     "More than one",
+     "What changes"
+    ],
+    "rows": [
+     [
+      "die Frau",
+      "die Frauen",
+      "-en"
+     ],
+     [
+      "die Wohnung",
+      "die Wohnungen",
+      "-en"
+     ],
+     [
+      "die Lehrerin",
+      "die Lehrerinnen",
+      "-nen"
+     ],
+     [
+      "das Kind",
+      "die Kinder",
+      "-er"
+     ],
+     [
+      "der Mann",
+      "die Männer",
+      "-er, and two dots"
+     ],
+     [
+      "das Buch",
+      "die Bücher",
+      "-er, and two dots"
+     ],
+     [
+      "die Stadt",
+      "die Städte",
+      "-e, and two dots"
+     ],
+     [
+      "der Zug",
+      "die Züge",
+      "-e, and two dots"
+     ],
+     [
+      "das Zimmer",
+      "die Zimmer",
+      "nothing"
+     ],
+     [
+      "der Lehrer",
+      "die Lehrer",
+      "nothing"
+     ]
+    ],
+    "note": "Feminine nouns mostly take -en, and nouns in -er mostly do not change. For the rest, the plural is part of the word."
+   },
+   "notice": "Where the noun does not change, the article and the verb show the plural: das Zimmer, die Zimmer and der Lehrer wohnt, die Lehrer wohnen. The two dots change the sound of the vowel, so Buch and Bücher do not sound alike.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Die Kinder lernt Deutsch.",
+     "why": "More than one takes -en: die Kinder lernen."
+    },
+    {
+     "mark": "*",
+     "text": "Ich suche das Bücher.",
+     "why": "The plural takes die, whatever the gender: die Bücher."
+    },
+    {
+     "mark": "*",
+     "text": "Emma kauft zwei Buch.",
+     "why": "After two the noun is plural: zwei Bücher."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "the child, the children",
+     "The stays. Most nouns add -s, and a few change."
+    ],
+    [
+     "German",
+     "das Kind, die Kinder",
+     "The becomes die. Each noun has its own plural."
+    ],
+    [
+     "Spanish",
+     "el niño, los niños",
+     "The article agrees. The noun adds -s or -es."
+    ],
+    [
+     "Mandarin",
+     "孩子",
+     "One form for one child or many."
+    ]
+   ]
+  },
+  {
+   "title": "Kein denies a noun, and nicht denies the rest",
+   "idea": [
+    "Not a is one word, kein. It is ein with a k in front and takes the same endings: kein Mann, keine Frau, kein Kind. Unlike ein it has a plural, keine: keine Bücher. It also denies a noun that has no article: ich suche keine Arbeit.",
+    "Nicht denies everything else: a verb, a place, or a noun with der, die or das. After a noun with der, die or das it comes last: ich kenne die Lehrerin nicht."
+   ],
+   "focus": "o",
+   "examples": [
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "suche"
+     ],
+     "o": [
+      "kein",
+      "Zimmer"
+     ],
+     "end": ".",
+     "en": "I am not looking for a room."
+    },
+    {
+     "s": [
+      "Emma"
+     ],
+     "v": [
+      "braucht"
+     ],
+     "o": [
+      "keine",
+      "Wohnung"
+     ],
+     "end": ".",
+     "en": "Emma doesn't need a flat."
+    },
+    {
+     "s": [
+      "Kein",
+      "Zug"
+     ],
+     "v": [
+      "kommt"
+     ],
+     "m": [
+      "heute"
+     ],
+     "end": ".",
+     "en": "No train is coming today."
+    },
+    {
+     "s": [
+      "Wir"
+     ],
+     "v": [
+      "kaufen"
+     ],
+     "o": [
+      "keine",
+      "Bücher"
+     ],
+     "end": ".",
+     "en": "We are not buying books."
+    },
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "verstehe"
+     ],
+     "o": [
+      "kein",
+      "Englisch"
+     ],
+     "end": ".",
+     "en": "I don't understand English."
+    },
+    {
+     "s": [
+      "Jonas"
+     ],
+     "v": [
+      "sucht"
+     ],
+     "o": [
+      "keine",
+      "Arbeit"
+     ],
+     "end": ".",
+     "en": "Jonas isn't looking for work."
+    },
+    {
+     "s": [
+      "Ich"
+     ],
+     "v": [
+      "kenne"
+     ],
+     "m": [
+      "die",
+      "Lehrerin"
+     ],
+     "n": [
+      "nicht"
+     ],
+     "end": ".",
+     "en": "I don't know the teacher."
+    },
+    {
+     "s": [
+      "Der",
+      "Mann"
+     ],
+     "v": [
+      "wohnt"
+     ],
+     "n": [
+      "nicht"
+     ],
+     "o": [
+      "hier"
+     ],
+     "end": ".",
+     "en": "The man doesn't live here."
+    }
+   ],
+   "table": {
+    "title": "A, and not a",
+    "head": [
+     "",
+     "a",
+     "not a"
+    ],
+    "rows": [
+     [
+      "masculine",
+      "ein Mann",
+      "kein Mann"
+     ],
+     [
+      "feminine",
+      "eine Frau",
+      "keine Frau"
+     ],
+     [
+      "neuter",
+      "ein Kind",
+      "kein Kind"
+     ],
+     [
+      "more than one",
+      "Kinder",
+      "keine Kinder"
+     ]
+    ],
+    "note": "Kein Problem, no problem, is said as often in German as in English."
+   },
+   "notice": "Ask which word is being denied. A noun with ein or with no article takes kein: kein Zimmer, kein Englisch. Anything else takes nicht. In the dialogue Emma says eine Wohnung brauche ich nicht: with the flat moved to first place for contrast, nicht denies the needing.",
+   "breaks": [
+    {
+     "mark": "?",
+     "text": "Ich suche nicht ein Zimmer.",
+     "why": "Possible only as a contrast: not one room, but two. The plain not a is kein: ich suche kein Zimmer."
+    },
+    {
+     "mark": "*",
+     "text": "Ich kenne keine die Lehrerin.",
+     "why": "Kein takes the place of ein, never of der, die or das. With die it is nicht: ich kenne die Lehrerin nicht."
+    },
+    {
+     "mark": "*",
+     "text": "Emma braucht kein Wohnung.",
+     "why": "Wohnung is feminine, so kein takes -e like eine: keine Wohnung."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I am not looking for a room. No train is coming.",
+     "Not a, or no."
+    ],
+    [
+     "German",
+     "Ich suche kein Zimmer. Kein Zug kommt.",
+     "One word, kein, with the endings of ein."
+    ],
+    [
+     "Spanish",
+     "No busco una habitación.",
+     "No before the verb. The article is left alone."
+    ],
+    [
+     "Mandarin",
+     "我不找房间。",
+     "不 before the verb. There is no article to change."
+    ]
+   ]
+  }
+ ],
+ "spelling": {
+  "title": "The two dots make plurals, and z is ts",
+  "idea": [
+   "The two dots change a vowel's sound, and many nouns use them to make their plural: Mann, Männer and Buch, Bücher. They are part of the spelling, never decoration.",
+   "German spelling is regular once you know what each letter stands for. Lesson 1 gave w, v, ei, ie, sch and ch. This lesson adds z, au, ä and the weak ending -er."
+  ],
+  "rules": [
+   {
+    "name": "Z",
+    "text": "Always ts, as in cats, also at the start of a word.",
+    "words": [
+     "Zimmer",
+     "Zeitung",
+     "Zug",
+     "zwei"
+    ]
+   },
+   {
+    "name": "Au",
+    "text": "The ow of now.",
+    "words": [
+     "Frau",
+     "brauchen",
+     "kaufen",
+     "aus"
+    ]
+   },
+   {
+    "name": "Ä and ü in plurals",
+    "text": "Ä is close to the e of bed. Ü is ee said with rounded lips. Both often mark a plural.",
+    "words": [
+     "Männer",
+     "Städte",
+     "Bücher",
+     "Züge"
+    ]
+   },
+   {
+    "name": "Ch after the two dots",
+    "text": "In Buch the ch is rough, at the back of the mouth. In Bücher the vowel has moved forward, and the ch turns into the soft hiss of ich.",
+    "words": [
+     "Buch",
+     "Bücher"
+    ]
+   },
+   {
+    "name": "The ending -er",
+    "text": "Weak and short, close to the a of sofa. The r is not rolled.",
+    "words": [
+     "Zimmer",
+     "Lehrer",
+     "Kinder",
+     "oder"
+    ]
+   },
+   {
+    "name": "D at the end",
+    "text": "A final d is said as t.",
+    "words": [
+     "Kind",
+     "Stadt",
+     "und"
+    ]
+   }
+  ],
+  "drillTitle": "Find the strong syllable",
+  "drillAbout": "Play the word, then tap the part that is said strongest.",
+  "drillMiss": "Another part is stronger. Play it again and listen.",
+  "drill": [
+   {
+    "syl": [
+     "Zei",
+     "tung"
+    ],
+    "strong": 0,
+    "word": "Zeitung",
+    "why": "The first syllable, as in most German words. The ending -ung is never strong."
+   },
+   {
+    "syl": [
+     "Woh",
+     "nung"
+    ],
+    "strong": 0,
+    "word": "Wohnung",
+    "why": "The first syllable. The h only makes the o long."
+   },
+   {
+    "syl": [
+     "Leh",
+     "re",
+     "rin"
+    ],
+    "strong": 0,
+    "word": "Lehrerin",
+    "why": "The first syllable. Adding -in does not move the stress."
+   },
+   {
+    "syl": [
+     "Pro",
+     "blem"
+    ],
+    "strong": 1,
+    "word": "Problem",
+    "why": "A borrowed word, strong on its last syllable."
+   },
+   {
+    "syl": [
+     "Zim",
+     "mer"
+    ],
+    "strong": 0,
+    "word": "Zimmer",
+    "why": "The first syllable. The -er is weak."
+   },
+   {
+    "syl": [
+     "brau",
+     "chen"
+    ],
+    "strong": 0,
+    "word": "brauchen",
+    "why": "The stem carries the stress, and the ending -en is weak."
+   },
+   {
+    "syl": [
+     "Bü",
+     "cher"
+    ],
+    "strong": 0,
+    "word": "Bücher",
+    "why": "The first syllable, with the ü."
+   },
+   {
+    "syl": [
+     "Ber",
+     "lin"
+    ],
+    "strong": 1,
+    "word": "Berlin",
+    "why": "Unusual for a German name: strong on the last syllable."
+   }
+  ]
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the German you write. In speech the small words shrink: eine loses its first syllable, and the -e of the ich form falls away.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from region to region. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "’ne Wohnung",
+    "plain": "eine Wohnung",
+    "en": "a flat",
+    "where": "spoken",
+    "say": "ne Wohnung",
+    "note": "In everyday speech eine shrinks to ’ne and ein to ’n. The gender is still heard: ’ne Wohnung, ’n Zimmer."
+   },
+   {
+    "said": "Ich such’ ein Zimmer.",
+    "plain": "Ich suche ein Zimmer.",
+    "en": "I'm looking for a room.",
+    "where": "spoken",
+    "say": "Ich such ein Zimmer.",
+    "note": "The -e of the ich form is often dropped in speech. In writing an apostrophe can mark it."
+   },
+   {
+    "said": "Keine Ahnung.",
+    "en": "No idea.",
+    "where": "spoken",
+    "note": "Word for word: no notion. Ahnung is feminine, so keine. The usual way to say I don't know."
+   },
+   {
+    "said": "Kein Ding.",
+    "plain": "Kein Problem.",
+    "en": "No big deal.",
+    "where": "slang",
+    "note": "Word for word: no thing. Said when someone thanks you or says sorry."
+   },
+   {
+    "said": "die WG",
+    "plain": "die Wohngemeinschaft",
+    "en": "the shared flat",
+    "where": "spoken",
+    "say": "die Wehgeh",
+    "note": "Two letters for a long word, said vay-gay. It is where most students live, so a room in one is ein WG-Zimmer."
+   },
+   {
+    "said": "die Bude",
+    "plain": "das Zimmer",
+    "en": "my place, my digs",
+    "where": "slang",
+    "note": "A student's room or small flat, said fondly. Feminine."
+   },
+   {
+    "said": "Danke dir!",
+    "plain": "Danke!",
+    "en": "Thanks!",
+    "where": "spoken",
+    "note": "Thanks to you, between friends. Warmer than danke alone."
+   },
+   {
+    "said": "ka",
+    "plain": "Keine Ahnung.",
+    "en": "idk",
+    "where": "texting",
+    "say": "Keine Ahnung.",
+    "note": "The first letters of keine Ahnung."
+   },
+   {
+    "said": "kp",
+    "plain": "Kein Problem.",
+    "en": "np",
+    "where": "texting",
+    "say": "Kein Problem.",
+    "note": "The first letters of kein Problem. Some people use it for kein Plan, no clue, so the context decides."
+   }
+  ]
+ },
+ "practiceRef": {
+  "title": "The small word before the noun",
+  "rows": [
+   {
+    "s": [
+     "Das",
+     "Kind"
+    ],
+    "v": [
+     "wohnt"
+    ],
+    "o": [
+     "hier"
+    ],
+    "end": ".",
+    "en": "The child lives here."
+   },
+   {
+    "s": [
+     "Ich"
+    ],
+    "v": [
+     "suche"
+    ],
+    "o": [
+     "eine",
+     "Wohnung"
+    ],
+    "end": ".",
+    "en": "I am looking for a flat."
+   },
+   {
+    "s": [
+     "Wir"
+    ],
+    "v": [
+     "kaufen"
+    ],
+    "o": [
+     "keine",
+     "Bücher"
+    ],
+    "end": ".",
+    "en": "We are not buying books."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "Emma doesn't need a flat.",
+   "tiles": [
+    "keine",
+    "braucht",
+    "Wohnung",
+    "Emma"
+   ],
+   "answers": [
+    "Emma braucht keine Wohnung"
+   ],
+   "rules": [
+    {
+     "before": [
+      "Emma",
+      "braucht"
+     ],
+     "say": "One piece, then the verb."
+    },
+    {
+     "before": [
+      "braucht",
+      "keine"
+     ],
+     "say": "The verb is second, and what is needed follows."
+    },
+    {
+     "before": [
+      "keine",
+      "Wohnung"
+     ],
+     "say": "Keine stands right before its noun."
+    }
+   ],
+   "done": "The subject, the verb in second place, then keine and its noun. No nicht is needed."
+  },
+  {
+   "type": "choose",
+   "kind": "Pick the article",
+   "ask": "The child is learning German.",
+   "before": [],
+   "after": [
+    "Kind",
+    "lernt",
+    "Deutsch"
+   ],
+   "end": ".",
+   "options": [
+    "Der",
+    "Die",
+    "Das"
+   ],
+   "answer": "Das",
+   "why": {
+    "Der": "Kind is not masculine.",
+    "Die": "Die would need more than one: die Kinder lernen.",
+    "Das": "Kind is neuter: das Kind."
+   }
+  },
+  {
+   "type": "write",
+   "kind": "Transform",
+   "ask": "Make it more than one.",
+   "given": {
+    "s": [
+     "Das",
+     "Kind"
+    ],
+    "v": [
+     "lernt"
+    ],
+    "o": [
+     "Deutsch"
+    ],
+    "end": ".",
+    "en": "The child is learning German.",
+    "hl": "s"
+   },
+   "accept": [
+    "Die Kinder lernen Deutsch"
+   ],
+   "done": "Die Kinder lernen Deutsch. Das becomes die, Kind adds -er, and the verb takes -en."
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "Ich suche kein Zimmer.",
+     "ok": true,
+     "why": "Zimmer is neuter, so kein with no ending."
+    },
+    {
+     "text": "Eine Kind wohnt hier.",
+     "ok": false,
+     "why": "Kind is neuter: ein Kind."
+    },
+    {
+     "text": "Die Lehrer wohnen hier.",
+     "ok": true,
+     "why": "Lehrer does not change in the plural. Die and -en show it."
+    },
+    {
+     "text": "Ich kenne keine die Stadt.",
+     "ok": false,
+     "why": "With die it is nicht: ich kenne die Stadt nicht."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "We are not buying a book.",
+   "accept": [
+    "Wir kaufen kein Buch"
+   ],
+   "done": "Wir kaufen kein Buch. Not a is kein, and Buch is neuter."
+  }
+ ],
+ "test": {
+  "title": "Lesson 2 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 3 opens when all eight are. Everything is typed. Capital letters are not marked, and the two dots count only in the spelling part.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "Lena",
+     "Hallo, Emma! Suchst du eine Wohnung?"
+    ],
+    [
+     "Emma",
+     "Nein, ich suche keine Wohnung. Ich brauche ein Buch."
+    ],
+    [
+     "Lena",
+     "Ein Buch? Was lernst du?"
+    ],
+    [
+     "Emma",
+     "Ich lerne Deutsch. Aber ich verstehe die Zeitung nicht."
+    ],
+    [
+     "Lena",
+     "Kein Problem. Ich kenne eine Lehrerin. Die Lehrerin kommt aus Berlin."
+    ]
+   ],
+   "b": [
+    [
+     "Jonas",
+     "Hallo, Frau Kaya. Was suchen Sie?"
+    ],
+    [
+     "Frau Kaya",
+     "Ich suche zwei Zimmer. Die Kinder kommen heute."
+    ],
+    [
+     "Jonas",
+     "Kommen viele Kinder?"
+    ],
+    [
+     "Frau Kaya",
+     "Nein, zwei. Ein Kind wohnt in München, und ein Kind wohnt in London."
+    ],
+    [
+     "Jonas",
+     "Und der Mann?"
+    ],
+    [
+     "Frau Kaya",
+     "Der Mann kommt nicht. Er arbeitet heute."
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "The noun and its article",
+    "how": "What the small word in front of a noun tells you",
+    "ask": 5,
+    "items": [
+     {
+      "id": "genders",
+      "type": "choose",
+      "ask": "How many genders does a German noun choose from?",
+      "options": [
+       "Three",
+       "Two",
+       "One",
+       "Four"
+      ],
+      "answer": "Three",
+      "why": "Masculine, feminine and neuter: der, die, das."
+     },
+     {
+      "id": "das",
+      "type": "choose",
+      "ask": "Das Kind. What is das telling you?",
+      "options": [
+       "Kind is masculine",
+       "Kind is neuter",
+       "Kind is feminine",
+       "There is more than one"
+      ],
+      "answer": "Kind is neuter",
+      "why": "Das goes before a neuter noun."
+     },
+     {
+      "id": "capital",
+      "type": "choose",
+      "ask": "How can you spot a noun in a German sentence?",
+      "options": [
+       "It comes first",
+       "It comes last",
+       "It ends in -en",
+       "It starts with a capital letter"
+      ],
+      "answer": "It starts with a capital letter",
+      "why": "Every noun takes a capital."
+     },
+     {
+      "id": "learn",
+      "type": "choose",
+      "ask": "What is the best way to learn a new noun?",
+      "options": [
+       "With ein, to be safe",
+       "Alone: Stadt",
+       "With its article: die Stadt",
+       "In the plural only"
+      ],
+      "answer": "With its article: die Stadt",
+      "why": "The article is where the gender shows."
+     },
+     {
+      "id": "plural",
+      "type": "choose",
+      "ask": "Die Kinder. Which two things can die mean before a noun?",
+      "options": [
+       "One feminine noun, or more than one of any gender",
+       "Only a feminine noun",
+       "Only more than one",
+       "A neuter noun"
+      ],
+      "answer": "One feminine noun, or more than one of any gender",
+      "why": "Die Frau, and die Kinder."
+     },
+     {
+      "id": "ein",
+      "type": "choose",
+      "ask": "Ein Mann, ein Kind. What does ein not tell you?",
+      "options": [
+       "That the noun is new",
+       "That there is only one",
+       "Whether the noun is masculine or neuter",
+       "Anything at all"
+      ],
+      "answer": "Whether the noun is masculine or neuter",
+      "why": "Ein serves both. Der and das tell them apart."
+     },
+     {
+      "id": "verb",
+      "type": "choose",
+      "ask": "Die Kinder ___ hier. Which form of wohnen fits?",
+      "options": [
+       "wohnt",
+       "wohnen",
+       "wohne",
+       "wohnst"
+      ],
+      "answer": "wohnen",
+      "why": "More than one takes -en."
+     },
+     {
+      "id": "woman",
+      "type": "type",
+      "ask": "Change the noun to Frau.",
+      "show": "Der Mann wohnt hier.",
+      "answers": [
+       "Die Frau wohnt hier"
+      ],
+      "why": "Frau is feminine: die."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words",
+    "ask": 5,
+    "items": [
+     {
+      "id": "a-needs",
+      "type": "choose",
+      "ask": "What does Emma need?",
+      "text": "a",
+      "options": [
+       "A book",
+       "A flat",
+       "A room",
+       "A newspaper"
+      ],
+      "answer": "A book",
+      "why": "Ich brauche ein Buch."
+     },
+     {
+      "id": "a-flat",
+      "type": "choose",
+      "ask": "Is Emma looking for a flat?",
+      "text": "a",
+      "options": [
+       "She doesn't say",
+       "Yes",
+       "No",
+       "She has one"
+      ],
+      "answer": "No",
+      "why": "Nein, ich suche keine Wohnung."
+     },
+     {
+      "id": "a-knows",
+      "type": "choose",
+      "ask": "Whom does Lena know?",
+      "text": "a",
+      "options": [
+       "Emma's teacher",
+       "A man from London",
+       "A teacher from Berlin",
+       "Nobody"
+      ],
+      "answer": "A teacher from Berlin",
+      "why": "Ich kenne eine Lehrerin. Die Lehrerin kommt aus Berlin."
+     },
+     {
+      "id": "a-yes",
+      "type": "type",
+      "ask": "Lena asks about a flat. Answer for someone who is looking for one: Yes, I am looking for a flat.",
+      "text": "a",
+      "answers": [
+       "[Ja,] ich suche eine Wohnung"
+      ],
+      "why": "Without the denial, eine comes back."
+     },
+     {
+      "id": "b-looks",
+      "type": "choose",
+      "ask": "What is Frau Kaya looking for?",
+      "text": "b",
+      "options": [
+       "A child",
+       "A flat",
+       "Two rooms",
+       "Work"
+      ],
+      "answer": "Two rooms",
+      "why": "Ich suche zwei Zimmer."
+     },
+     {
+      "id": "b-who",
+      "type": "choose",
+      "ask": "Who is coming today?",
+      "text": "b",
+      "options": [
+       "Nobody",
+       "The man",
+       "Jonas",
+       "The children"
+      ],
+      "answer": "The children",
+      "why": "Die Kinder kommen heute."
+     },
+     {
+      "id": "b-man",
+      "type": "choose",
+      "ask": "Why is the man not coming?",
+      "text": "b",
+      "options": [
+       "He is working today",
+       "He lives in London",
+       "He doesn't know the city",
+       "She doesn't say"
+      ],
+      "answer": "He is working today",
+      "why": "Der Mann kommt nicht. Er arbeitet heute."
+     },
+     {
+      "id": "b-not",
+      "type": "type",
+      "ask": "Say the opposite of what Frau Kaya says about the children: The children are not coming today.",
+      "text": "b",
+      "answers": [
+       "Die Kinder kommen heute nicht"
+      ],
+      "why": "With die, the denial is nicht, and it comes last."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "The words from their meaning, and nouns with their article",
+    "words": [
+     "kaufen",
+     "brauchen",
+     "kennen",
+     "viele",
+     "zwei",
+     "drei",
+     "oder",
+     "danke",
+     "bitte",
+     "kein",
+     "suchen",
+     "verstehen",
+     "heute",
+     "auch"
+    ],
+    "items": [
+     {
+      "id": "mann",
+      "type": "type",
+      "ask": "The man.",
+      "answers": [
+       "der Mann"
+      ],
+      "why": "Mann is masculine."
+     },
+     {
+      "id": "stadt",
+      "type": "type",
+      "ask": "The city.",
+      "answers": [
+       "die Stadt"
+      ],
+      "why": "Stadt is feminine."
+     },
+     {
+      "id": "buch",
+      "type": "type",
+      "ask": "The book.",
+      "answers": [
+       "das Buch"
+      ],
+      "why": "Buch is neuter."
+     },
+     {
+      "id": "zimmer",
+      "type": "type",
+      "ask": "A room, with the word for a.",
+      "answers": [
+       "ein Zimmer"
+      ],
+      "why": "Zimmer is neuter: ein."
+     },
+     {
+      "id": "wohnung",
+      "type": "type",
+      "ask": "A flat, with the word for a.",
+      "answers": [
+       "eine Wohnung"
+      ],
+      "why": "Nouns in -ung are feminine: eine."
+     },
+     {
+      "id": "zug",
+      "type": "type",
+      "ask": "The train.",
+      "answers": [
+       "der Zug"
+      ],
+      "why": "Zug is masculine."
+     },
+     {
+      "id": "lehrerin",
+      "type": "type",
+      "ask": "A teacher who is a woman, with the word for a.",
+      "answers": [
+       "eine Lehrerin"
+      ],
+      "why": "Nouns in -in are feminine."
+     },
+     {
+      "id": "kennen",
+      "type": "choose",
+      "ask": "Kennen goes with which of these?",
+      "options": [
+       "A fact",
+       "A person or a place: die Stadt",
+       "A language only",
+       "Nothing after it"
+      ],
+      "answer": "A person or a place: die Stadt",
+      "why": "Kennen is knowing something because you have met it."
+     },
+     {
+      "id": "bitte",
+      "type": "choose",
+      "ask": "Someone says danke. What do you answer?",
+      "options": [
+       "Oder",
+       "Hallo",
+       "Nein",
+       "Bitte"
+      ],
+      "answer": "Bitte",
+      "why": "Bitte is please, and also you're welcome."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: der, die, das",
+    "how": "Three genders, and the word for the",
+    "ask": 5,
+    "items": [
+     {
+      "id": "man",
+      "type": "type",
+      "ask": "The man lives here.",
+      "answers": [
+       "Der Mann wohnt hier"
+      ],
+      "why": "Mann is masculine: der."
+     },
+     {
+      "id": "woman",
+      "type": "type",
+      "ask": "The woman comes from London.",
+      "answers": [
+       "Die Frau kommt aus London"
+      ],
+      "why": "Frau is feminine: die."
+     },
+     {
+      "id": "child",
+      "type": "type",
+      "ask": "The child is learning English.",
+      "answers": [
+       "Das Kind lernt Englisch"
+      ],
+      "why": "Kind is neuter: das."
+     },
+     {
+      "id": "book",
+      "type": "type",
+      "ask": "I am looking for the book.",
+      "answers": [
+       "Ich suche das Buch"
+      ],
+      "why": "Buch is neuter: das."
+     },
+     {
+      "id": "city",
+      "type": "type",
+      "ask": "Emma knows the city.",
+      "answers": [
+       "Emma kennt die Stadt"
+      ],
+      "why": "Stadt is feminine: die."
+     },
+     {
+      "id": "paper",
+      "type": "type",
+      "ask": "Do you understand the newspaper? (to a friend)",
+      "answers": [
+       "Verstehst du die Zeitung?"
+      ],
+      "why": "The verb first, and Zeitung is feminine."
+     },
+     {
+      "id": "train",
+      "type": "type",
+      "ask": "The train comes from Munich.",
+      "answers": [
+       "Der Zug kommt aus München"
+      ],
+      "why": "Zug is masculine: der."
+     },
+     {
+      "id": "ung",
+      "type": "choose",
+      "ask": "A new noun ends in -ung. What is its gender?",
+      "options": [
+       "Masculine",
+       "Feminine",
+       "Neuter",
+       "No way to tell"
+      ],
+      "answer": "Feminine",
+      "why": "Die Wohnung, die Zeitung."
+     },
+     {
+      "id": "zimmer",
+      "type": "choose",
+      "ask": "Das Zimmer ends in -er. Why is it not masculine?",
+      "options": [
+       "The -er hint is for people who do something",
+       "It is plural",
+       "It is a slip",
+       "Rooms are feminine"
+      ],
+      "answer": "The -er hint is for people who do something",
+      "why": "Der Lehrer is a person. Das Zimmer is a thing."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: ein and eine",
+    "how": "A, in two forms",
+    "ask": 5,
+    "items": [
+     {
+      "id": "room",
+      "type": "type",
+      "ask": "I am looking for a room.",
+      "answers": [
+       "Ich suche ein Zimmer"
+      ],
+      "why": "Zimmer is neuter: ein."
+     },
+     {
+      "id": "flat",
+      "type": "type",
+      "ask": "Emma needs a flat.",
+      "answers": [
+       "Emma braucht eine Wohnung"
+      ],
+      "why": "Wohnung is feminine: eine."
+     },
+     {
+      "id": "man",
+      "type": "type",
+      "ask": "A man is looking for work.",
+      "answers": [
+       "Ein Mann sucht Arbeit"
+      ],
+      "why": "Mann is masculine: ein."
+     },
+     {
+      "id": "woman",
+      "type": "type",
+      "ask": "A woman lives here.",
+      "answers": [
+       "Eine Frau wohnt hier",
+       "Hier wohnt eine Frau"
+      ],
+      "why": "Frau is feminine: eine."
+     },
+     {
+      "id": "book",
+      "type": "type",
+      "ask": "Are you buying a book? (to a friend)",
+      "answers": [
+       "Kaufst du ein Buch?"
+      ],
+      "why": "The verb first, and Buch is neuter."
+     },
+     {
+      "id": "teacher",
+      "type": "type",
+      "ask": "We know a teacher. (the teacher is a woman)",
+      "answers": [
+       "Wir kennen eine Lehrerin"
+      ],
+      "why": "Lehrerin is feminine: eine."
+     },
+     {
+      "id": "child",
+      "type": "type",
+      "ask": "A child lives here. (start with hier)",
+      "answers": [
+       "Hier wohnt ein Kind"
+      ],
+      "why": "Hier, the verb, then the subject."
+     },
+     {
+      "id": "then",
+      "type": "choose",
+      "ask": "Ich kenne eine Lehrerin. ___ Lehrerin kommt aus Berlin. What fills the gap?",
+      "options": [
+       "Die",
+       "Eine",
+       "Der",
+       "Das"
+      ],
+      "answer": "Die",
+      "why": "Once she has been mentioned, she is die Lehrerin."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: more than one",
+    "how": "Die, the noun's own plural, and -en on the verb",
+    "ask": 5,
+    "items": [
+     {
+      "id": "children",
+      "type": "type",
+      "ask": "The children are learning German.",
+      "answers": [
+       "Die Kinder lernen Deutsch"
+      ],
+      "why": "Die for the plural, and -en on the verb."
+     },
+     {
+      "id": "women",
+      "type": "type",
+      "ask": "The women come from London.",
+      "answers": [
+       "Die Frauen kommen aus London"
+      ],
+      "why": "Frau adds -en."
+     },
+     {
+      "id": "books",
+      "type": "type",
+      "ask": "I am looking for the books.",
+      "answers": [
+       "Ich suche die Bücher"
+      ],
+      "why": "Das Buch, die Bücher."
+     },
+     {
+      "id": "two",
+      "type": "type",
+      "ask": "Emma is buying two books.",
+      "answers": [
+       "Emma kauft zwei Bücher"
+      ],
+      "why": "After zwei the noun is plural."
+     },
+     {
+      "id": "rooms",
+      "type": "type",
+      "ask": "We need three rooms.",
+      "answers": [
+       "Wir brauchen drei Zimmer"
+      ],
+      "why": "Zimmer does not change in the plural."
+     },
+     {
+      "id": "cities",
+      "type": "type",
+      "ask": "Do you know the cities? (to a friend)",
+      "answers": [
+       "Kennst du die Städte?"
+      ],
+      "why": "Die Stadt, die Städte."
+     },
+     {
+      "id": "trains",
+      "type": "type",
+      "ask": "The trains come from Berlin.",
+      "answers": [
+       "Die Züge kommen aus Berlin"
+      ],
+      "why": "Der Zug, die Züge."
+     },
+     {
+      "id": "the",
+      "type": "choose",
+      "ask": "What is the for more than one?",
+      "options": [
+       "There is none",
+       "der, die or das as before",
+       "das",
+       "die, for every gender"
+      ],
+      "answer": "die, for every gender",
+      "why": "Die Männer, die Frauen, die Kinder."
+     },
+     {
+      "id": "lehrer",
+      "type": "choose",
+      "ask": "Der Lehrer wohnt hier. Die Lehrer wohnen hier. What shows the plural?",
+      "options": [
+       "The noun's ending",
+       "The article and the verb",
+       "Nothing",
+       "The word order"
+      ],
+      "answer": "The article and the verb",
+      "why": "Lehrer does not change. Die and -en do the work."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: kein and nicht",
+    "how": "Which one denies what",
+    "ask": 5,
+    "items": [
+     {
+      "id": "room",
+      "type": "type",
+      "ask": "I am not looking for a room.",
+      "answers": [
+       "Ich suche kein Zimmer"
+      ],
+      "why": "Not a is kein."
+     },
+     {
+      "id": "flat",
+      "type": "type",
+      "ask": "Emma doesn't need a flat.",
+      "answers": [
+       "Emma braucht keine Wohnung"
+      ],
+      "why": "Wohnung is feminine: keine."
+     },
+     {
+      "id": "books",
+      "type": "type",
+      "ask": "We are not buying books.",
+      "answers": [
+       "Wir kaufen keine Bücher"
+      ],
+      "why": "Kein has a plural: keine."
+     },
+     {
+      "id": "train",
+      "type": "type",
+      "ask": "No train is coming today.",
+      "answers": [
+       "Kein Zug kommt heute",
+       "Heute kommt kein Zug"
+      ],
+      "why": "Zug is masculine: kein."
+     },
+     {
+      "id": "work",
+      "type": "type",
+      "ask": "Jonas isn't looking for work.",
+      "answers": [
+       "Jonas sucht keine Arbeit"
+      ],
+      "why": "A noun with no article is denied by kein, and Arbeit is feminine."
+     },
+     {
+      "id": "teacher",
+      "type": "type",
+      "ask": "I don't know the teacher. (the teacher is a woman)",
+      "answers": [
+       "Ich kenne die Lehrerin nicht"
+      ],
+      "why": "With die it is nicht, and it comes last."
+     },
+     {
+      "id": "here",
+      "type": "type",
+      "ask": "The man doesn't live here.",
+      "answers": [
+       "Der Mann wohnt nicht hier"
+      ],
+      "why": "Nicht denies hier and stands before it."
+     },
+     {
+      "id": "which",
+      "type": "choose",
+      "ask": "Which word denies a noun that has ein?",
+      "options": [
+       "Either one",
+       "nicht",
+       "nein",
+       "kein"
+      ],
+      "answer": "kein",
+      "why": "Ein Zimmer, kein Zimmer."
+     },
+     {
+      "id": "the",
+      "type": "choose",
+      "ask": "Ich verstehe das Buch ___. What fills the gap?",
+      "options": [
+       "keine",
+       "kein",
+       "nicht",
+       "nein"
+      ],
+      "answer": "nicht",
+      "why": "A noun with das is denied by nicht."
+     }
+    ]
+   },
+   {
+    "key": "spelling",
+    "part": "spelling",
+    "name": "Spelling",
+    "how": "One word at a time, the two dots count",
+    "ask": 6,
+    "items": [
+     {
+      "id": "manner",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "Manner",
+      "answers": [
+       "Männer"
+      ],
+      "why": "Der Mann, die Männer."
+     },
+     {
+      "id": "bucher",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "Bucher",
+      "answers": [
+       "Bücher"
+      ],
+      "why": "Das Buch, die Bücher."
+     },
+     {
+      "id": "stadte",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "Stadte",
+      "answers": [
+       "Städte"
+      ],
+      "why": "Die Stadt, die Städte."
+     },
+     {
+      "id": "zuge",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "Zuge",
+      "answers": [
+       "Züge"
+      ],
+      "why": "Der Zug, die Züge."
+     },
+     {
+      "id": "frauen",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "Frauen",
+      "answers": [
+       "Frauen"
+      ],
+      "why": "No dots. Au stays as it is."
+     },
+     {
+      "id": "kinder",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "Kinder",
+      "answers": [
+       "Kinder"
+      ],
+      "why": "No dots. An i never takes them."
+     },
+     {
+      "id": "wohnungen",
+      "type": "type",
+      "ask": "Add the two dots if this word needs them.",
+      "exact": true,
+      "show": "Wohnungen",
+      "answers": [
+       "Wohnungen"
+      ],
+      "why": "No dots."
+     },
+     {
+      "id": "pl-buch",
+      "type": "type",
+      "ask": "Write the plural: Buch.",
+      "exact": true,
+      "answers": [
+       "Bücher"
+      ],
+      "why": "It adds -er and the two dots."
+     },
+     {
+      "id": "pl-kind",
+      "type": "type",
+      "ask": "Write the plural: Kind.",
+      "exact": true,
+      "answers": [
+       "Kinder"
+      ],
+      "why": "It adds -er."
+     },
+     {
+      "id": "pl-frau",
+      "type": "type",
+      "ask": "Write the plural: Frau.",
+      "exact": true,
+      "answers": [
+       "Frauen"
+      ],
+      "why": "It adds -en."
+     }
+    ]
+   }
+  ]
+ }
+}
