@@ -1,0 +1,633 @@
+{
+ "absent": [
+  "j’",
+  "n’"
+ ],
+ "format": 1,
+ "language": "fr",
+ "sources": [
+  {
+   "id": "wiktionary",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "title": "English Wiktionary, through the kaikki.org extract",
+   "url": "https://kaikki.org/dictionary/French/"
+  }
+ ],
+ "subjects": {
+  "elle": [
+   "3SG"
+  ],
+  "elles": [
+   "3PL"
+  ],
+  "il": [
+   "3SG"
+  ],
+  "ils": [
+   "3PL"
+  ],
+  "je": [
+   "1SG"
+  ],
+  "j’": [
+   "1SG"
+  ],
+  "nous": [
+   "1PL"
+  ],
+  "on": [
+   "3SG"
+  ],
+  "qui": [
+   "3SG"
+  ],
+  "tu": [
+   "2SG"
+  ],
+  "vous": [
+   "2PL"
+  ]
+ },
+ "words": {
+  "Camille": {
+   "name": {
+    "glosses": [
+     "a unisex given name from Latin"
+    ]
+   }
+  },
+  "Hugo": {
+   "name": {
+    "glosses": [
+     "a male given name, a Latinized form of Hugues",
+     "a surname"
+    ]
+   }
+  },
+  "Lyon": {
+   "name": {
+    "glosses": [
+     "Lyon, Lyons (the capital city of Auvergne-Rhône-Alpes, France)"
+    ]
+   }
+  },
+  "Paris": {
+   "name": {
+    "glosses": [
+     "Paris (the capital and largest city of France)",
+     "Paris (a department of Île-de-France, France)",
+     "a common surname"
+    ]
+   }
+  },
+  "aimer": {
+   "verb": {
+    "glosses": [
+     "to love (usually of a person, otherwise the meaning is closer to English like)",
+     "to like (often with bien)"
+    ],
+    "present": {
+     "1PL": [
+      "aimons"
+     ],
+     "1SG": [
+      "aime"
+     ],
+     "2PL": [
+      "aimez"
+     ],
+     "2SG": [
+      "aimes"
+     ],
+     "3PL": [
+      "aiment"
+     ],
+     "3SG": [
+      "aime"
+     ]
+    }
+   }
+  },
+  "anglais": {
+   "adj": {
+    "glosses": [
+     "English",
+     "Anglo-American or Anglophone"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "English (language)"
+    ]
+   }
+  },
+  "aussi": {
+   "adv": {
+    "glosses": [
+     "too, also, as well",
+     "as (used for equal comparisons)"
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "therefore"
+    ]
+   }
+  },
+  "beaucoup": {
+   "adv": {
+    "glosses": [
+     "much, very much, a lot",
+     "very"
+    ]
+   }
+  },
+  "bonsoir": {
+   "intj": {
+    "glosses": [
+     "good evening"
+    ]
+   }
+  },
+  "chercher": {
+   "verb": {
+    "glosses": [
+     "to look for, to seek",
+     "to look (to do something)",
+     "to mess with someone, ask for trouble",
+     "to pick up, to go and get"
+    ],
+    "present": {
+     "1PL": [
+      "cherchons"
+     ],
+     "1SG": [
+      "cherche"
+     ],
+     "2PL": [
+      "cherchez"
+     ],
+     "2SG": [
+      "cherches"
+     ],
+     "3PL": [
+      "cherchent"
+     ],
+     "3SG": [
+      "cherche"
+     ]
+    }
+   }
+  },
+  "elle": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "The name of the Latin script letter L/l."
+    ],
+    "plural": [
+     "elles"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "she",
+     "it (feminine gender third-person singular subject pronoun)"
+    ]
+   }
+  },
+  "elles": {
+   "noun": {
+    "gender": [
+     "feminine"
+    ],
+    "glosses": []
+   },
+   "pron": {
+    "glosses": [
+     "they (female)"
+    ]
+   }
+  },
+  "est-ce que": {
+   "particle": {
+    "glosses": [
+     "Used to introduce a yes-or-no question.",
+     "Used after a preposed interrogative to introduce the remainder of the question."
+    ]
+   }
+  },
+  "et": {
+   "conj": {
+    "glosses": [
+     "and"
+    ]
+   }
+  },
+  "français": {
+   "adj": {
+    "glosses": [
+     "French",
+     "Franco-American or Francophone"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "French (language)"
+    ]
+   }
+  },
+  "habiter": {
+   "verb": {
+    "glosses": [
+     "to live in, to occupy (to have as a home.)",
+     "to live (in)"
+    ],
+    "present": {
+     "1PL": [
+      "habitons"
+     ],
+     "1SG": [
+      "habite"
+     ],
+     "2PL": [
+      "habitez"
+     ],
+     "2SG": [
+      "habites"
+     ],
+     "3PL": [
+      "habitent"
+     ],
+     "3SG": [
+      "habite"
+     ]
+    }
+   }
+  },
+  "ici": {
+   "adv": {
+    "glosses": [
+     "here"
+    ]
+   }
+  },
+  "il": {
+   "pron": {
+    "glosses": [
+     "he (third-person singular masculine subject pronoun for human subject)",
+     "it (third-person singular subject pronoun for grammatically masculine objects)",
+     "Impersonal subject; it"
+    ]
+   }
+  },
+  "ils": {
+   "pron": {
+    "glosses": [
+     "they (male or mixed group)",
+     "they (female)"
+    ]
+   }
+  },
+  "je": {
+   "pron": {
+    "glosses": [
+     "I"
+    ]
+   }
+  },
+  "mais": {
+   "conj": {
+    "glosses": [
+     "but, although"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "an expression of surprise, disbelief, or frustration roughly equivalent to the English well, or sometimes yeah, compare Spanish pero"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   }
+  },
+  "ne": {
+   "particle": {
+    "glosses": [
+     "not (used alone to negate a verb, now chiefly with only a few particular verbs; see usage notes)",
+     "not, no (used before a verb, with a coordinating negative element usually following; see usage notes)",
+     "used in a subordinate clause before a subjunctive verb (especially when the main verb expresses doubt or fear) to provide extra overtones of doubt or uncertainty (but not negating its verb); the so-called \"pleonastic\" or \"expletive\" ne",
+     "in comparative clauses usually translated with the positive sense of the subsequent negative"
+    ]
+   }
+  },
+  "non": {
+   "adv": {
+    "glosses": [
+     "no"
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "not"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "no!"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "a no, a negative response"
+    ],
+    "plural": [
+     "non",
+     "nons"
+    ]
+   }
+  },
+  "nous": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "the nous, (divine) reason in philosophy"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "the plural personal pronoun in the first person:",
+     "we (as the royal we)"
+    ]
+   }
+  },
+  "on": {
+   "pron": {
+    "glosses": [
+     "one, people, you, someone (an unspecified individual)",
+     "we"
+    ]
+   }
+  },
+  "oui": {
+   "adv": {
+    "glosses": [
+     "yes"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "yes"
+    ]
+   }
+  },
+  "parler": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "parlance",
+     "vernacular, dialect"
+    ],
+    "plural": [
+     "parlers"
+    ]
+   },
+   "verb": {
+    "glosses": [
+     "to speak, talk",
+     "to be able to communicate in a language; to speak",
+     "to cant; (of a coat of arms) to make a pun of its bearer's name"
+    ],
+    "present": {
+     "1PL": [
+      "parlons"
+     ],
+     "1SG": [
+      "parle"
+     ],
+     "2PL": [
+      "parlez"
+     ],
+     "2SG": [
+      "parles"
+     ],
+     "3PL": [
+      "parlent"
+     ],
+     "3SG": [
+      "parle"
+     ]
+    }
+   }
+  },
+  "pas": {
+   "adv": {
+    "glosses": [
+     "The most common adverb of negation in French, typically translating into English as not, don't, doesn't, etc.",
+     "used as an intensifier in underlying rhetorical questions, mostly with voilà"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "step, pace, footstep",
+     "strait, pass",
+     "thread, pitch (of a screw or nut)"
+    ]
+   }
+  },
+  "qui": {
+   "conj": {
+    "glosses": [
+     "if"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "Used to indicate the cry of a bird."
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "who, whom",
+     "who, which, that",
+     "whom (after a preposition)",
+     "he who, who(m)ever"
+    ]
+   }
+  },
+  "toi": {
+   "pron": {
+    "glosses": [
+     "you (informal second-person singular personal pronoun, disjunctive)",
+     "yourself (reflexive object pronoun of imperative verbs)"
+    ]
+   }
+  },
+  "travail": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "work; labor",
+     "job",
+     "workplace"
+    ],
+    "plural": [
+     "travails",
+     "travaux"
+    ]
+   }
+  },
+  "travailler": {
+   "verb": {
+    "glosses": [
+     "to work",
+     "to study",
+     "to struggle"
+    ],
+    "present": {
+     "1PL": [
+      "travaillons"
+     ],
+     "1SG": [
+      "travaille"
+     ],
+     "2PL": [
+      "travaillez"
+     ],
+     "2SG": [
+      "travailles"
+     ],
+     "3PL": [
+      "travaillent"
+     ],
+     "3SG": [
+      "travaille"
+     ]
+    }
+   }
+  },
+  "tu": {
+   "particle": {
+    "glosses": [
+     "question marker"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "you (singular)"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "un": {
+   "article": {
+    "glosses": [
+     "an, a"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "one (the number or figure)"
+    ],
+    "plural": [
+     "un",
+     "uns"
+    ]
+   },
+   "num": {
+    "glosses": [
+     "one"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "one, someone"
+    ]
+   }
+  },
+  "vous": {
+   "pron": {
+    "glosses": [
+     "the plural personal pronoun in the second person",
+     "you, to you (indirect object pronoun)",
+     "plural or singular personal pronoun in the second person"
+    ]
+   }
+  },
+  "à": {
+   "character": {
+    "glosses": [
+     "A with grave accent, a letter used in French mostly to distinguish some homographs and in transliteration."
+    ]
+   },
+   "prep": {
+    "glosses": [
+     "to (destination)",
+     "at, in, on (said of a particular place)",
+     "at (said of a particular time)",
+     "to (until)"
+    ]
+   }
+  },
+  "étudier": {
+   "verb": {
+    "glosses": [
+     "to study"
+    ],
+    "present": {
+     "1PL": [
+      "étudions"
+     ],
+     "1SG": [
+      "étudie"
+     ],
+     "2PL": [
+      "étudiez"
+     ],
+     "2SG": [
+      "étudies"
+     ],
+     "3PL": [
+      "étudient"
+     ],
+     "3SG": [
+      "étudie"
+     ]
+    }
+   }
+  }
+ },
+ "you": [
+  "2SG",
+  "2PL"
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "absent": [],
+ "format": 1,
+ "language": "es",
+ "sources": [
+  {
+   "id": "wiktionary",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "title": "English Wiktionary, through the kaikki.org extract",
+   "url": "https://kaikki.org/dictionary/Spanish/"
+  }
+ ],
+ "subjects": {
+  "ella": [
+   "3SG"
+  ],
+  "ellas": [
+   "3PL"
+  ],
+  "ellos": [
+   "3PL"
+  ],
+  "nosotras": [
+   "1PL"
+  ],
+  "nosotros": [
+   "1PL"
+  ],
+  "quién": [
+   "3SG"
+  ],
+  "tú": [
+   "2SG"
+  ],
+  "usted": [
+   "3SG"
+  ],
+  "ustedes": [
+   "3PL"
+  ],
+  "vosotras": [
+   "2PL"
+  ],
+  "vosotros": [
+   "2PL"
+  ],
+  "yo": [
+   "1SG"
+  ],
+  "él": [
+   "3SG"
+  ]
+ },
+ "words": {
+  "Diego": {
+   "name": {
+    "glosses": [
+     "a male given name"
+    ]
+   }
+  },
+  "Elena": {
+   "name": {
+    "glosses": [
+     "a female given name, equivalent to English Helen"
+    ]
+   }
+  },
+  "aquí": {
+   "adv": {
+    "glosses": [
+     "here (in the speaker's location)"
+    ]
+   }
+  },
+  "buenas tardes": {
+   "intj": {
+    "glosses": [
+     "good afternoon (used as a greeting in the afternoon (the part of the day from noon or lunchtime until sunset, evening, or suppertime or 6pm))",
+     "good evening (used as a greeting in the evening (the time of the day between the approximate time of midwinter dusk and midnight; the period after the end of regular office working hours))"
+    ]
+   }
+  },
+  "buscar": {
+   "verb": {
+    "glosses": [
+     "to seek, search for, look for, try to find, to scour",
+     "to look up (in a search engine, dictionary, etc.)",
+     "to fetch, get, pick up",
+     "to bring on (oneself), to ask for"
+    ],
+    "present": {
+     "1PL": [
+      "buscamos"
+     ],
+     "1SG": [
+      "busco"
+     ],
+     "2PL": [
+      "buscáis"
+     ],
+     "2SG": [
+      "buscas"
+     ],
+     "3PL": [
+      "buscan"
+     ],
+     "3SG": [
+      "busca"
+     ]
+    }
+   }
+  },
+  "comprar": {
+   "verb": {
+    "glosses": [
+     "to buy (to obtain in exchange of money or goods)",
+     "to buy out"
+    ],
+    "present": {
+     "1PL": [
+      "compramos"
+     ],
+     "1SG": [
+      "compro"
+     ],
+     "2PL": [
+      "compráis"
+     ],
+     "2SG": [
+      "compras"
+     ],
+     "3PL": [
+      "compran"
+     ],
+     "3SG": [
+      "compra"
+     ]
+    }
+   }
+  },
+  "ella": {
+   "pron": {
+    "glosses": [
+     "she, her (used subjectively and after prepositions)",
+     "it (used subjectively and after prepositions to refer to feminine nouns)"
+    ]
+   }
+  },
+  "ellas": {
+   "pron": {
+    "glosses": [
+     "they, them (used subjectively and after prepositions; can refer to women and feminine nouns)"
+    ]
+   }
+  },
+  "ellos": {
+   "pron": {
+    "glosses": []
+   }
+  },
+  "entonces": {
+   "adv": {
+    "glosses": [
+     "then, next, thereupon, at that time, at that point",
+     "then, therefore, so, thus; in that case"
+    ]
+   }
+  },
+  "escribir": {
+   "verb": {
+    "glosses": [
+     "to write (to form letters, words or symbols on a surface in order to communicate)",
+     "to write (to) someone (a letter, etc.)",
+     "to write someone something",
+     "to write (to be the author of (a book, article, poem, etc.))"
+    ],
+    "present": {
+     "1PL": [
+      "escribimos"
+     ],
+     "1SG": [
+      "escribo"
+     ],
+     "2PL": [
+      "escribís"
+     ],
+     "2SG": [
+      "escribes"
+     ],
+     "3PL": [
+      "escriben"
+     ],
+     "3SG": [
+      "escribe"
+     ]
+    }
+   }
+  },
+  "español": {
+   "adj": {
+    "glosses": [
+     "Spanish (from or native to Spain)",
+     "Spanish (pertaining to Spain or to the language)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "Spaniard (man)",
+     "Spanish (language)"
+    ],
+    "plural": [
+     "españolas",
+     "españoles"
+    ]
+   }
+  },
+  "estudiar": {
+   "verb": {
+    "glosses": [
+     "to study",
+     "to examine, look into"
+    ],
+    "present": {
+     "1PL": [
+      "estudiamos"
+     ],
+     "1SG": [
+      "estudio"
+     ],
+     "2PL": [
+      "estudiáis"
+     ],
+     "2SG": [
+      "estudias"
+     ],
+     "3PL": [
+      "estudian"
+     ],
+     "3SG": [
+      "estudia"
+     ]
+    }
+   }
+  },
+  "hablar": {
+   "verb": {
+    "glosses": [
+     "to talk; to speak; to communicate using words",
+     "to speak (a language)",
+     "to talk or speak regularly with someone, sometimes online"
+    ],
+    "present": {
+     "1PL": [
+      "hablamos"
+     ],
+     "1SG": [
+      "hablo"
+     ],
+     "2PL": [
+      "habláis"
+     ],
+     "2SG": [
+      "hablas"
+     ],
+     "3PL": [
+      "hablan"
+     ],
+     "3SG": [
+      "habla"
+     ]
+    }
+   }
+  },
+  "inglés": {
+   "adj": {
+    "glosses": [
+     "English"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine",
+     "feminine"
+    ],
+    "glosses": [
+     "English (language)",
+     "English person"
+    ],
+    "plural": [
+     "inglesas",
+     "ingleses"
+    ]
+   }
+  },
+  "leer": {
+   "verb": {
+    "glosses": [
+     "to read"
+    ],
+    "present": {
+     "1PL": [
+      "leemos"
+     ],
+     "1SG": [
+      "leo"
+     ],
+     "2PL": [
+      "leéis"
+     ],
+     "2SG": [
+      "lees"
+     ],
+     "3PL": [
+      "leen"
+     ],
+     "3SG": [
+      "lee"
+     ]
+    }
+   }
+  },
+  "libro": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "book"
+    ],
+    "plural": [
+     "libros"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "no": {
+   "adv": {
+    "glosses": [
+     "not"
+    ]
+   },
+   "intj": {
+    "glosses": [
+     "no",
+     "eh?, right?, isn't it? (used as a tag question, to emphasise what precedes, or to request that the listener express an opinion)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "no"
+    ],
+    "plural": [
+     "nos"
+    ]
+   }
+  },
+  "no importa": {
+   "phrase": {
+    "glosses": [
+     "it doesn't matter; whatever"
+    ]
+   }
+  },
+  "nosotras": {
+   "pron": {
+    "glosses": [
+     "we (feminine plural)"
+    ]
+   }
+  },
+  "nosotros": {
+   "pron": {
+    "glosses": [
+     "we (masculine plural)",
+     "ourselves"
+    ]
+   }
+  },
+  "pero": {
+   "conj": {
+    "glosses": [
+     "but",
+     "well well; so; well (used for emphasis)",
+     "expresses surprise"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "but (instance of saying \"but\")",
+     "but (restriction)"
+    ],
+    "plural": [
+     "peros"
+    ]
+   },
+   "verb": {
+    "glosses": []
+   }
+  },
+  "por qué": {
+   "adv": {
+    "glosses": [
+     "why, for what reason"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": []
+   }
+  },
+  "quién": {
+   "pron": {
+    "glosses": [
+     "who?, whom?; (with “de”) whose?",
+     "if only; I wish"
+    ]
+   }
+  },
+  "sí": {
+   "intj": {
+    "glosses": [
+     "hello? (used when answering a phone call)"
+    ]
+   },
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "yes; aye, ay; approbation, acceptance"
+    ],
+    "plural": [
+     "síes",
+     "sís"
+    ]
+   },
+   "particle": {
+    "glosses": [
+     "yes, yeah, (used to respond affirmatively to a question, used both informally and formally)",
+     "Used to give positive emphasis to a verb, which is often replaced. Functions similarly to English do."
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "prepositional form of se"
+    ]
+   }
+  },
+  "también": {
+   "adv": {
+    "glosses": [
+     "also, too, as well",
+     "so"
+    ]
+   }
+  },
+  "tampoco": {
+   "adv": {
+    "glosses": [
+     "neither; nor; also not",
+     "either (as well, with implied negative)"
+    ]
+   }
+  },
+  "trabajar": {
+   "verb": {
+    "glosses": [
+     "to work",
+     "to work in, work on, to workshop (+ en)"
+    ],
+    "present": {
+     "1PL": [
+      "trabajamos"
+     ],
+     "1SG": [
+      "trabajo"
+     ],
+     "2PL": [
+      "trabajáis"
+     ],
+     "2SG": [
+      "trabajas"
+     ],
+     "3PL": [
+      "trabajan"
+     ],
+     "3SG": [
+      "trabaja"
+     ]
+    }
+   }
+  },
+  "tú": {
+   "intj": {
+    "glosses": [
+     "expletive"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "you (second-person singular pronoun)"
+    ]
+   }
+  },
+  "un": {
+   "article": {
+    "glosses": [
+     "an; a"
+    ]
+   },
+   "num": {
+    "glosses": []
+   }
+  },
+  "usted": {
+   "pron": {
+    "glosses": [
+     "second person formal; you (singular)",
+     "second person informal; you (singular)",
+     "you"
+    ]
+   }
+  },
+  "ustedes": {
+   "pron": {
+    "glosses": [
+     "you (plural), you guys, y'all, yous, yinz, ye"
+    ]
+   }
+  },
+  "vender": {
+   "verb": {
+    "glosses": [
+     "to sell",
+     "to sell for (a sum), to fetch"
+    ],
+    "present": {
+     "1PL": [
+      "vendemos"
+     ],
+     "1SG": [
+      "vendo"
+     ],
+     "2PL": [
+      "vendéis"
+     ],
+     "2SG": [
+      "vendes"
+     ],
+     "3PL": [
+      "venden"
+     ],
+     "3SG": [
+      "vende"
+     ]
+    }
+   }
+  },
+  "vivir": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "life; lifestyle"
+    ],
+    "plural": [
+     "vivires"
+    ]
+   },
+   "verb": {
+    "glosses": [
+     "to live; to be alive",
+     "to make a living, to live on",
+     "to live in, reside, inhabit",
+     "to experience, to live through"
+    ],
+    "present": {
+     "1PL": [
+      "vivimos"
+     ],
+     "1SG": [
+      "vivo"
+     ],
+     "2PL": [
+      "vivís"
+     ],
+     "2SG": [
+      "vives"
+     ],
+     "3PL": [
+      "viven"
+     ],
+     "3SG": [
+      "vive"
+     ]
+    }
+   }
+  },
+  "y": {
+   "character": {
+    "glosses": [
+     "The twenty-sixth letter of the Spanish alphabet, called ye or i griega and written in the Latin script."
+    ]
+   },
+   "conj": {
+    "glosses": [
+     "and",
+     "plus, and",
+     "well",
+     "what about, how about, and, where is/are the"
+    ]
+   }
+  },
+  "yo": {
+   "noun": {
+    "gender": [
+     "masculine"
+    ],
+    "glosses": [
+     "Freud's concept of the ego"
+    ],
+    "plural": [
+     "yoes",
+     "yos"
+    ]
+   },
+   "pron": {
+    "glosses": [
+     "first-person singular pronoun in the nominative case; I"
+    ]
+   }
+  },
+  "él": {
+   "pron": {
+    "glosses": [
+     "he, him, masculine personal third person subject and disjunctive pronoun (used as a subject and after prepositions)",
+     "it, masculine non-personal third-person subject and disjunctive pronoun (usually used after prepositions to refer to masculine nouns)"
+    ]
+   }
+  }
+ },
+ "you": [
+  "2SG",
+  "3SG",
+  "2PL",
+  "3PL"
+ ]
+}

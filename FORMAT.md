@@ -15,6 +15,12 @@ A pack is a folder: `pack.json`, one JSON file per lesson, and later its audio. 
 
 Written by the script: each pack's id, language, name, version, path, and the size and SHA-256 of `pack.json` and of every lesson file.
 
+## languages/
+
+One file per language, `languages/es.json` and `languages/fr.json`, made by `python3 app-release/language_data.py build es fr` from English Wiktionary through the kaikki.org extract (CC BY-SA 4.0). It holds what is true of the language whatever the lesson: for each word a pack uses, by part of speech, its `glosses`, a verb's `present` forms by person (`1SG` to `3PL`), a noun's `gender` and `plural`. Two things in it are written by hand: `subjects`, which person each subject word is, and `you`, the persons English "you" can stand for. `absent` lists the words with no entry.
+
+`check` reads it: every verb form a lesson lists must be a present form there, and wherever a sentence says who does it, in its own subject or in its English, the ending must fit. Sentences a lesson shows as wrong, under `breaks`, are left out. A lesson's words still choose the sense, the slot and the note; the file only says what the language allows. Run `build` again after adding words to a lesson. Mandarin has no file yet.
+
 ## pack.json
 
 `format`, `id` (the folder's name), `language` (`zh-Hans`, `es` or `fr`), `name`, `about`, `version`, then:
