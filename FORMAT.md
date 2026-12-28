@@ -1,8 +1,8 @@
 # Twiglot lesson packs, format 1
 
-A pack is a folder: `pack.json`, one JSON file per lesson, and later its audio. It holds everything a lesson says. The app hold none of it, and no rule of any language.
+A pack is a folder: `pack.json`, one JSON file per lesson, and later its audio. It holds everything a lesson says. The app and the web pages (`../lesson.html?lesson=es-1`) hold none of it, and no rule of any language.
 
-`python3 app-release/language_packs.py check` says what is wrong with the packs, and `index` rewrites `index.json` and raises the version of a changed pack. The tests run `check`, so a broken pack cannot go out.
+`python3 app-release/language_packs.py check` says what is wrong with the packs, and `index` rewrites `index.json` and raises the version of a changed pack. The tests run `check`, so a broken pack cannot go live or be published. Then open `../check.html`, which takes every test the way a learner would.
 
 ## The rules that protect a learner's progress
 
