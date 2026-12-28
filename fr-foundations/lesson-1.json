@@ -1,0 +1,3785 @@
+{
+ "id": "fr-1",
+ "language": "fr",
+ "name": "Lesson 1",
+ "title": "The subject is always said",
+ "intro": "Spanish puts the subject on the end of the verb. French still writes endings, but parle, parles and parlent all sound the same. So the pronoun does the ending's work, and the subject slot is never empty. Not is built around the verb as well: ne before it, pas after it.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "Subject",
+   "about": "Who does it. Never empty."
+  },
+  {
+   "key": "n",
+   "name": "Ne",
+   "about": "The first half of not."
+  },
+  {
+   "key": "v",
+   "name": "Verb",
+   "about": "The meaning, and an ending that is mostly silent."
+  },
+  {
+   "key": "a",
+   "name": "Adverb",
+   "about": "Pas, aussi or beaucoup. Right after the verb."
+  },
+  {
+   "key": "o",
+   "name": "Rest",
+   "about": "What or where."
+  }
+ ],
+ "words": {
+  "je": {
+   "gl": "I",
+   "alt": [
+    "j’"
+   ],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Shrinks to j’ before a vowel sound: j’habite, j’aime. It takes a small letter, unlike English I."
+  },
+  "tu": {
+   "gl": "you",
+   "cue": "you, to one friend",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "For one person you are close to. Its verb ends in a silent -s."
+  },
+  "il": {
+   "gl": "he",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Also it, for a masculine noun. More than one is ils. Before a consonant the two sound the same."
+  },
+  "elle": {
+   "gl": "she",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Also it, for a feminine noun. More than one is elles. Before a consonant the two sound the same."
+  },
+  "on": {
+   "gl": "we",
+   "cue": "we, in everyday speech",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Literally one. In speech it is the usual word for we, and for people in general. It takes the ending of il and elle: on parle."
+  },
+  "nous": {
+   "gl": "we",
+   "cue": "we, in writing and careful speech",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "The we of writing and careful speech. Its ending, -ons, is one of the two you can hear."
+  },
+  "vous": {
+   "gl": "you",
+   "cue": "you, politely or to a group",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "One person you keep a polite distance from, or any group. Its ending, -ez, is heard."
+  },
+  "ils": {
+   "gl": "they",
+   "alt": [
+    "elles"
+   ],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Elles when everyone in the group is a woman. Before a consonant the -s is silent, so ils parlent sounds like il parle. Before a vowel sound it is heard as z and links to the verb: ils aiment."
+  },
+  "qui": {
+   "gl": "who",
+   "pos": "Question word",
+   "slot": "s",
+   "note": "Fills the subject slot and takes the ending of il and elle: qui parle ?"
+  },
+  "ne": {
+   "gl": "not…",
+   "cue": "the half of not that comes before the verb",
+   "alt": [
+    "n’"
+   ],
+   "pos": "Negative particle",
+   "slot": "n",
+   "note": "The first half of not, before the verb. It shrinks to n’ before a vowel sound. In fast speech it often drops, and pas carries the meaning alone."
+  },
+  "parler": {
+   "gl": "speak",
+   "cue": "to speak",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The model for most French verbs. A language follows with no article: je parle français.",
+   "forms": [
+    [
+     "parl-e",
+     "speak",
+     "je, il, elle, on"
+    ],
+    [
+     "parl-es",
+     "speak",
+     "tu"
+    ],
+    [
+     "parl-ons",
+     "speak",
+     "nous"
+    ],
+    [
+     "parl-ez",
+     "speak",
+     "vous"
+    ],
+    [
+     "parl-ent",
+     "speak",
+     "ils, elles"
+    ]
+   ]
+  },
+  "habiter": {
+   "gl": "live",
+   "cue": "to live (somewhere)",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The h is silent, so je and ne shrink before it: j’habite, je n’habite pas.",
+   "forms": [
+    [
+     "habit-e",
+     "live",
+     "j’, il, elle, on"
+    ],
+    [
+     "habit-es",
+     "live",
+     "tu"
+    ],
+    [
+     "habit-ons",
+     "live",
+     "nous"
+    ],
+    [
+     "habit-ez",
+     "live",
+     "vous"
+    ],
+    [
+     "habit-ent",
+     "live",
+     "ils, elles"
+    ]
+   ]
+  },
+  "travailler": {
+   "gl": "work",
+   "cue": "to work",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The ill sounds like the y of yes.",
+   "forms": [
+    [
+     "travaill-e",
+     "work",
+     "je, il, elle, on"
+    ],
+    [
+     "travaill-es",
+     "work",
+     "tu"
+    ],
+    [
+     "travaill-ons",
+     "work",
+     "nous"
+    ],
+    [
+     "travaill-ez",
+     "work",
+     "vous"
+    ],
+    [
+     "travaill-ent",
+     "work",
+     "ils, elles"
+    ]
+   ]
+  },
+  "étudier": {
+   "gl": "study",
+   "cue": "to study",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The i of the stem stays before the ending: j’étudie, nous étudions.",
+   "forms": [
+    [
+     "étudi-e",
+     "study",
+     "j’, il, elle, on"
+    ],
+    [
+     "étudi-es",
+     "study",
+     "tu"
+    ],
+    [
+     "étudi-ons",
+     "study",
+     "nous"
+    ],
+    [
+     "étudi-ez",
+     "study",
+     "vous"
+    ],
+    [
+     "étudi-ent",
+     "study",
+     "ils, elles"
+    ]
+   ]
+  },
+  "chercher": {
+   "gl": "look-for",
+   "cue": "to look for",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "For is already inside the verb: je cherche un travail, with nothing between them.",
+   "forms": [
+    [
+     "cherch-e",
+     "look-for",
+     "je, il, elle, on"
+    ],
+    [
+     "cherch-es",
+     "look-for",
+     "tu"
+    ],
+    [
+     "cherch-ons",
+     "look-for",
+     "nous"
+    ],
+    [
+     "cherch-ez",
+     "look-for",
+     "vous"
+    ],
+    [
+     "cherch-ent",
+     "look-for",
+     "ils, elles"
+    ]
+   ]
+  },
+  "aimer": {
+   "gl": "like",
+   "cue": "to like, to love",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "Starts with a vowel, so je and ne shrink: j’aime, je n’aime pas. With beaucoup it is to like a lot.",
+   "forms": [
+    [
+     "aim-e",
+     "like",
+     "j’, il, elle, on"
+    ],
+    [
+     "aim-es",
+     "like",
+     "tu"
+    ],
+    [
+     "aim-ons",
+     "like",
+     "nous"
+    ],
+    [
+     "aim-ez",
+     "like",
+     "vous"
+    ],
+    [
+     "aim-ent",
+     "like",
+     "ils, elles"
+    ]
+   ]
+  },
+  "pas": {
+   "gl": "…not",
+   "cue": "the half of not that follows the verb",
+   "pos": "Negative adverb",
+   "slot": "a",
+   "note": "The second half of not, right after the verb. It is the half you always hear."
+  },
+  "aussi": {
+   "gl": "also",
+   "cue": "also, too",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Right after the verb: je parle aussi anglais. With moi and no verb it is me too: moi aussi."
+  },
+  "beaucoup": {
+   "gl": "a-lot",
+   "cue": "a lot, very much",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Right after the verb: j’aime beaucoup Lyon. English puts it at the end, French does not."
+  },
+  "ici": {
+   "gl": "here",
+   "pos": "Adverb of place",
+   "slot": "o",
+   "note": "Tells where, so it comes after the verb and after pas. In front, with a comma, it sets the scene: ici, on parle français."
+  },
+  "à": {
+   "gl": "in",
+   "cue": "in or at, before a city",
+   "pos": "Preposition",
+   "slot": "o",
+   "note": "In or at, before the name of a city: à Paris, à Lyon. The accent tells it from a, which is has."
+  },
+  "français": {
+   "gl": "French",
+   "cue": "French, the language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Languages take a small letter in French. The cedilla keeps the c soft before a."
+  },
+  "anglais": {
+   "gl": "English",
+   "cue": "English, the language",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Languages take a small letter in French. The final s is silent."
+  },
+  "un": {
+   "gl": "a",
+   "pos": "Article",
+   "slot": "o",
+   "note": "A or an, before a masculine noun. The feminine is une."
+  },
+  "travail": {
+   "gl": "job",
+   "cue": "a job, work",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Masculine. The noun beside travailler: un travail is a job, and work in general."
+  },
+  "Paris": {
+   "gl": "Paris",
+   "pos": "Name",
+   "slot": "o",
+   "note": "The final s is silent."
+  },
+  "Lyon": {
+   "gl": "Lyon",
+   "pos": "Name",
+   "slot": "o",
+   "note": "France's third largest city, on the Rhône."
+  },
+  "oui": {
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "After a negative question the yes that contradicts is si, which comes later."
+  },
+  "non": {
+   "gl": "no",
+   "pos": "Answer",
+   "slot": "",
+   "note": "The answer no. It is not the not of a sentence, which is ne and pas."
+  },
+  "et": {
+   "gl": "and",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "The t is never pronounced. It also opens a follow-up question: et vous ?"
+  },
+  "mais": {
+   "gl": "but",
+   "pos": "Conjunction",
+   "slot": "",
+   "note": "Joins two complete sentences, so it stands in front of the slots."
+  },
+  "toi": {
+   "gl": "you",
+   "cue": "you, to a friend, when no verb follows",
+   "pos": "Pronoun, strong form",
+   "slot": "",
+   "note": "The form of tu that can stand without a verb: et toi ? The one for je is moi."
+  },
+  "est-ce que": {
+   "gl": "Q",
+   "cue": "the words that open a yes or no question",
+   "pos": "Question marker",
+   "slot": "",
+   "note": "Literally is it that. It marks what follows as a yes or no question and changes nothing in it."
+  },
+  "bonsoir": {
+   "gl": "good-evening",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "From the end of the afternoon on. Earlier in the day it is bonjour."
+  },
+  "Camille": {
+   "gl": "Camille",
+   "pos": "Name",
+   "slot": "",
+   "note": "A name takes the same ending as il and elle."
+  },
+  "Hugo": {
+   "gl": "Hugo",
+   "pos": "Name",
+   "slot": "",
+   "note": "The H is silent. A name takes the same ending as il and elle."
+  }
+ },
+ "dialogue": {
+  "title": "Vous parlez français ?",
+  "scene": "A language exchange evening in a café in Lyon. Hugo sits down across from Camille, whom he has never met, so he starts with vous.",
+  "lines": [
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "x": [
+       "Bonsoir"
+      ],
+      "end": ".",
+      "en": "Good evening."
+     },
+     {
+      "s": [
+       "Vous"
+      ],
+      "v": [
+       "parlez"
+      ],
+      "o": [
+       "français"
+      ],
+      "end": " ?",
+      "en": "Do you speak French?"
+     }
+    ]
+   },
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "c": [
+       "Oui,"
+      ],
+      "s": [
+       "je"
+      ],
+      "v": [
+       "parle"
+      ],
+      "o": [
+       "français"
+      ],
+      "end": ".",
+      "en": "Yes, I speak French."
+     },
+     {
+      "s": [
+       "J’"
+      ],
+      "v": [
+       "habite"
+      ],
+      "o": [
+       "ici"
+      ],
+      "end": ".",
+      "en": "I live here."
+     }
+    ]
+   },
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "s": [
+       "Vous"
+      ],
+      "v": [
+       "travaillez"
+      ],
+      "o": [
+       "à",
+       "Lyon"
+      ],
+      "end": " ?",
+      "en": "Do you work in Lyon?"
+     }
+    ]
+   },
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "c": [
+       "Non,"
+      ],
+      "s": [
+       "je"
+      ],
+      "n": [
+       "ne"
+      ],
+      "v": [
+       "travaille"
+      ],
+      "a": [
+       "pas"
+      ],
+      "end": ".",
+      "en": "No, I don't work."
+     },
+     {
+      "s": [
+       "J’"
+      ],
+      "v": [
+       "étudie"
+      ],
+      "end": ".",
+      "en": "I study."
+     },
+     {
+      "x": [
+       "Et",
+       "vous"
+      ],
+      "end": " ?",
+      "en": "And you?"
+     }
+    ]
+   },
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "s": [
+       "Je"
+      ],
+      "v": [
+       "cherche"
+      ],
+      "o": [
+       "un",
+       "travail",
+       "ici"
+      ],
+      "end": ".",
+      "en": "I'm looking for a job here."
+     },
+     {
+      "c": [
+       "Mais"
+      ],
+      "s": [
+       "je"
+      ],
+      "n": [
+       "ne"
+      ],
+      "v": [
+       "parle"
+      ],
+      "a": [
+       "pas"
+      ],
+      "o": [
+       "anglais"
+      ],
+      "end": ".",
+      "en": "But I don't speak English."
+     }
+    ]
+   },
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "s": [
+       "Tu"
+      ],
+      "v": [
+       "aimes"
+      ],
+      "o": [
+       "Lyon"
+      ],
+      "end": " ?",
+      "en": "Do you like Lyon?"
+     }
+    ]
+   },
+   {
+    "who": "Hugo",
+    "parts": [
+     {
+      "c": [
+       "Oui,"
+      ],
+      "s": [
+       "j’"
+      ],
+      "v": [
+       "aime"
+      ],
+      "a": [
+       "beaucoup"
+      ],
+      "o": [
+       "Lyon"
+      ],
+      "end": ".",
+      "en": "Yes, I like Lyon a lot."
+     },
+     {
+      "x": [
+       "Et",
+       "toi"
+      ],
+      "end": " ?",
+      "en": "And you?"
+     },
+     {
+      "s": [
+       "Tu"
+      ],
+      "v": [
+       "parles"
+      ],
+      "o": [
+       "anglais"
+      ],
+      "end": " ?",
+      "en": "Do you speak English?"
+     }
+    ]
+   },
+   {
+    "who": "Camille",
+    "parts": [
+     {
+      "x": [
+       "Oui"
+      ],
+      "end": ".",
+      "en": "Yes."
+     },
+     {
+      "c": [
+       "Mais",
+       "ici,"
+      ],
+      "s": [
+       "on"
+      ],
+      "v": [
+       "parle/speaks"
+      ],
+      "o": [
+       "français"
+      ],
+      "end": " !",
+      "en": "But here, we speak French!"
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "s": [
+    "Je"
+   ],
+   "v": [
+    "parle"
+   ],
+   "o": [
+    "français"
+   ],
+   "end": ".",
+   "en": "I speak French.",
+   "hl": "s"
+  },
+  {
+   "s": [
+    "Tu"
+   ],
+   "v": [
+    "parles"
+   ],
+   "o": [
+    "français"
+   ],
+   "end": ".",
+   "en": "You speak French.",
+   "hl": "s"
+  },
+  {
+   "s": [
+    "Elle"
+   ],
+   "v": [
+    "parle/speaks"
+   ],
+   "o": [
+    "français"
+   ],
+   "end": ".",
+   "en": "She speaks French.",
+   "hl": "s"
+  },
+  {
+   "s": [
+    "Ils"
+   ],
+   "v": [
+    "parlent"
+   ],
+   "o": [
+    "français"
+   ],
+   "end": ".",
+   "en": "They speak French.",
+   "hl": "s"
+  }
+ ],
+ "builder": {
+  "title": "Build one",
+  "about": "Change the person and say each one aloud. Then add not, and watch it close around the verb.",
+  "controls": [
+   {
+    "key": "who",
+    "pick": [
+     "je",
+     "tu",
+     "elle",
+     "nous",
+     "vous",
+     "ils"
+    ]
+   },
+   {
+    "key": "neg",
+    "switch": "ne … pas"
+   },
+   {
+    "key": "ask",
+    "switch": "?"
+   },
+   {
+    "key": "verb",
+    "pick": [
+     "parler",
+     "habiter",
+     "aimer"
+    ]
+   }
+  ],
+  "start": {
+   "who": "je",
+   "neg": "0",
+   "ask": "0",
+   "verb": "parler"
+  },
+  "say": [
+   {
+    "when": {
+     "who": "je",
+     "neg": "0",
+     "verb": "habiter"
+    },
+    "text": "Je loses its e before a vowel sound, and the h of habite is silent: j’habite."
+   },
+   {
+    "when": {
+     "who": "je",
+     "neg": "0",
+     "verb": "aimer"
+    },
+    "text": "Je loses its e before a vowel sound: j’aime."
+   },
+   {
+    "when": {
+     "neg": "1",
+     "verb": "habiter"
+    },
+    "text": "Ne shrinks to n’ before the silent h. The verb still sits between the two halves of not."
+   },
+   {
+    "when": {
+     "neg": "1",
+     "verb": "aimer"
+    },
+    "text": "Ne shrinks to n’ before a vowel sound. The verb still sits between the two halves of not."
+   },
+   {
+    "when": {
+     "neg": "1"
+    },
+    "text": "Ne before the verb, pas right after it."
+   },
+   {
+    "when": {
+     "ask": "1"
+    },
+    "text": "The same words in the same order. Only the voice rises, and the mark gets a space before it."
+   },
+   {
+    "when": {
+     "who": "nous"
+    },
+    "text": "The -ons of nous is one of the two endings you can hear."
+   },
+   {
+    "when": {
+     "who": "vous"
+    },
+    "text": "The -ez of vous is heard. It sounds like the -er of the dictionary form."
+   },
+   {
+    "when": {},
+    "text": "Say it aloud. With je, tu, elle and ils the verb sounds the same, so only the pronoun says who."
+   }
+  ],
+  "rows": {
+   "je|0|0|parler": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "parle"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "I speak French."
+   },
+   "je|0|0|habiter": {
+    "s": [
+     "J’"
+    ],
+    "v": [
+     "habite"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "I live here."
+   },
+   "je|0|0|aimer": {
+    "s": [
+     "J’"
+    ],
+    "v": [
+     "aime"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "I like Paris."
+   },
+   "je|0|1|parler": {
+    "s": [
+     "Je"
+    ],
+    "v": [
+     "parle"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Do I speak French?"
+   },
+   "je|0|1|habiter": {
+    "s": [
+     "J’"
+    ],
+    "v": [
+     "habite"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Do I live here?"
+   },
+   "je|0|1|aimer": {
+    "s": [
+     "J’"
+    ],
+    "v": [
+     "aime"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Do I like Paris?"
+   },
+   "je|1|0|parler": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parle"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "I don't speak French."
+   },
+   "je|1|0|habiter": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habite"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "I don't live here."
+   },
+   "je|1|0|aimer": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aime"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "I don't like Paris."
+   },
+   "je|1|1|parler": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parle"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Don't I speak French?"
+   },
+   "je|1|1|habiter": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habite"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Don't I live here?"
+   },
+   "je|1|1|aimer": {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aime"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Don't I like Paris?"
+   },
+   "tu|0|0|parler": {
+    "s": [
+     "Tu"
+    ],
+    "v": [
+     "parles"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "You speak French."
+   },
+   "tu|0|0|habiter": {
+    "s": [
+     "Tu"
+    ],
+    "v": [
+     "habites"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "You live here."
+   },
+   "tu|0|0|aimer": {
+    "s": [
+     "Tu"
+    ],
+    "v": [
+     "aimes"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "You like Paris."
+   },
+   "tu|0|1|parler": {
+    "s": [
+     "Tu"
+    ],
+    "v": [
+     "parles"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Do you speak French?"
+   },
+   "tu|0|1|habiter": {
+    "s": [
+     "Tu"
+    ],
+    "v": [
+     "habites"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Do you live here?"
+   },
+   "tu|0|1|aimer": {
+    "s": [
+     "Tu"
+    ],
+    "v": [
+     "aimes"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Do you like Paris?"
+   },
+   "tu|1|0|parler": {
+    "s": [
+     "Tu"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parles"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "You don't speak French."
+   },
+   "tu|1|0|habiter": {
+    "s": [
+     "Tu"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habites"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "You don't live here."
+   },
+   "tu|1|0|aimer": {
+    "s": [
+     "Tu"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aimes"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "You don't like Paris."
+   },
+   "tu|1|1|parler": {
+    "s": [
+     "Tu"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parles"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Don't you speak French?"
+   },
+   "tu|1|1|habiter": {
+    "s": [
+     "Tu"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habites"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Don't you live here?"
+   },
+   "tu|1|1|aimer": {
+    "s": [
+     "Tu"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aimes"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Don't you like Paris?"
+   },
+   "elle|0|0|parler": {
+    "s": [
+     "Elle"
+    ],
+    "v": [
+     "parle/speaks"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "She speaks French."
+   },
+   "elle|0|0|habiter": {
+    "s": [
+     "Elle"
+    ],
+    "v": [
+     "habite/lives"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "She lives here."
+   },
+   "elle|0|0|aimer": {
+    "s": [
+     "Elle"
+    ],
+    "v": [
+     "aime/likes"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "She likes Paris."
+   },
+   "elle|0|1|parler": {
+    "s": [
+     "Elle"
+    ],
+    "v": [
+     "parle/speaks"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Does she speak French?"
+   },
+   "elle|0|1|habiter": {
+    "s": [
+     "Elle"
+    ],
+    "v": [
+     "habite/lives"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Does she live here?"
+   },
+   "elle|0|1|aimer": {
+    "s": [
+     "Elle"
+    ],
+    "v": [
+     "aime/likes"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Does she like Paris?"
+   },
+   "elle|1|0|parler": {
+    "s": [
+     "Elle"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parle/speaks"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "She doesn't speak French."
+   },
+   "elle|1|0|habiter": {
+    "s": [
+     "Elle"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habite/lives"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "She doesn't live here."
+   },
+   "elle|1|0|aimer": {
+    "s": [
+     "Elle"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aime/likes"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "She doesn't like Paris."
+   },
+   "elle|1|1|parler": {
+    "s": [
+     "Elle"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parle/speaks"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Doesn't she speak French?"
+   },
+   "elle|1|1|habiter": {
+    "s": [
+     "Elle"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habite/lives"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Doesn't she live here?"
+   },
+   "elle|1|1|aimer": {
+    "s": [
+     "Elle"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aime/likes"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Doesn't she like Paris?"
+   },
+   "nous|0|0|parler": {
+    "s": [
+     "Nous"
+    ],
+    "v": [
+     "parlons"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "We speak French."
+   },
+   "nous|0|0|habiter": {
+    "s": [
+     "Nous"
+    ],
+    "v": [
+     "habitons"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "We live here."
+   },
+   "nous|0|0|aimer": {
+    "s": [
+     "Nous"
+    ],
+    "v": [
+     "aimons"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "We like Paris."
+   },
+   "nous|0|1|parler": {
+    "s": [
+     "Nous"
+    ],
+    "v": [
+     "parlons"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Do we speak French?"
+   },
+   "nous|0|1|habiter": {
+    "s": [
+     "Nous"
+    ],
+    "v": [
+     "habitons"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Do we live here?"
+   },
+   "nous|0|1|aimer": {
+    "s": [
+     "Nous"
+    ],
+    "v": [
+     "aimons"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Do we like Paris?"
+   },
+   "nous|1|0|parler": {
+    "s": [
+     "Nous"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parlons"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "We don't speak French."
+   },
+   "nous|1|0|habiter": {
+    "s": [
+     "Nous"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habitons"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "We don't live here."
+   },
+   "nous|1|0|aimer": {
+    "s": [
+     "Nous"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aimons"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "We don't like Paris."
+   },
+   "nous|1|1|parler": {
+    "s": [
+     "Nous"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parlons"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Don't we speak French?"
+   },
+   "nous|1|1|habiter": {
+    "s": [
+     "Nous"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habitons"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Don't we live here?"
+   },
+   "nous|1|1|aimer": {
+    "s": [
+     "Nous"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aimons"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Don't we like Paris?"
+   },
+   "vous|0|0|parler": {
+    "s": [
+     "Vous"
+    ],
+    "v": [
+     "parlez"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "You speak French."
+   },
+   "vous|0|0|habiter": {
+    "s": [
+     "Vous"
+    ],
+    "v": [
+     "habitez"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "You live here."
+   },
+   "vous|0|0|aimer": {
+    "s": [
+     "Vous"
+    ],
+    "v": [
+     "aimez"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "You like Paris."
+   },
+   "vous|0|1|parler": {
+    "s": [
+     "Vous"
+    ],
+    "v": [
+     "parlez"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Do you speak French?"
+   },
+   "vous|0|1|habiter": {
+    "s": [
+     "Vous"
+    ],
+    "v": [
+     "habitez"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Do you live here?"
+   },
+   "vous|0|1|aimer": {
+    "s": [
+     "Vous"
+    ],
+    "v": [
+     "aimez"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Do you like Paris?"
+   },
+   "vous|1|0|parler": {
+    "s": [
+     "Vous"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parlez"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "You don't speak French."
+   },
+   "vous|1|0|habiter": {
+    "s": [
+     "Vous"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habitez"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "You don't live here."
+   },
+   "vous|1|0|aimer": {
+    "s": [
+     "Vous"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aimez"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "You don't like Paris."
+   },
+   "vous|1|1|parler": {
+    "s": [
+     "Vous"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parlez"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Don't you speak French?"
+   },
+   "vous|1|1|habiter": {
+    "s": [
+     "Vous"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habitez"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Don't you live here?"
+   },
+   "vous|1|1|aimer": {
+    "s": [
+     "Vous"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aimez"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Don't you like Paris?"
+   },
+   "ils|0|0|parler": {
+    "s": [
+     "Ils"
+    ],
+    "v": [
+     "parlent"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "They speak French."
+   },
+   "ils|0|0|habiter": {
+    "s": [
+     "Ils"
+    ],
+    "v": [
+     "habitent"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "They live here."
+   },
+   "ils|0|0|aimer": {
+    "s": [
+     "Ils"
+    ],
+    "v": [
+     "aiment"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "They like Paris."
+   },
+   "ils|0|1|parler": {
+    "s": [
+     "Ils"
+    ],
+    "v": [
+     "parlent"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Do they speak French?"
+   },
+   "ils|0|1|habiter": {
+    "s": [
+     "Ils"
+    ],
+    "v": [
+     "habitent"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Do they live here?"
+   },
+   "ils|0|1|aimer": {
+    "s": [
+     "Ils"
+    ],
+    "v": [
+     "aiment"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Do they like Paris?"
+   },
+   "ils|1|0|parler": {
+    "s": [
+     "Ils"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parlent"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": ".",
+    "en": "They don't speak French."
+   },
+   "ils|1|0|habiter": {
+    "s": [
+     "Ils"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habitent"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "They don't live here."
+   },
+   "ils|1|0|aimer": {
+    "s": [
+     "Ils"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aiment"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": ".",
+    "en": "They don't like Paris."
+   },
+   "ils|1|1|parler": {
+    "s": [
+     "Ils"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "parlent"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Don't they speak French?"
+   },
+   "ils|1|1|habiter": {
+    "s": [
+     "Ils"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "habitent"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Don't they live here?"
+   },
+   "ils|1|1|aimer": {
+    "s": [
+     "Ils"
+    ],
+    "n": [
+     "n’"
+    ],
+    "v": [
+     "aiment"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "Paris"
+    ],
+    "end": " ?",
+    "en": "Don't they like Paris?"
+   }
+  }
+ },
+ "grammar": [
+  {
+   "title": "Six endings on paper, three in the ear",
+   "idea": [
+    "Take -er off a French verb and the stem is left: parl- is about speaking. One of six endings goes back on, for the person who does it.",
+    "On paper the six differ. Aloud, -e, -es and -ent are all silent, so four of the six forms sound exactly alike. Only -ons and -ez are heard."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Je"
+     ],
+     "v": [
+      "parle"
+     ],
+     "o": [
+      "français"
+     ],
+     "end": ".",
+     "en": "I speak French."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "parles"
+     ],
+     "o": [
+      "français"
+     ],
+     "end": ".",
+     "en": "You speak French."
+    },
+    {
+     "s": [
+      "Elle"
+     ],
+     "v": [
+      "parle/speaks"
+     ],
+     "o": [
+      "français"
+     ],
+     "end": ".",
+     "en": "She speaks French."
+    },
+    {
+     "s": [
+      "Nous"
+     ],
+     "v": [
+      "parlons"
+     ],
+     "o": [
+      "français"
+     ],
+     "end": ".",
+     "en": "We speak French."
+    },
+    {
+     "s": [
+      "Vous"
+     ],
+     "v": [
+      "parlez"
+     ],
+     "o": [
+      "français"
+     ],
+     "end": ".",
+     "en": "You speak French."
+    },
+    {
+     "s": [
+      "Ils"
+     ],
+     "v": [
+      "parlent"
+     ],
+     "o": [
+      "français"
+     ],
+     "end": ".",
+     "en": "They speak French."
+    },
+    {
+     "s": [
+      "Nous"
+     ],
+     "v": [
+      "habitons"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": ".",
+     "en": "We live here."
+    }
+   ],
+   "table": {
+    "title": "One family, six endings",
+    "head": [
+     "",
+     "parler",
+     "habiter",
+     "étudier"
+    ],
+    "rows": [
+     [
+      "je, j’",
+      "parl-e",
+      "habit-e",
+      "étudi-e"
+     ],
+     [
+      "tu",
+      "parl-es",
+      "habit-es",
+      "étudi-es"
+     ],
+     [
+      "il, elle, on",
+      "parl-e",
+      "habit-e",
+      "étudi-e"
+     ],
+     [
+      "nous",
+      "parl-ons",
+      "habit-ons",
+      "étudi-ons"
+     ],
+     [
+      "vous",
+      "parl-ez",
+      "habit-ez",
+      "étudi-ez"
+     ],
+     [
+      "ils, elles",
+      "parl-ent",
+      "habit-ent",
+      "étudi-ent"
+     ]
+    ],
+    "note": "Say a column aloud: parle, parles, parle and parlent are one sound. Most French verbs end in -er and follow this pattern."
+   },
+   "notice": "The -ent of ils parlent is not pronounced. Nous and vous are the only persons whose ending you hear, and -ez sounds the same as the -er of parler. Before a vowel sound the s of ils, nous and vous links to the verb as z: ils aiment, nous habitons. Lesson 5 takes that up.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Je parles français.",
+     "why": "The -s belongs to tu. Nobody can hear the mistake, but on paper it is one: je parle."
+    },
+    {
+     "mark": "*",
+     "text": "Ils parle français.",
+     "why": "More than one takes -ent in writing, though it sounds the same: ils parlent."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I speak, we speak, she speaks",
+     "One ending is left, and it is heard."
+    ],
+    [
+     "French",
+     "parle, parles, parle, parlent",
+     "Four spellings and one sound."
+    ],
+    [
+     "Spanish",
+     "hablo, hablas, habla, hablan",
+     "Four endings, all heard, so the subject can go."
+    ],
+    [
+     "Mandarin",
+     "我是, 你是, 她是",
+     "No endings at all. The word order carries it."
+    ]
+   ]
+  },
+  {
+   "title": "The subject slot is never empty",
+   "idea": [
+    "Because the ending is silent, French always says the subject. A statement without one is not a sentence.",
+    "When nobody in particular does it, French still fills the slot. On, literally one, is the everyday word for we, and it takes the ending of il and elle."
+   ],
+   "focus": "s",
+   "examples": [
+    {
+     "s": [
+      "J’"
+     ],
+     "v": [
+      "habite"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": ".",
+     "en": "I live here."
+    },
+    {
+     "s": [
+      "Elle"
+     ],
+     "v": [
+      "habite/lives"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": ".",
+     "en": "She lives here."
+    },
+    {
+     "s": [
+      "Camille"
+     ],
+     "v": [
+      "habite/lives"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": ".",
+     "en": "Camille lives here."
+    },
+    {
+     "s": [
+      "Hugo",
+      "et",
+      "Camille"
+     ],
+     "v": [
+      "habitent"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": ".",
+     "en": "Hugo and Camille live here."
+    },
+    {
+     "s": [
+      "On"
+     ],
+     "v": [
+      "parle/speaks"
+     ],
+     "o": [
+      "français",
+      "ici"
+     ],
+     "end": ".",
+     "en": "We speak French here."
+    },
+    {
+     "s": [
+      "Qui"
+     ],
+     "v": [
+      "parle/speaks"
+     ],
+     "o": [
+      "anglais"
+     ],
+     "end": " ?",
+     "en": "Who speaks English?"
+    },
+    {
+     "s": [
+      "Ils"
+     ],
+     "v": [
+      "étudient"
+     ],
+     "o": [
+      "à",
+      "Paris"
+     ],
+     "end": ".",
+     "en": "They study in Paris."
+    }
+   ],
+   "notice": "In the dialogue every verb has its subject, even in a short answer: Oui, je parle français. Spanish would answer Sí, hablo. Je shrinks to j’ before a vowel sound, and a silent h counts as one: j’habite, j’aime, j’étudie.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Parle français.",
+     "why": "As a statement it has no subject. Say je parle or elle parle. Said to a friend it is a command: speak French."
+    },
+    {
+     "mark": "*",
+     "text": "Je habite ici.",
+     "why": "Je loses its e before a vowel sound, and the h of habiter is silent: j’habite."
+    },
+    {
+     "mark": "*",
+     "text": "On parlons français.",
+     "why": "On means we, but it takes the ending of il and elle: on parle."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I live here.",
+     "A subject every time, as in French."
+    ],
+    [
+     "French",
+     "J’habite ici.",
+     "The ending is silent, so the pronoun has to be there."
+    ],
+    [
+     "Spanish",
+     "Vivo aquí.",
+     "The ending is enough, so the subject goes."
+    ],
+    [
+     "Mandarin",
+     "知道。",
+     "Drops the subject too, but only the situation tells you who."
+    ]
+   ]
+  },
+  {
+   "title": "Tu for one friend, vous for everyone else",
+   "idea": [
+    "Tu is for one person you are close to: a friend, a child, someone in the family. Vous is for one person you keep a polite distance from, and for any group, friends or strangers.",
+    "Vous has its own ending, -ez, and it is heard. Tu takes -es, which sounds like the forms for je and il."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "habites"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": ".",
+     "en": "You live here. (a friend)"
+    },
+    {
+     "s": [
+      "Vous"
+     ],
+     "v": [
+      "habitez"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": ".",
+     "en": "You live here. (politely, or a group)"
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "parles"
+     ],
+     "o": [
+      "anglais"
+     ],
+     "end": " ?",
+     "en": "Do you speak English? (a friend)"
+    },
+    {
+     "s": [
+      "Vous"
+     ],
+     "v": [
+      "parlez"
+     ],
+     "o": [
+      "anglais"
+     ],
+     "end": " ?",
+     "en": "Do you speak English? (politely)"
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "v": [
+      "aimes"
+     ],
+     "o": [
+      "Paris"
+     ],
+     "end": " ?",
+     "en": "Do you like Paris? (a friend)"
+    },
+    {
+     "s": [
+      "Vous"
+     ],
+     "v": [
+      "aimez"
+     ],
+     "o": [
+      "Paris"
+     ],
+     "end": " ?",
+     "en": "Do you like Paris? (several people)"
+    }
+   ],
+   "notice": "Spanish gave usted the ending of he and she. French went another way and uses the plural: vous is you-all, said to one person out of respect. In the dialogue Camille moves to tu once they are talking, and Hugo follows with et toi. Students make that move quickly.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Vous parles français.",
+     "why": "The -es belongs to tu. Vous takes -ez: vous parlez."
+    },
+    {
+     "mark": "*",
+     "text": "Tu habitez ici ?",
+     "why": "Either tu habites or vous habitez. The pronoun and the ending have to agree."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "you",
+     "One word for a friend, a stranger and a crowd."
+    ],
+    [
+     "French",
+     "tu, vous",
+     "Two words. Vous covers the stranger and the crowd."
+    ],
+    [
+     "Spanish",
+     "tú, usted, ustedes",
+     "Three words, and usted borrows the ending of él."
+    ],
+    [
+     "Mandarin",
+     "你, 您, 你们",
+     "Three words too, but the verb stays as it is."
+    ]
+   ]
+  },
+  {
+   "title": "Ne and pas close around the verb, and questions move nothing",
+   "idea": [
+    "Not is two words in French. Ne stands before the verb and pas right after it, so the verb sits between them. Ne shrinks to n’ before a vowel sound.",
+    "To ask a yes or no question, keep the words and let your voice rise. Or put est-ce que in front: it marks a question and changes nothing after it."
+   ],
+   "focus": "n",
+   "examples": [
+    {
+     "s": [
+      "Je"
+     ],
+     "v": [
+      "parle"
+     ],
+     "o": [
+      "anglais"
+     ],
+     "end": ".",
+     "en": "I speak English."
+    },
+    {
+     "s": [
+      "Je"
+     ],
+     "n": [
+      "ne"
+     ],
+     "v": [
+      "parle"
+     ],
+     "a": [
+      "pas"
+     ],
+     "o": [
+      "anglais"
+     ],
+     "end": ".",
+     "en": "I don't speak English."
+    },
+    {
+     "s": [
+      "Elle"
+     ],
+     "n": [
+      "n’"
+     ],
+     "v": [
+      "habite/lives"
+     ],
+     "a": [
+      "pas"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": ".",
+     "en": "She doesn't live here."
+    },
+    {
+     "s": [
+      "Vous"
+     ],
+     "v": [
+      "travaillez"
+     ],
+     "o": [
+      "ici"
+     ],
+     "end": " ?",
+     "en": "Do you work here?"
+    },
+    {
+     "s": [
+      "Je"
+     ],
+     "v": [
+      "parle"
+     ],
+     "a": [
+      "aussi"
+     ],
+     "o": [
+      "anglais"
+     ],
+     "end": ".",
+     "en": "I speak English too."
+    },
+    {
+     "s": [
+      "Tu"
+     ],
+     "n": [
+      "n’"
+     ],
+     "v": [
+      "aimes"
+     ],
+     "a": [
+      "pas"
+     ],
+     "o": [
+      "Paris"
+     ],
+     "end": " ?",
+     "en": "Don't you like Paris?"
+    }
+   ],
+   "notice": "Aussi and beaucoup use the slot where pas goes: right after the verb, not before it as in English. In everyday speech ne often drops and pas does the work alone. Write the ne. In France a thin space is set before ? and !. With est-ce que the same question is Est-ce que vous travaillez ici ?",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "Je ne pas parle anglais.",
+     "why": "Pas comes after the verb, not before it: je ne parle pas."
+    },
+    {
+     "mark": "*",
+     "text": "Je aussi parle anglais.",
+     "why": "Aussi goes right after the verb: je parle aussi anglais."
+    },
+    {
+     "mark": "?",
+     "text": "Je parle pas anglais.",
+     "why": "Heard all the time in speech, where ne drops. In writing it is a mistake."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I don't speak. Do you speak?",
+     "Brings in do for both."
+    ],
+    [
+     "French",
+     "Je ne parle pas. Vous parlez ?",
+     "Two small words around the verb, and a change of melody."
+    ],
+    [
+     "Spanish",
+     "No hablo. ¿Hablas?",
+     "One small word before the verb."
+    ],
+    [
+     "Mandarin",
+     "我不是。你是吗？",
+     "不 stands before the verb. 吗 does what est-ce que does, from the other end of the sentence."
+    ]
+   ]
+  }
+ ],
+ "spelling": {
+  "title": "Letters you write and do not say",
+  "idea": [
+   "French spelling keeps letters that speech dropped centuries ago. Most consonants at the end of a word are silent, and so is a final e with no accent, in any word longer than one syllable.",
+   "That is why the verb forms sound alike. To read a word aloud, find where the sound stops."
+  ],
+  "rules": [
+   {
+    "name": "Final -e, -es and -ent on a verb",
+    "text": "Silent. The word ends on the consonant before them.",
+    "words": [
+     "parle",
+     "parles",
+     "parlent"
+    ]
+   },
+   {
+    "name": "Final -s, -t, -d, -x and -p",
+    "text": "Usually silent.",
+    "words": [
+     "pas",
+     "français",
+     "et",
+     "Paris",
+     "beaucoup"
+    ]
+   },
+   {
+    "name": "Final -ez and -er on a verb",
+    "text": "Both sound like é. The z and the r are not heard.",
+    "words": [
+     "parlez",
+     "parler",
+     "habitez"
+    ]
+   },
+   {
+    "name": "Marks that change a letter",
+    "text": "É is always pronounced, unlike a bare final e. Ç keeps c soft before a. On à the accent only tells it from a, which is has.",
+    "words": [
+     "étudie",
+     "français",
+     "à"
+    ]
+   }
+  ],
+  "drillTitle": "Find the silent letters",
+  "drillAbout": "Play the word, then tap the part you do not hear.",
+  "drillMiss": "That part is heard. Play it again and listen for where the sound stops.",
+  "drill": [
+   {
+    "syl": [
+     "parl",
+     "ent"
+    ],
+    "strong": 1,
+    "word": "parlent",
+    "why": "The -ent of a verb is silent, so parlent sounds like parle."
+   },
+   {
+    "syl": [
+     "habit",
+     "es"
+    ],
+    "strong": 1,
+    "word": "habites",
+    "why": "The -es is silent. The t before it is heard, because a written vowel follows it."
+   },
+   {
+    "syl": [
+     "françai",
+     "s"
+    ],
+    "strong": 1,
+    "word": "français",
+    "why": "A final s is silent. The ai sounds like the e of bed."
+   },
+   {
+    "syl": [
+     "travaille",
+     "z"
+    ],
+    "strong": 1,
+    "word": "travaillez",
+    "why": "The z is silent, but it tells you that the e before it sounds like é."
+   },
+   {
+    "syl": [
+     "H",
+     "ugo"
+    ],
+    "strong": 0,
+    "word": "Hugo",
+    "why": "A French h is never pronounced. That is why je shrinks before habite."
+   },
+   {
+    "syl": [
+     "beaucou",
+     "p"
+    ],
+    "strong": 1,
+    "word": "beaucoup",
+    "why": "A final p is silent. Eau and ou are each one vowel sound."
+   },
+   {
+    "syl": [
+     "e",
+     "t"
+    ],
+    "strong": 1,
+    "word": "et",
+    "why": "The t of et is always silent, even before a vowel."
+   }
+  ]
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the French you write. Among friends, and online, the same sentences get shorter: ne goes, tu shrinks, and long words lose their vowels.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from country to country. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "Je parle pas anglais.",
+    "plain": "Je ne parle pas anglais.",
+    "en": "I don't speak English.",
+    "where": "spoken",
+    "note": "Ne drops in everyday speech and in messages. Pas does the work alone."
+   },
+   {
+    "said": "T’habites ici ?",
+    "plain": "Tu habites ici ?",
+    "en": "You live here?",
+    "where": "spoken",
+    "note": "Tu shrinks to t’ before a vowel sound in fast speech. It is written this way only in messages."
+   },
+   {
+    "said": "Ouais.",
+    "plain": "Oui.",
+    "en": "Yeah.",
+    "where": "spoken",
+    "note": "The relaxed yes. Not for someone you say vous to."
+   },
+   {
+    "said": "Je bosse ici.",
+    "plain": "Je travaille ici.",
+    "en": "I work here.",
+    "where": "slang",
+    "note": "Bosser is the everyday word for working, a regular -er verb like the ones in this lesson. A job is un boulot."
+   },
+   {
+    "said": "Tu parles !",
+    "en": "Yeah, right! As if!",
+    "where": "idiom",
+    "note": "Word for word it is you speak. Said with a shrug, it means you don't believe a word of it."
+   },
+   {
+    "said": "J’aime bcp Lyon",
+    "plain": "J’aime beaucoup Lyon.",
+    "en": "I like Lyon a lot.",
+    "where": "texting",
+    "say": "J’aime beaucoup Lyon.",
+    "note": "Bcp is beaucoup with its vowels taken out. Messages also drop the full stop."
+   },
+   {
+    "said": "bsr",
+    "plain": "bonsoir",
+    "en": "evening!",
+    "where": "texting",
+    "note": "Bjr is bonjour and slt is salut, the hi you say to friends."
+   },
+   {
+    "said": "mdr",
+    "en": "lol",
+    "where": "texting",
+    "note": "Short for mort de rire, dead from laughing. It is what French types where English types lol."
+   }
+  ]
+ },
+ "practiceRef": {
+  "title": "The five slots",
+  "rows": [
+   {
+    "s": [
+     "Je"
+    ],
+    "n": [
+     "ne"
+    ],
+    "v": [
+     "travaille"
+    ],
+    "a": [
+     "pas"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": ".",
+    "en": "I don't work here."
+   },
+   {
+    "s": [
+     "Vous"
+    ],
+    "v": [
+     "parlez"
+    ],
+    "o": [
+     "français"
+    ],
+    "end": " ?",
+    "en": "Do you speak French?"
+   },
+   {
+    "s": [
+     "J’"
+    ],
+    "v": [
+     "aime"
+    ],
+    "a": [
+     "beaucoup"
+    ],
+    "o": [
+     "Lyon"
+    ],
+    "end": ".",
+    "en": "I like Lyon a lot."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "I don't speak English.",
+   "tiles": [
+    "pas",
+    "je",
+    "anglais",
+    "parle",
+    "ne"
+   ],
+   "answers": [
+    "je ne parle pas anglais"
+   ],
+   "rules": [
+    {
+     "before": [
+      "je",
+      "ne"
+     ],
+     "say": "The subject comes first."
+    },
+    {
+     "before": [
+      "ne",
+      "parle"
+     ],
+     "say": "Ne goes before the verb."
+    },
+    {
+     "before": [
+      "parle",
+      "pas"
+     ],
+     "say": "Pas comes right after the verb."
+    },
+    {
+     "before": [
+      "pas",
+      "anglais"
+     ],
+     "say": "The rest follows pas."
+    }
+   ],
+   "done": "Subject, ne, verb, pas, then the rest. The verb sits between the two halves of not."
+  },
+  {
+   "type": "choose",
+   "kind": "Pick the ending",
+   "ask": "You speak French. (politely)",
+   "before": [
+    "Vous"
+   ],
+   "after": [
+    "français"
+   ],
+   "end": ".",
+   "options": [
+    "parles",
+    "parlez",
+    "parlent"
+   ],
+   "answer": "parlez",
+   "why": {
+    "parles": "The -es is for tu.",
+    "parlent": "The -ent is for ils and elles.",
+    "parlez": "Vous takes -ez, one of the two endings you can hear."
+   }
+  },
+  {
+   "type": "write",
+   "kind": "Transform",
+   "ask": "Camille is talking to a stranger. Make it friendly.",
+   "given": {
+    "s": [
+     "Vous"
+    ],
+    "v": [
+     "habitez"
+    ],
+    "o": [
+     "ici"
+    ],
+    "end": " ?",
+    "en": "Do you live here?",
+    "hl": "v"
+   },
+   "accept": [
+    "Tu habites ici ?",
+    "Est-ce que tu habites ici ?",
+    "Habites-tu ici ?"
+   ],
+   "done": "Tu habites ici ? Tu takes -es. The ending you could hear in habitez is gone: habites sounds like habite."
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "J’habite ici.",
+     "ok": true,
+     "why": "Je shrinks to j’ before the silent h."
+    },
+    {
+     "text": "Ils parle français.",
+     "ok": false,
+     "why": "They takes -ent in writing: ils parlent. The ear cannot tell, the page can."
+    },
+    {
+     "text": "Elle ne travaille pas.",
+     "ok": true,
+     "why": "Ne before the verb, pas after it."
+    },
+    {
+     "text": "Travaille ici.",
+     "ok": false,
+     "why": "As a statement it has no subject. French has to say who: je travaille ici."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "We don't live here.",
+   "accept": [
+    "Nous n’habitons pas ici",
+    "On n’habite pas ici"
+   ],
+   "done": "Nous n’habitons pas ici. Ne shrinks to n’ before habitons. In speech you will mostly hear on n’habite pas ici."
+  }
+ ],
+ "test": {
+  "title": "Lesson 1 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 2 opens when all eight are. Everything is typed. Accents are pointed out along the way and count only in the spelling part.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "Hugo",
+     "Vous habitez à Paris ?"
+    ],
+    [
+     "Camille",
+     "Non. J’étudie à Paris, mais j’habite à Lyon."
+    ],
+    [
+     "Hugo",
+     "Et vous parlez anglais ?"
+    ],
+    [
+     "Camille",
+     "Oui. Je parle aussi anglais."
+    ],
+    [
+     "Hugo",
+     "Je ne parle pas anglais. Je cherche un travail ici."
+    ]
+   ],
+   "b": [
+    [
+     "Léa",
+     "Tu travailles ici ?"
+    ],
+    [
+     "Hugo",
+     "Oui. Et toi ? Tu étudies ?"
+    ],
+    [
+     "Léa",
+     "Non, je n’étudie pas. Je cherche un travail."
+    ],
+    [
+     "Hugo",
+     "Tu parles anglais ? Ici, on parle beaucoup anglais."
+    ],
+    [
+     "Léa",
+     "Oui, je parle anglais. Et j’aime beaucoup Lyon !"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "The subject and the slots",
+    "how": "What the ending no longer says, and what has to be said instead",
+    "ask": 5,
+    "items": [
+     {
+      "id": "silent",
+      "type": "choose",
+      "ask": "Je parle, tu parles, ils parlent. How many different sounds do the three verb forms have?",
+      "options": [
+       "One",
+       "Two",
+       "Three"
+      ],
+      "answer": "One",
+      "why": "The endings -e, -es and -ent are all silent."
+     },
+     {
+      "id": "empty",
+      "type": "choose",
+      "ask": "Which slot can never be empty in a French statement?",
+      "options": [
+       "Subject",
+       "Adverb",
+       "Rest",
+       "Any of them can be empty"
+      ],
+      "answer": "Subject",
+      "why": "The ending is silent, so the subject has to be said."
+     },
+     {
+      "id": "heard",
+      "type": "choose",
+      "ask": "Which two endings can you hear?",
+      "options": [
+       "-ons and -ez",
+       "-e and -es",
+       "-es and -ent",
+       "-e and -ent"
+      ],
+      "answer": "-ons and -ez",
+      "why": "Nous parlons, vous parlez."
+     },
+     {
+      "id": "around",
+      "type": "choose",
+      "ask": "Where do ne and pas go?",
+      "options": [
+       "Ne before the verb, pas after it",
+       "Both before the verb",
+       "Both after the verb",
+       "Ne first in the sentence, pas last"
+      ],
+      "answer": "Ne before the verb, pas after it",
+      "why": "Je ne parle pas: the verb sits between them."
+     },
+     {
+      "id": "she",
+      "type": "type",
+      "ask": "Make this about her.",
+      "show": "Je parle français.",
+      "answers": [
+       "Elle parle français"
+      ],
+      "why": "Only the pronoun changes. The verb looks and sounds the same."
+     },
+     {
+      "id": "not",
+      "type": "type",
+      "ask": "Make this say the opposite.",
+      "show": "Tu parles anglais.",
+      "answers": [
+       "Tu ne parles pas anglais"
+      ],
+      "why": "Ne before the verb, pas right after it."
+     },
+     {
+      "id": "they",
+      "type": "type",
+      "ask": "Make this about them.",
+      "show": "Elle habite ici.",
+      "answers": [
+       "{Ils|Elles} habitent ici"
+      ],
+      "why": "Ils or elles, and -ent in writing. Aloud the verb does not change. Only the s of ils is heard, as z, linking to the vowel of habitent."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words",
+    "ask": 5,
+    "items": [
+     {
+      "id": "a-lives",
+      "type": "choose",
+      "ask": "Where does Camille live?",
+      "text": "a",
+      "options": [
+       "In Lyon",
+       "In Paris",
+       "In both cities",
+       "She doesn't say"
+      ],
+      "answer": "In Lyon",
+      "why": "J’étudie à Paris, mais j’habite à Lyon."
+     },
+     {
+      "id": "a-english",
+      "type": "choose",
+      "ask": "Who speaks English?",
+      "text": "a",
+      "options": [
+       "Only Camille",
+       "Only Hugo",
+       "Both of them",
+       "Neither of them"
+      ],
+      "answer": "Only Camille",
+      "why": "Je parle aussi anglais, says Camille. Je ne parle pas anglais, says Hugo."
+     },
+     {
+      "id": "a-hugo",
+      "type": "choose",
+      "ask": "What is Hugo doing?",
+      "text": "a",
+      "options": [
+       "Looking for a job",
+       "Studying",
+       "Working in Paris",
+       "Looking for Camille"
+      ],
+      "answer": "Looking for a job",
+      "why": "Je cherche un travail ici."
+     },
+     {
+      "id": "a-polite",
+      "type": "choose",
+      "ask": "How do Hugo and Camille speak to each other?",
+      "text": "a",
+      "options": [
+       "Politely, as strangers",
+       "As friends",
+       "There is no way to tell"
+      ],
+      "answer": "Politely, as strangers",
+      "why": "Vous habitez, vous parlez: vous and -ez, said to one person."
+     },
+     {
+      "id": "a-yes",
+      "type": "type",
+      "ask": "Answer Hugo's first question as someone who does: \"Yes, I live in Paris.\"",
+      "text": "a",
+      "answers": [
+       "Oui, j’habite à Paris"
+      ],
+      "why": "Je shrinks to j’ before habite."
+     },
+     {
+      "id": "b-close",
+      "type": "choose",
+      "ask": "How do Léa and Hugo speak to each other?",
+      "text": "b",
+      "options": [
+       "As friends",
+       "Politely, as strangers",
+       "There is no way to tell"
+      ],
+      "answer": "As friends",
+      "why": "Tu travailles, et toi: tu is for someone you are close to."
+     },
+     {
+      "id": "b-lea",
+      "type": "choose",
+      "ask": "What does Léa say about herself?",
+      "text": "b",
+      "options": [
+       "She isn't studying, and she is looking for a job",
+       "She studies and works",
+       "She works there",
+       "She is looking for Hugo"
+      ],
+      "answer": "She isn't studying, and she is looking for a job",
+      "why": "Je n’étudie pas. Je cherche un travail."
+     },
+     {
+      "id": "b-on",
+      "type": "choose",
+      "ask": "Ici, on parle beaucoup anglais. Who speaks English?",
+      "text": "b",
+      "options": [
+       "People there, Hugo included",
+       "Only Hugo",
+       "Only Léa",
+       "Nobody there"
+      ],
+      "answer": "People there, Hugo included",
+      "why": "On is we, or people in general, with the ending of il."
+     },
+     {
+      "id": "b-ask",
+      "type": "type",
+      "ask": "Ask Léa, as a friend: \"Do you live here?\"",
+      "text": "b",
+      "answers": [
+       "Tu habites ici ?",
+       "Est-ce que tu habites ici ?",
+       "Habites-tu ici ?"
+      ],
+      "why": "Tu takes -es. The words stay in the order of a statement."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "The words from their meaning, and how two of them work",
+    "words": [
+     "parler",
+     "habiter",
+     "travailler",
+     "étudier",
+     "chercher",
+     "aimer",
+     "nous",
+     "on",
+     "vous",
+     "ils",
+     "qui",
+     "ne",
+     "pas",
+     "aussi",
+     "beaucoup",
+     "ici",
+     "anglais",
+     "travail",
+     "mais",
+     "bonsoir"
+    ],
+    "items": [
+     {
+      "id": "chercher",
+      "type": "choose",
+      "ask": "Je cherche un travail means \"I'm looking for a job.\" Where is the for?",
+      "options": [
+       "Inside the verb",
+       "In un",
+       "It was left out by mistake",
+       "In the ending -e"
+      ],
+      "answer": "Inside the verb",
+      "why": "Chercher means to look for, so nothing goes between it and the thing."
+     },
+     {
+      "id": "on",
+      "type": "choose",
+      "ask": "On parle français. Which of these can it mean?",
+      "options": [
+       "We speak French, or French is spoken",
+       "One particular person speaks French",
+       "They speak French, and we don't",
+       "You speak French"
+      ],
+      "answer": "We speak French, or French is spoken",
+      "why": "On is we in everyday speech, and people in general."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: the endings",
+    "how": "Six on paper, three in the ear",
+    "ask": 5,
+    "items": [
+     {
+      "id": "speak",
+      "type": "type",
+      "ask": "I speak English.",
+      "answers": [
+       "Je parle anglais"
+      ],
+      "why": "Je takes -e."
+     },
+     {
+      "id": "live",
+      "type": "type",
+      "ask": "We live here. (use nous)",
+      "answers": [
+       "Nous habitons ici"
+      ],
+      "why": "Nous takes -ons, one of the two endings you hear."
+     },
+     {
+      "id": "work",
+      "type": "type",
+      "ask": "They work in Paris.",
+      "answers": [
+       "{Ils|Elles} travaillent à Paris"
+      ],
+      "why": "More than one takes -ent in writing. It is silent."
+     },
+     {
+      "id": "study",
+      "type": "type",
+      "ask": "You study in Lyon. (to a friend)",
+      "answers": [
+       "Tu étudies à Lyon"
+      ],
+      "why": "Tu takes -es."
+     },
+     {
+      "id": "like",
+      "type": "type",
+      "ask": "You like Paris. (politely)",
+      "answers": [
+       "Vous aimez Paris"
+      ],
+      "why": "Vous takes -ez, and you hear it."
+     },
+     {
+      "id": "agree",
+      "type": "choose",
+      "ask": "Which sentence is written correctly?",
+      "options": [
+       "Elles parlent français.",
+       "Elles parle français.",
+       "Elles parles français.",
+       "Elles parlez français."
+      ],
+      "answer": "Elles parlent français.",
+      "why": "More than one takes -ent, even though it is silent."
+     },
+     {
+      "id": "sound",
+      "type": "choose",
+      "ask": "Which form sounds different from the other three?",
+      "options": [
+       "parlons",
+       "parle",
+       "parles",
+       "parlent"
+      ],
+      "answer": "parlons",
+      "why": "The -ons is heard. The other three end on the l."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: the subject is always said",
+    "how": "The slot that is never empty",
+    "ask": 5,
+    "items": [
+     {
+      "id": "here",
+      "type": "type",
+      "ask": "I live here.",
+      "answers": [
+       "J’habite ici"
+      ],
+      "why": "Je shrinks to j’ before the silent h. The subject stays."
+     },
+     {
+      "id": "who",
+      "type": "type",
+      "ask": "Who speaks French?",
+      "answers": [
+       "Qui parle français ?"
+      ],
+      "why": "Qui fills the subject slot and takes the ending of il and elle."
+     },
+     {
+      "id": "two",
+      "type": "type",
+      "ask": "Hugo and Camille study here.",
+      "answers": [
+       "Hugo et Camille étudient ici",
+       "Camille et Hugo étudient ici"
+      ],
+      "why": "Two people are they: -ent."
+     },
+     {
+      "id": "on",
+      "type": "type",
+      "ask": "We speak English. (the everyday way, with on)",
+      "answers": [
+       "On parle anglais"
+      ],
+      "why": "On takes the ending of il and elle."
+     },
+     {
+      "id": "answer",
+      "type": "type",
+      "ask": "Answer in a full sentence: \"Yes, I work here.\"",
+      "answers": [
+       "Oui, je travaille ici"
+      ],
+      "why": "Even a short answer keeps its subject. Spanish could say Sí, trabajo aquí."
+     },
+     {
+      "id": "drop",
+      "type": "choose",
+      "ask": "Why can't French leave out je the way Spanish leaves out yo?",
+      "options": [
+       "The ending is silent, so nothing else says who",
+       "It would be impolite",
+       "Je is part of the verb",
+       "It can, in everyday speech"
+      ],
+      "answer": "The ending is silent, so nothing else says who",
+      "why": "Parle, parles and parlent sound the same. The pronoun does the work."
+     },
+     {
+      "id": "on-ending",
+      "type": "choose",
+      "ask": "Which sentence works?",
+      "options": [
+       "On habite ici.",
+       "On habitons ici.",
+       "On habitent ici.",
+       "On habitez ici."
+      ],
+      "answer": "On habite ici.",
+      "why": "On takes the ending of il and elle."
+     },
+     {
+      "id": "elide",
+      "type": "choose",
+      "ask": "Which is written correctly?",
+      "options": [
+       "J’aime Paris.",
+       "Je aime Paris.",
+       "Je’aime Paris.",
+       "Jaime Paris."
+      ],
+      "answer": "J’aime Paris.",
+      "why": "Je loses its e before a vowel sound, and the mark shows it."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: tu and vous",
+    "how": "A friend, a stranger, a group",
+    "ask": 5,
+    "items": [
+     {
+      "id": "polite",
+      "type": "type",
+      "ask": "Do you speak English? (politely, to one person)",
+      "answers": [
+       "Vous parlez anglais ?",
+       "Est-ce que vous parlez anglais ?",
+       "Parlez-vous anglais ?"
+      ],
+      "why": "Vous takes -ez."
+     },
+     {
+      "id": "friend",
+      "type": "type",
+      "ask": "Do you work here? (to a friend)",
+      "answers": [
+       "Tu travailles ici ?",
+       "Est-ce que tu travailles ici ?",
+       "Travailles-tu ici ?"
+      ],
+      "why": "Tu takes -es."
+     },
+     {
+      "id": "group",
+      "type": "type",
+      "ask": "Do you live in Lyon? (to several friends)",
+      "answers": [
+       "Vous habitez à Lyon ?",
+       "Est-ce que vous habitez à Lyon ?",
+       "Habitez-vous à Lyon ?"
+      ],
+      "why": "Any group is vous, friends included."
+     },
+     {
+      "id": "shift",
+      "type": "type",
+      "ask": "Make this friendly.",
+      "show": "Vous aimez Paris ?",
+      "answers": [
+       "Tu aimes Paris ?",
+       "Est-ce que tu aimes Paris ?",
+       "Aimes-tu Paris ?"
+      ],
+      "why": "Tu takes -es, and the ending goes silent."
+     },
+     {
+      "id": "said-to",
+      "type": "choose",
+      "ask": "Vous travaillez ici ? Who could this be said to?",
+      "options": [
+       "One stranger, or any group",
+       "Only a group",
+       "Only one stranger",
+       "One close friend"
+      ],
+      "answer": "One stranger, or any group",
+      "why": "Vous is the polite you and the plural you."
+     },
+     {
+      "id": "works",
+      "type": "choose",
+      "ask": "Which sentence works?",
+      "options": [
+       "Vous étudiez à Paris.",
+       "Vous étudies à Paris.",
+       "Vous étudie à Paris.",
+       "Vous étudient à Paris."
+      ],
+      "answer": "Vous étudiez à Paris.",
+      "why": "Vous takes -ez."
+     },
+     {
+      "id": "moved",
+      "type": "choose",
+      "ask": "Camille first asks Vous travaillez ? and later Tu aimes Lyon ? What has changed?",
+      "options": [
+       "She now treats him as a friend",
+       "She is now talking to several people",
+       "She has become more polite",
+       "Nothing: tu and vous mean the same"
+      ],
+      "answer": "She now treats him as a friend",
+      "why": "Tu is for one person you are close to."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: not, also, and questions",
+    "how": "The two halves of not, and asking",
+    "ask": 5,
+    "items": [
+     {
+      "id": "not",
+      "type": "type",
+      "ask": "I don't live here.",
+      "answers": [
+       "Je n’habite pas ici"
+      ],
+      "why": "Ne shrinks to n’ before habite, and je is whole again."
+     },
+     {
+      "id": "she",
+      "type": "type",
+      "ask": "She doesn't work.",
+      "answers": [
+       "Elle ne travaille pas"
+      ],
+      "why": "Ne before the verb, pas right after it."
+     },
+     {
+      "id": "ask",
+      "type": "type",
+      "ask": "Do they study here?",
+      "answers": [
+       "{Ils|Elles} étudient ici ?",
+       "Est-ce {qu’ils|qu’elles} étudient ici ?",
+       "Étudient-{ils|elles} ici ?"
+      ],
+      "why": "The words of the statement, asked. There is no word for do."
+     },
+     {
+      "id": "too",
+      "type": "type",
+      "ask": "I speak English too.",
+      "answers": [
+       "Je parle aussi anglais",
+       "Je parle anglais aussi",
+       "Moi aussi, je parle anglais"
+      ],
+      "why": "Aussi goes right after the verb."
+     },
+     {
+      "id": "alot",
+      "type": "type",
+      "ask": "We like Paris a lot. (use nous)",
+      "answers": [
+       "Nous aimons beaucoup Paris"
+      ],
+      "why": "Beaucoup goes right after the verb, where pas would go."
+     },
+     {
+      "id": "order",
+      "type": "type",
+      "ask": "One word is out of place. Write it correctly.",
+      "show": "Elle ne pas parle anglais.",
+      "answers": [
+       "Elle ne parle pas anglais"
+      ],
+      "why": "Pas comes after the verb."
+     },
+     {
+      "id": "estce",
+      "type": "choose",
+      "ask": "What does est-ce que do to the words after it?",
+      "options": [
+       "Nothing: it only marks a question",
+       "It moves the verb first",
+       "It makes the sentence negative",
+       "It makes the sentence polite"
+      ],
+      "answer": "Nothing: it only marks a question",
+      "why": "Est-ce que vous parlez anglais ? keeps the order of the statement."
+     },
+     {
+      "id": "halves",
+      "type": "choose",
+      "ask": "Which means \"No, I don't speak English\"?",
+      "options": [
+       "Non, je ne parle pas anglais.",
+       "Non, je parle anglais.",
+       "Non, je pas parle anglais.",
+       "Ne, je parle pas anglais."
+      ],
+      "answer": "Non, je ne parle pas anglais.",
+      "why": "Non answers. Ne and pas deny the verb."
+     }
+    ]
+   },
+   {
+    "key": "spelling",
+    "part": "spelling",
+    "name": "Spelling and silent letters",
+    "how": "One word at a time, accents count",
+    "ask": 6,
+    "items": [
+     {
+      "id": "etudie",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "etudie",
+      "answers": [
+       "étudie"
+      ],
+      "why": "The é is pronounced and carries the accent. The final e has none and is silent."
+     },
+     {
+      "id": "parle",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "parle",
+      "answers": [
+       "parle"
+      ],
+      "why": "No accent. The final e is silent, and the word ends on the l."
+     },
+     {
+      "id": "francais",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "francais",
+      "answers": [
+       "français"
+      ],
+      "why": "Without the cedilla, c before a would sound like k."
+     },
+     {
+      "id": "ici",
+      "type": "type",
+      "ask": "Add an accent or a mark if this word needs one.",
+      "exact": true,
+      "show": "ici",
+      "answers": [
+       "ici"
+      ],
+      "why": "No accent."
+     },
+     {
+      "id": "a",
+      "type": "type",
+      "ask": "Write the word for \"in\" before a city, as in \"in Paris\".",
+      "exact": true,
+      "answers": [
+       "à"
+      ],
+      "why": "Without the accent, a is has."
+     },
+     {
+      "id": "habitent",
+      "type": "type",
+      "ask": "Write the verb that is missing: ils ___ ici. (they live here)",
+      "exact": true,
+      "answers": [
+       "habitent"
+      ],
+      "why": "The -ent is written and not said."
+     },
+     {
+      "id": "parlez",
+      "type": "type",
+      "ask": "Write the verb that is missing: vous ___ français. (you speak French)",
+      "exact": true,
+      "answers": [
+       "parlez"
+      ],
+      "why": "Vous takes -ez."
+     },
+     {
+      "id": "aimes",
+      "type": "type",
+      "ask": "Write the verb that is missing: tu ___ Lyon. (you like Lyon)",
+      "exact": true,
+      "answers": [
+       "aimes"
+      ],
+      "why": "Tu takes -es. The s is silent, and still written."
+     },
+     {
+      "id": "jhabite",
+      "type": "type",
+      "ask": "Write \"I live\".",
+      "exact": true,
+      "answers": [
+       "j’habite",
+       "j'habite"
+      ],
+      "why": "Je loses its e before the silent h: j’habite."
+     },
+     {
+      "id": "beaucoup",
+      "type": "type",
+      "ask": "Write the word for \"a lot\".",
+      "exact": true,
+      "answers": [
+       "beaucoup"
+      ],
+      "why": "Eau, ou and a silent p."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "id": "es-foundations",
+ "language": "es",
+ "name": "Spanish foundations",
+ "about": "For someone who can already read a simple page. The system, rebuilt from the verb outward.",
+ "version": 3,
+ "lessons": [
+  {"id": "es-1", "name": "Lesson 1", "title": "The ending is the subject", "file": "lesson-1.json", "needs": null, "checked": {"against": "a grammar checker, verb tables and open reference grammars", "by": "Claude (no fluent speaker yet)", "on": "2026-12-27"}}
+ ],
+ "planned": [
+  {"name": "Lesson 2", "title": "Agreement spreads across the noun phrase"},
+  {"name": "Lesson 3", "title": "Ser and estar divide being"},
+  {"name": "Lesson 4", "title": "The small pronouns have a fixed order"},
+  {"name": "Lesson 5", "title": "People as objects: a and le"},
+  {"name": "Lesson 6", "title": "Two views of the past"},
+  {"name": "Lesson 7", "title": "The many jobs of se"},
+  {"name": "Lesson 8", "title": "What the main clause does to the next verb"},
+  {"name": "Lesson 9", "title": "Por and para divide for"},
+  {"name": "Lesson 10", "title": "If, and what would happen"}
+ ],
+ "credits": []
+}

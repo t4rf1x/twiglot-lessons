@@ -1,0 +1,1174 @@
+{
+ "id": "es-1",
+ "language": "es",
+ "name": "Lesson 1",
+ "title": "The ending is the subject",
+ "intro": "English needs a subject in every sentence. Spanish puts it on the end of the verb, so the subject slot can stay empty. Read the ending first, and the rest of the sentence falls into place.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {"key": "s", "name": "Subject", "about": "Who does it. Often empty."},
+  {"key": "a", "name": "Adverb", "about": "No, también or tampoco. Right before the verb."},
+  {"key": "v", "name": "Verb", "about": "The meaning, and on its end the person."},
+  {"key": "o", "name": "Rest", "about": "What or where."}
+ ],
+ "words": {
+  "yo": {"gl": "I", "pos": "Pronoun", "slot": "s", "note": "Say it for contrast, not by habit: the -o already means I."},
+  "tú": {"gl": "you", "cue": "you, to a friend", "pos": "Pronoun", "slot": "s", "note": "The accent matters: tú is you, tu is your."},
+  "usted": {
+   "gl": "you",
+   "cue": "you, politely, to one person",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Means you, but takes the ending of he and she: usted habla."
+  },
+  "él": {"gl": "he", "pos": "Pronoun", "slot": "s", "note": "The accent matters: él is he, el is the."},
+  "ella": {"gl": "she", "pos": "Pronoun", "slot": "s", "note": "More than one is ellas."},
+  "nosotros": {
+   "gl": "we",
+   "alt": ["nosotras"],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Nosotras when everyone in the group is a woman. The ending already says we, so it is usually left out."
+  },
+  "ustedes": {
+   "gl": "you-all",
+   "cue": "you, to more than one person",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Takes the ending of they: ustedes hablan. In Latin America it serves friends and strangers alike."
+  },
+  "ellos": {"gl": "they", "alt": ["ellas"], "pos": "Pronoun", "slot": "s", "note": "Ellas when everyone in the group is a woman."},
+  "quién": {"gl": "who", "pos": "Question word", "slot": "s", "note": "Fills the subject slot and takes the ending of he and she: quién habla."},
+  "no": {
+   "gl": "not",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Stands right before the verb. The same word is also the answer no, so a reply can hold two: No, no trabajo aquí."
+  },
+  "también": {
+   "gl": "also",
+   "cue": "also, too",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Before the verb is the safe place. It can also close the sentence, like too."
+  },
+  "tampoco": {
+   "gl": "neither",
+   "cue": "not either",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "The negative of también. Before the verb it carries its own not, so no is left out."
+  },
+  "trabajar": {
+   "gl": "work",
+   "cue": "to work",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "The present covers both I work and I am working.",
+   "forms": [["trabaj-o", "I-work"], ["trabaj-as", "you-work"], ["trabaj-a", "he/she-works"], ["trabaj-amos", "we-work"], ["trabaj-an", "they-work"]]
+  },
+  "estudiar": {
+   "gl": "study",
+   "cue": "to study",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "The i of the stem stays: estudio, estudias.",
+   "forms": [["estudi-o", "I-study"], ["estudi-as", "you-study"], ["estudi-a", "he/she-studies"], ["estudi-amos", "we-study"], ["estudi-an", "they-study"]]
+  },
+  "hablar": {
+   "gl": "speak",
+   "cue": "to speak",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "The h is silent. A language follows with no word for the: hablo español.",
+   "forms": [["habl-o", "I-speak"], ["habl-as", "you-speak"], ["habl-a", "he/she-speaks"], ["habl-amos", "we-speak"], ["habl-an", "they-speak"]]
+  },
+  "buscar": {
+   "gl": "look-for",
+   "cue": "to look for",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "For is already inside the verb: busco un libro, with nothing between them.",
+   "forms": [["busc-o", "I-look-for"], ["busc-as", "you-look-for"], ["busc-a", "he/she-looks-for"], ["busc-amos", "we-look-for"], ["busc-an", "they-look-for"]]
+  },
+  "comprar": {
+   "gl": "buy",
+   "cue": "to buy",
+   "pos": "Verb, -ar",
+   "slot": "v",
+   "note": "A regular -ar verb, like hablar.",
+   "forms": [["compr-o", "I-buy"], ["compr-as", "you-buy"], ["compr-a", "he/she-buys"], ["compr-amos", "we-buy"], ["compr-an", "they-buy"]]
+  },
+  "leer": {
+   "gl": "read",
+   "cue": "to read",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The stem is le-, so the endings sit beside another e: lees, lee, leemos, leen.",
+   "forms": [["le-o", "I-read"], ["le-es", "you-read"], ["le-e", "he/she-reads"], ["le-emos", "we-read"], ["le-en", "they-read"]]
+  },
+  "vender": {
+   "gl": "sell",
+   "cue": "to sell",
+   "pos": "Verb, -er",
+   "slot": "v",
+   "note": "The other side of comprar.",
+   "forms": [["vend-o", "I-sell"], ["vend-es", "you-sell"], ["vend-e", "he/she-sells"], ["vend-emos", "we-sell"], ["vend-en", "they-sell"]]
+  },
+  "vivir": {
+   "gl": "live",
+   "cue": "to live",
+   "pos": "Verb, -ir",
+   "slot": "v",
+   "note": "An -ir verb. Among the forms used here it parts from the -er verbs only at we: vivimos.",
+   "forms": [["viv-o", "I-live"], ["viv-es", "you-live"], ["viv-e", "he/she-lives"], ["viv-imos", "we-live"], ["viv-en", "they-live"]]
+  },
+  "escribir": {
+   "gl": "write",
+   "cue": "to write",
+   "pos": "Verb, -ir",
+   "slot": "v",
+   "note": "No Spanish word starts with s plus a consonant, so an e goes first: escribir, español, estudiar.",
+   "forms": [["escrib-o", "I-write"], ["escrib-es", "you-write"], ["escrib-e", "he/she-writes"], ["escrib-imos", "we-write"], ["escrib-en", "they-write"]]
+  },
+  "un": {"gl": "a", "pos": "Article", "slot": "o", "note": "A or an, before a masculine noun. The feminine is una."},
+  "libro": {"gl": "book", "pos": "Noun", "slot": "o", "note": "Masculine. More than one adds -s: libros.", "forms": [["libro-s", "books"]]},
+  "español": {"gl": "Spanish", "pos": "Noun", "slot": "o", "note": "Languages take a small letter in Spanish."},
+  "inglés": {"gl": "English", "pos": "Noun", "slot": "o", "note": "Languages take a small letter in Spanish."},
+  "aquí": {
+   "gl": "here",
+   "pos": "Adverb of place",
+   "slot": "o",
+   "note": "Tells where, so it usually comes after the verb. Acá is common in much of Latin America."
+  },
+  "sí": {"gl": "yes", "pos": "Answer", "slot": "", "note": "The accent matters: sí is yes, si is if."},
+  "y": {"gl": "and", "pos": "Conjunction", "slot": "", "note": "Also opens a follow-up question: ¿Y ella? is And what about her?"},
+  "pero": {"gl": "but", "pos": "Conjunction", "slot": "", "note": "Joins two complete sentences, so it stands in front of the slots."},
+  "entonces": {"gl": "then", "cue": "then, in that case", "pos": "Connector", "slot": "", "note": "Then in the sense of so, in that case."},
+  "por qué": {"gl": "why", "pos": "Question word", "slot": "", "note": "Two words and an accent. Porque, one word, is because."},
+  "buenas tardes": {"gl": "good-afternoon", "pos": "Greeting", "slot": "", "note": "From about noon until dark."},
+  "no importa": {"gl": "it-doesn't-matter", "pos": "Phrase", "slot": "", "note": "A whole sentence with no word for it. The -a of importa covers that."},
+  "Diego": {"gl": "Diego", "pos": "Name", "slot": "", "note": "A name takes the same ending as él."},
+  "Elena": {"gl": "Elena", "pos": "Name", "slot": "", "note": "A name takes the same ending as ella."}
+ },
+ "dialogue": {
+  "title": "¿Quién trabaja aquí?",
+  "scene": "A used bookshop near closing time. Diego wants to buy a book, and nobody seems to be in charge.",
+  "lines": [
+   {
+    "who": "Diego",
+    "parts": [
+     {"x": ["Buenas tardes"], "end": ".", "en": "Good afternoon."},
+     {"s": ["¿Usted"], "v": ["trabaja/you-work"], "o": ["aquí"], "end": "?", "en": "Do you work here?"}
+    ]
+   },
+   {
+    "who": "Elena",
+    "parts": [
+     {"c": ["No,/no"], "a": ["no"], "v": ["trabajo"], "o": ["aquí"], "end": ".", "en": "No, I don't work here."},
+     {"v": ["Busco"], "o": ["un", "libro"], "end": ".", "en": "I'm looking for a book."}
+    ]
+   },
+   {
+    "who": "Diego",
+    "parts": [
+     {"s": ["Yo"], "a": ["también"], "v": ["busco"], "o": ["un", "libro"], "end": ".", "en": "I'm looking for a book too."},
+     {"s": ["¿Ellos"], "v": ["trabajan"], "o": ["aquí"], "end": "?", "en": "Do they work here?"}
+    ]
+   },
+   {
+    "who": "Elena",
+    "parts": [
+     {"c": ["No,/no"], "v": ["estudian"], "o": ["aquí"], "end": ".", "en": "No, they study here."},
+     {"v": ["Leen"], "end": "", "en": "They read"},
+     {"c": ["y"], "a": ["no"], "v": ["compran"], "end": ".", "en": "and don't buy."}
+    ]
+   },
+   {
+    "who": "Diego",
+    "parts": [{"x": ["¿Y", "ella"], "end": "?", "en": "And her?"}, {"v": ["¿Vende"], "o": ["libros"], "end": "?", "en": "Does she sell books?"}]
+   },
+   {
+    "who": "Elena",
+    "parts": [{"c": ["Sí,", "pero"], "a": ["no"], "v": ["habla"], "o": ["español"], "end": ".", "en": "Yes, but she doesn't speak Spanish."}]
+   },
+   {
+    "who": "Diego",
+    "parts": [{"x": ["No importa"], "end": ".", "en": "It doesn't matter."}, {"v": ["Hablo"], "o": ["inglés"], "end": ".", "en": "I speak English."}]
+   },
+   {
+    "who": "Elena",
+    "parts": [
+     {"v": ["¿Habla/you-speak"], "o": ["inglés"], "end": "?", "en": "You speak English?"},
+     {"c": ["Entonces,", "¿por qué"], "v": ["hablamos"], "o": ["español"], "end": "?", "en": "Then why are we speaking Spanish?"}
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {"s": ["Yo"], "v": ["trabajo"], "o": ["aquí"], "end": ".", "en": "I work here.", "hl": "s"},
+  {"v": ["Trabajo"], "o": ["aquí"], "end": ".", "en": "I work here.", "hl": "v"},
+  {"v": ["Trabajamos"], "o": ["aquí"], "end": ".", "en": "We work here.", "hl": "v"},
+  {"v": ["¿Trabajan"], "o": ["aquí"], "end": "?", "en": "Do they work here?", "hl": "v"}
+ ],
+ "builder": {
+  "title": "Build one",
+  "about": "Change the person and watch the ending. Then take the subject away: the sentence still stands.",
+  "controls": [
+   {"key": "who", "pick": ["yo", "tú", "ella", "nosotros", "ellos"]},
+   {"key": "show", "switch": "Subject"},
+   {"key": "no", "switch": "no"},
+   {"key": "ask", "switch": "¿?"},
+   {"key": "verb", "pick": ["trabajar", "leer", "vivir"]}
+  ],
+  "start": {"who": "yo", "show": "1", "no": "0", "ask": "0", "verb": "trabajar"},
+  "say": [
+   {"when": {"show": "0", "who": "ella"}, "text": "Without a subject, this ending fits he, she and usted. The situation has to settle it."},
+   {"when": {"show": "0", "who": "ellos"}, "text": "Without a subject, this ending fits they and ustedes."},
+   {"when": {"show": "0"}, "text": "The ending alone says who. This is the usual way to say it."},
+   {"when": {"ask": "1"}, "text": "The same words in the same order. Only the voice and the marks change."},
+   {"when": {}, "text": "With the subject said, it sounds like a contrast. Take it away and compare."}
+  ],
+  "rows": {
+   "yo|0|0|0|trabajar": {"v": ["Trabajo"], "o": ["aquí"], "end": ".", "en": "I work here."},
+   "yo|0|0|0|leer": {"v": ["Leo"], "o": ["libros"], "end": ".", "en": "I read books."},
+   "yo|0|0|0|vivir": {"v": ["Vivo"], "o": ["aquí"], "end": ".", "en": "I live here."},
+   "yo|0|0|1|trabajar": {"v": ["¿Trabajo"], "o": ["aquí"], "end": "?", "en": "Do I work here?"},
+   "yo|0|0|1|leer": {"v": ["¿Leo"], "o": ["libros"], "end": "?", "en": "Do I read books?"},
+   "yo|0|0|1|vivir": {"v": ["¿Vivo"], "o": ["aquí"], "end": "?", "en": "Do I live here?"},
+   "yo|0|1|0|trabajar": {"a": ["No"], "v": ["trabajo"], "o": ["aquí"], "end": ".", "en": "I don't work here."},
+   "yo|0|1|0|leer": {"a": ["No"], "v": ["leo"], "o": ["libros"], "end": ".", "en": "I don't read books."},
+   "yo|0|1|0|vivir": {"a": ["No"], "v": ["vivo"], "o": ["aquí"], "end": ".", "en": "I don't live here."},
+   "yo|0|1|1|trabajar": {"a": ["¿No"], "v": ["trabajo"], "o": ["aquí"], "end": "?", "en": "Don't I work here?"},
+   "yo|0|1|1|leer": {"a": ["¿No"], "v": ["leo"], "o": ["libros"], "end": "?", "en": "Don't I read books?"},
+   "yo|0|1|1|vivir": {"a": ["¿No"], "v": ["vivo"], "o": ["aquí"], "end": "?", "en": "Don't I live here?"},
+   "yo|1|0|0|trabajar": {"s": ["Yo"], "v": ["trabajo"], "o": ["aquí"], "end": ".", "en": "I work here."},
+   "yo|1|0|0|leer": {"s": ["Yo"], "v": ["leo"], "o": ["libros"], "end": ".", "en": "I read books."},
+   "yo|1|0|0|vivir": {"s": ["Yo"], "v": ["vivo"], "o": ["aquí"], "end": ".", "en": "I live here."},
+   "yo|1|0|1|trabajar": {"s": ["¿Yo"], "v": ["trabajo"], "o": ["aquí"], "end": "?", "en": "Do I work here?"},
+   "yo|1|0|1|leer": {"s": ["¿Yo"], "v": ["leo"], "o": ["libros"], "end": "?", "en": "Do I read books?"},
+   "yo|1|0|1|vivir": {"s": ["¿Yo"], "v": ["vivo"], "o": ["aquí"], "end": "?", "en": "Do I live here?"},
+   "yo|1|1|0|trabajar": {"s": ["Yo"], "a": ["no"], "v": ["trabajo"], "o": ["aquí"], "end": ".", "en": "I don't work here."},
+   "yo|1|1|0|leer": {"s": ["Yo"], "a": ["no"], "v": ["leo"], "o": ["libros"], "end": ".", "en": "I don't read books."},
+   "yo|1|1|0|vivir": {"s": ["Yo"], "a": ["no"], "v": ["vivo"], "o": ["aquí"], "end": ".", "en": "I don't live here."},
+   "yo|1|1|1|trabajar": {"s": ["¿Yo"], "a": ["no"], "v": ["trabajo"], "o": ["aquí"], "end": "?", "en": "Don't I work here?"},
+   "yo|1|1|1|leer": {"s": ["¿Yo"], "a": ["no"], "v": ["leo"], "o": ["libros"], "end": "?", "en": "Don't I read books?"},
+   "yo|1|1|1|vivir": {"s": ["¿Yo"], "a": ["no"], "v": ["vivo"], "o": ["aquí"], "end": "?", "en": "Don't I live here?"},
+   "tú|0|0|0|trabajar": {"v": ["Trabajas"], "o": ["aquí"], "end": ".", "en": "You work here."},
+   "tú|0|0|0|leer": {"v": ["Lees"], "o": ["libros"], "end": ".", "en": "You read books."},
+   "tú|0|0|0|vivir": {"v": ["Vives"], "o": ["aquí"], "end": ".", "en": "You live here."},
+   "tú|0|0|1|trabajar": {"v": ["¿Trabajas"], "o": ["aquí"], "end": "?", "en": "Do you work here?"},
+   "tú|0|0|1|leer": {"v": ["¿Lees"], "o": ["libros"], "end": "?", "en": "Do you read books?"},
+   "tú|0|0|1|vivir": {"v": ["¿Vives"], "o": ["aquí"], "end": "?", "en": "Do you live here?"},
+   "tú|0|1|0|trabajar": {"a": ["No"], "v": ["trabajas"], "o": ["aquí"], "end": ".", "en": "You don't work here."},
+   "tú|0|1|0|leer": {"a": ["No"], "v": ["lees"], "o": ["libros"], "end": ".", "en": "You don't read books."},
+   "tú|0|1|0|vivir": {"a": ["No"], "v": ["vives"], "o": ["aquí"], "end": ".", "en": "You don't live here."},
+   "tú|0|1|1|trabajar": {"a": ["¿No"], "v": ["trabajas"], "o": ["aquí"], "end": "?", "en": "Don't you work here?"},
+   "tú|0|1|1|leer": {"a": ["¿No"], "v": ["lees"], "o": ["libros"], "end": "?", "en": "Don't you read books?"},
+   "tú|0|1|1|vivir": {"a": ["¿No"], "v": ["vives"], "o": ["aquí"], "end": "?", "en": "Don't you live here?"},
+   "tú|1|0|0|trabajar": {"s": ["Tú"], "v": ["trabajas"], "o": ["aquí"], "end": ".", "en": "You work here."},
+   "tú|1|0|0|leer": {"s": ["Tú"], "v": ["lees"], "o": ["libros"], "end": ".", "en": "You read books."},
+   "tú|1|0|0|vivir": {"s": ["Tú"], "v": ["vives"], "o": ["aquí"], "end": ".", "en": "You live here."},
+   "tú|1|0|1|trabajar": {"s": ["¿Tú"], "v": ["trabajas"], "o": ["aquí"], "end": "?", "en": "Do you work here?"},
+   "tú|1|0|1|leer": {"s": ["¿Tú"], "v": ["lees"], "o": ["libros"], "end": "?", "en": "Do you read books?"},
+   "tú|1|0|1|vivir": {"s": ["¿Tú"], "v": ["vives"], "o": ["aquí"], "end": "?", "en": "Do you live here?"},
+   "tú|1|1|0|trabajar": {"s": ["Tú"], "a": ["no"], "v": ["trabajas"], "o": ["aquí"], "end": ".", "en": "You don't work here."},
+   "tú|1|1|0|leer": {"s": ["Tú"], "a": ["no"], "v": ["lees"], "o": ["libros"], "end": ".", "en": "You don't read books."},
+   "tú|1|1|0|vivir": {"s": ["Tú"], "a": ["no"], "v": ["vives"], "o": ["aquí"], "end": ".", "en": "You don't live here."},
+   "tú|1|1|1|trabajar": {"s": ["¿Tú"], "a": ["no"], "v": ["trabajas"], "o": ["aquí"], "end": "?", "en": "Don't you work here?"},
+   "tú|1|1|1|leer": {"s": ["¿Tú"], "a": ["no"], "v": ["lees"], "o": ["libros"], "end": "?", "en": "Don't you read books?"},
+   "tú|1|1|1|vivir": {"s": ["¿Tú"], "a": ["no"], "v": ["vives"], "o": ["aquí"], "end": "?", "en": "Don't you live here?"},
+   "ella|0|0|0|trabajar": {"v": ["Trabaja"], "o": ["aquí"], "end": ".", "en": "He, she or usted works here."},
+   "ella|0|0|0|leer": {"v": ["Lee"], "o": ["libros"], "end": ".", "en": "He, she or usted reads books."},
+   "ella|0|0|0|vivir": {"v": ["Vive"], "o": ["aquí"], "end": ".", "en": "He, she or usted lives here."},
+   "ella|0|0|1|trabajar": {"v": ["¿Trabaja"], "o": ["aquí"], "end": "?", "en": "Does he, she or usted work here?"},
+   "ella|0|0|1|leer": {"v": ["¿Lee"], "o": ["libros"], "end": "?", "en": "Does he, she or usted read books?"},
+   "ella|0|0|1|vivir": {"v": ["¿Vive"], "o": ["aquí"], "end": "?", "en": "Does he, she or usted live here?"},
+   "ella|0|1|0|trabajar": {"a": ["No"], "v": ["trabaja"], "o": ["aquí"], "end": ".", "en": "He, she or usted doesn't work here."},
+   "ella|0|1|0|leer": {"a": ["No"], "v": ["lee"], "o": ["libros"], "end": ".", "en": "He, she or usted doesn't read books."},
+   "ella|0|1|0|vivir": {"a": ["No"], "v": ["vive"], "o": ["aquí"], "end": ".", "en": "He, she or usted doesn't live here."},
+   "ella|0|1|1|trabajar": {"a": ["¿No"], "v": ["trabaja"], "o": ["aquí"], "end": "?", "en": "Doesn't he, she or usted work here?"},
+   "ella|0|1|1|leer": {"a": ["¿No"], "v": ["lee"], "o": ["libros"], "end": "?", "en": "Doesn't he, she or usted read books?"},
+   "ella|0|1|1|vivir": {"a": ["¿No"], "v": ["vive"], "o": ["aquí"], "end": "?", "en": "Doesn't he, she or usted live here?"},
+   "ella|1|0|0|trabajar": {"s": ["Ella"], "v": ["trabaja"], "o": ["aquí"], "end": ".", "en": "She works here."},
+   "ella|1|0|0|leer": {"s": ["Ella"], "v": ["lee"], "o": ["libros"], "end": ".", "en": "She reads books."},
+   "ella|1|0|0|vivir": {"s": ["Ella"], "v": ["vive"], "o": ["aquí"], "end": ".", "en": "She lives here."},
+   "ella|1|0|1|trabajar": {"s": ["¿Ella"], "v": ["trabaja"], "o": ["aquí"], "end": "?", "en": "Does she work here?"},
+   "ella|1|0|1|leer": {"s": ["¿Ella"], "v": ["lee"], "o": ["libros"], "end": "?", "en": "Does she read books?"},
+   "ella|1|0|1|vivir": {"s": ["¿Ella"], "v": ["vive"], "o": ["aquí"], "end": "?", "en": "Does she live here?"},
+   "ella|1|1|0|trabajar": {"s": ["Ella"], "a": ["no"], "v": ["trabaja"], "o": ["aquí"], "end": ".", "en": "She doesn't work here."},
+   "ella|1|1|0|leer": {"s": ["Ella"], "a": ["no"], "v": ["lee"], "o": ["libros"], "end": ".", "en": "She doesn't read books."},
+   "ella|1|1|0|vivir": {"s": ["Ella"], "a": ["no"], "v": ["vive"], "o": ["aquí"], "end": ".", "en": "She doesn't live here."},
+   "ella|1|1|1|trabajar": {"s": ["¿Ella"], "a": ["no"], "v": ["trabaja"], "o": ["aquí"], "end": "?", "en": "Doesn't she work here?"},
+   "ella|1|1|1|leer": {"s": ["¿Ella"], "a": ["no"], "v": ["lee"], "o": ["libros"], "end": "?", "en": "Doesn't she read books?"},
+   "ella|1|1|1|vivir": {"s": ["¿Ella"], "a": ["no"], "v": ["vive"], "o": ["aquí"], "end": "?", "en": "Doesn't she live here?"},
+   "nosotros|0|0|0|trabajar": {"v": ["Trabajamos"], "o": ["aquí"], "end": ".", "en": "We work here."},
+   "nosotros|0|0|0|leer": {"v": ["Leemos"], "o": ["libros"], "end": ".", "en": "We read books."},
+   "nosotros|0|0|0|vivir": {"v": ["Vivimos"], "o": ["aquí"], "end": ".", "en": "We live here."},
+   "nosotros|0|0|1|trabajar": {"v": ["¿Trabajamos"], "o": ["aquí"], "end": "?", "en": "Do we work here?"},
+   "nosotros|0|0|1|leer": {"v": ["¿Leemos"], "o": ["libros"], "end": "?", "en": "Do we read books?"},
+   "nosotros|0|0|1|vivir": {"v": ["¿Vivimos"], "o": ["aquí"], "end": "?", "en": "Do we live here?"},
+   "nosotros|0|1|0|trabajar": {"a": ["No"], "v": ["trabajamos"], "o": ["aquí"], "end": ".", "en": "We don't work here."},
+   "nosotros|0|1|0|leer": {"a": ["No"], "v": ["leemos"], "o": ["libros"], "end": ".", "en": "We don't read books."},
+   "nosotros|0|1|0|vivir": {"a": ["No"], "v": ["vivimos"], "o": ["aquí"], "end": ".", "en": "We don't live here."},
+   "nosotros|0|1|1|trabajar": {"a": ["¿No"], "v": ["trabajamos"], "o": ["aquí"], "end": "?", "en": "Don't we work here?"},
+   "nosotros|0|1|1|leer": {"a": ["¿No"], "v": ["leemos"], "o": ["libros"], "end": "?", "en": "Don't we read books?"},
+   "nosotros|0|1|1|vivir": {"a": ["¿No"], "v": ["vivimos"], "o": ["aquí"], "end": "?", "en": "Don't we live here?"},
+   "nosotros|1|0|0|trabajar": {"s": ["Nosotros"], "v": ["trabajamos"], "o": ["aquí"], "end": ".", "en": "We work here."},
+   "nosotros|1|0|0|leer": {"s": ["Nosotros"], "v": ["leemos"], "o": ["libros"], "end": ".", "en": "We read books."},
+   "nosotros|1|0|0|vivir": {"s": ["Nosotros"], "v": ["vivimos"], "o": ["aquí"], "end": ".", "en": "We live here."},
+   "nosotros|1|0|1|trabajar": {"s": ["¿Nosotros"], "v": ["trabajamos"], "o": ["aquí"], "end": "?", "en": "Do we work here?"},
+   "nosotros|1|0|1|leer": {"s": ["¿Nosotros"], "v": ["leemos"], "o": ["libros"], "end": "?", "en": "Do we read books?"},
+   "nosotros|1|0|1|vivir": {"s": ["¿Nosotros"], "v": ["vivimos"], "o": ["aquí"], "end": "?", "en": "Do we live here?"},
+   "nosotros|1|1|0|trabajar": {"s": ["Nosotros"], "a": ["no"], "v": ["trabajamos"], "o": ["aquí"], "end": ".", "en": "We don't work here."},
+   "nosotros|1|1|0|leer": {"s": ["Nosotros"], "a": ["no"], "v": ["leemos"], "o": ["libros"], "end": ".", "en": "We don't read books."},
+   "nosotros|1|1|0|vivir": {"s": ["Nosotros"], "a": ["no"], "v": ["vivimos"], "o": ["aquí"], "end": ".", "en": "We don't live here."},
+   "nosotros|1|1|1|trabajar": {"s": ["¿Nosotros"], "a": ["no"], "v": ["trabajamos"], "o": ["aquí"], "end": "?", "en": "Don't we work here?"},
+   "nosotros|1|1|1|leer": {"s": ["¿Nosotros"], "a": ["no"], "v": ["leemos"], "o": ["libros"], "end": "?", "en": "Don't we read books?"},
+   "nosotros|1|1|1|vivir": {"s": ["¿Nosotros"], "a": ["no"], "v": ["vivimos"], "o": ["aquí"], "end": "?", "en": "Don't we live here?"},
+   "ellos|0|0|0|trabajar": {"v": ["Trabajan"], "o": ["aquí"], "end": ".", "en": "They or ustedes work here."},
+   "ellos|0|0|0|leer": {"v": ["Leen"], "o": ["libros"], "end": ".", "en": "They or ustedes read books."},
+   "ellos|0|0|0|vivir": {"v": ["Viven"], "o": ["aquí"], "end": ".", "en": "They or ustedes live here."},
+   "ellos|0|0|1|trabajar": {"v": ["¿Trabajan"], "o": ["aquí"], "end": "?", "en": "Do they or ustedes work here?"},
+   "ellos|0|0|1|leer": {"v": ["¿Leen"], "o": ["libros"], "end": "?", "en": "Do they or ustedes read books?"},
+   "ellos|0|0|1|vivir": {"v": ["¿Viven"], "o": ["aquí"], "end": "?", "en": "Do they or ustedes live here?"},
+   "ellos|0|1|0|trabajar": {"a": ["No"], "v": ["trabajan"], "o": ["aquí"], "end": ".", "en": "They or ustedes don't work here."},
+   "ellos|0|1|0|leer": {"a": ["No"], "v": ["leen"], "o": ["libros"], "end": ".", "en": "They or ustedes don't read books."},
+   "ellos|0|1|0|vivir": {"a": ["No"], "v": ["viven"], "o": ["aquí"], "end": ".", "en": "They or ustedes don't live here."},
+   "ellos|0|1|1|trabajar": {"a": ["¿No"], "v": ["trabajan"], "o": ["aquí"], "end": "?", "en": "Don't they or ustedes work here?"},
+   "ellos|0|1|1|leer": {"a": ["¿No"], "v": ["leen"], "o": ["libros"], "end": "?", "en": "Don't they or ustedes read books?"},
+   "ellos|0|1|1|vivir": {"a": ["¿No"], "v": ["viven"], "o": ["aquí"], "end": "?", "en": "Don't they or ustedes live here?"},
+   "ellos|1|0|0|trabajar": {"s": ["Ellos"], "v": ["trabajan"], "o": ["aquí"], "end": ".", "en": "They work here."},
+   "ellos|1|0|0|leer": {"s": ["Ellos"], "v": ["leen"], "o": ["libros"], "end": ".", "en": "They read books."},
+   "ellos|1|0|0|vivir": {"s": ["Ellos"], "v": ["viven"], "o": ["aquí"], "end": ".", "en": "They live here."},
+   "ellos|1|0|1|trabajar": {"s": ["¿Ellos"], "v": ["trabajan"], "o": ["aquí"], "end": "?", "en": "Do they work here?"},
+   "ellos|1|0|1|leer": {"s": ["¿Ellos"], "v": ["leen"], "o": ["libros"], "end": "?", "en": "Do they read books?"},
+   "ellos|1|0|1|vivir": {"s": ["¿Ellos"], "v": ["viven"], "o": ["aquí"], "end": "?", "en": "Do they live here?"},
+   "ellos|1|1|0|trabajar": {"s": ["Ellos"], "a": ["no"], "v": ["trabajan"], "o": ["aquí"], "end": ".", "en": "They don't work here."},
+   "ellos|1|1|0|leer": {"s": ["Ellos"], "a": ["no"], "v": ["leen"], "o": ["libros"], "end": ".", "en": "They don't read books."},
+   "ellos|1|1|0|vivir": {"s": ["Ellos"], "a": ["no"], "v": ["viven"], "o": ["aquí"], "end": ".", "en": "They don't live here."},
+   "ellos|1|1|1|trabajar": {"s": ["¿Ellos"], "a": ["no"], "v": ["trabajan"], "o": ["aquí"], "end": "?", "en": "Don't they work here?"},
+   "ellos|1|1|1|leer": {"s": ["¿Ellos"], "a": ["no"], "v": ["leen"], "o": ["libros"], "end": "?", "en": "Don't they read books?"},
+   "ellos|1|1|1|vivir": {"s": ["¿Ellos"], "a": ["no"], "v": ["viven"], "o": ["aquí"], "end": "?", "en": "Don't they live here?"}
+  }
+ },
+ "grammar": [
+  {
+   "title": "The ending names the person",
+   "idea": [
+    "Take -ar, -er or -ir off a Spanish verb and what remains carries the meaning: habl- is about speaking. The ending you put back says who does it.",
+    "So hablo is a complete sentence. The I is in the -o."
+   ],
+   "focus": "v",
+   "examples": [
+    {"v": ["Hablo"], "o": ["español"], "end": ".", "en": "I speak Spanish."},
+    {"v": ["Hablas"], "o": ["español"], "end": ".", "en": "You speak Spanish."},
+    {"v": ["Habla"], "o": ["español"], "end": ".", "en": "She speaks Spanish."},
+    {"v": ["Hablamos"], "o": ["español"], "end": ".", "en": "We speak Spanish."},
+    {"v": ["Hablan"], "o": ["español"], "end": ".", "en": "They speak Spanish."},
+    {"v": ["Vivo"], "o": ["aquí"], "end": ".", "en": "I live here."},
+    {"v": ["Leemos"], "end": ".", "en": "We read."}
+   ],
+   "table": {
+    "title": "Three families, one pattern",
+    "head": ["", "hablar", "leer", "vivir"],
+    "rows": [
+     ["yo", "habl-o", "le-o", "viv-o"],
+     ["tú", "habl-as", "le-es", "viv-es"],
+     ["él, ella, usted", "habl-a", "le-e", "viv-e"],
+     ["nosotros", "habl-amos", "le-emos", "viv-imos"],
+     ["ellos, ustedes", "habl-an", "le-en", "viv-en"]
+    ],
+    "note": "Learn the -ar column, then change a to e. Among these forms the -ir verbs differ from the -er verbs in one place only: leemos, but vivimos. Spain's vosotros forms differ too: leéis, vivís."
+   },
+   "notice": "Read down the endings. I is -o in all three families, tú always ends in -s, we in -mos, and they in -n.",
+   "breaks": [
+    {"mark": "*", "text": "Yo habla español.", "why": "The -a says he, she or usted, so it contradicts yo. Say hablo."},
+    {"mark": "*", "text": "Nosotros vivemos aquí.", "why": "An -ir verb takes -imos: vivimos."}
+   ],
+   "compare": [
+    ["English", "I speak, we speak, she speaks", "Almost no endings, so the subject has to be said."],
+    ["Spanish", "hablo, hablamos, habla", "An ending for each, so the subject can go."],
+    ["Mandarin", "我是, 你是, 她是", "No endings at all. The word order carries it."]
+   ]
+  },
+  {
+   "title": "Say the subject when it does a job",
+   "idea": [
+    "The ending already gives the person, so a subject pronoun is extra. Leave it out unless it does something.",
+    "It does one of two jobs. It draws a contrast: I, and not you. Or it settles who is meant, because -a and -an fit several people."
+   ],
+   "focus": "s",
+   "examples": [
+    {"v": ["Vivo"], "o": ["aquí"], "end": ".", "en": "I live here."},
+    {"s": ["Yo"], "v": ["trabajo"], "end": ",", "en": "I'm working,"},
+    {"c": ["y"], "s": ["tú"], "v": ["lees"], "end": ".", "en": "and you're reading."},
+    {"v": ["Trabaja"], "o": ["aquí"], "end": ".", "en": "He, she or usted works here."},
+    {"s": ["Ella"], "v": ["trabaja"], "o": ["aquí"], "end": ".", "en": "She works here."},
+    {"s": ["Elena"], "v": ["trabaja"], "o": ["aquí"], "end": ".", "en": "Elena works here."},
+    {"s": ["¿Quién"], "v": ["trabaja"], "o": ["aquí"], "end": "?", "en": "Who works here?"}
+   ],
+   "notice": "In the dialogue Diego says ¿Usted trabaja aquí? to a stranger, because trabaja alone could be about anyone. Once ella has been named, he asks only ¿Vende libros?",
+   "breaks": [
+    {
+     "mark": "?",
+     "text": "Yo vivo aquí. Yo trabajo aquí. Yo leo aquí.",
+     "why": "Every word is right, but each yo sounds like \"I, and not someone else\". Say it once or not at all."
+    },
+    {"mark": "*", "text": "Elena y Diego trabaja aquí.", "why": "Two people are they, so the ending is -an: trabajan."}
+   ],
+   "compare": [
+    ["English", "I live here. It doesn't matter.", "A subject every time, even an it that means nothing."],
+    ["Spanish", "Vivo aquí. No importa.", "The ending is enough. There is no word for that it."],
+    ["Mandarin", "知道。", "Drops the subject too, but only the situation tells you who."]
+   ]
+  },
+  {
+   "title": "Usted borrows the ending of he and she",
+   "idea": [
+    "Tú is for people you are close to. Usted keeps a polite distance. Both mean you, but usted takes the ending of él and ella.",
+    "To more than one person, say ustedes, with the ending of ellos."
+   ],
+   "focus": "v",
+   "examples": [
+    {"s": ["Tú"], "v": ["vives"], "o": ["aquí"], "end": ".", "en": "You live here. (a friend)"},
+    {"s": ["Usted"], "v": ["vive"], "o": ["aquí"], "end": ".", "en": "You live here. (politely)"},
+    {"v": ["¿Hablas"], "o": ["inglés"], "end": "?", "en": "Do you speak English? (a friend)"},
+    {"v": ["¿Habla"], "o": ["inglés"], "end": "?", "en": "Do you speak English? (politely)"},
+    {"s": ["Ustedes"], "v": ["viven"], "o": ["aquí"], "end": ".", "en": "You live here. (several people)"},
+    {"s": ["Ellos"], "v": ["viven"], "o": ["aquí"], "end": ".", "en": "They live here."}
+   ],
+   "notice": "Usted grew out of vuestra merced, \"your grace\", a title spoken of as he or she, and the ending stayed. In Spain a group of friends is vosotros instead: habláis, leéis, vivís. This course uses ustedes, as Latin America does.",
+   "breaks": [
+    {"mark": "*", "text": "Usted hablas español.", "why": "The -s belongs to tú. Usted takes habla."},
+    {"mark": "*", "text": "¿Tú trabaja aquí?", "why": "Either tú trabajas or usted trabaja. The pronoun and the ending have to agree."}
+   ],
+   "compare": [
+    ["English", "you", "One word for a friend, a stranger and a crowd."],
+    ["Spanish", "tú, usted, ustedes", "Three words, and the ending changes with them."],
+    ["Mandarin", "你, 您, 你们", "Three words too, but the verb stays as it is."]
+   ]
+  },
+  {
+   "title": "One slot before the verb, and questions move nothing",
+   "idea": [
+    "No stands right before the verb. Spanish has nothing like do or does to carry it. También and tampoco use the same slot.",
+    "To ask a yes or no question, keep the words and let your voice rise. In writing, ¿ says so from the start."
+   ],
+   "focus": "a",
+   "examples": [
+    {"v": ["Vendo"], "o": ["libros"], "end": ".", "en": "I sell books."},
+    {"a": ["No"], "v": ["vendo"], "o": ["libros"], "end": ".", "en": "I don't sell books."},
+    {"v": ["¿Vendes"], "o": ["libros"], "end": "?", "en": "Do you sell books?"},
+    {"a": ["¿No"], "v": ["vendes"], "o": ["libros"], "end": "?", "en": "Don't you sell books?"},
+    {"s": ["Yo"], "a": ["también"], "v": ["vendo"], "o": ["libros"], "end": ".", "en": "I sell books too."},
+    {"s": ["Yo"], "a": ["tampoco"], "v": ["vendo"], "o": ["libros"], "end": ".", "en": "I don't sell books either."}
+   ],
+   "notice": "Tampoco already contains the not, so no stays out. You will also hear the subject after the verb in a question: ¿Trabaja usted aquí? Both orders are right.",
+   "breaks": [
+    {"mark": "*", "text": "Vendo no libros.", "why": "No comes before the verb it denies, never after it."},
+    {"mark": "*", "text": "Yo también no vendo libros.", "why": "También and no become one word: Yo tampoco vendo libros."}
+   ],
+   "compare": [
+    ["English", "I don't sell. Do you sell?", "Brings in do for both."],
+    ["Spanish", "No vendo. ¿Vendes?", "One small word, and a change of melody."],
+    ["Mandarin", "我不是。你是吗？", "不 stands in the same place as no. 吗 does the work of the melody."]
+   ]
+  }
+ ],
+ "spelling": {
+  "title": "Where the stress falls",
+  "idea": [
+   "Every Spanish word has one strong syllable, and the last letter tells you which. A written accent marks the words that break the rule.",
+   "So an accent is never decoration. It tells you that the strong syllable is not where you would expect it."
+  ],
+  "rules": [
+   {"name": "Ends in a vowel, n or s", "text": "The next to last syllable is strong.", "words": ["tra-BA-jo", "HA-blan", "LI-bros"]},
+   {"name": "Ends in any other consonant", "text": "The last syllable is strong.", "words": ["tra-ba-JAR", "es-pa-ÑOL", "us-TED"]},
+   {"name": "Breaks the rule", "text": "The strong vowel gets the accent.", "words": ["in-GLÉS", "a-QUÍ", "tam-BIÉN"]},
+   {"name": "Twins", "text": "On some short words the accent only tells two meanings apart.", "words": ["tú, tu", "él, el", "sí, si"]}
+  ],
+  "drillTitle": "Find the strong syllable",
+  "drillAbout": "Play the word, then tap its strong syllable. You then see whether it needs its accent.",
+  "drill": [
+   {"syl": ["us", "te", "des"], "strong": 1, "word": "ustedes", "why": "Ends in s, strong on the next to last. That is the rule, so no accent."},
+   {
+    "syl": ["tam", "bien"],
+    "strong": 1,
+    "word": "también",
+    "why": "Ends in n, so the rule expects the first. It is strong on the last, so the accent is written."
+   },
+   {
+    "syl": ["es", "tu", "dian"],
+    "strong": 1,
+    "word": "estudian",
+    "why": "Ends in n, strong on the next to last. No accent. The i and a of -dian share one syllable."
+   },
+   {
+    "syl": ["in", "gles"],
+    "strong": 1,
+    "word": "inglés",
+    "why": "Ends in s, so the rule expects the first. It is strong on the last, so the accent is written."
+   },
+   {
+    "syl": ["es", "cri", "bir"],
+    "strong": 2,
+    "word": "escribir",
+    "why": "Ends in r, strong on the last. That is the rule, so no accent. Every infinitive in this lesson works this way."
+   },
+   {
+    "syl": ["ha", "blo"],
+    "strong": 1,
+    "word": "habló",
+    "why": "With the accent it is he, she or usted spoke. Without it, hablo, strong on ha, is I speak. The stress alone changes who and when."
+   }
+  ]
+ },
+ "practiceRef": {
+  "title": "The four slots",
+  "rows": [
+   {"s": ["¿Usted"], "v": ["trabaja/you-work"], "o": ["aquí"], "end": "?", "en": "Do you work here?"},
+   {"s": ["Yo"], "a": ["también"], "v": ["busco"], "o": ["un", "libro"], "end": ".", "en": "I'm looking for a book too."},
+   {"a": ["No"], "v": ["trabajo"], "o": ["aquí"], "end": ".", "en": "I don't work here."}
+  ]
+ },
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "I'm looking for a book too.",
+   "tiles": ["busco", "libro", "yo", "un", "también"],
+   "answers": ["yo también busco un libro"],
+   "rules": [
+    {"before": ["yo", "también"], "say": "The subject comes first."},
+    {"before": ["también", "busco"], "say": "También goes in the slot before the verb."},
+    {"before": ["busco", "un"], "say": "The verb comes before what you are looking for."},
+    {"before": ["un", "libro"], "say": "Un stands before its noun."}
+   ],
+   "done": "Subject, también, verb, then the thing itself. Buscar already includes for."
+  },
+  {
+   "type": "choose",
+   "kind": "Pick the ending",
+   "ask": "We live here.",
+   "before": ["Nosotros"],
+   "after": ["aquí"],
+   "end": ".",
+   "options": ["viven", "vivimos", "vive"],
+   "answer": "vivimos",
+   "why": {
+    "viven": "The -en is for they or ustedes.",
+    "vive": "The -e is for he, she or usted.",
+    "vivimos": "We is always -mos, and an -ir verb puts an i before it."
+   }
+  },
+  {
+   "type": "write",
+   "kind": "Transform",
+   "ask": "Diego is asking a friend. Make it polite.",
+   "given": {"v": ["¿Vendes"], "o": ["libros"], "end": "?", "en": "Do you sell books?", "hl": "v"},
+   "accept": ["¿[Usted] vende libros?", "¿Vende usted libros?"],
+   "done": "¿Vende libros? takes the ending of he and she. Add usted if it isn't clear whom you mean."
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {"text": "No trabajo aquí.", "ok": true, "why": "No subject needed. The -o is I."},
+    {"text": "Ustedes habla español.", "ok": false, "why": "Ustedes takes the ending of they. Say hablan."},
+    {"text": "¿Quién vive aquí?", "ok": true, "why": "Quién fills the subject slot and takes the ending of he and she."},
+    {"text": "Yo también no leo.", "ok": false, "why": "The negative of también is tampoco. Say Yo tampoco leo."}
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "They don't buy books.",
+   "accept": ["[Ellos|Ellas] no compran libros"],
+   "done": "No compran libros. No, then the verb. The -an is they."
+  }
+ ],
+ "test": {
+  "title": "Lesson 1 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 2 opens when all eight are. Everything is typed. Accents are pointed out along the way and count only in the spelling part.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    ["Diego", "¿Ustedes viven aquí?"],
+    ["Elena", "Yo vivo aquí. Él no."],
+    ["Marcos", "Trabajo aquí, pero no vivo aquí."],
+    ["Diego", "¿Y quién vende libros?"],
+    ["Elena", "Nosotros."]
+   ],
+   "b": [
+    ["Elena", "¿Trabajas aquí?"],
+    ["Marcos", "No. Escribo un libro. ¿Y tú?"],
+    ["Elena", "Yo no escribo. Vendo libros."],
+    ["Marcos", "¿Y ellas? ¿Compran libros?"],
+    ["Elena", "No. Leen aquí y no compran."]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "The ending and the slots",
+    "how": "What the ending says, and what can be left out",
+    "ask": 5,
+    "items": [
+     {
+      "id": "ending",
+      "type": "choose",
+      "ask": "Which part of trabajamos says who is working?",
+      "options": ["-amos", "trabaj-", "The whole word", "No part of it"],
+      "answer": "-amos",
+      "why": "The stem gives the meaning, and the ending gives the person."
+     },
+     {
+      "id": "empty",
+      "type": "choose",
+      "ask": "Which slot can stay empty in a complete sentence?",
+      "options": ["Subject", "Verb", "Neither one"],
+      "answer": "Subject",
+      "why": "The verb's ending already names the subject."
+     },
+     {
+      "id": "no-slot",
+      "type": "choose",
+      "ask": "Where does no go when it denies the verb?",
+      "options": ["Right before the verb", "Right after the verb", "Always first in the sentence", "Last in the sentence"],
+      "answer": "Right before the verb",
+      "why": "Yo no trabajo: before the verb, and after a subject if there is one."
+     },
+     {
+      "id": "open",
+      "type": "choose",
+      "ask": "¿Trabaja aquí? Who could this be about?",
+      "options": ["He, she, or usted", "Only she", "You, a friend", "We"],
+      "answer": "He, she, or usted",
+      "why": "The -a fits all three. A pronoun settles it when the situation doesn't."
+     },
+     {
+      "id": "we",
+      "type": "type",
+      "ask": "Make this about us.",
+      "show": "Vivo aquí.",
+      "answers": ["[Nosotros|Nosotras] vivimos {aquí|acá}"],
+      "why": "We is -mos, and an -ir verb puts an i before it."
+     },
+     {
+      "id": "not",
+      "type": "type",
+      "ask": "Make this say the opposite.",
+      "show": "Hablas inglés.",
+      "answers": ["[Tú] no hablas inglés"],
+      "why": "No goes right before the verb."
+     },
+     {"id": "they", "type": "type", "ask": "Make this about them.", "show": "Leo.", "answers": ["[Ellos|Ellas] leen"], "why": "They is -n: leen."}
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words",
+    "ask": 5,
+    "items": [
+     {
+      "id": "a-lives",
+      "type": "choose",
+      "ask": "Who lives there?",
+      "text": "a",
+      "options": ["Only Elena", "Elena and Marcos", "Only Marcos", "Diego"],
+      "answer": "Only Elena",
+      "why": "Yo vivo aquí. Él no. \"I live here. He doesn't.\""
+     },
+     {
+      "id": "a-marcos",
+      "type": "choose",
+      "ask": "What does Marcos say about himself?",
+      "text": "a",
+      "options": ["He works there but doesn't live there", "He lives there but doesn't work there", "He sells nothing", "He neither works nor lives there"],
+      "answer": "He works there but doesn't live there",
+      "why": "Trabajo aquí, pero no vivo aquí."
+     },
+     {
+      "id": "a-sells",
+      "type": "choose",
+      "ask": "Who sells the books?",
+      "text": "a",
+      "options": ["Elena and Marcos", "Only Elena", "Diego", "Nobody"],
+      "answer": "Elena and Marcos",
+      "why": "Nosotros is we: she and Marcos."
+     },
+     {
+      "id": "a-yes",
+      "type": "type",
+      "ask": "Answer the first line for two people who both live there: \"Yes, we live here.\"",
+      "text": "a",
+      "answers": ["Sí, [nosotros|nosotras] vivimos {aquí|acá}"],
+      "why": "A question to ustedes comes back as we."
+     },
+     {
+      "id": "b-marcos",
+      "type": "choose",
+      "ask": "What is Marcos doing?",
+      "text": "b",
+      "options": ["Writing a book", "Buying a book", "Selling books", "Working in the shop"],
+      "answer": "Writing a book",
+      "why": "Escribo un libro. The present also covers what is going on now."
+     },
+     {
+      "id": "b-close",
+      "type": "choose",
+      "ask": "How do Elena and Marcos speak to each other?",
+      "text": "b",
+      "options": ["As friends", "Politely, as strangers", "There is no way to tell"],
+      "answer": "As friends",
+      "why": "Trabajas and tú are for people you are close to."
+     },
+     {
+      "id": "b-women",
+      "type": "choose",
+      "ask": "What do the other women do?",
+      "text": "b",
+      "options": ["They read there and buy nothing", "They buy books", "They write", "They work there"],
+      "answer": "They read there and buy nothing",
+      "why": "Leen aquí y no compran."
+     },
+     {
+      "id": "b-ask",
+      "type": "type",
+      "ask": "Ask Marcos, as a friend: \"Do you buy books?\"",
+      "text": "b",
+      "answers": ["¿[Tú] compras libros?", "¿Compras tú libros?", "¿Compras libros tú?"],
+      "why": "Tú takes -as. The words stay in the order of a statement."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "The words from their meaning, and how two of them work",
+    "words": [
+     "trabajar",
+     "estudiar",
+     "hablar",
+     "buscar",
+     "comprar",
+     "leer",
+     "vender",
+     "vivir",
+     "escribir",
+     "usted",
+     "ustedes",
+     "nosotros",
+     "también",
+     "tampoco",
+     "aquí",
+     "inglés",
+     "quién",
+     "por qué",
+     "pero",
+     "entonces"
+    ],
+    "items": [
+     {
+      "id": "buscar",
+      "type": "choose",
+      "ask": "Busco un libro means \"I'm looking for a book.\" Where is the for?",
+      "options": ["Inside the verb", "In un", "It was left out by mistake", "In the ending -o"],
+      "answer": "Inside the verb",
+      "why": "Buscar means to look for, so nothing goes between it and the thing."
+     },
+     {
+      "id": "leen",
+      "type": "choose",
+      "ask": "Leen. Which of these can it mean?",
+      "options": ["They read, or they are reading", "Only they read", "Only they are reading", "We read"],
+      "answer": "They read, or they are reading",
+      "why": "The Spanish present covers both."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: the endings",
+    "how": "Three families of verbs",
+    "ask": 5,
+    "items": [
+     {"id": "sell", "type": "type", "ask": "I sell books.", "answers": ["[Yo] vendo libros"], "why": "I is -o in every family."},
+     {"id": "read", "type": "type", "ask": "We read.", "answers": ["[Nosotros|Nosotras] leemos"], "why": "Leer is an -er verb, so we is -emos."},
+     {
+      "id": "work",
+      "type": "type",
+      "ask": "They work here.",
+      "answers": ["[Ellos|Ellas] trabajan {aquí|acá}"],
+      "why": "They is -n. An -ar verb puts an a before it."
+     },
+     {
+      "id": "study",
+      "type": "type",
+      "ask": "You study Spanish. (to a friend)",
+      "answers": ["[Tú] estudias español"],
+      "why": "Tú ends in -s. An -ar verb puts an a before it."
+     },
+     {
+      "id": "write",
+      "type": "type",
+      "ask": "We write books.",
+      "answers": ["[Nosotros|Nosotras] escribimos libros"],
+      "why": "Escribir is an -ir verb, so we is -imos."
+     },
+     {
+      "id": "agree",
+      "type": "choose",
+      "ask": "Which sentence works?",
+      "options": ["Ella lee aquí.", "Ella leo aquí.", "Ella lees aquí.", "Ella leen aquí."],
+      "answer": "Ella lee aquí.",
+      "why": "She takes -e with an -er verb."
+     },
+     {
+      "id": "same",
+      "type": "choose",
+      "ask": "Which ending is the same in all three families?",
+      "options": ["-o", "-amos", "-an", "-es"],
+      "answer": "-o",
+      "why": "Hablo, leo, vivo."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: when to say the subject",
+    "how": "Leaving it out, and putting it in",
+    "ask": 5,
+    "items": [
+     {
+      "id": "live",
+      "type": "type",
+      "ask": "I live here.",
+      "answers": ["[Yo] vivo {aquí|acá}"],
+      "why": "Vivo aquí is complete. Yo would add \"I, and not someone else\"."
+     },
+     {
+      "id": "contrast",
+      "type": "type",
+      "ask": "I work and you read. (to a friend; say both subjects, for contrast)",
+      "answers": ["Yo trabajo y tú lees"],
+      "why": "This is what the pronouns are for."
+     },
+     {
+      "id": "who",
+      "type": "type",
+      "ask": "Who reads?",
+      "answers": ["¿Quién lee?"],
+      "why": "Quién fills the subject slot and takes the ending of he and she."
+     },
+     {
+      "id": "two",
+      "type": "type",
+      "ask": "Elena and Diego sell books.",
+      "answers": ["Elena y Diego venden libros", "Diego y Elena venden libros"],
+      "why": "Two people are they: -en."
+     },
+     {
+      "id": "yo",
+      "type": "choose",
+      "ask": "Vivo aquí. What would adding yo do?",
+      "options": ["Stress that it is me and not someone else", "Make it a complete sentence", "Make it polite", "Make it a question"],
+      "answer": "Stress that it is me and not someone else",
+      "why": "It is complete already. Yo adds the contrast."
+     },
+     {
+      "id": "she",
+      "type": "choose",
+      "ask": "When does it help to say ella in Ella trabaja aquí?",
+      "options": ["When it isn't clear who is meant", "Always, or it is incomplete", "Only in questions", "Never"],
+      "answer": "When it isn't clear who is meant",
+      "why": "The -a also fits he and usted."
+     },
+     {
+      "id": "it",
+      "type": "choose",
+      "ask": "No importa means \"It doesn't matter.\" Which word is the it?",
+      "options": ["None: the ending covers it", "No", "Importa without its -a", "One was left out by mistake"],
+      "answer": "None: the ending covers it",
+      "why": "Spanish has no word for an it that stands for nothing."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: the ways to say you",
+    "how": "A friend, a stranger, a group",
+    "ask": 5,
+    "items": [
+     {
+      "id": "polite",
+      "type": "type",
+      "ask": "Do you speak Spanish? (politely, to one person)",
+      "answers": ["¿[Usted] habla español?", "¿Habla usted español?", "¿Habla español usted?"],
+      "why": "Usted takes the ending of he and she."
+     },
+     {
+      "id": "friend",
+      "type": "type",
+      "ask": "Do you work here? (to a friend)",
+      "answers": ["¿[Tú] trabajas {aquí|acá}?", "¿Trabajas tú {aquí|acá}?", "¿Trabajas {aquí|acá} tú?"],
+      "why": "Tú ends in -s."
+     },
+     {
+      "id": "group",
+      "type": "type",
+      "ask": "Do you live here? (to several people)",
+      "answers": ["¿[Ustedes] viven {aquí|acá}?", "¿Viven ustedes {aquí|acá}?", "¿Viven {aquí|acá} ustedes?", "¿[Vosotros|Vosotras] vivís aquí?"],
+      "why": "Ustedes takes the ending of they."
+     },
+     {
+      "id": "shift",
+      "type": "type",
+      "ask": "Make this polite.",
+      "show": "¿Compras libros?",
+      "answers": ["¿[Usted] compra libros?", "¿Compra usted libros?", "¿Compra libros usted?"],
+      "why": "Drop the -s of tú and you have the ending of usted."
+     },
+     {
+      "id": "same",
+      "type": "choose",
+      "ask": "Usted takes the same ending as which words?",
+      "options": ["él and ella", "tú", "yo", "nosotros"],
+      "answer": "él and ella",
+      "why": "Usted habla, ella habla."
+     },
+     {
+      "id": "works",
+      "type": "choose",
+      "ask": "Which sentence works?",
+      "options": ["Usted lee español.", "Usted lees español.", "Usted leo español.", "Usted leen español."],
+      "answer": "Usted lee español.",
+      "why": "The ending of he and she: lee."
+     },
+     {
+      "id": "group-read",
+      "type": "choose",
+      "ask": "Ustedes estudian. Who is studying?",
+      "options": ["You, more than one person", "You, one person", "We", "They, and not you"],
+      "answer": "You, more than one person",
+      "why": "Ustedes is the group you are talking to."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: not, also, and questions",
+    "how": "The slot before the verb, and asking",
+    "ask": 5,
+    "items": [
+     {
+      "id": "not",
+      "type": "type",
+      "ask": "I don't live here.",
+      "answers": ["[Yo] no vivo {aquí|acá}"],
+      "why": "No goes right before the verb. There is no word for do."
+     },
+     {"id": "she", "type": "type", "ask": "She doesn't read.", "answers": ["[Ella] no lee"], "why": "No goes right before the verb."},
+     {
+      "id": "ask",
+      "type": "type",
+      "ask": "Do they study here?",
+      "answers": ["¿[Ellos|Ellas] estudian {aquí|acá}?", "¿Estudian {ellos|ellas} {aquí|acá}?", "¿Estudian {aquí|acá} {ellos|ellas}?"],
+      "why": "The words of the statement, asked. There is no word for do."
+     },
+     {
+      "id": "too",
+      "type": "type",
+      "ask": "I work here too.",
+      "answers": ["[Yo] también trabajo {aquí|acá}", "[Yo] trabajo {aquí|acá} también"],
+      "why": "También goes before the verb, or at the end."
+     },
+     {
+      "id": "either",
+      "type": "type",
+      "ask": "I don't sell books either.",
+      "answers": ["[Yo] tampoco vendo libros", "[Yo] no vendo libros tampoco"],
+      "why": "Before the verb, tampoco carries the not by itself. At the end, no comes back before the verb."
+     },
+     {
+      "id": "order",
+      "type": "type",
+      "ask": "One word is out of place. Write it correctly.",
+      "show": "Ella habla no inglés.",
+      "answers": ["Ella no habla inglés", "No habla inglés"],
+      "why": "No comes before the verb it denies."
+     },
+     {
+      "id": "two-nos",
+      "type": "choose",
+      "ask": "Which means \"No, I don't buy books\"?",
+      "options": ["No, no compro libros.", "No, compro libros.", "Compro no libros.", "No, compro no libros."],
+      "answer": "No, no compro libros.",
+      "why": "The first no answers. The second denies the verb."
+     }
+    ]
+   },
+   {
+    "key": "spelling",
+    "part": "spelling",
+    "name": "Spelling and accents",
+    "how": "One word at a time, accents count",
+    "ask": 6,
+    "items": [
+     {
+      "id": "ingles",
+      "type": "type",
+      "ask": "Add an accent if this word needs one.",
+      "exact": true,
+      "show": "ingles",
+      "answers": ["inglés"],
+      "why": "It ends in s and is strong on the last syllable, so the accent is written."
+     },
+     {
+      "id": "trabajan",
+      "type": "type",
+      "ask": "Add an accent if this word needs one.",
+      "exact": true,
+      "show": "trabajan",
+      "answers": ["trabajan"],
+      "why": "It ends in n and is strong on the next to last syllable. That is the rule."
+     },
+     {
+      "id": "aqui",
+      "type": "type",
+      "ask": "Add an accent if this word needs one.",
+      "exact": true,
+      "show": "aqui",
+      "answers": ["aquí"],
+      "why": "It ends in a vowel and is strong on the last syllable, so the accent is written."
+     },
+     {
+      "id": "ciudad",
+      "type": "type",
+      "ask": "Add an accent if this word needs one.",
+      "exact": true,
+      "show": "ciudad",
+      "answers": ["ciudad"],
+      "why": "City. It ends in d and is strong on the last syllable. That is the rule."
+     },
+     {
+      "id": "cancion",
+      "type": "type",
+      "ask": "Add an accent if this word needs one.",
+      "exact": true,
+      "show": "cancion",
+      "answers": ["canción"],
+      "why": "Song. It ends in n and is strong on the last syllable, so the accent is written."
+     },
+     {
+      "id": "examen",
+      "type": "type",
+      "ask": "Add an accent if this word needs one.",
+      "exact": true,
+      "show": "examen",
+      "answers": ["examen"],
+      "why": "Exam. It ends in n and is strong on the next to last syllable. That is the rule."
+     },
+     {
+      "id": "arbol",
+      "type": "type",
+      "ask": "Add an accent if this word needs one.",
+      "exact": true,
+      "show": "arbol",
+      "answers": ["árbol"],
+      "why": "Tree. It ends in l, so the rule expects the last syllable. The first is strong, so the accent is written."
+     },
+     {
+      "id": "facil",
+      "type": "type",
+      "ask": "Add an accent if this word needs one.",
+      "exact": true,
+      "show": "facil",
+      "answers": ["fácil"],
+      "why": "Easy. It ends in l, so the rule expects the last syllable. The first is strong, so the accent is written."
+     },
+     {"id": "he", "type": "type", "ask": "Write the word for \"he\".", "exact": true, "answers": ["él"], "why": "Without the accent, el is the."},
+     {"id": "yes", "type": "type", "ask": "Write the word for \"yes\".", "exact": true, "answers": ["sí"], "why": "Without the accent, si is if."}
+    ]
+   }
+  ]
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the Spanish you write. Among friends, and online, greetings get shorter, work gets its own slang, and messages drop the marks that take an extra key.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from country to country. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "Buenas.",
+    "plain": "Buenas tardes.",
+    "en": "Hi there.",
+    "where": "spoken",
+    "note": "The short greeting, good at any hour, so you never have to work out whether it is still tardes."
+   },
+   {
+    "said": "Oye, ¿trabajas aquí?",
+    "plain": "¿Trabajas aquí?",
+    "en": "Hey, do you work here?",
+    "where": "spoken",
+    "note": "Oye, listen, gets a friend's attention. To a stranger you say usted to, it is oiga."
+   },
+   {
+    "said": "No pasa nada.",
+    "plain": "No importa.",
+    "en": "No worries.",
+    "where": "idiom",
+    "note": "Word for word it is nothing happens. It is the everyday way to say that something is fine."
+   },
+   {
+    "said": "Chambeo aquí.",
+    "plain": "Trabajo aquí.",
+    "en": "I work here.",
+    "where": "slang",
+    "note": "Chambear is working in Mexico and much of Latin America, and a job is una chamba. Spain says currar and un curro."
+   },
+   {
+    "said": "trabajas aqui?",
+    "plain": "¿Trabajas aquí?",
+    "en": "do you work here?",
+    "where": "texting",
+    "say": "¿Trabajas aquí?",
+    "note": "In messages the opening ¿, the accents and the capital letter often go. Leave them out only where everyone else does."
+   },
+   {
+    "said": "yo tmb",
+    "plain": "Yo también.",
+    "en": "me too",
+    "where": "texting",
+    "say": "Yo también.",
+    "note": "Tmb, or tb, is también."
+   },
+   {
+    "said": "xq?",
+    "plain": "¿Por qué?",
+    "en": "why?",
+    "where": "texting",
+    "say": "¿Por qué?",
+    "note": "The x stands for por, as in a multiplication. Pq is the other common spelling, and both also serve for porque."
+   },
+   {
+    "said": "jajaja",
+    "en": "hahaha",
+    "where": "texting",
+    "note": "The Spanish j is the sound of a laugh, so this is how Spanish laughs in writing."
+   }
+  ]
+ }
+}

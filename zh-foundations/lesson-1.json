@@ -1,0 +1,909 @@
+{
+ "id": "zh-1",
+ "language": "zh-Hans",
+ "name": "Lesson 1",
+ "title": "Every word has a slot",
+ "intro": "English rearranges a sentence to ask a question. Mandarin keeps the order it had and changes what fills a slot. Learn the five slots, and every sentence in this lesson falls into place.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used.",
+ "slots": [
+  {"key": "s", "name": "Subject", "about": "Who or what the sentence is about."},
+  {"key": "a", "name": "Adverb", "about": "也 first, then 不. Always right before the verb."},
+  {"key": "v", "name": "Verb", "about": "One form for every person."},
+  {"key": "o", "name": "Object", "about": "A noun, a name, or the question word standing in for one."},
+  {"key": "p", "name": "Particle", "about": "吗 comes last and turns the whole sentence into a question."}
+ ],
+ "words": {
+  "你": {
+   "py": "nǐ",
+   "gl": "you",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "The same form as subject and object: there is no separate \"me\" or \"him\" in Mandarin."
+  },
+  "我": {"py": "wǒ", "gl": "I", "cue": "I, me", "pos": "Pronoun", "slot": "s", "note": "I and me are both 我. The slot tells you which."},
+  "她": {"py": "tā", "gl": "she", "pos": "Pronoun", "slot": "s", "note": "他 and 她 sound exactly the same. Only the writing tells them apart."},
+  "他": {"py": "tā", "gl": "he", "pos": "Pronoun", "slot": "s", "note": "他 and 她 sound exactly the same. Only the writing tells them apart."},
+  "也": {
+   "py": "yě",
+   "gl": "also",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Goes before the verb, and before 不. It cannot sit at the end of the sentence the way \"too\" does."
+  },
+  "不": {
+   "py": "bù",
+   "gl": "not",
+   "pos": "Adverb",
+   "slot": "a",
+   "note": "Said bú before a fourth-tone word: bú shì, bú xìng, bú jiào. Otherwise bù: bù zhīdào."
+  },
+  "是": {"py": "shì", "gl": "be", "cue": "am, are, is", "pos": "Verb", "slot": "v", "note": "Links one noun to another. It covers am, are and is."},
+  "姓": {
+   "py": "xìng",
+   "gl": "be-surnamed",
+   "cue": "to have the surname",
+   "pos": "Verb",
+   "slot": "v",
+   "note": "A verb in its own right, followed by a surname only."
+  },
+  "叫": {
+   "py": "jiào",
+   "gl": "be-called",
+   "cue": "to be called, by full name",
+   "pos": "Verb",
+   "slot": "v",
+   "note": "Followed by a full name, or a given name of two syllables. Compare Spanish llamarse."
+  },
+  "知道": {
+   "py": "zhīdào",
+   "gl": "know",
+   "pos": "Verb",
+   "slot": "v",
+   "note": "Knowing a fact, like Spanish saber. Knowing a person is a different verb, which comes later."
+  },
+  "老师": {"py": "lǎoshī", "gl": "teacher", "pos": "Noun", "slot": "o", "note": "Also a title. Titles follow the surname: 林老师, \"Lin teacher\"."},
+  "学生": {
+   "py": "xuésheng",
+   "gl": "student",
+   "pos": "Noun",
+   "slot": "o",
+   "note": "No article and no plural ending: 学生 is a student, the student, or students."
+  },
+  "名字": {"py": "míngzi", "gl": "name", "pos": "Noun", "slot": "o", "note": "Often used with 什么: 什么名字, \"what name\"."},
+  "什么": {
+   "py": "shénme",
+   "gl": "what",
+   "pos": "Question word",
+   "slot": "o",
+   "note": "Stands exactly where the answer will stand. It can be alone or before a noun."
+  },
+  "谁": {
+   "py": "shéi",
+   "alt": ["shuí"],
+   "gl": "who",
+   "pos": "Question word",
+   "slot": "o",
+   "note": "Works in the subject slot or the object slot, wherever the missing person belongs. Also said shuí."
+  },
+  "吗": {
+   "py": "ma",
+   "gl": "Q",
+   "cue": "the word that ends a yes or no question",
+   "pos": "Particle",
+   "slot": "p",
+   "note": "No meaning of its own. It marks a yes or no question. Q is the usual gloss."
+  },
+  "你好": {
+   "py": "nǐ hǎo",
+   "alt": ["ní hǎo"],
+   "gl": "hello",
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Two third tones in a row, so the first is said as a second tone: ní hǎo."
+  },
+  "但": {"py": "dàn", "gl": "but", "pos": "Conjunction", "slot": "", "note": "Joins two complete sentences, so it stands in front of all five slots."},
+  "林": {"py": "Lín", "gl": "Lin", "pos": "Surname", "slot": "", "note": "The surname comes first, before a given name or a title."},
+  "林月": {"py": "Lín Yuè", "gl": "Lin Yue", "pos": "Name", "slot": "", "note": "Surname 林, given name 月."},
+  "周": {"py": "Zhōu", "gl": "Zhou", "pos": "Surname", "slot": "", "note": "The surname comes first, before a given name or a title."},
+  "周安": {"py": "Zhōu Ān", "gl": "Zhou An", "pos": "Name", "slot": "", "note": "Surname 周, given name 安."}
+ },
+ "dialogue": {
+  "title": "Which one is Teacher Lin?",
+  "scene": "Ten minutes before the first calligraphy class, two people are alone in the room.",
+  "lines": [
+   {
+    "who": "周安",
+    "parts": [{"x": ["你好"], "end": "！", "en": "Hello!"}, {"s": ["你"], "v": ["是"], "o": ["林", "老师"], "p": ["吗"], "end": "？", "en": "Are you Teacher Lin?"}]
+   },
+   {
+    "who": "林月",
+    "parts": [
+     {"s": ["我"], "v": ["姓"], "o": ["林"], "end": "，", "en": "My surname is Lin,"},
+     {"c": ["但"], "s": ["我"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "but I'm not a teacher."}
+    ]
+   },
+   {
+    "who": "林月",
+    "parts": [
+     {"s": ["我"], "v": ["是"], "o": ["学生"], "end": "。", "en": "I'm a student."},
+     {"s": ["你"], "v": ["叫"], "o": ["什么", "名字"], "end": "？", "en": "What's your name?"}
+    ]
+   },
+   {
+    "who": "周安",
+    "parts": [
+     {"s": ["我"], "v": ["叫"], "o": ["周安"], "end": "。", "en": "I'm Zhou An."},
+     {"s": ["我"], "a": ["也"], "v": ["是"], "o": ["学生"], "end": "。", "en": "I'm a student too."}
+    ]
+   },
+   {"who": "林月", "parts": [{"s": ["林", "老师"], "v": ["是"], "o": ["谁"], "end": "？", "en": "So who is Teacher Lin?"}]},
+   {"who": "周安", "parts": [{"s": ["我"], "a": ["也", "不"], "v": ["知道"], "end": "！", "en": "I don't know either!"}]}
+  ]
+ },
+ "idea": [
+  {"s": ["你"], "v": ["是"], "o": ["老师"], "end": "。", "en": "You are a teacher."},
+  {"s": ["你"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Are you a teacher?", "hl": "p"},
+  {"s": ["你"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "You are not a teacher.", "hl": "a"},
+  {"s": ["你"], "v": ["是"], "o": ["谁"], "end": "？", "en": "Who are you?", "hl": "o"}
+ ],
+ "grammar": [
+  {
+   "title": "One order, one verb form",
+   "idea": [
+    "A Mandarin verb never changes to match its subject. 是 is am, are and is.",
+    "With no endings to show who does what, the order has to show it: subject, then verb, then object."
+   ],
+   "focus": "v",
+   "examples": [
+    {"s": ["我"], "v": ["是"], "o": ["学生"], "end": "。", "en": "I am a student."},
+    {"s": ["你"], "v": ["是"], "o": ["学生"], "end": "。", "en": "You are a student."},
+    {"s": ["她"], "v": ["是"], "o": ["老师"], "end": "。", "en": "She is a teacher."},
+    {"s": ["她"], "v": ["姓"], "o": ["林"], "end": "。", "en": "Her surname is Lin."},
+    {"s": ["他"], "v": ["叫"], "o": ["周安"], "end": "。", "en": "He is called Zhou An."},
+    {"s": ["我"], "v": ["知道"], "end": "。", "en": "I know."}
+   ],
+   "notice": "Read down the verb column. 姓 and 叫 are ordinary verbs, so \"my surname is\" and \"my name is\" take one word each and need no 是.",
+   "breaks": [
+    {"mark": "*", "text": "她老师是。", "why": "The verb has to come before its object."},
+    {"mark": "*", "text": "她老师。", "why": "Two nouns need 是 between them. Side by side they would sooner be read as \"her teacher\"."},
+    {"mark": "?", "text": "我叫林。", "why": "叫 wants a fuller name. A surname alone goes with 姓."}
+   ],
+   "compare": [
+    ["English", "I am, you are, she is", "The verb changes a little."],
+    ["Spanish", "soy, eres, es", "The verb changes fully, so the subject can drop."],
+    ["Mandarin", "我是, 你是, 她是", "The verb never changes. The subject still drops when it is obvious."]
+   ]
+  },
+  {
+   "title": "Ask with 吗, move nothing",
+   "idea": [
+    "To ask a yes or no question, say the statement and add 吗. Every other word stays where it was.",
+    "To answer, repeat the verb. 是 or 知道 does the work of \"yes\", and 不 in front of the same verb does the work of \"no\"."
+   ],
+   "focus": "p",
+   "examples": [
+    {"s": ["她"], "v": ["是"], "o": ["老师"], "end": "。", "en": "She is a teacher."},
+    {"s": ["她"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is she a teacher?"},
+    {"s": ["你"], "v": ["姓"], "o": ["周"], "end": "。", "en": "Your surname is Zhou."},
+    {"s": ["你"], "v": ["姓"], "o": ["周"], "p": ["吗"], "end": "？", "en": "Is your surname Zhou?"},
+    {"s": ["你"], "v": ["知道"], "p": ["吗"], "end": "？", "en": "Do you know?"},
+    {"v": ["知道"], "end": "。", "en": "Yes. (I know.)"},
+    {"a": ["不"], "v": ["知道"], "end": "。", "en": "No. (I don't know.)"}
+   ],
+   "notice": "The first four rows are two pairs. Inside each pair, only the last column changes.",
+   "breaks": [
+    {"mark": "*", "text": "是你老师？", "why": "This is English order. Mandarin does not move the verb to the front to ask."},
+    {"mark": "*", "text": "吗你是老师？", "why": "吗 belongs to the whole sentence and closes it, so it can only come last."}
+   ],
+   "compare": [
+    ["English", "You are. Are you?", "Moves the verb."],
+    ["Spanish", "Eres profesora. ¿Eres profesora?", "Often the same words, with a different melody."],
+    ["Mandarin", "你是老师。你是老师吗？", "The same words, plus one."]
+   ]
+  },
+  {
+   "title": "The question word waits where the answer goes",
+   "idea": [
+    "什么 and 谁 stay in the slot of the thing you are asking about. Nothing moves to the front.",
+    "So a question and its answer have the same shape. Swap the question word for the answer and you are done."
+   ],
+   "focus": "",
+   "examples": [
+    {"s": ["你"], "v": ["叫"], "o": ["什么", "名字"], "end": "？", "en": "What is your name?", "hl": "o"},
+    {"s": ["我"], "v": ["叫"], "o": ["周安"], "end": "。", "en": "My name is Zhou An.", "hl": "o"},
+    {"s": ["你"], "v": ["姓"], "o": ["什么"], "end": "？", "en": "What is your surname?", "hl": "o"},
+    {"s": ["我"], "v": ["姓"], "o": ["林"], "end": "。", "en": "My surname is Lin.", "hl": "o"},
+    {"s": ["她"], "v": ["是"], "o": ["谁"], "end": "？", "en": "Who is she?", "hl": "o"},
+    {"s": ["谁"], "v": ["是"], "o": ["林", "老师"], "end": "？", "en": "Which person is Teacher Lin?", "hl": "s"},
+    {"s": ["谁"], "v": ["知道"], "end": "？", "en": "Who knows?", "hl": "s"}
+   ],
+   "notice": "Compare the two 谁 sentences near the end. 她是谁 points at a person and asks who she is. 谁是林老师 has the name and asks for the person.",
+   "breaks": [
+    {"mark": "*", "text": "什么名字你叫？", "why": "The question word moved to the front, as in English. Leave it after 叫."},
+    {"mark": "*", "text": "你叫什么名字吗？", "why": "什么 already makes this a question, so 吗 has nothing left to do."}
+   ],
+   "compare": [
+    ["English", "What are you called?", "The question word moves to the front."],
+    ["Spanish", "¿Cómo te llamas?", "It moves to the front here too."],
+    ["Mandarin", "你叫什么名字？", "It stays in place: \"you are-called what name\"."]
+   ]
+  },
+  {
+   "title": "也 and 不 share the slot before the verb",
+   "idea": [
+    "Words that adjust the verb stand right in front of it. In this lesson those are 也, also, and 不, not.",
+    "When both appear, 也 comes first. Each word acts on everything to its right: 也不是老师 is \"also (not (be a teacher))\"."
+   ],
+   "focus": "a",
+   "examples": [
+    {"s": ["我"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "I am not a teacher."},
+    {"s": ["他"], "a": ["不/bú"], "v": ["叫"], "o": ["林月"], "end": "。", "en": "He is not called Lin Yue."},
+    {"s": ["我"], "a": ["也"], "v": ["是"], "o": ["学生"], "end": "。", "en": "I am a student too."},
+    {"s": ["她"], "a": ["也"], "v": ["姓"], "o": ["林"], "end": "。", "en": "Her surname is Lin too."},
+    {"s": ["我"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "I am not a teacher either."},
+    {"s": ["她"], "a": ["也", "不"], "v": ["知道"], "end": "。", "en": "She doesn't know either."}
+   ],
+   "nest": {"title": "What each word acts on", "words": ["也", "不/bú", "是", "老师"], "en": "also ( not ( be ( teacher ) ) )"},
+   "notice": "English swaps \"too\" for \"either\" after a negative. 也 stays the same word in the same place.",
+   "breaks": [
+    {"mark": "*", "text": "我是不老师。", "why": "不 comes before the verb it denies, never after it."},
+    {"mark": "*", "text": "我是学生也。", "why": "\"Too\" can end an English sentence. 也 has to stand before the verb."},
+    {"mark": "?", "text": "我不也是学生。", "why": "The order 不也 belongs to pointed questions: 你不也是学生吗？ \"Aren't you a student too?\""}
+   ],
+   "compare": [
+    ["English", "me too, me neither", "Two words, chosen by the negative."],
+    ["Spanish", "también, tampoco", "Two words here as well."],
+    ["Mandarin", "也, 也不", "One word, then the negative as usual."]
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "ch": "不",
+   "names": ["horizontal", "left-falling", "vertical", "dot"],
+   "strokes": ["M14 24 L86 22", "M54 23 C46 42 30 58 12 68", "M50 44 L50 92", "M60 46 C68 51 78 58 87 67"],
+   "hints": [
+    "Start at the left and go straight across.",
+    "Start on the bar, just right of center, and sweep down to the left.",
+    "Start below the bar and go straight down.",
+    "A short stroke down to the right, starting beside the vertical."
+   ],
+   "note": "The bar comes first, and the rest hangs from it."
+  },
+  {
+   "ch": "也",
+   "names": ["horizontal, turn, hook", "vertical", "vertical, bend, hook"],
+   "strokes": ["M14 46 L80 30 C80 44 78 56 74 63 L65 57", "M49 12 L49 68", "M29 28 L29 74 C29 84 36 85 48 85 L78 85 C87 85 88 82 88 68"],
+   "hints": [
+    "One stroke: rise to the right, turn down, and finish with a small hook to the left.",
+    "Start above the first stroke and go straight down through it.",
+    "One stroke: down the left side, along the bottom, and hook up at the end."
+   ],
+   "note": "Three strokes, because the first and last each turn a corner without lifting."
+  }
+ ],
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "I'm not a teacher either.",
+   "tiles": ["是", "也", "老师", "我", "不/bú"],
+   "answers": ["我也不是老师"],
+   "rules": [
+    {"before": ["也", "不"], "say": "Both adverbs are in play, and 也 acts on 不. Put 也 first."},
+    {"before": ["不", "是"], "say": "不 goes before the verb it denies."},
+    {"before": ["也", "是"], "say": "也 goes before the verb, never after it."},
+    {"before": ["我", "也"], "say": "The subject comes before the adverbs."},
+    {"before": ["是", "老师"], "say": "The object follows the verb."}
+   ],
+   "done": "也, then 不, then the verb. The order follows what acts on what."
+  },
+  {
+   "type": "order",
+   "kind": "Transform",
+   "ask": "Ask the question this sentence answers.",
+   "given": {"s": ["她"], "v": ["叫"], "o": ["林月"], "end": "。", "en": "Her name is Lin Yue.", "hl": "o"},
+   "tiles": ["名字", "叫", "她", "什么"],
+   "answers": ["她叫什么名字"],
+   "rules": [
+    {"before": ["叫", "什么"], "say": "什么 stands where 林月 stood, after the verb."},
+    {"before": ["什么", "名字"], "say": "什么 comes before the noun it asks about: \"what name\"."},
+    {"before": ["她", "叫"], "say": "The subject still comes first."}
+   ],
+   "done": "Only the object slot changed: 林月 became 什么名字."
+  },
+  {
+   "type": "choose",
+   "kind": "Fill the slot",
+   "ask": "Lin Yue is a student. Zhou An is a student too.",
+   "before": ["周安"],
+   "after": ["是", "学生"],
+   "options": ["不/bú", "也", "吗"],
+   "answer": "也",
+   "why": {
+    "不": "That would say Zhou An is not a student.",
+    "吗": "吗 only closes a sentence. This slot is before the verb.",
+    "也": "也 marks that the same thing is true again."
+   },
+   "end": "。"
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {"text": "他也姓周。", "ok": true, "why": "Subject, adverb, verb, object. \"His surname is Zhou too.\""},
+    {"text": "谁你是？", "ok": false, "why": "The question word has moved to the front. Say 你是谁？"},
+    {"text": "你也不知道吗？", "ok": true, "why": "Subject, both adverbs, verb, particle. \"Don't you know either?\""},
+    {"text": "我是也学生。", "ok": false, "why": "也 is after the verb. Say 我也是学生。"}
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "Who is Teacher Lin?",
+   "accept": ["林老师是谁", "谁是林老师"],
+   "done": "Both 林老师是谁？ and 谁是林老师？ are right. The first asks about her. The second asks which person she is."
+  }
+ ],
+ "test": {
+  "title": "Lesson 1 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 2 opens when all eight are. Type in pinyin, with or without tones, or in characters. Only the writing part needs your finger or Pencil.",
+  "pass": 0.8,
+  "texts": {
+   "a": [["周安", "她是谁？"], ["林月", "她姓林，是老师。"], ["周安", "你也是老师吗？"], ["林月", "我不是老师，我是学生。"]],
+   "b": [["林月", "你好！你叫什么名字？"], ["周安", "我叫周安。她叫什么名字？"], ["林月", "我不知道。"], ["周安", "她也是学生吗？"], ["林月", "她不是学生，她是老师。"]]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "The five slots",
+    "how": "Which slot, and what changes in it",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Which word fills the particle slot?",
+      "show": ["你", "也", "不/bú", "是", "老师", "吗", "？"],
+      "options": ["也", "不", "老师", "吗"],
+      "answer": "吗",
+      "why": "The particle slot is the last one, and 吗 is the only particle so far."
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "Which slot does 也 fill?",
+      "options": ["Subject", "Adverb", "Object", "Particle"],
+      "answer": "Adverb",
+      "why": "也 stands right before the verb, together with 不."
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "你是老师 becomes 你是谁. What changed?",
+      "options": ["Only the object slot", "Only the subject slot", "The verb", "The order of the slots"],
+      "answer": "Only the object slot",
+      "why": "谁 stands exactly where 老师 stood."
+     },
+     {
+      "id": "3",
+      "type": "choose",
+      "ask": "Which is the order of the five slots?",
+      "options": [
+       "Subject, adverb, verb, object, particle",
+       "Subject, verb, adverb, object, particle",
+       "Particle, subject, adverb, verb, object",
+       "Subject, adverb, object, verb, particle"
+      ],
+      "answer": "Subject, adverb, verb, object, particle",
+      "why": "The order never changes. Only what fills it does."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "Make this a yes or no question.",
+      "show": ["她", "是", "学生", "。"],
+      "answers": [["她", "是", "学生", "吗"]],
+      "why": "Add 吗 at the end and leave the rest alone."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "Make this say the opposite.",
+      "show": ["你", "是", "学生", "。"],
+      "answers": [["你", "不/bú", "是", "学生"]],
+      "why": "不 goes right before the verb."
+     },
+     {
+      "id": "6",
+      "type": "type",
+      "ask": "Someone else is a teacher as well. Add \"too\".",
+      "show": ["她", "是", "老师", "。"],
+      "answers": [["她", "也", "是", "老师"]],
+      "why": "也 goes before the verb, not at the end."
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "A new dialogue in the lesson's words, in characters only",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "text": "a",
+      "ask": "Who is the teacher?",
+      "options": ["The woman they are talking about", "Lin Yue", "Zhou An", "Lin Yue and Zhou An both"],
+      "answer": "The woman they are talking about",
+      "why": "她姓林，是老师。 \"Her surname is Lin, and she is a teacher.\""
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "text": "a",
+      "ask": "What does Lin Yue say about herself?",
+      "options": ["She is a student", "She is a teacher", "Her surname is not Lin", "She doesn't know"],
+      "answer": "She is a student",
+      "why": "我不是老师，我是学生。"
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "text": "a",
+      "ask": "What does Zhou An want to know in the third line?",
+      "options": ["Whether Lin Yue is a teacher too", "Who the teacher is", "Whether Lin Yue is a student", "What the teacher is called"],
+      "answer": "Whether Lin Yue is a teacher too",
+      "why": "也 means \"too\", and 吗 makes it a question."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "text": "a",
+      "ask": "Answer the first line yourself: \"She is Teacher Lin.\"",
+      "answers": [["她", "是", "林", "老师"]],
+      "why": "The title follows the surname: 林老师."
+     },
+     {
+      "id": "4",
+      "type": "choose",
+      "text": "b",
+      "ask": "What does Lin Yue not know?",
+      "options": ["The other woman's name", "Zhou An's name", "Who the student is", "Whether Zhou An is a teacher"],
+      "answer": "The other woman's name",
+      "why": "我不知道 answers 她叫什么名字？"
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "text": "b",
+      "ask": "Is the other woman a student?",
+      "options": ["No, she is a teacher", "Yes", "No, she is Lin Yue", "Lin Yue doesn't know"],
+      "answer": "No, she is a teacher",
+      "why": "她不是学生，她是老师。"
+     },
+     {
+      "id": "6",
+      "type": "type",
+      "text": "b",
+      "ask": "Ask about the other woman: \"Is she a teacher too?\"",
+      "answers": [["她", "也", "是", "老师", "吗"]],
+      "why": "Zhou An's last question, with 老师 in the object slot."
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "text": "b",
+      "ask": "Ask one more thing about the other woman: \"What is her surname?\"",
+      "answers": [["她", "姓", "什么"]],
+      "why": "姓 for the surname, with 什么 where the answer will go."
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "Every word from its meaning, and some tones",
+    "words": ["你", "我", "她", "他", "也", "不", "是", "姓", "叫", "知道", "老师", "学生", "名字", "什么", "谁", "吗", "你好", "但"],
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Which are the tones of 老师?",
+      "options": ["lǎoshī", "láoshī", "lǎoshì", "làoshǐ"],
+      "answer": "lǎoshī",
+      "why": "Third tone, then first."
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "How is 不是 said?",
+      "options": ["bú shì", "bù shì", "bǔ shì", "bū shì"],
+      "answer": "bú shì",
+      "why": "不 is said bú before a fourth-tone word."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: order and verb",
+    "how": "One order, one verb form",
+    "ask": 5,
+    "items": [
+     {"id": "0", "type": "type", "ask": "He is a teacher.", "answers": [["他", "是", "老师"]], "why": "Subject, verb, object. No word for \"a\"."},
+     {"id": "1", "type": "type", "ask": "Her surname is Zhou.", "answers": [["她", "姓", "周"]], "why": "姓 is the verb, so no 是."},
+     {"id": "2", "type": "type", "ask": "You are called Lin Yue.", "answers": [["你", "叫", "林月"]], "why": "叫 is the verb, so no 是."},
+     {"id": "3", "type": "type", "ask": "She is a student.", "answers": [["她", "是", "学生"]], "why": "Two nouns need 是 between them."},
+     {
+      "id": "4",
+      "type": "choose",
+      "ask": "Which sentence works?",
+      "options": ["他是学生。", "他学生是。", "是他学生。", "他学生。"],
+      "answer": "他是学生。",
+      "why": "Subject, verb, object, and the verb cannot be left out."
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "你是学生 is about you. Make it about me. What happens to 是?",
+      "options": ["Nothing", "It changes its ending", "It moves to the end", "It drops out"],
+      "answer": "Nothing",
+      "why": "The verb has one form for every person."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Which verb goes with a surname on its own?",
+      "options": ["姓", "叫", "知道", "是"],
+      "answer": "姓",
+      "why": "姓 takes the surname only. 叫 wants a fuller name."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: yes or no questions",
+    "how": "Asking them and answering them",
+    "ask": 5,
+    "items": [
+     {"id": "0", "type": "type", "ask": "Is he a student?", "answers": [["他", "是", "学生", "吗"]], "why": "The statement, then 吗."},
+     {"id": "1", "type": "type", "ask": "Is her surname Lin?", "answers": [["她", "姓", "林", "吗"]], "why": "The statement, then 吗. The verb is 姓."},
+     {"id": "2", "type": "type", "ask": "Are you called Zhou An?", "answers": [["你", "叫", "周安", "吗"]], "why": "The statement, then 吗. The verb is 叫."},
+     {"id": "3", "type": "type", "ask": "Does he know?", "answers": [["他", "知道", "吗"]], "why": "No word for \"does\". 吗 does that work."},
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "This copies English order. Write it correctly.",
+      "show": ["是", "他", "老师", "？"],
+      "answers": [["他", "是", "老师", "吗"]],
+      "why": "Nothing moves to the front. 吗 closes the sentence."
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "你知道吗？ Which reply means no?",
+      "options": ["不知道。", "不是。", "不姓。", "知道。"],
+      "answer": "不知道。",
+      "why": "Repeat the verb of the question with 不 in front."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "你是学生吗？ Which reply means yes?",
+      "options": ["是。", "吗。", "知道。", "叫。"],
+      "answer": "是。",
+      "why": "Repeat the verb of the question."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: question words",
+    "how": "What and who, and where they go",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "What is his name?",
+      "answers": [["他", "叫", "什么", "名字"], ["他", "叫", "什么"]],
+      "why": "什么名字 stands after 叫, where the name will go."
+     },
+     {"id": "1", "type": "type", "ask": "What is her surname?", "answers": [["她", "姓", "什么"]], "why": "什么 stands after 姓, where the surname will go."},
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "Who is the teacher?",
+      "answers": [["谁", "是", "老师"], ["老师", "是", "谁"]],
+      "why": "谁是老师 asks which person it is. 老师是谁 asks about the teacher. Both work."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "Who is a student?",
+      "answers": [["谁", "是", "学生"]],
+      "why": "The missing person is the subject, so 谁 fills the subject slot."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "Put a question word where 林老师 stands.",
+      "show": ["她", "是", "林", "老师", "。"],
+      "answers": [["她", "是", "谁"]],
+      "why": "谁 takes the object slot and nothing else moves."
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "Which question works?",
+      "options": ["你姓什么？", "什么你姓？", "你姓什么吗？", "什么姓你？"],
+      "answer": "你姓什么？",
+      "why": "什么 stays after the verb and needs no 吗."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Why is 谁知道吗？ wrong for \"Who knows?\"",
+      "options": ["谁 already asks the question", "谁 has to come last", "知道 needs an object", "吗 has to come first"],
+      "answer": "谁 already asks the question",
+      "why": "With a question word in the sentence, 吗 has nothing left to do."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: also and not",
+    "how": "The slot before the verb, alone and together",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "He is a teacher too.",
+      "answers": [["他", "也", "是", "老师"]],
+      "why": "也 stands before the verb, not at the end."
+     },
+     {"id": "1", "type": "type", "ask": "She is not a student.", "answers": [["她", "不/bú", "是", "学生"]], "why": "不 stands before the verb it denies."},
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "He doesn't know.",
+      "answers": [["他", "不", "知道"]],
+      "why": "No word for \"does\". 不 goes straight before the verb."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "He is not a student either.",
+      "answers": [["他", "也", "不/bú", "是", "学生"]],
+      "why": "也 first, then 不: \"also (not (be a student))\"."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "My surname isn't Zhou either.",
+      "answers": [["我", "也", "不/bú", "姓", "周"]],
+      "why": "也 first, then 不, then the verb 姓."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "One word is out of place. Write it correctly.",
+      "show": ["你", "是", "老师", "也", "。"],
+      "answers": [["你", "也", "是", "老师"]],
+      "why": "也 can't end a sentence the way \"too\" does."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Which means \"You don't know either\"?",
+      "options": ["你也不知道。", "你不也知道。", "你不知道也。", "你知道也不。"],
+      "answer": "你也不知道。",
+      "why": "也, then 不, then the verb."
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "part": "writing",
+    "name": "Writing from memory",
+    "how": "Two characters, by finger or Pencil",
+    "items": [
+     {
+      "id": "0",
+      "type": "hand",
+      "ch": "也",
+      "ask": "Write the character for \"also\", yě.",
+      "why": "Three strokes: across with a turn, straight down, then the long bend."
+     },
+     {
+      "id": "1",
+      "type": "hand",
+      "ch": "不",
+      "ask": "Write the character for \"not\", bù.",
+      "why": "Four strokes: the bar, the sweep to the left, the vertical, the dot."
+     }
+    ]
+   }
+  ]
+ },
+ "writingLead": {"title": "Write the adverb slot", "text": "are the two words that stand before the verb. Use a finger or your Pencil."},
+ "practiceRef": {
+  "title": "The five slots",
+  "rows": [
+   {"c": ["但"], "s": ["我"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "but I'm not a teacher."},
+   {"s": ["我"], "a": ["也", "不"], "v": ["知道"], "end": "！", "en": "I don't know either!"},
+   {"s": ["你"], "v": ["是"], "o": ["林", "老师"], "p": ["吗"], "end": "？", "en": "Are you Teacher Lin?"}
+  ]
+ },
+ "builder": {
+  "title": "Build one",
+  "about": "Fill or empty a slot and watch the meaning change. The order never does.",
+  "controls": [
+   {"key": "s", "pick": ["你", "我", "她", "周安"]},
+   {"key": "ye", "switch": "也"},
+   {"key": "bu", "switch": "不"},
+   {"key": "ma", "switch": "吗"},
+   {"key": "o", "pick": ["老师", "学生", "谁"]}
+  ],
+  "start": {"s": "你", "ye": "0", "bu": "0", "ma": "1", "o": "老师"},
+  "off": {"when": {"o": "谁"}, "keys": ["ye", "bu", "ma"]},
+  "say": [
+   {"when": {"o": "谁"}, "text": "谁 already asks the question, so 吗 has nothing to add."},
+   {"when": {"ye": "1", "bu": "1"}, "text": "也 always comes before 不."},
+   {"when": {"ma": "1"}, "text": "Take 吗 away and the same words become a statement."},
+   {"when": {}, "text": "Add 吗 and the same words become a question."}
+  ],
+  "rows": {
+   "你|0|0|0|老师": {"s": ["你"], "v": ["是"], "o": ["老师"], "end": "。", "en": "You are a teacher."},
+   "你|0|0|0|学生": {"s": ["你"], "v": ["是"], "o": ["学生"], "end": "。", "en": "You are a student."},
+   "你|0|0|0|谁": {"s": ["你"], "v": ["是"], "o": ["谁"], "end": "？", "en": "Who are you?"},
+   "你|0|0|1|老师": {"s": ["你"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Are you a teacher?"},
+   "你|0|0|1|学生": {"s": ["你"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Are you a student?"},
+   "你|0|1|0|老师": {"s": ["你"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "You are not a teacher."},
+   "你|0|1|0|学生": {"s": ["你"], "a": ["不/bú"], "v": ["是"], "o": ["学生"], "end": "。", "en": "You are not a student."},
+   "你|0|1|1|老师": {"s": ["你"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Are you not a teacher?"},
+   "你|0|1|1|学生": {"s": ["你"], "a": ["不/bú"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Are you not a student?"},
+   "你|1|0|0|老师": {"s": ["你"], "a": ["也"], "v": ["是"], "o": ["老师"], "end": "。", "en": "You are a teacher, too."},
+   "你|1|0|0|学生": {"s": ["你"], "a": ["也"], "v": ["是"], "o": ["学生"], "end": "。", "en": "You are a student, too."},
+   "你|1|0|1|老师": {"s": ["你"], "a": ["也"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Are you a teacher, too?"},
+   "你|1|0|1|学生": {"s": ["你"], "a": ["也"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Are you a student, too?"},
+   "你|1|1|0|老师": {"s": ["你"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "You are not a teacher either."},
+   "你|1|1|0|学生": {"s": ["你"], "a": ["也", "不/bú"], "v": ["是"], "o": ["学生"], "end": "。", "en": "You are not a student either."},
+   "你|1|1|1|老师": {"s": ["你"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Are you not a teacher either?"},
+   "你|1|1|1|学生": {"s": ["你"], "a": ["也", "不/bú"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Are you not a student either?"},
+   "我|0|0|0|老师": {"s": ["我"], "v": ["是"], "o": ["老师"], "end": "。", "en": "I am a teacher."},
+   "我|0|0|0|学生": {"s": ["我"], "v": ["是"], "o": ["学生"], "end": "。", "en": "I am a student."},
+   "我|0|0|0|谁": {"s": ["我"], "v": ["是"], "o": ["谁"], "end": "？", "en": "Who am I?"},
+   "我|0|0|1|老师": {"s": ["我"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Am I a teacher?"},
+   "我|0|0|1|学生": {"s": ["我"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Am I a student?"},
+   "我|0|1|0|老师": {"s": ["我"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "I am not a teacher."},
+   "我|0|1|0|学生": {"s": ["我"], "a": ["不/bú"], "v": ["是"], "o": ["学生"], "end": "。", "en": "I am not a student."},
+   "我|0|1|1|老师": {"s": ["我"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Am I not a teacher?"},
+   "我|0|1|1|学生": {"s": ["我"], "a": ["不/bú"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Am I not a student?"},
+   "我|1|0|0|老师": {"s": ["我"], "a": ["也"], "v": ["是"], "o": ["老师"], "end": "。", "en": "I am a teacher, too."},
+   "我|1|0|0|学生": {"s": ["我"], "a": ["也"], "v": ["是"], "o": ["学生"], "end": "。", "en": "I am a student, too."},
+   "我|1|0|1|老师": {"s": ["我"], "a": ["也"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Am I a teacher, too?"},
+   "我|1|0|1|学生": {"s": ["我"], "a": ["也"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Am I a student, too?"},
+   "我|1|1|0|老师": {"s": ["我"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "I am not a teacher either."},
+   "我|1|1|0|学生": {"s": ["我"], "a": ["也", "不/bú"], "v": ["是"], "o": ["学生"], "end": "。", "en": "I am not a student either."},
+   "我|1|1|1|老师": {"s": ["我"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Am I not a teacher either?"},
+   "我|1|1|1|学生": {"s": ["我"], "a": ["也", "不/bú"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Am I not a student either?"},
+   "她|0|0|0|老师": {"s": ["她"], "v": ["是"], "o": ["老师"], "end": "。", "en": "She is a teacher."},
+   "她|0|0|0|学生": {"s": ["她"], "v": ["是"], "o": ["学生"], "end": "。", "en": "She is a student."},
+   "她|0|0|0|谁": {"s": ["她"], "v": ["是"], "o": ["谁"], "end": "？", "en": "Who is she?"},
+   "她|0|0|1|老师": {"s": ["她"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is she a teacher?"},
+   "她|0|0|1|学生": {"s": ["她"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Is she a student?"},
+   "她|0|1|0|老师": {"s": ["她"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "She is not a teacher."},
+   "她|0|1|0|学生": {"s": ["她"], "a": ["不/bú"], "v": ["是"], "o": ["学生"], "end": "。", "en": "She is not a student."},
+   "她|0|1|1|老师": {"s": ["她"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is she not a teacher?"},
+   "她|0|1|1|学生": {"s": ["她"], "a": ["不/bú"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Is she not a student?"},
+   "她|1|0|0|老师": {"s": ["她"], "a": ["也"], "v": ["是"], "o": ["老师"], "end": "。", "en": "She is a teacher, too."},
+   "她|1|0|0|学生": {"s": ["她"], "a": ["也"], "v": ["是"], "o": ["学生"], "end": "。", "en": "She is a student, too."},
+   "她|1|0|1|老师": {"s": ["她"], "a": ["也"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is she a teacher, too?"},
+   "她|1|0|1|学生": {"s": ["她"], "a": ["也"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Is she a student, too?"},
+   "她|1|1|0|老师": {"s": ["她"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "She is not a teacher either."},
+   "她|1|1|0|学生": {"s": ["她"], "a": ["也", "不/bú"], "v": ["是"], "o": ["学生"], "end": "。", "en": "She is not a student either."},
+   "她|1|1|1|老师": {"s": ["她"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is she not a teacher either?"},
+   "她|1|1|1|学生": {"s": ["她"], "a": ["也", "不/bú"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Is she not a student either?"},
+   "周安|0|0|0|老师": {"s": ["周安"], "v": ["是"], "o": ["老师"], "end": "。", "en": "Zhou An is a teacher."},
+   "周安|0|0|0|学生": {"s": ["周安"], "v": ["是"], "o": ["学生"], "end": "。", "en": "Zhou An is a student."},
+   "周安|0|0|0|谁": {"s": ["周安"], "v": ["是"], "o": ["谁"], "end": "？", "en": "Who is Zhou An?"},
+   "周安|0|0|1|老师": {"s": ["周安"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is Zhou An a teacher?"},
+   "周安|0|0|1|学生": {"s": ["周安"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Is Zhou An a student?"},
+   "周安|0|1|0|老师": {"s": ["周安"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "Zhou An is not a teacher."},
+   "周安|0|1|0|学生": {"s": ["周安"], "a": ["不/bú"], "v": ["是"], "o": ["学生"], "end": "。", "en": "Zhou An is not a student."},
+   "周安|0|1|1|老师": {"s": ["周安"], "a": ["不/bú"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is Zhou An not a teacher?"},
+   "周安|0|1|1|学生": {"s": ["周安"], "a": ["不/bú"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Is Zhou An not a student?"},
+   "周安|1|0|0|老师": {"s": ["周安"], "a": ["也"], "v": ["是"], "o": ["老师"], "end": "。", "en": "Zhou An is a teacher, too."},
+   "周安|1|0|0|学生": {"s": ["周安"], "a": ["也"], "v": ["是"], "o": ["学生"], "end": "。", "en": "Zhou An is a student, too."},
+   "周安|1|0|1|老师": {"s": ["周安"], "a": ["也"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is Zhou An a teacher, too?"},
+   "周安|1|0|1|学生": {"s": ["周安"], "a": ["也"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Is Zhou An a student, too?"},
+   "周安|1|1|0|老师": {"s": ["周安"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "end": "。", "en": "Zhou An is not a teacher either."},
+   "周安|1|1|0|学生": {"s": ["周安"], "a": ["也", "不/bú"], "v": ["是"], "o": ["学生"], "end": "。", "en": "Zhou An is not a student either."},
+   "周安|1|1|1|老师": {"s": ["周安"], "a": ["也", "不/bú"], "v": ["是"], "o": ["老师"], "p": ["吗"], "end": "？", "en": "Is Zhou An not a teacher either?"},
+   "周安|1|1|1|学生": {"s": ["周安"], "a": ["也", "不/bú"], "v": ["是"], "o": ["学生"], "p": ["吗"], "end": "？", "en": "Is Zhou An not a student either?"}
+  }
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the Mandarin of a textbook. Among friends, and online, greetings are borrowed, 什么 gets shorter, and numbers stand in for words that sound like them.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast and differs from country to country. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "嗨！",
+    "py": "hāi",
+    "plain": "你好！",
+    "en": "Hi!",
+    "where": "spoken",
+    "note": "你好 is polite and a little stiff between friends. 嗨 is borrowed from English."
+   },
+   {
+    "said": "你叫啥？",
+    "py": "nǐ jiào shá",
+    "plain": "你叫什么？",
+    "en": "What's your name?",
+    "where": "spoken",
+    "note": "啥 is a short everyday 什么. It began as northern speech and is now common in messages everywhere."
+   },
+   {
+    "said": "谁知道呢？",
+    "py": "shéi zhīdào ne",
+    "plain": "我不知道。",
+    "en": "Who knows?",
+    "where": "idiom",
+    "note": "A question nobody is expected to answer. The 呢 at the end is what makes it a shrug."
+   },
+   {
+    "said": "老师",
+    "py": "lǎoshī",
+    "en": "a respectful way to address someone",
+    "where": "idiom",
+    "note": "Online and at work, 老师 is also said to anyone experienced whom you want to show respect, not only to a teacher."
+   },
+   {
+    "said": "嗯嗯",
+    "py": "en en",
+    "plain": "是。",
+    "en": "Mm-hm. Yes.",
+    "where": "texting",
+    "note": "The typed nod. One 嗯 alone can read as curt, so it is usually doubled."
+   },
+   {
+    "said": "哈哈哈",
+    "py": "hā hā hā",
+    "en": "hahaha",
+    "where": "texting",
+    "note": "A laugh, written out. More 哈 is more laughing."
+   },
+   {
+    "said": "666",
+    "py": "liù liù liù",
+    "en": "Nice one! Smooth!",
+    "where": "texting",
+    "say": "六六六",
+    "note": "Six is liù, which sounds like 溜, skilled or smooth. Typed under something done well."
+   },
+   {
+    "said": "不造",
+    "py": "bú zào",
+    "plain": "不知道",
+    "en": "dunno",
+    "where": "slang",
+    "note": "不知道 said fast and spelled the way it then sounds. An internet joke from around 2014 that now reads as dated, so recognize it and leave it to others."
+   }
+  ]
+ }
+}

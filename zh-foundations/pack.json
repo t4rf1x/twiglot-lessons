@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "id": "zh-foundations",
+ "language": "zh-Hans",
+ "name": "Mandarin foundations",
+ "about": "From the first sentence. One word order, and what each slot in it can hold.",
+ "version": 3,
+ "lessons": [
+  {"id": "zh-1", "name": "Lesson 1", "title": "Every word has a slot", "file": "lesson-1.json", "needs": null, "checked": {"against": "the CC-CEDICT dictionary and open reference grammars", "by": "Claude (no fluent speaker yet)", "on": "2026-12-27"}}
+ ],
+ "planned": [
+  {"name": "Lesson 2", "title": "的 ties a word to its noun"},
+  {"name": "Lesson 3", "title": "有 has its own not"},
+  {"name": "Lesson 4", "title": "Number, measure word, noun"},
+  {"name": "Lesson 5", "title": "Where comes before what you do"},
+  {"name": "Lesson 6", "title": "When comes before where"},
+  {"name": "Lesson 7", "title": "Describing words need no 是"},
+  {"name": "Lesson 8", "title": "A verb in front of a verb"},
+  {"name": "Lesson 9", "title": "了 marks a change"},
+  {"name": "Lesson 10", "title": "The topic can go first"}
+ ],
+ "credits": []
+}

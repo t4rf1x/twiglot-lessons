@@ -1,0 +1,61 @@
+{
+ "format": 1,
+ "id": "fr-foundations",
+ "language": "fr",
+ "name": "French foundations",
+ "about": "From the first sentence, for someone who already knows how another Romance language works. The system, built around the verb and its subject.",
+ "version": 3,
+ "lessons": [
+  {
+   "id": "fr-1",
+   "name": "Lesson 1",
+   "title": "The subject is always said",
+   "file": "lesson-1.json",
+   "needs": null,
+   "checked": {
+    "against": "a grammar checker, verb tables and open reference grammars",
+    "by": "Claude (no fluent speaker yet)",
+    "on": "2026-12-27"
+   }
+  }
+ ],
+ "planned": [
+  {
+   "name": "Lesson 2",
+   "title": "Every noun has a gender, and the article shows it"
+  },
+  {
+   "name": "Lesson 3",
+   "title": "Être and avoir, the two verbs everything leans on"
+  },
+  {
+   "name": "Lesson 4",
+   "title": "Adjectives agree, and most come after the noun"
+  },
+  {
+   "name": "Lesson 5",
+   "title": "Liaison: the silent letters that come back"
+  },
+  {
+   "name": "Lesson 6",
+   "title": "Three ways to ask a question"
+  },
+  {
+   "name": "Lesson 7",
+   "title": "The small pronouns go before the verb"
+  },
+  {
+   "name": "Lesson 8",
+   "title": "Two views of the past"
+  },
+  {
+   "name": "Lesson 9",
+   "title": "Y and en, the pronouns English lacks"
+  },
+  {
+   "name": "Lesson 10",
+   "title": "What the main clause does to the next verb"
+  }
+ ],
+ "credits": []
+}
