@@ -4,7 +4,8 @@
  "language": "zh-Hans",
  "name": "Mandarin foundations",
  "about": "From the first sentence. One word order, and what each slot in it can hold.",
- "version": 9,
+ "version": 10,
+ "sounds": "sounds.json",
  "lessons": [
   {"id": "zh-1", "name": "Lesson 1", "title": "Every word has a slot", "file": "lesson-1.json", "needs": null, "checked": {"against": "the CC-CEDICT dictionary and open reference grammars", "by": "Claude (no fluent speaker yet)", "on": "2026-12-27"}},
   {"id": "zh-2", "name": "Lesson 2", "title": "的 ties a word to its noun", "file": "lesson-2.json", "needs": "zh-1", "checked": {"against": "the CC-CEDICT dictionary and open reference grammars", "by": "Claude (no fluent speaker yet)", "on": "2026-12-27"}}

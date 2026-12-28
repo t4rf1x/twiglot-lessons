@@ -1,0 +1,1065 @@
+{
+ "language": "ja",
+ "title": "The sounds of Japanese",
+ "intro": [
+  "Japanese has few sounds: five vowels and about fifteen consonants. It is counted not in syllables but in beats of equal length, and each kana is one beat.",
+  "Tap a kana to hear it. Under each is its sound in the International Phonetic Alphabet, and its page gives the romaji the lessons use."
+ ],
+ "credit": "Written for Twiglot. The symbols are those of the International Phonetic Alphabet, and the sounds listed are the ones open reference grammars of the language agree on. No fluent speaker has checked it yet.",
+ "sections": [
+  {
+   "key": "kana",
+   "kind": "chart",
+   "name": "Kana",
+   "title": "The fifty sounds",
+   "idea": [
+    "This is the table every Japanese child learns: five vowels across, and a consonant for each row. Read it across, a i u e o, ka ki ku ke ko. Hiragana are shown; every sound also has a katakana.",
+    "The vowels are short and steady, close to those of Spanish. u is said with the lips flat, not rounded."
+   ],
+   "lead": "sp",
+   "cols": [
+    "a",
+    "i",
+    "u",
+    "e",
+    "o"
+   ],
+   "rows": [
+    {
+     "name": "Vowels",
+     "cells": [
+      [
+       {
+        "ipa": "a",
+        "sp": "あ",
+        "alt": "a",
+        "say": "ア"
+       }
+      ],
+      [
+       {
+        "ipa": "i",
+        "sp": "い",
+        "alt": "i",
+        "say": "イ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɯ",
+        "sp": "う",
+        "alt": "u",
+        "say": "ウ",
+        "note": "The oo of moon with the lips left flat."
+       }
+      ],
+      [
+       {
+        "ipa": "e",
+        "sp": "え",
+        "alt": "e",
+        "say": "エ"
+       }
+      ],
+      [
+       {
+        "ipa": "o",
+        "sp": "お",
+        "alt": "o",
+        "say": "オ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "k",
+     "cells": [
+      [
+       {
+        "ipa": "ka",
+        "sp": "か",
+        "alt": "ka",
+        "say": "カ"
+       }
+      ],
+      [
+       {
+        "ipa": "ki",
+        "sp": "き",
+        "alt": "ki",
+        "say": "キ"
+       }
+      ],
+      [
+       {
+        "ipa": "kɯ",
+        "sp": "く",
+        "alt": "ku",
+        "say": "ク"
+       }
+      ],
+      [
+       {
+        "ipa": "ke",
+        "sp": "け",
+        "alt": "ke",
+        "say": "ケ"
+       }
+      ],
+      [
+       {
+        "ipa": "ko",
+        "sp": "こ",
+        "alt": "ko",
+        "say": "コ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "s",
+     "cells": [
+      [
+       {
+        "ipa": "sa",
+        "sp": "さ",
+        "alt": "sa",
+        "say": "サ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɕi",
+        "sp": "し",
+        "alt": "shi",
+        "say": "シ",
+        "note": "Not si: the sh of sheep."
+       }
+      ],
+      [
+       {
+        "ipa": "sɯ",
+        "sp": "す",
+        "alt": "su",
+        "say": "ス"
+       }
+      ],
+      [
+       {
+        "ipa": "se",
+        "sp": "せ",
+        "alt": "se",
+        "say": "セ"
+       }
+      ],
+      [
+       {
+        "ipa": "so",
+        "sp": "そ",
+        "alt": "so",
+        "say": "ソ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "t",
+     "cells": [
+      [
+       {
+        "ipa": "ta",
+        "sp": "た",
+        "alt": "ta",
+        "say": "タ"
+       }
+      ],
+      [
+       {
+        "ipa": "tɕi",
+        "sp": "ち",
+        "alt": "chi",
+        "say": "チ",
+        "note": "Not ti: the ch of cheese."
+       }
+      ],
+      [
+       {
+        "ipa": "tsɯ",
+        "sp": "つ",
+        "alt": "tsu",
+        "say": "ツ",
+        "note": "Not tu: the ts of cats."
+       }
+      ],
+      [
+       {
+        "ipa": "te",
+        "sp": "て",
+        "alt": "te",
+        "say": "テ"
+       }
+      ],
+      [
+       {
+        "ipa": "to",
+        "sp": "と",
+        "alt": "to",
+        "say": "ト"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "n",
+     "cells": [
+      [
+       {
+        "ipa": "na",
+        "sp": "な",
+        "alt": "na",
+        "say": "ナ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɲi",
+        "sp": "に",
+        "alt": "ni",
+        "say": "ニ"
+       }
+      ],
+      [
+       {
+        "ipa": "nɯ",
+        "sp": "ぬ",
+        "alt": "nu",
+        "say": "ヌ"
+       }
+      ],
+      [
+       {
+        "ipa": "ne",
+        "sp": "ね",
+        "alt": "ne",
+        "say": "ネ"
+       }
+      ],
+      [
+       {
+        "ipa": "no",
+        "sp": "の",
+        "alt": "no",
+        "say": "ノ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "h",
+     "cells": [
+      [
+       {
+        "ipa": "ha",
+        "sp": "は",
+        "alt": "ha",
+        "say": "ハ",
+        "note": "As the marker after a topic, は is said wa."
+       }
+      ],
+      [
+       {
+        "ipa": "çi",
+        "sp": "ひ",
+        "alt": "hi",
+        "say": "ヒ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɸɯ",
+        "sp": "ふ",
+        "alt": "fu",
+        "say": "フ",
+        "note": "Not an English f: blow between the two lips, as if cooling soup."
+       }
+      ],
+      [
+       {
+        "ipa": "he",
+        "sp": "へ",
+        "alt": "he",
+        "say": "ヘ",
+        "note": "As the marker for towards, へ is said e."
+       }
+      ],
+      [
+       {
+        "ipa": "ho",
+        "sp": "ほ",
+        "alt": "ho",
+        "say": "ホ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "m",
+     "cells": [
+      [
+       {
+        "ipa": "ma",
+        "sp": "ま",
+        "alt": "ma",
+        "say": "マ"
+       }
+      ],
+      [
+       {
+        "ipa": "mi",
+        "sp": "み",
+        "alt": "mi",
+        "say": "ミ"
+       }
+      ],
+      [
+       {
+        "ipa": "mɯ",
+        "sp": "む",
+        "alt": "mu",
+        "say": "ム"
+       }
+      ],
+      [
+       {
+        "ipa": "me",
+        "sp": "め",
+        "alt": "me",
+        "say": "メ"
+       }
+      ],
+      [
+       {
+        "ipa": "mo",
+        "sp": "も",
+        "alt": "mo",
+        "say": "モ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "y",
+     "cells": [
+      [
+       {
+        "ipa": "ja",
+        "sp": "や",
+        "alt": "ya",
+        "say": "ヤ"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "jɯ",
+        "sp": "ゆ",
+        "alt": "yu",
+        "say": "ユ"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "jo",
+        "sp": "よ",
+        "alt": "yo",
+        "say": "ヨ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "r",
+     "cells": [
+      [
+       {
+        "ipa": "ɾa",
+        "sp": "ら",
+        "alt": "ra",
+        "say": "ラ",
+        "note": "One quick tap of the tongue, between an English r, l and d. The same for the whole row."
+       }
+      ],
+      [
+       {
+        "ipa": "ɾi",
+        "sp": "り",
+        "alt": "ri",
+        "say": "リ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɾɯ",
+        "sp": "る",
+        "alt": "ru",
+        "say": "ル"
+       }
+      ],
+      [
+       {
+        "ipa": "ɾe",
+        "sp": "れ",
+        "alt": "re",
+        "say": "レ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɾo",
+        "sp": "ろ",
+        "alt": "ro",
+        "say": "ロ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "w",
+     "cells": [
+      [
+       {
+        "ipa": "wa",
+        "sp": "わ",
+        "alt": "wa",
+        "say": "ワ"
+       }
+      ],
+      [],
+      [],
+      [],
+      [
+       {
+        "ipa": "o",
+        "sp": "を",
+        "alt": "o",
+        "say": "オ",
+        "note": "を is said o. It is only ever the marker after an object."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "n alone",
+     "cells": [
+      [
+       {
+        "ipa": "ɴ",
+        "sp": "ん",
+        "alt": "n",
+        "say": "ン",
+        "note": "A beat of its own, said through the nose. It takes the shape of what follows: m before p and b, ng before k and g."
+       }
+      ],
+      [],
+      [],
+      [],
+      []
+     ]
+    }
+   ]
+  },
+  {
+   "key": "marks",
+   "kind": "chart",
+   "name": "Marks",
+   "title": "Two dots and a circle",
+   "idea": [
+    "Two small dots turn on the voice: k becomes g, s becomes z, t becomes d, and h becomes b. A small circle turns h into p."
+   ],
+   "lead": "sp",
+   "cols": [
+    "a",
+    "i",
+    "u",
+    "e",
+    "o"
+   ],
+   "rows": [
+    {
+     "name": "g",
+     "cells": [
+      [
+       {
+        "ipa": "ɡa",
+        "sp": "が",
+        "alt": "ga",
+        "say": "ガ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɡi",
+        "sp": "ぎ",
+        "alt": "gi",
+        "say": "ギ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɡɯ",
+        "sp": "ぐ",
+        "alt": "gu",
+        "say": "グ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɡe",
+        "sp": "げ",
+        "alt": "ge",
+        "say": "ゲ"
+       }
+      ],
+      [
+       {
+        "ipa": "ɡo",
+        "sp": "ご",
+        "alt": "go",
+        "say": "ゴ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "z",
+     "cells": [
+      [
+       {
+        "ipa": "za",
+        "sp": "ざ",
+        "alt": "za",
+        "say": "ザ"
+       }
+      ],
+      [
+       {
+        "ipa": "dʑi",
+        "sp": "じ",
+        "alt": "ji",
+        "say": "ジ",
+        "note": "Not zi: the j of jeep."
+       }
+      ],
+      [
+       {
+        "ipa": "zɯ",
+        "sp": "ず",
+        "alt": "zu",
+        "say": "ズ"
+       }
+      ],
+      [
+       {
+        "ipa": "ze",
+        "sp": "ぜ",
+        "alt": "ze",
+        "say": "ゼ"
+       }
+      ],
+      [
+       {
+        "ipa": "zo",
+        "sp": "ぞ",
+        "alt": "zo",
+        "say": "ゾ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "d",
+     "cells": [
+      [
+       {
+        "ipa": "da",
+        "sp": "だ",
+        "alt": "da",
+        "say": "ダ"
+       }
+      ],
+      [
+       {
+        "ipa": "dʑi",
+        "sp": "ぢ",
+        "alt": "ji",
+        "say": "ヂ",
+        "note": "Said the same as じ, and rare."
+       }
+      ],
+      [
+       {
+        "ipa": "zɯ",
+        "sp": "づ",
+        "alt": "zu",
+        "say": "ヅ",
+        "note": "Said the same as ず, and rare."
+       }
+      ],
+      [
+       {
+        "ipa": "de",
+        "sp": "で",
+        "alt": "de",
+        "say": "デ"
+       }
+      ],
+      [
+       {
+        "ipa": "do",
+        "sp": "ど",
+        "alt": "do",
+        "say": "ド"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "b",
+     "cells": [
+      [
+       {
+        "ipa": "ba",
+        "sp": "ば",
+        "alt": "ba",
+        "say": "バ"
+       }
+      ],
+      [
+       {
+        "ipa": "bi",
+        "sp": "び",
+        "alt": "bi",
+        "say": "ビ"
+       }
+      ],
+      [
+       {
+        "ipa": "bɯ",
+        "sp": "ぶ",
+        "alt": "bu",
+        "say": "ブ"
+       }
+      ],
+      [
+       {
+        "ipa": "be",
+        "sp": "べ",
+        "alt": "be",
+        "say": "ベ"
+       }
+      ],
+      [
+       {
+        "ipa": "bo",
+        "sp": "ぼ",
+        "alt": "bo",
+        "say": "ボ"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "p",
+     "cells": [
+      [
+       {
+        "ipa": "pa",
+        "sp": "ぱ",
+        "alt": "pa",
+        "say": "パ"
+       }
+      ],
+      [
+       {
+        "ipa": "pi",
+        "sp": "ぴ",
+        "alt": "pi",
+        "say": "ピ"
+       }
+      ],
+      [
+       {
+        "ipa": "pɯ",
+        "sp": "ぷ",
+        "alt": "pu",
+        "say": "プ"
+       }
+      ],
+      [
+       {
+        "ipa": "pe",
+        "sp": "ぺ",
+        "alt": "pe",
+        "say": "ペ"
+       }
+      ],
+      [
+       {
+        "ipa": "po",
+        "sp": "ぽ",
+        "alt": "po",
+        "say": "ポ"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beats",
+   "kind": "list",
+   "name": "Length",
+   "title": "Small kana, long vowels and the pause",
+   "idea": [
+    "A small ゃ, ゅ or ょ after an i-row kana melts into it: き and a small ゃ are kya, one beat.",
+    "A vowel held for two beats is a different word from the short one, and so is a consonant held for a beat, which is written with a small っ. Length is as much a part of the word as a tone is in Mandarin."
+   ],
+   "lead": "sp",
+   "items": [
+    {
+     "ipa": "kʲa",
+     "sp": "きゃ",
+     "alt": "kya",
+     "say": "キャ",
+     "note": "ki with a small ya: one beat."
+    },
+    {
+     "ipa": "ɕa",
+     "sp": "しゃ",
+     "alt": "sha",
+     "say": "シャ"
+    },
+    {
+     "ipa": "tɕa",
+     "sp": "ちゃ",
+     "alt": "cha",
+     "say": "チャ"
+    },
+    {
+     "ipa": "ɲo",
+     "sp": "にょ",
+     "alt": "nyo",
+     "say": "ニョ"
+    },
+    {
+     "ipa": "ɾʲo",
+     "sp": "りょ",
+     "alt": "ryo",
+     "say": "リョ",
+     "note": "The hardest one for English speakers: the tap and the y together."
+    },
+    {
+     "ipa": "kʲoː",
+     "sp": "きょう",
+     "say": "今日",
+     "word": "今日",
+     "py": "kyō",
+     "en": "today",
+     "note": "A long o is most often written with う."
+    },
+    {
+     "ipa": "oː",
+     "sp": "おう, おお",
+     "say": "大きい",
+     "word": "大きい",
+     "py": "ōkii",
+     "en": "big"
+    },
+    {
+     "ipa": "eː",
+     "sp": "えい, ええ",
+     "say": "先生",
+     "word": "先生",
+     "py": "sensei",
+     "en": "teacher",
+     "note": "ei is said as a long e."
+    },
+    {
+     "ipa": "tː",
+     "sp": "っ",
+     "say": "切手",
+     "word": "切手",
+     "py": "kitte",
+     "en": "stamp",
+     "note": "The small っ is a beat of silence before the next consonant: kit-te."
+    }
+   ],
+   "drill": {
+    "title": "Which word?",
+    "about": "Listen, then pick the word you heard. Nothing depends on it.",
+    "items": [
+     {
+      "say": "おばさん",
+      "options": [
+       "obasan, aunt",
+       "obāsan, grandmother"
+      ],
+      "answer": "obasan, aunt"
+     },
+     {
+      "say": "おばあさん",
+      "options": [
+       "obasan, aunt",
+       "obāsan, grandmother"
+      ],
+      "answer": "obāsan, grandmother"
+     },
+     {
+      "say": "来て",
+      "options": [
+       "kite, come",
+       "kitte, stamp"
+      ],
+      "answer": "kite, come"
+     },
+     {
+      "say": "切手",
+      "options": [
+       "kite, come",
+       "kitte, stamp"
+      ],
+      "answer": "kitte, stamp"
+     },
+     {
+      "say": "病院",
+      "options": [
+       "byōin, hospital",
+       "biyōin, hair salon"
+      ],
+      "answer": "byōin, hospital"
+     },
+     {
+      "say": "美容院",
+      "options": [
+       "byōin, hospital",
+       "biyōin, hair salon"
+      ],
+      "answer": "biyōin, hair salon"
+     },
+     {
+      "say": "ここ",
+      "options": [
+       "koko, here",
+       "kōkō, high school"
+      ],
+      "answer": "koko, here"
+     },
+     {
+      "say": "高校",
+      "options": [
+       "koko, here",
+       "kōkō, high school"
+      ],
+      "answer": "kōkō, high school"
+     }
+    ]
+   }
+  },
+  {
+   "key": "pitch",
+   "kind": "tones",
+   "name": "Pitch",
+   "title": "High and low",
+   "idea": [
+    "Japanese has no stress. Every beat is as loud and as long as the next, and a word is shaped by pitch instead: each beat is either high or low, and a word can fall once.",
+    "Two words with the same kana can differ only in where they fall. This is the pitch of Tokyo; it changes from region to region, and a wrong pitch is nearly always understood."
+   ],
+   "tones": [
+    {
+     "name": "High, then low",
+     "mark": "は＼し",
+     "levels": [
+      5,
+      2
+     ],
+     "about": "The fall comes after the first beat.",
+     "say": "箸",
+     "word": "箸",
+     "py": "hashi",
+     "en": "chopsticks"
+    },
+    {
+     "name": "Low, then high",
+     "mark": "は／し",
+     "levels": [
+      2,
+      5
+     ],
+     "about": "It rises and falls only after the word.",
+     "say": "橋",
+     "word": "橋",
+     "py": "hashi",
+     "en": "bridge"
+    },
+    {
+     "name": "High, then low",
+     "mark": "あ＼め",
+     "levels": [
+      5,
+      2
+     ],
+     "about": "The fall comes after the first beat.",
+     "say": "雨",
+     "word": "雨",
+     "py": "ame",
+     "en": "rain"
+    },
+    {
+     "name": "Low, then high",
+     "mark": "あ／め",
+     "levels": [
+      2,
+      4
+     ],
+     "about": "It rises and stays up.",
+     "say": "飴",
+     "word": "飴",
+     "py": "ame",
+     "en": "candy"
+    }
+   ]
+  },
+  {
+   "key": "words",
+   "kind": "build",
+   "name": "Words",
+   "title": "How Japanese builds words",
+   "idea": [
+    "Japanese adds pieces to the end of a word, one after another, and each piece means one thing. A verb's stem never changes for who does it; what is added says polite, not, and past.",
+    "Small words called markers follow each noun and say what it is doing in the sentence. Nouns join into longer nouns with nothing between them."
+   ],
+   "pieces": [
+    {
+     "word": "食べます",
+     "py": "tabemasu",
+     "pieces": [
+      [
+       "食べ",
+       "eat"
+      ],
+      [
+       "ます",
+       "polite"
+      ]
+     ],
+     "en": "eat, will eat",
+     "note": "The same for I, you, she and they."
+    },
+    {
+     "word": "食べません",
+     "py": "tabemasen",
+     "pieces": [
+      [
+       "食べ",
+       "eat"
+      ],
+      [
+       "ませ",
+       "polite"
+      ],
+      [
+       "ん",
+       "not"
+      ]
+     ],
+     "en": "do not eat"
+    },
+    {
+     "word": "食べました",
+     "py": "tabemashita",
+     "pieces": [
+      [
+       "食べ",
+       "eat"
+      ],
+      [
+       "まし",
+       "polite"
+      ],
+      [
+       "た",
+       "past"
+      ]
+     ],
+     "en": "ate"
+    },
+    {
+     "word": "日本人",
+     "py": "nihonjin",
+     "pieces": [
+      [
+       "日本",
+       "Japan"
+      ],
+      [
+       "人",
+       "person"
+      ]
+     ],
+     "en": "Japanese person",
+     "note": "Any country, then 人."
+    },
+    {
+     "word": "日本語",
+     "py": "nihongo",
+     "pieces": [
+      [
+       "日本",
+       "Japan"
+      ],
+      [
+       "語",
+       "language"
+      ]
+     ],
+     "en": "Japanese (the language)"
+    },
+    {
+     "word": "学生",
+     "py": "gakusei",
+     "pieces": [
+      [
+       "学",
+       "study"
+      ],
+      [
+       "生",
+       "person, pupil"
+      ]
+     ],
+     "en": "student"
+    },
+    {
+     "word": "先生の本",
+     "py": "sensei no hon",
+     "pieces": [
+      [
+       "先生",
+       "teacher"
+      ],
+      [
+       "の",
+       "ties it to the next noun"
+      ],
+      [
+       "本",
+       "book"
+      ]
+     ],
+     "en": "the teacher's book"
+    }
+   ]
+  }
+ ]
+}

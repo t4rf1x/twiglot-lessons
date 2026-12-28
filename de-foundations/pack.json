@@ -4,7 +4,8 @@
  "language": "de",
  "name": "German foundations",
  "about": "From the first sentence. The system, built around the one place the verb never leaves.",
- "version": 3,
+ "version": 4,
+ "sounds": "sounds.json",
  "lessons": [
   {
    "id": "de-1",

@@ -1,0 +1,718 @@
+{
+ "language": "fr",
+ "title": "The sounds of French",
+ "intro": [
+  "French has more vowels than English has letters for them: twelve said through the mouth and three through the nose. Its consonants are close to English ones. The hard part is that the spelling keeps many letters the voice has dropped.",
+  "Tap a sound to hear it in a word. The signs are the International Phonetic Alphabet; under each is how French most often spells it."
+ ],
+ "credit": "Written for Twiglot. The symbols are those of the International Phonetic Alphabet, and the sounds listed are the ones open reference grammars of the language agree on. No fluent speaker has checked it yet.",
+ "sections": [
+  {
+   "key": "vowels",
+   "kind": "chart",
+   "name": "Vowels",
+   "title": "Vowels through the mouth",
+   "idea": [
+    "Across the chart is where the tongue is, front to back; down it is how open the mouth is. The second column is what English lacks: front vowels said with rounded lips.",
+    "French vowels are steady. None of them slides into another the way the English o of go does."
+   ],
+   "cols": [
+    "Front, lips spread",
+    "Front, lips round",
+    "Middle",
+    "Back"
+   ],
+   "rows": [
+    {
+     "name": "Mouth nearly closed",
+     "cells": [
+      [
+       {
+        "ipa": "i",
+        "sp": "i, y",
+        "say": "lit",
+        "word": "lit",
+        "en": "bed",
+        "note": "The ee of see."
+       }
+      ],
+      [
+       {
+        "ipa": "y",
+        "sp": "u",
+        "say": "tu",
+        "word": "tu",
+        "en": "you",
+        "note": "Say ee and round the lips tightly."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "u",
+        "sp": "ou",
+        "say": "vous",
+        "word": "vous",
+        "en": "you",
+        "note": "The oo of moon."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Half closed",
+     "cells": [
+      [
+       {
+        "ipa": "e",
+        "sp": "é, er, ez",
+        "say": "été",
+        "word": "été",
+        "en": "summer",
+        "note": "The ay of day without the slide."
+       }
+      ],
+      [
+       {
+        "ipa": "ø",
+        "sp": "eu",
+        "say": "deux",
+        "word": "deux",
+        "en": "two",
+        "note": "Say é and round the lips."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "o",
+        "sp": "o, au, eau",
+        "say": "eau",
+        "word": "eau",
+        "en": "water",
+        "note": "A closed o, with no slide."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "In between",
+     "cells": [
+      [],
+      [],
+      [
+       {
+        "ipa": "ə",
+        "sp": "e",
+        "say": "le",
+        "word": "le",
+        "en": "the",
+        "note": "Weak and short, and often dropped altogether."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Half open",
+     "cells": [
+      [
+       {
+        "ipa": "ɛ",
+        "sp": "è, ê, ai",
+        "say": "mère",
+        "word": "mère",
+        "en": "mother",
+        "note": "The e of bet."
+       }
+      ],
+      [
+       {
+        "ipa": "œ",
+        "sp": "eu, œu",
+        "say": "sœur",
+        "word": "sœur",
+        "en": "sister",
+        "note": "Say è and round the lips."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "ɔ",
+        "sp": "o",
+        "say": "porte",
+        "word": "porte",
+        "en": "door",
+        "note": "An open o, as in British hot."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Open",
+     "cells": [
+      [
+       {
+        "ipa": "a",
+        "sp": "a, à",
+        "say": "chat",
+        "word": "chat",
+        "en": "cat",
+        "note": "The a of father, further forward."
+       }
+      ],
+      [],
+      [],
+      []
+     ]
+    }
+   ],
+   "drill": {
+    "title": "Which word?",
+    "about": "Listen, then pick the word you heard. Nothing depends on it.",
+    "items": [
+     {
+      "say": "tu",
+      "options": [
+       "tu, you",
+       "tout, all"
+      ],
+      "answer": "tu, you"
+     },
+     {
+      "say": "tout",
+      "options": [
+       "tu, you",
+       "tout, all"
+      ],
+      "answer": "tout, all"
+     },
+     {
+      "say": "vu",
+      "options": [
+       "vu, seen",
+       "vous, you"
+      ],
+      "answer": "vu, seen"
+     },
+     {
+      "say": "dessous",
+      "options": [
+       "dessus, on top",
+       "dessous, underneath"
+      ],
+      "answer": "dessous, underneath"
+     },
+     {
+      "say": "deux",
+      "options": [
+       "deux, two",
+       "doux, soft"
+      ],
+      "answer": "deux, two"
+     },
+     {
+      "say": "peur",
+      "options": [
+       "peur, fear",
+       "père, father"
+      ],
+      "answer": "peur, fear"
+     },
+     {
+      "say": "beau",
+      "options": [
+       "beau, beautiful",
+       "bon, good"
+      ],
+      "answer": "beau, beautiful"
+     },
+     {
+      "say": "vent",
+      "options": [
+       "vin, wine",
+       "vent, wind"
+      ],
+      "answer": "vent, wind"
+     }
+    ]
+   }
+  },
+  {
+   "key": "nasals",
+   "kind": "list",
+   "name": "Nasal vowels",
+   "title": "Vowels through the nose",
+   "idea": [
+    "A vowel followed by n or m in the same syllable is said through the nose, and the n or m itself is not pronounced. English has nothing like it: do not close the mouth for an n at the end.",
+    "When a vowel follows the n or m, the vowel is plain and the consonant is heard: bon is nasal, bonne is not."
+   ],
+   "items": [
+    {
+     "ipa": "ɑ̃",
+     "sp": "an, en, am, em",
+     "say": "grand",
+     "word": "grand",
+     "en": "big",
+     "note": "An open a through the nose."
+    },
+    {
+     "ipa": "ɔ̃",
+     "sp": "on, om",
+     "say": "bon",
+     "word": "bon",
+     "en": "good",
+     "note": "A closed o through the nose."
+    },
+    {
+     "ipa": "ɛ̃",
+     "sp": "in, ain, ein, un",
+     "say": "vin",
+     "word": "vin",
+     "en": "wine",
+     "note": "An è through the nose. In Paris un is said this way too."
+    }
+   ],
+   "notes": [
+    {
+     "title": "Nasal, then not",
+     "text": "The same word with and without the vowel after it.",
+     "examples": [
+      {
+       "say": "bon",
+       "word": "bon",
+       "en": "good (masculine)"
+      },
+      {
+       "say": "bonne",
+       "word": "bonne",
+       "en": "good (feminine)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "consonants",
+   "kind": "chart",
+   "name": "Consonants",
+   "title": "The consonants",
+   "idea": [
+    "Across the chart is where in the mouth the sound is made; down it is how. Most are close to English. p, t and k have no puff of air, and t, d, n and l are made with the tongue on the teeth."
+   ],
+   "cols": [
+    "Lips",
+    "Teeth",
+    "Palate",
+    "Back of the mouth"
+   ],
+   "rows": [
+    {
+     "name": "Stop",
+     "cells": [
+      [
+       {
+        "ipa": "p",
+        "sp": "p",
+        "say": "père",
+        "word": "père",
+        "en": "father",
+        "note": "No puff of air."
+       },
+       {
+        "ipa": "b",
+        "sp": "b",
+        "say": "bon",
+        "word": "bon",
+        "en": "good"
+       }
+      ],
+      [
+       {
+        "ipa": "t",
+        "sp": "t",
+        "say": "tu",
+        "word": "tu",
+        "en": "you"
+       },
+       {
+        "ipa": "d",
+        "sp": "d",
+        "say": "deux",
+        "word": "deux",
+        "en": "two"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "k",
+        "sp": "c, qu, k",
+        "say": "café",
+        "word": "café",
+        "en": "coffee"
+       },
+       {
+        "ipa": "ɡ",
+        "sp": "g, gu",
+        "say": "gare",
+        "word": "gare",
+        "en": "station"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Hiss",
+     "cells": [
+      [
+       {
+        "ipa": "f",
+        "sp": "f, ph",
+        "say": "feu",
+        "word": "feu",
+        "en": "fire"
+       },
+       {
+        "ipa": "v",
+        "sp": "v",
+        "say": "vous",
+        "word": "vous",
+        "en": "you"
+       }
+      ],
+      [
+       {
+        "ipa": "s",
+        "sp": "s, ss, c, ç",
+        "say": "sac",
+        "word": "sac",
+        "en": "bag"
+       },
+       {
+        "ipa": "z",
+        "sp": "s, z",
+        "say": "maison",
+        "word": "maison",
+        "en": "house",
+        "note": "One s between two vowels is a z."
+       }
+      ],
+      [
+       {
+        "ipa": "ʃ",
+        "sp": "ch",
+        "say": "chat",
+        "word": "chat",
+        "en": "cat",
+        "note": "The sh of shoe."
+       },
+       {
+        "ipa": "ʒ",
+        "sp": "j, g",
+        "say": "je",
+        "word": "je",
+        "en": "I",
+        "note": "The s of measure. g has this sound before e and i."
+       }
+      ],
+      [
+       {
+        "ipa": "ʁ",
+        "sp": "r",
+        "say": "rue",
+        "word": "rue",
+        "en": "street",
+        "note": "Made at the back of the throat, like a soft gargle. The tongue tip stays down."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Through the nose",
+     "cells": [
+      [
+       {
+        "ipa": "m",
+        "sp": "m",
+        "say": "mère",
+        "word": "mère",
+        "en": "mother"
+       }
+      ],
+      [
+       {
+        "ipa": "n",
+        "sp": "n",
+        "say": "non",
+        "word": "non",
+        "en": "no"
+       }
+      ],
+      [
+       {
+        "ipa": "ɲ",
+        "sp": "gn",
+        "say": "montagne",
+        "word": "montagne",
+        "en": "mountain",
+        "note": "The ny of canyon, as one sound."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Around the tongue",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "l",
+        "sp": "l",
+        "say": "lit",
+        "word": "lit",
+        "en": "bed",
+        "note": "Always light, as in leaf."
+       }
+      ],
+      [],
+      []
+     ]
+    },
+    {
+     "name": "Glide",
+     "cells": [
+      [
+       {
+        "ipa": "w",
+        "sp": "ou, oi",
+        "say": "oui",
+        "word": "oui",
+        "en": "yes",
+        "note": "oi is said wa: moi."
+       },
+       {
+        "ipa": "ɥ",
+        "sp": "u",
+        "say": "huit",
+        "word": "huit",
+        "en": "eight",
+        "note": "The u of tu said quickly before another vowel."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "j",
+        "sp": "y, i, ill",
+        "say": "fille",
+        "word": "fille",
+        "en": "girl, daughter",
+        "note": "The y of yes."
+       }
+      ],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Letters that are written and not said",
+     "text": "A consonant at the end of a word is usually silent, and so is a final e. Only c, r, f and l are often heard at the end.",
+     "examples": [
+      {
+       "say": "petit",
+       "word": "petit",
+       "en": "small"
+      },
+      {
+       "say": "vous parlez",
+       "word": "vous parlez",
+       "en": "you speak"
+      },
+      {
+       "say": "avec",
+       "word": "avec",
+       "en": "with"
+      }
+     ]
+    },
+    {
+     "title": "Liaison",
+     "text": "A silent last consonant wakes up when the next word starts with a vowel, and is said as that word's first sound.",
+     "examples": [
+      {
+       "say": "les amis",
+       "word": "les amis",
+       "en": "the friends"
+      },
+      {
+       "say": "vous avez",
+       "word": "vous avez",
+       "en": "you have"
+      }
+     ]
+    },
+    {
+     "title": "h is silent",
+     "text": "It is never said.",
+     "examples": [
+      {
+       "say": "homme",
+       "word": "homme",
+       "en": "man"
+      },
+      {
+       "say": "hôtel",
+       "word": "hôtel",
+       "en": "hotel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "stress",
+   "kind": "list",
+   "name": "Stress",
+   "title": "The rhythm",
+   "idea": [
+    "French does not stress a syllable inside each word. Every syllable gets the same weight, and only the last syllable of a group of words is a little longer."
+   ],
+   "lead": "sp",
+   "items": [
+    {
+     "ipa": "vu.za.bi.ˈte",
+     "sp": "the last syllable of the group",
+     "say": "Vous habitez ?",
+     "word": "Vous habitez ?",
+     "en": "Do you live?",
+     "note": "Even beats, with the length on -tez."
+    },
+    {
+     "ipa": "vu.za.bi.te.a.ˈljɔ̃",
+     "sp": "the same, one phrase longer",
+     "say": "Vous habitez à Lyon ?",
+     "word": "Vous habitez à Lyon ?",
+     "en": "Do you live in Lyon?",
+     "note": "Now the length moves to Lyon."
+    }
+   ]
+  },
+  {
+   "key": "words",
+   "kind": "build",
+   "name": "Words",
+   "title": "How French builds words",
+   "idea": [
+    "A French word is a stem and an ending. On a verb the ending says who does it; on a noun or describing word it says one or many, and masculine or feminine.",
+    "Many of those endings are written and not said. Je parle, tu parles and ils parlent sound exactly alike, which is why French always says the subject."
+   ],
+   "pieces": [
+    {
+     "word": "parlons",
+     "pieces": [
+      [
+       "parl",
+       "speak"
+      ],
+      [
+       "-ons",
+       "we, now"
+      ]
+     ],
+     "en": "we speak"
+    },
+    {
+     "word": "parlez",
+     "pieces": [
+      [
+       "parl",
+       "speak"
+      ],
+      [
+       "-ez",
+       "you, now"
+      ]
+     ],
+     "en": "you speak"
+    },
+    {
+     "word": "parlent",
+     "pieces": [
+      [
+       "parl",
+       "speak"
+      ],
+      [
+       "-ent",
+       "they, now"
+      ]
+     ],
+     "en": "they speak",
+     "note": "-ent on a verb is silent: it sounds like parle."
+    },
+    {
+     "word": "petite",
+     "pieces": [
+      [
+       "petit",
+       "small"
+      ],
+      [
+       "-e",
+       "feminine"
+      ]
+     ],
+     "en": "small (feminine)",
+     "note": "The e is silent, but it makes the t before it heard."
+    },
+    {
+     "word": "livres",
+     "pieces": [
+      [
+       "livre",
+       "book"
+      ],
+      [
+       "-s",
+       "more than one"
+      ]
+     ],
+     "en": "books",
+     "note": "The s is silent. The word before it says it is plural: les livres."
+    },
+    {
+     "word": "refaire",
+     "pieces": [
+      [
+       "re-",
+       "again"
+      ],
+      [
+       "faire",
+       "to do"
+      ]
+     ],
+     "en": "to do again"
+    },
+    {
+     "word": "lentement",
+     "pieces": [
+      [
+       "lente",
+       "slow"
+      ],
+      [
+       "-ment",
+       "-ly"
+      ]
+     ],
+     "en": "slowly"
+    }
+   ]
+  }
+ ]
+}

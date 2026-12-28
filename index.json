@@ -5,9 +5,9 @@
    "id": "de-foundations",
    "language": "de",
    "name": "German foundations",
-   "version": 3,
+   "version": 4,
    "path": "de-foundations/pack.json",
-   "sha256": "90e1c345e28dd8f04d9a5bd9b3bf1942f98705707336282d9aeeceec9558f96c",
+   "sha256": "f1d2132c79844da2e51d59ffad30065d1065fd02d3287d4e3d689c7fdb292dac",
    "files": [
     {
      "file": "lesson-1.json",
@@ -18,6 +18,11 @@
      "file": "lesson-2.json",
      "bytes": 77655,
      "sha256": "f9daa489159051de4f0123ed3dbaa3eec78d7c2d345b8e3f8f0d2f54f498125a"
+    },
+    {
+     "file": "sounds.json",
+     "bytes": 15276,
+     "sha256": "03ce88226f1f84acd6ece5747df6c8b80467b80c53a88fce00c2af9cce4843e0"
     }
    ]
   },
@@ -25,9 +30,9 @@
    "id": "es-foundations",
    "language": "es",
    "name": "Spanish foundations",
-   "version": 6,
+   "version": 7,
    "path": "es-foundations/pack.json",
-   "sha256": "3e463df1a80da8ae0eefb465d994d591d712d7558fdb137d528d348a6e5ecedd",
+   "sha256": "a76be028d86bf74749a6d75e1b9e09ece4fc222a63b69e9fa076bfa91bff6200",
    "files": [
     {
      "file": "lesson-1.json",
@@ -38,6 +43,11 @@
      "file": "lesson-2.json",
      "bytes": 86338,
      "sha256": "48084032bf58aaab6bc78e8d15efbcb23072016fc97abed0b19e4e6169e444e2"
+    },
+    {
+     "file": "sounds.json",
+     "bytes": 13370,
+     "sha256": "0f181f2b7edba6ba2cf1d219495cd4c00e688c0a179442815d04e8a82352114f"
     }
    ]
   },
@@ -45,9 +55,9 @@
    "id": "fr-foundations",
    "language": "fr",
    "name": "French foundations",
-   "version": 7,
+   "version": 8,
    "path": "fr-foundations/pack.json",
-   "sha256": "2a9c319b03463c38cd719d4653e845d909b3c738d74655a4e1e237b484cf9794",
+   "sha256": "68fe7f9e3c7ef89a285fb292601e6e9fbf4a289132f692ad88a28bb2987cd6f8",
    "files": [
     {
      "file": "lesson-1.json",
@@ -58,6 +68,11 @@
      "file": "lesson-2.json",
      "bytes": 78969,
      "sha256": "10198460a62ca0807c5bfd86576d712257beaf0bfbb1960d1f5f7ea7231e21f5"
+    },
+    {
+     "file": "sounds.json",
+     "bytes": 14291,
+     "sha256": "3bd95ddeae6832c1f70101958e687a074f940f9257773e5db29c9265b19783f7"
     }
    ]
   },
@@ -65,9 +80,9 @@
    "id": "ja-foundations",
    "language": "ja",
    "name": "Japanese foundations",
-   "version": 3,
+   "version": 4,
    "path": "ja-foundations/pack.json",
-   "sha256": "202d641d640b8c08108c1b6e637160e515136f72f2e0ec08eafcfc41cf032f21",
+   "sha256": "90d06eb8da1ad49f69159c605f097a6f50ab1887addab444ddb3eb981ec6025a",
    "files": [
     {
      "file": "lesson-1.json",
@@ -78,6 +93,11 @@
      "file": "lesson-2.json",
      "bytes": 91927,
      "sha256": "a5e9513691bffaab7d505dd57629efc318434a798da499a0be02e3e9e02a8fea"
+    },
+    {
+     "file": "sounds.json",
+     "bytes": 18649,
+     "sha256": "f7d0093ff10cc81ec6fd76463418f34213173755e71109a0e4168d7427108af3"
     }
    ]
   },
@@ -85,9 +105,9 @@
    "id": "pt-foundations",
    "language": "pt",
    "name": "Portuguese foundations",
-   "version": 3,
+   "version": 4,
    "path": "pt-foundations/pack.json",
-   "sha256": "26fb4b4d5e25b4aad89c2a5538b2de654aff5157093894963214826ba758977e",
+   "sha256": "906a87e84735332c2c9e9d791d0d754b8b6a65f32f0a6c1e8575d0dbdbde230e",
    "files": [
     {
      "file": "lesson-1.json",
@@ -98,6 +118,11 @@
      "file": "lesson-2.json",
      "bytes": 74999,
      "sha256": "30028a838b417869b186807675e5c161c09c6f3f79de7bd4cf865462926a804f"
+    },
+    {
+     "file": "sounds.json",
+     "bytes": 14614,
+     "sha256": "f97c641561b2ce728d98730b9fa6af47cb145873be15fe6ba8fff00005e295d9"
     }
    ]
   },
@@ -105,9 +130,9 @@
    "id": "zh-foundations",
    "language": "zh-Hans",
    "name": "Mandarin foundations",
-   "version": 9,
+   "version": 10,
    "path": "zh-foundations/pack.json",
-   "sha256": "2166402d4469df6d5c89c44d04de938a7129333f212a707e0e28b778edcf2239",
+   "sha256": "65f3fd83d11893e1ca2e5d41bdab80523f9d4a41e14332d91892e5a5c847a809",
    "files": [
     {
      "file": "lesson-1.json",
@@ -118,6 +143,11 @@
      "file": "lesson-2.json",
      "bytes": 78433,
      "sha256": "f16576ea79fd1b4aa90cc200e82a5bf7310af6e7b9a25b58c1c7932168840c20"
+    },
+    {
+     "file": "sounds.json",
+     "bytes": 22754,
+     "sha256": "139228ffbd7305446aab7fdff9272f8871ea4494acfea86483d9d07ba7f3924c"
     }
    ]
   }

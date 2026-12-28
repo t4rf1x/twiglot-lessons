@@ -1,0 +1,1174 @@
+{
+ "language": "zh-Hans",
+ "title": "The sounds of Mandarin",
+ "intro": [
+  "A Mandarin syllable has three parts: how it starts (the initial), how it ends (the final), and the tone it is said on. There are about 21 initials and 35 finals, and every word in every lesson is made of them.",
+  "Tap any sound to hear it in a word. Pinyin is the spelling used here; the signs in square brackets are the International Phonetic Alphabet, which says exactly what the mouth does."
+ ],
+ "credit": "Written for Twiglot. The symbols are those of the International Phonetic Alphabet, and the sounds listed are the ones open reference grammars of the language agree on. No fluent speaker has checked it yet.",
+ "sections": [
+  {
+   "key": "tones",
+   "kind": "tones",
+   "name": "Tones",
+   "title": "Four tones and a light one",
+   "idea": [
+    "The tone is part of the word. The same syllable, ma, is five different words on five tones, so a wrong tone is a wrong word, the way bit and bat differ in English.",
+    "The picture beside each tone shows the voice from low (1) to high (5)."
+   ],
+   "tones": [
+    {
+     "name": "First tone",
+     "mark": "ā",
+     "levels": [
+      5,
+      5
+     ],
+     "about": "High and level, like a held sung note.",
+     "say": "妈",
+     "word": "妈",
+     "py": "mā",
+     "en": "mother"
+    },
+    {
+     "name": "Second tone",
+     "mark": "á",
+     "levels": [
+      3,
+      5
+     ],
+     "about": "Rises from the middle to the top, like asking What?",
+     "say": "麻",
+     "word": "麻",
+     "py": "má",
+     "en": "hemp"
+    },
+    {
+     "name": "Third tone",
+     "mark": "ǎ",
+     "levels": [
+      2,
+      1,
+      4
+     ],
+     "about": "Low. It dips, and rises again only when nothing follows it.",
+     "say": "马",
+     "word": "马",
+     "py": "mǎ",
+     "en": "horse"
+    },
+    {
+     "name": "Fourth tone",
+     "mark": "à",
+     "levels": [
+      5,
+      1
+     ],
+     "about": "Falls from the top to the bottom, like a firm No!",
+     "say": "骂",
+     "word": "骂",
+     "py": "mà",
+     "en": "to scold"
+    },
+    {
+     "name": "Light tone",
+     "mark": "a",
+     "levels": [
+      2,
+      2
+     ],
+     "about": "Short and soft, with no shape of its own. It leans on the syllable before it.",
+     "say": "妈妈",
+     "word": "妈妈",
+     "py": "māma",
+     "en": "mom"
+    }
+   ],
+   "notes": [
+    {
+     "title": "Two third tones in a row",
+     "text": "The first one turns into a second tone. It is still written as a third tone.",
+     "examples": [
+      {
+       "say": "你好",
+       "word": "你好",
+       "py": "written nǐ hǎo, said ní hǎo",
+       "en": "hello"
+      }
+     ]
+    },
+    {
+     "title": "A third tone in the middle of a sentence",
+     "text": "Before any other tone it stays low and does not rise. The full dip and rise is only heard at the end, or when the word stands alone.",
+     "examples": [
+      {
+       "say": "老师",
+       "word": "老师",
+       "py": "lǎoshī",
+       "en": "teacher"
+      }
+     ]
+    },
+    {
+     "title": "不 before a fourth tone",
+     "text": "不 is bù, but before another fourth tone it rises: bú. The lessons write it the way it is said.",
+     "examples": [
+      {
+       "say": "不是",
+       "word": "不是",
+       "py": "bú shì",
+       "en": "is not"
+      },
+      {
+       "say": "不知道",
+       "word": "不知道",
+       "py": "bù zhīdào",
+       "en": "don't know"
+      }
+     ]
+    }
+   ],
+   "drill": {
+    "title": "Which tone?",
+    "about": "Listen, then pick the tone you heard. Nothing depends on it.",
+    "items": [
+     {
+      "say": "汤",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "First",
+      "shown": "tāng, soup"
+     },
+     {
+      "say": "糖",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Second",
+      "shown": "táng, sugar"
+     },
+     {
+      "say": "躺",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Third",
+      "shown": "tǎng, to lie down"
+     },
+     {
+      "say": "烫",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Fourth",
+      "shown": "tàng, scalding"
+     },
+     {
+      "say": "书",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "First",
+      "shown": "shū, book"
+     },
+     {
+      "say": "人",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Second",
+      "shown": "rén, person"
+     },
+     {
+      "say": "好",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Third",
+      "shown": "hǎo, good"
+     },
+     {
+      "say": "是",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Fourth",
+      "shown": "shì, to be"
+     },
+     {
+      "say": "茶",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Second",
+      "shown": "chá, tea"
+     },
+     {
+      "say": "饭",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Fourth",
+      "shown": "fàn, meal"
+     },
+     {
+      "say": "水",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "Third",
+      "shown": "shuǐ, water"
+     },
+     {
+      "say": "天",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": "First",
+      "shown": "tiān, sky, day"
+     }
+    ]
+   }
+  },
+  {
+   "key": "initials",
+   "kind": "chart",
+   "name": "Initials",
+   "title": "Initials: bo po mo fo",
+   "idea": [
+    "The initials are learned in a fixed order, each said with a helper vowel: bo po mo fo, de te ne le, ge ke he, ji qi xi, zhi chi shi ri, zi ci si. Children in China and Taiwan recite it the way English speakers sing the alphabet.",
+    "Across the chart is where in the mouth the sound is made, from the lips to the back. Down it is how. Mandarin does not set b against p by buzzing the throat, as English does: the pair differs by a puff of air."
+   ],
+   "lead": "sp",
+   "cols": [
+    "Lips",
+    "Tongue tip",
+    "Tongue curled back",
+    "Tongue flat on the palate",
+    "Back of the mouth"
+   ],
+   "rows": [
+    {
+     "name": "Stop, no puff",
+     "cells": [
+      [
+       {
+        "ipa": "p",
+        "sp": "b",
+        "alt": "ㄅ",
+        "say": "八",
+        "word": "八",
+        "py": "bā",
+        "en": "eight",
+        "note": "Like the p of spy: no puff of air, and no buzz."
+       }
+      ],
+      [
+       {
+        "ipa": "t",
+        "sp": "d",
+        "alt": "ㄉ",
+        "say": "大",
+        "word": "大",
+        "py": "dà",
+        "en": "big",
+        "note": "Like the t of sty."
+       }
+      ],
+      [],
+      [],
+      [
+       {
+        "ipa": "k",
+        "sp": "g",
+        "alt": "ㄍ",
+        "say": "哥",
+        "word": "哥",
+        "py": "gē",
+        "en": "older brother",
+        "note": "Like the k of sky."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Stop, with a puff",
+     "cells": [
+      [
+       {
+        "ipa": "pʰ",
+        "sp": "p",
+        "alt": "ㄆ",
+        "say": "怕",
+        "word": "怕",
+        "py": "pà",
+        "en": "to fear",
+        "note": "Like the p of pie, with a strong puff of air."
+       }
+      ],
+      [
+       {
+        "ipa": "tʰ",
+        "sp": "t",
+        "alt": "ㄊ",
+        "say": "他",
+        "word": "他",
+        "py": "tā",
+        "en": "he"
+       }
+      ],
+      [],
+      [],
+      [
+       {
+        "ipa": "kʰ",
+        "sp": "k",
+        "alt": "ㄎ",
+        "say": "看",
+        "word": "看",
+        "py": "kàn",
+        "en": "to look"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Stop into a hiss, no puff",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "ts",
+        "sp": "z",
+        "alt": "ㄗ",
+        "say": "字",
+        "word": "字",
+        "py": "zì",
+        "en": "character",
+        "note": "Like the ds of kids."
+       }
+      ],
+      [
+       {
+        "ipa": "ʈʂ",
+        "sp": "zh",
+        "alt": "ㄓ",
+        "say": "知",
+        "word": "知",
+        "py": "zhī",
+        "en": "to know",
+        "note": "Like the j of jump, with the tongue tip curled back."
+       }
+      ],
+      [
+       {
+        "ipa": "tɕ",
+        "sp": "j",
+        "alt": "ㄐ",
+        "say": "鸡",
+        "word": "鸡",
+        "py": "jī",
+        "en": "chicken",
+        "note": "Like the j of jeep, with the tongue flat and the lips spread."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Stop into a hiss, with a puff",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "tsʰ",
+        "sp": "c",
+        "alt": "ㄘ",
+        "say": "词",
+        "word": "词",
+        "py": "cí",
+        "en": "word",
+        "note": "Like the ts of cats. Never a k or an s."
+       }
+      ],
+      [
+       {
+        "ipa": "ʈʂʰ",
+        "sp": "ch",
+        "alt": "ㄔ",
+        "say": "吃",
+        "word": "吃",
+        "py": "chī",
+        "en": "to eat",
+        "note": "Like the ch of church, with the tongue tip curled back."
+       }
+      ],
+      [
+       {
+        "ipa": "tɕʰ",
+        "sp": "q",
+        "alt": "ㄑ",
+        "say": "七",
+        "word": "七",
+        "py": "qī",
+        "en": "seven",
+        "note": "Like the ch of cheese, with the tongue flat. Never a k."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Hiss",
+     "cells": [
+      [
+       {
+        "ipa": "f",
+        "sp": "f",
+        "alt": "ㄈ",
+        "say": "飞",
+        "word": "飞",
+        "py": "fēi",
+        "en": "to fly"
+       }
+      ],
+      [
+       {
+        "ipa": "s",
+        "sp": "s",
+        "alt": "ㄙ",
+        "say": "四",
+        "word": "四",
+        "py": "sì",
+        "en": "four"
+       }
+      ],
+      [
+       {
+        "ipa": "ʂ",
+        "sp": "sh",
+        "alt": "ㄕ",
+        "say": "是",
+        "word": "是",
+        "py": "shì",
+        "en": "to be",
+        "note": "Like the sh of shirt, with the tongue tip curled back."
+       },
+       {
+        "ipa": "ʐ",
+        "sp": "r",
+        "alt": "ㄖ",
+        "say": "人",
+        "word": "人",
+        "py": "rén",
+        "en": "person",
+        "note": "The same place as sh, with the voice on. Between the r of run and the s of measure."
+       }
+      ],
+      [
+       {
+        "ipa": "ɕ",
+        "sp": "x",
+        "alt": "ㄒ",
+        "say": "西",
+        "word": "西",
+        "py": "xī",
+        "en": "west",
+        "note": "Like the sh of sheep, with the tongue flat and the lips spread."
+       }
+      ],
+      [
+       {
+        "ipa": "x",
+        "sp": "h",
+        "alt": "ㄏ",
+        "say": "很",
+        "word": "很",
+        "py": "hěn",
+        "en": "very",
+        "note": "Rougher than an English h, made at the back of the mouth."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Through the nose",
+     "cells": [
+      [
+       {
+        "ipa": "m",
+        "sp": "m",
+        "alt": "ㄇ",
+        "say": "妈",
+        "word": "妈",
+        "py": "mā",
+        "en": "mother"
+       }
+      ],
+      [
+       {
+        "ipa": "n",
+        "sp": "n",
+        "alt": "ㄋ",
+        "say": "你",
+        "word": "你",
+        "py": "nǐ",
+        "en": "you"
+       }
+      ],
+      [],
+      [],
+      []
+     ]
+    },
+    {
+     "name": "Around the tongue",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "l",
+        "sp": "l",
+        "alt": "ㄌ",
+        "say": "来",
+        "word": "来",
+        "py": "lái",
+        "en": "to come"
+       }
+      ],
+      [],
+      [],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "The recital",
+     "text": "The first line of the order, as it is recited.",
+     "examples": [
+      {
+       "say": "玻坡摸佛",
+       "word": "bo po mo fo",
+       "en": "the first four initials"
+      }
+     ]
+    },
+    {
+     "title": "Three places English runs together",
+     "text": "z c s are made with the tongue tip behind the teeth, zh ch sh r with the tip curled back, and j q x with the tongue flat against the palate. j q x only ever come before i and ü; zh ch sh r never do."
+    }
+   ],
+   "drill": {
+    "title": "Puff or no puff?",
+    "about": "Listen, then pick the word you heard.",
+    "items": [
+     {
+      "say": "八",
+      "options": [
+       "bā, eight",
+       "pā, to lie on one's front"
+      ],
+      "answer": "bā, eight"
+     },
+     {
+      "say": "怕",
+      "options": [
+       "bà, dad",
+       "pà, to fear"
+      ],
+      "answer": "pà, to fear"
+     },
+     {
+      "say": "大",
+      "options": [
+       "dà, big",
+       "tà, to step on"
+      ],
+      "answer": "dà, big"
+     },
+     {
+      "say": "他",
+      "options": [
+       "dā, to put up",
+       "tā, he"
+      ],
+      "answer": "tā, he"
+     },
+     {
+      "say": "七",
+      "options": [
+       "jī, chicken",
+       "qī, seven"
+      ],
+      "answer": "qī, seven"
+     },
+     {
+      "say": "知",
+      "options": [
+       "zhī, to know",
+       "chī, to eat"
+      ],
+      "answer": "zhī, to know"
+     },
+     {
+      "say": "四",
+      "options": [
+       "sì, four",
+       "shì, to be"
+      ],
+      "answer": "sì, four"
+     },
+     {
+      "say": "西",
+      "options": [
+       "xī, west",
+       "shī, poem"
+      ],
+      "answer": "xī, west"
+     }
+    ]
+   }
+  },
+  {
+   "key": "vowels",
+   "kind": "chart",
+   "name": "Vowels",
+   "title": "Six simple finals",
+   "idea": [
+    "Every final is built on one of six vowels. Across the chart is where the tongue is, front to back; down it is how open the mouth is."
+   ],
+   "lead": "sp",
+   "cols": [
+    "Front, lips spread",
+    "Front, lips round",
+    "Middle",
+    "Back"
+   ],
+   "rows": [
+    {
+     "name": "Mouth nearly closed",
+     "cells": [
+      [
+       {
+        "ipa": "i",
+        "sp": "i",
+        "alt": "ㄧ",
+        "say": "衣",
+        "word": "衣",
+        "py": "yī",
+        "en": "clothes",
+        "note": "The ee of see."
+       }
+      ],
+      [
+       {
+        "ipa": "y",
+        "sp": "ü",
+        "alt": "ㄩ",
+        "say": "鱼",
+        "word": "鱼",
+        "py": "yú",
+        "en": "fish",
+        "note": "Say ee and round the lips. Written u after j, q, x and y."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "u",
+        "sp": "u",
+        "alt": "ㄨ",
+        "say": "五",
+        "word": "五",
+        "py": "wǔ",
+        "en": "five",
+        "note": "The oo of moon, with the lips well rounded."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Half open",
+     "cells": [
+      [],
+      [],
+      [
+       {
+        "ipa": "ɤ",
+        "sp": "e",
+        "alt": "ㄜ",
+        "say": "饿",
+        "word": "饿",
+        "py": "è",
+        "en": "hungry",
+        "note": "Like the u of fur without the r: an o said with the lips spread."
+       }
+      ],
+      [
+       {
+        "ipa": "o",
+        "sp": "o",
+        "alt": "ㄛ",
+        "say": "我",
+        "word": "我",
+        "py": "wǒ",
+        "en": "I",
+        "note": "Starts from a short u: wo."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Open",
+     "cells": [
+      [],
+      [],
+      [
+       {
+        "ipa": "a",
+        "sp": "a",
+        "alt": "ㄚ",
+        "say": "八",
+        "word": "八",
+        "py": "bā",
+        "en": "eight",
+        "note": "The a of father."
+       }
+      ],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "i after z, c, s, zh, ch, sh and r",
+     "text": "There it is not ee. The tongue stays where the initial left it and the voice buzzes on: zi, ci, si, zhi, chi, shi, ri.",
+     "examples": [
+      {
+       "say": "四",
+       "word": "四",
+       "py": "sì",
+       "en": "four"
+      },
+      {
+       "say": "吃",
+       "word": "吃",
+       "py": "chī",
+       "en": "to eat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "finals",
+   "kind": "list",
+   "name": "Finals",
+   "title": "The other finals",
+   "idea": [
+    "The rest are those six vowels joined to each other, or closed with n or ng. A final can begin with a short i, u or ü.",
+    "Three spellings hide a vowel: iu is i + ou, ui is u + ei, and un is u + en."
+   ],
+   "lead": "sp",
+   "items": [
+    {
+     "ipa": "ai",
+     "sp": "ai",
+     "alt": "ㄞ",
+     "say": "爱",
+     "word": "爱",
+     "py": "ài",
+     "en": "to love"
+    },
+    {
+     "ipa": "ei",
+     "sp": "ei",
+     "alt": "ㄟ",
+     "say": "黑",
+     "word": "黑",
+     "py": "hēi",
+     "en": "black"
+    },
+    {
+     "ipa": "au",
+     "sp": "ao",
+     "alt": "ㄠ",
+     "say": "好",
+     "word": "好",
+     "py": "hǎo",
+     "en": "good"
+    },
+    {
+     "ipa": "ou",
+     "sp": "ou",
+     "alt": "ㄡ",
+     "say": "狗",
+     "word": "狗",
+     "py": "gǒu",
+     "en": "dog"
+    },
+    {
+     "ipa": "an",
+     "sp": "an",
+     "alt": "ㄢ",
+     "say": "山",
+     "word": "山",
+     "py": "shān",
+     "en": "mountain"
+    },
+    {
+     "ipa": "ən",
+     "sp": "en",
+     "alt": "ㄣ",
+     "say": "很",
+     "word": "很",
+     "py": "hěn",
+     "en": "very"
+    },
+    {
+     "ipa": "aŋ",
+     "sp": "ang",
+     "alt": "ㄤ",
+     "say": "忙",
+     "word": "忙",
+     "py": "máng",
+     "en": "busy"
+    },
+    {
+     "ipa": "əŋ",
+     "sp": "eng",
+     "alt": "ㄥ",
+     "say": "冷",
+     "word": "冷",
+     "py": "lěng",
+     "en": "cold"
+    },
+    {
+     "ipa": "ʊŋ",
+     "sp": "ong",
+     "say": "红",
+     "word": "红",
+     "py": "hóng",
+     "en": "red"
+    },
+    {
+     "ipa": "aɚ",
+     "sp": "er",
+     "alt": "ㄦ",
+     "say": "二",
+     "word": "二",
+     "py": "èr",
+     "en": "two",
+     "note": "The tongue curls back as the vowel ends."
+    },
+    {
+     "ipa": "ja",
+     "sp": "ia",
+     "say": "家",
+     "word": "家",
+     "py": "jiā",
+     "en": "home"
+    },
+    {
+     "ipa": "je",
+     "sp": "ie",
+     "say": "谢",
+     "word": "谢",
+     "py": "xiè",
+     "en": "to thank"
+    },
+    {
+     "ipa": "jau",
+     "sp": "iao",
+     "say": "小",
+     "word": "小",
+     "py": "xiǎo",
+     "en": "small"
+    },
+    {
+     "ipa": "jou",
+     "sp": "iu",
+     "say": "六",
+     "word": "六",
+     "py": "liù",
+     "en": "six",
+     "note": "i + ou."
+    },
+    {
+     "ipa": "jɛn",
+     "sp": "ian",
+     "say": "天",
+     "word": "天",
+     "py": "tiān",
+     "en": "sky, day",
+     "note": "Sounds like yen, not yan."
+    },
+    {
+     "ipa": "in",
+     "sp": "in",
+     "say": "新",
+     "word": "新",
+     "py": "xīn",
+     "en": "new"
+    },
+    {
+     "ipa": "jaŋ",
+     "sp": "iang",
+     "say": "想",
+     "word": "想",
+     "py": "xiǎng",
+     "en": "to think"
+    },
+    {
+     "ipa": "iŋ",
+     "sp": "ing",
+     "say": "听",
+     "word": "听",
+     "py": "tīng",
+     "en": "to listen"
+    },
+    {
+     "ipa": "jʊŋ",
+     "sp": "iong",
+     "say": "用",
+     "word": "用",
+     "py": "yòng",
+     "en": "to use"
+    },
+    {
+     "ipa": "wa",
+     "sp": "ua",
+     "say": "花",
+     "word": "花",
+     "py": "huā",
+     "en": "flower"
+    },
+    {
+     "ipa": "wo",
+     "sp": "uo",
+     "say": "多",
+     "word": "多",
+     "py": "duō",
+     "en": "many"
+    },
+    {
+     "ipa": "wai",
+     "sp": "uai",
+     "say": "快",
+     "word": "快",
+     "py": "kuài",
+     "en": "fast"
+    },
+    {
+     "ipa": "wei",
+     "sp": "ui",
+     "say": "水",
+     "word": "水",
+     "py": "shuǐ",
+     "en": "water",
+     "note": "u + ei."
+    },
+    {
+     "ipa": "wan",
+     "sp": "uan",
+     "say": "短",
+     "word": "短",
+     "py": "duǎn",
+     "en": "short"
+    },
+    {
+     "ipa": "wən",
+     "sp": "un",
+     "say": "春",
+     "word": "春",
+     "py": "chūn",
+     "en": "spring",
+     "note": "u + en."
+    },
+    {
+     "ipa": "waŋ",
+     "sp": "uang",
+     "say": "黄",
+     "word": "黄",
+     "py": "huáng",
+     "en": "yellow"
+    },
+    {
+     "ipa": "ɥe",
+     "sp": "üe",
+     "say": "月",
+     "word": "月",
+     "py": "yuè",
+     "en": "moon, month"
+    },
+    {
+     "ipa": "ɥɛn",
+     "sp": "üan",
+     "say": "远",
+     "word": "远",
+     "py": "yuǎn",
+     "en": "far"
+    },
+    {
+     "ipa": "yn",
+     "sp": "ün",
+     "say": "云",
+     "word": "云",
+     "py": "yún",
+     "en": "cloud"
+    }
+   ]
+  },
+  {
+   "key": "words",
+   "kind": "build",
+   "name": "Words",
+   "title": "How Mandarin builds words",
+   "idea": [
+    "A Mandarin word never changes its shape. There is no ending for who does it, for when, or for more than one: 是 is am, is, are, was and were.",
+    "New words are made by putting whole syllables side by side. Each syllable is one character, and nearly always carries a meaning of its own, so a long word can be read from its pieces."
+   ],
+   "pieces": [
+    {
+     "word": "老师",
+     "py": "lǎoshī",
+     "pieces": [
+      [
+       "老",
+       "old, venerable"
+      ],
+      [
+       "师",
+       "master"
+      ]
+     ],
+     "en": "teacher"
+    },
+    {
+     "word": "学生",
+     "py": "xuésheng",
+     "pieces": [
+      [
+       "学",
+       "to study"
+      ],
+      [
+       "生",
+       "person, pupil"
+      ]
+     ],
+     "en": "student"
+    },
+    {
+     "word": "同学",
+     "py": "tóngxué",
+     "pieces": [
+      [
+       "同",
+       "same"
+      ],
+      [
+       "学",
+       "to study"
+      ]
+     ],
+     "en": "classmate"
+    },
+    {
+     "word": "中国人",
+     "py": "Zhōngguó rén",
+     "pieces": [
+      [
+       "中",
+       "middle"
+      ],
+      [
+       "国",
+       "country"
+      ],
+      [
+       "人",
+       "person"
+      ]
+     ],
+     "en": "Chinese person",
+     "note": "Any country, then 人."
+    },
+    {
+     "word": "我们",
+     "py": "wǒmen",
+     "pieces": [
+      [
+       "我",
+       "I"
+      ],
+      [
+       "们",
+       "more than one, of people"
+      ]
+     ],
+     "en": "we",
+     "note": "们 goes after people only: 你们, 他们, 老师们."
+    },
+    {
+     "word": "不知道",
+     "py": "bù zhīdào",
+     "pieces": [
+      [
+       "不",
+       "not"
+      ],
+      [
+       "知",
+       "to know"
+      ],
+      [
+       "道",
+       "way"
+      ]
+     ],
+     "en": "don't know",
+     "note": "The verb is the same whoever does not know."
+    }
+   ]
+  }
+ ]
+}

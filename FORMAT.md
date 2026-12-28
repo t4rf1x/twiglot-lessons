@@ -13,7 +13,7 @@ A pack is a folder: `pack.json`, one JSON file per lesson, and later its audio. 
 
 ## index.json
 
-Written by the script: each pack's id, language, name, version, path, and the size and SHA-256 of `pack.json` and of every lesson file.
+Written by the script: each pack's id, language, name, version, path, and the size and SHA-256 of `pack.json`, of every lesson file and of the pack's sounds file.
 
 ## languages/
 
@@ -27,6 +27,7 @@ One file per language, `languages/es.json`, `languages/fr.json`, `languages/de.j
 
 - `lessons`: in order, each with `id`, `name`, `title`, `file`, `needs` (the lesson whose test opens it, or null) and `checked` (null until the lesson has been compared with a second source, then `{"against", "by", "on"}`; the app shows which).
 - `planned`: what comes next, by name and title. Shown locked, never loaded.
+- `sounds` (optional): `"sounds.json"`, the file described under "The sounds of a language". It stands before the first lesson and is open at any time.
 - `credits`: one entry per borrowed source, with every field filled: `id`, `title`, `author`, `license`, `license_url`, `url`, `used_for`, `changes`. Any sentence, word, text or drawing taken from it carries `"src": "<id>"`. One item names one source, so a share-alike text and a noncommercial share-alike text are never blended. No-derivatives licenses are refused. No `src` means the item was written for Twiglot.
 
 ## A lesson
@@ -48,3 +49,18 @@ Top level: `id`, `language`, `name`, `title`, `intro`, `can`, `credit`, `slots`,
 - **Practice**: `order`, `choose`, `judge` or `write`. Never scored.
 - **Test**: `pass` (0.8), `texts`, and `parts` with `key`, `part` (what to review), `name`, `how`, `ask` (how many to draw), `items`, and `words` (asked from their meaning). Questions are `type`, `choose` or `hand`. A Mandarin or Japanese answer is a list of tokens. A Spanish answer can hold choices: `[Yo] vivo {aquí|acá}`. `exact` makes accents count. A part with `ask` holds at least three more questions than it asks: a lesson page asks three of them first (Try it), and the test should still have fresh ones.
 - No question, name or `how` may show its own answer. A character is never shown before it has been written or given up.
+
+## The sounds of a language
+
+`sounds.json` holds the phonology and the morphology of the language, once per pack: every sound it uses, laid out as the International Phonetic Alphabet lays them out, each with a word to hear it in; its tones, pitch or stress; and how its words are built. A learner reads it before the first lesson and comes back to it whenever they like. Nothing in it is tested or scored.
+
+Top level: `language` (the pack's), `title`, `intro` (paragraphs), `credit`, and `sections`. A pack with a sounds file has at least one `chart` and one `build` section. Each section has a `key` of its own, a `kind`, a `name` (a word or two, for the row of sections), a `title` and an `idea` (paragraphs), then what its kind holds:
+
+- `chart`: `cols` (where in the mouth, in plain words) and `rows`, each `{"name", "cells"}` with one cell per column; a cell is a list of sounds, and may be empty. Used for consonants (place across, manner down), for vowels (front to back across, closed to open down), and for a syllable table such as the Japanese kana.
+- `list`: `items`, sounds in a row, for what does not fit a chart: Mandarin's compound finals, nasal vowels, stress patterns.
+- `tones`: `tones`, each with `name`, `mark`, `about`, a word (`say`, `word`, `en`, and `py` in Mandarin and Japanese) and `levels`, two to four heights of the voice from 1 (low) to 5 (high), which the app draws as a line: Mandarin's third tone is `[2, 1, 4]`.
+- `build`: `pieces`, words taken apart: `{"word", "pieces": [["trabaj", "work"], ["-o", "I, now"]], "en"}`, with `py` where the language is written in characters, and an optional `note` and `say`. The pieces spell the word.
+
+A sound is `{"ipa", "sp", "say"}` and optionally `alt`, `word`, `py`, `en` and `note`. `ipa` is its sign, `sp` how the language spells it, `alt` another script for it (bopomofo for Mandarin, romaji for a kana), `say` the text a voice reads to let it be heard (a word that has the sound, since a voice cannot say a bare consonant), and `word` that word as shown, with its English in `en`. A section with `"lead": "sp"` shows the spelling large and the IPA under it, as a pinyin or kana table should; otherwise the IPA leads.
+
+Any section may also carry `notes`, each `{"title", "text"}` with optional `examples` (sounds that need only `say`), and a `drill`: `{"title", "about", "items"}`, where an item is `{"say", "options", "answer"}` and an optional `shown`. The learner hears `say` and picks among the options: which tone, or which of two words that differ by one sound. It is for the ear and is never scored.

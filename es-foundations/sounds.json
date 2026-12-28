@@ -1,0 +1,675 @@
+{
+ "language": "es",
+ "title": "The sounds of Spanish",
+ "intro": [
+  "Spanish is spelled very nearly as it sounds: five vowels that never change, and about twenty consonants. Once the letters are known, any word can be read aloud.",
+  "Tap a sound to hear it in a word. The signs are the International Phonetic Alphabet; under each is how Spanish spells it. This is the Spanish of Latin America, where z and s sound the same."
+ ],
+ "credit": "Written for Twiglot. The symbols are those of the International Phonetic Alphabet, and the sounds listed are the ones open reference grammars of the language agree on. No fluent speaker has checked it yet.",
+ "sections": [
+  {
+   "key": "vowels",
+   "kind": "chart",
+   "name": "Vowels",
+   "title": "Five vowels",
+   "idea": [
+    "Each vowel has one sound, short and clean, stressed or not. English lets its vowels slide (the o of go ends in a w) and blurs the weak ones; Spanish never does."
+   ],
+   "cols": [
+    "Front",
+    "Middle",
+    "Back"
+   ],
+   "rows": [
+    {
+     "name": "Mouth nearly closed",
+     "cells": [
+      [
+       {
+        "ipa": "i",
+        "sp": "i, y",
+        "say": "sí",
+        "word": "sí",
+        "en": "yes",
+        "note": "The ee of see, cut short."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "u",
+        "sp": "u",
+        "say": "tú",
+        "word": "tú",
+        "en": "you",
+        "note": "The oo of moon, cut short."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Half open",
+     "cells": [
+      [
+       {
+        "ipa": "e",
+        "sp": "e",
+        "say": "mesa",
+        "word": "mesa",
+        "en": "table",
+        "note": "The e of bet. It never slides into ay."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "o",
+        "sp": "o",
+        "say": "como",
+        "word": "como",
+        "en": "how, like",
+        "note": "It never slides into ow."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Open",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "a",
+        "sp": "a",
+        "say": "casa",
+        "word": "casa",
+        "en": "house",
+        "note": "The a of father, also at the end of a word."
+       }
+      ],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Two vowels in one beat",
+     "text": "A weak vowel (i, u) beside a strong one (a, e, o) is said in one syllable with it.",
+     "examples": [
+      {
+       "say": "bien",
+       "word": "bien",
+       "en": "well"
+      },
+      {
+       "say": "bueno",
+       "word": "bueno",
+       "en": "good"
+      },
+      {
+       "say": "hoy",
+       "word": "hoy",
+       "en": "today"
+      },
+      {
+       "say": "agua",
+       "word": "agua",
+       "en": "water"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "consonants",
+   "kind": "chart",
+   "name": "Consonants",
+   "title": "The consonants",
+   "idea": [
+    "Across the chart is where in the mouth the sound is made, from the lips to the back. Down it is how.",
+    "p, t and k have no puff of air. b, d and g are full stops only at the start and after n or m; between vowels they soften until the air never quite stops."
+   ],
+   "cols": [
+    "Lips",
+    "Teeth",
+    "Gum ridge",
+    "Palate",
+    "Back of the mouth"
+   ],
+   "rows": [
+    {
+     "name": "Stop",
+     "cells": [
+      [
+       {
+        "ipa": "p",
+        "sp": "p",
+        "say": "pan",
+        "word": "pan",
+        "en": "bread",
+        "note": "No puff of air: the p of spy."
+       },
+       {
+        "ipa": "b",
+        "sp": "b, v",
+        "say": "bien",
+        "word": "bien",
+        "en": "well",
+        "note": "b and v are the same sound."
+       }
+      ],
+      [
+       {
+        "ipa": "t",
+        "sp": "t",
+        "say": "tú",
+        "word": "tú",
+        "en": "you",
+        "note": "The tongue touches the teeth, with no puff."
+       },
+       {
+        "ipa": "d",
+        "sp": "d",
+        "say": "día",
+        "word": "día",
+        "en": "day",
+        "note": "The tongue touches the teeth."
+       }
+      ],
+      [],
+      [],
+      [
+       {
+        "ipa": "k",
+        "sp": "c, qu, k",
+        "say": "casa",
+        "word": "casa",
+        "en": "house",
+        "note": "c before a, o, u; qu before e, i."
+       },
+       {
+        "ipa": "ɡ",
+        "sp": "g, gu",
+        "say": "gato",
+        "word": "gato",
+        "en": "cat",
+        "note": "g before a, o, u; gu before e, i."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Soft, between vowels",
+     "cells": [
+      [
+       {
+        "ipa": "β",
+        "sp": "b, v",
+        "say": "vivo",
+        "word": "vivo",
+        "en": "I live",
+        "note": "The lips come close and do not shut. Listen to the second v."
+       }
+      ],
+      [
+       {
+        "ipa": "ð",
+        "sp": "d",
+        "say": "nada",
+        "word": "nada",
+        "en": "nothing",
+        "note": "The th of this."
+       }
+      ],
+      [],
+      [],
+      [
+       {
+        "ipa": "ɣ",
+        "sp": "g",
+        "say": "amigo",
+        "word": "amigo",
+        "en": "friend",
+        "note": "A g that never quite closes."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Hiss",
+     "cells": [
+      [
+       {
+        "ipa": "f",
+        "sp": "f",
+        "say": "café",
+        "word": "café",
+        "en": "coffee"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "s",
+        "sp": "s, z, c",
+        "say": "zapato",
+        "word": "zapato",
+        "en": "shoe",
+        "note": "z, and c before e or i, are an s in Latin America. In most of Spain they are the th of thin."
+       }
+      ],
+      [
+       {
+        "ipa": "ʝ",
+        "sp": "y, ll",
+        "say": "calle",
+        "word": "calle",
+        "en": "street",
+        "note": "A firm y. ll and y sound the same almost everywhere."
+       }
+      ],
+      [
+       {
+        "ipa": "x",
+        "sp": "j, g",
+        "say": "jugo",
+        "word": "jugo",
+        "en": "juice",
+        "note": "A rough h from the back of the mouth. g has this sound before e and i: gente."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Stop into a hiss",
+     "cells": [
+      [],
+      [],
+      [],
+      [
+       {
+        "ipa": "tʃ",
+        "sp": "ch",
+        "say": "chico",
+        "word": "chico",
+        "en": "boy",
+        "note": "The ch of church."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Through the nose",
+     "cells": [
+      [
+       {
+        "ipa": "m",
+        "sp": "m",
+        "say": "mamá",
+        "word": "mamá",
+        "en": "mom"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "n",
+        "sp": "n",
+        "say": "no",
+        "word": "no",
+        "en": "no"
+       }
+      ],
+      [
+       {
+        "ipa": "ɲ",
+        "sp": "ñ",
+        "say": "año",
+        "word": "año",
+        "en": "year",
+        "note": "The ny of canyon, as one sound."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Around the tongue",
+     "cells": [
+      [],
+      [],
+      [
+       {
+        "ipa": "l",
+        "sp": "l",
+        "say": "libro",
+        "word": "libro",
+        "en": "book",
+        "note": "Always light, as in leaf, even at the end of a word."
+       }
+      ],
+      [],
+      []
+     ]
+    },
+    {
+     "name": "One tap",
+     "cells": [
+      [],
+      [],
+      [
+       {
+        "ipa": "ɾ",
+        "sp": "r",
+        "say": "pero",
+        "word": "pero",
+        "en": "but",
+        "note": "One quick tap of the tongue: the tt of American butter."
+       }
+      ],
+      [],
+      []
+     ]
+    },
+    {
+     "name": "Trill",
+     "cells": [
+      [],
+      [],
+      [
+       {
+        "ipa": "r",
+        "sp": "rr, r",
+        "say": "perro",
+        "word": "perro",
+        "en": "dog",
+        "note": "The tongue tip flutters. rr between vowels, and r at the start of a word: rojo."
+       }
+      ],
+      [],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "h is silent",
+     "text": "It is written and never said. Only ch has a sound.",
+     "examples": [
+      {
+       "say": "hola",
+       "word": "hola",
+       "en": "hello"
+      },
+      {
+       "say": "hablo",
+       "word": "hablo",
+       "en": "I speak"
+      }
+     ]
+    },
+    {
+     "title": "u after q and g",
+     "text": "In que, qui, gue and gui the u is silent: it only keeps the c or g hard.",
+     "examples": [
+      {
+       "say": "quiero",
+       "word": "quiero",
+       "en": "I want"
+      },
+      {
+       "say": "guitarra",
+       "word": "guitarra",
+       "en": "guitar"
+      }
+     ]
+    }
+   ],
+   "drill": {
+    "title": "Which word?",
+    "about": "Listen, then pick the word you heard. Nothing depends on it.",
+    "items": [
+     {
+      "say": "pero",
+      "options": [
+       "pero, but",
+       "perro, dog"
+      ],
+      "answer": "pero, but"
+     },
+     {
+      "say": "perro",
+      "options": [
+       "pero, but",
+       "perro, dog"
+      ],
+      "answer": "perro, dog"
+     },
+     {
+      "say": "caro",
+      "options": [
+       "caro, expensive",
+       "carro, car"
+      ],
+      "answer": "caro, expensive"
+     },
+     {
+      "say": "carro",
+      "options": [
+       "caro, expensive",
+       "carro, car"
+      ],
+      "answer": "carro, car"
+     },
+     {
+      "say": "papá",
+      "options": [
+       "papa, potato",
+       "papá, dad"
+      ],
+      "answer": "papá, dad"
+     },
+     {
+      "say": "hablo",
+      "options": [
+       "hablo, I speak",
+       "habló, he spoke"
+      ],
+      "answer": "hablo, I speak"
+     },
+     {
+      "say": "está",
+      "options": [
+       "esta, this",
+       "está, is"
+      ],
+      "answer": "está, is"
+     },
+     {
+      "say": "año",
+      "options": [
+       "ano",
+       "año, year"
+      ],
+      "answer": "año, year"
+     }
+    ]
+   }
+  },
+  {
+   "key": "stress",
+   "kind": "list",
+   "name": "Stress",
+   "title": "Where the stress falls",
+   "idea": [
+    "One syllable of every word is said louder and longer, and which one can change the word: hablo is I speak, habló is he spoke.",
+    "The spelling always says where. A word ending in a vowel, n or s is stressed on the syllable before the last. A word ending in any other consonant is stressed on the last. A written accent marks every word that breaks those two rules."
+   ],
+   "lead": "sp",
+   "items": [
+    {
+     "ipa": "ˈka.sa",
+     "sp": "ends in a vowel",
+     "say": "casa",
+     "word": "casa",
+     "en": "house",
+     "note": "Next to last: CA-sa."
+    },
+    {
+     "ipa": "tɾa.ˈβa.xan",
+     "sp": "ends in n",
+     "say": "trabajan",
+     "word": "trabajan",
+     "en": "they work",
+     "note": "Next to last: tra-BA-jan."
+    },
+    {
+     "ipa": "es.pa.ˈɲol",
+     "sp": "ends in another consonant",
+     "say": "español",
+     "word": "español",
+     "en": "Spanish",
+     "note": "Last: es-pa-ÑOL."
+    },
+    {
+     "ipa": "ka.ˈfe",
+     "sp": "written accent",
+     "say": "café",
+     "word": "café",
+     "en": "coffee",
+     "note": "It ends in a vowel but is stressed on the last, so it is marked."
+    },
+    {
+     "ipa": "ˈmu.si.ka",
+     "sp": "written accent",
+     "say": "música",
+     "word": "música",
+     "en": "music",
+     "note": "Stressed two before the last, so it is marked."
+    }
+   ]
+  },
+  {
+   "key": "words",
+   "kind": "build",
+   "name": "Words",
+   "title": "How Spanish builds words",
+   "idea": [
+    "A Spanish word is a stem and an ending, and the ending does much of the work that separate words do in English. On a verb it says who does it and when, so the subject can be left out. On a noun or describing word it says one or many, and masculine or feminine.",
+    "The lessons mark the ending of every such word, so the stem and the ending are always seen apart."
+   ],
+   "pieces": [
+    {
+     "word": "trabajo",
+     "pieces": [
+      [
+       "trabaj",
+       "work"
+      ],
+      [
+       "-o",
+       "I, now"
+      ]
+     ],
+     "en": "I work"
+    },
+    {
+     "word": "trabajamos",
+     "pieces": [
+      [
+       "trabaj",
+       "work"
+      ],
+      [
+       "-amos",
+       "we, now"
+      ]
+     ],
+     "en": "we work"
+    },
+    {
+     "word": "libros",
+     "pieces": [
+      [
+       "libr",
+       "book"
+      ],
+      [
+       "-o",
+       "masculine"
+      ],
+      [
+       "-s",
+       "more than one"
+      ]
+     ],
+     "en": "books"
+    },
+    {
+     "word": "amiga",
+     "pieces": [
+      [
+       "amig",
+       "friend"
+      ],
+      [
+       "-a",
+       "feminine"
+      ]
+     ],
+     "en": "friend (a woman)",
+     "note": "The same stem with -o is a man: amigo."
+    },
+    {
+     "word": "casita",
+     "pieces": [
+      [
+       "cas",
+       "house"
+      ],
+      [
+       "-it",
+       "small, dear"
+      ],
+      [
+       "-a",
+       "feminine"
+      ]
+     ],
+     "en": "little house",
+     "note": "-ito and -ita make anything small or fond."
+    },
+    {
+     "word": "rápidamente",
+     "pieces": [
+      [
+       "rápida",
+       "quick"
+      ],
+      [
+       "-mente",
+       "-ly"
+      ]
+     ],
+     "en": "quickly"
+    },
+    {
+     "word": "librería",
+     "pieces": [
+      [
+       "libr",
+       "book"
+      ],
+      [
+       "-ería",
+       "shop for"
+      ]
+     ],
+     "en": "bookshop",
+     "note": "Not a library, which is biblioteca."
+    }
+   ]
+  }
+ ]
+}

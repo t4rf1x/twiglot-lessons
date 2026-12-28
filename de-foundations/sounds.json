@@ -1,0 +1,786 @@
+{
+ "language": "de",
+ "title": "The sounds of German",
+ "intro": [
+  "German is spelled much as it sounds. Its vowels come in pairs, a long one and a short one, and three of them (ä, ö, ü) are new to English speakers. Its consonants are mostly English ones, with two new sounds written ch.",
+  "Tap a sound to hear it in a word. The signs are the International Phonetic Alphabet; under each is how German spells it."
+ ],
+ "credit": "Written for Twiglot. The symbols are those of the International Phonetic Alphabet, and the sounds listed are the ones open reference grammars of the language agree on. No fluent speaker has checked it yet.",
+ "sections": [
+  {
+   "key": "vowels",
+   "kind": "chart",
+   "name": "Vowels",
+   "title": "Long and short vowels",
+   "idea": [
+    "Every vowel letter has a long sound and a short one. The spelling tells which: a vowel is long before one consonant, when doubled, or before h (Tag, Boot, Lehrer), and short before two consonants (Mann, Mitte).",
+    "Across the chart is where the tongue is; down it is how open the mouth is. The second column is the new one: front vowels with rounded lips."
+   ],
+   "cols": [
+    "Front, lips spread",
+    "Front, lips round",
+    "Middle",
+    "Back"
+   ],
+   "rows": [
+    {
+     "name": "Nearly closed, long",
+     "cells": [
+      [
+       {
+        "ipa": "iː",
+        "sp": "ie, i, ih",
+        "say": "Liebe",
+        "word": "Liebe",
+        "en": "love"
+       }
+      ],
+      [
+       {
+        "ipa": "yː",
+        "sp": "ü, üh",
+        "say": "Tür",
+        "word": "Tür",
+        "en": "door",
+        "note": "Say ee and round the lips."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "uː",
+        "sp": "u, uh",
+        "say": "gut",
+        "word": "gut",
+        "en": "good"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Nearly closed, short",
+     "cells": [
+      [
+       {
+        "ipa": "ɪ",
+        "sp": "i",
+        "say": "bitte",
+        "word": "bitte",
+        "en": "please",
+        "note": "The i of bit."
+       }
+      ],
+      [
+       {
+        "ipa": "ʏ",
+        "sp": "ü",
+        "say": "fünf",
+        "word": "fünf",
+        "en": "five"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "ʊ",
+        "sp": "u",
+        "say": "Mutter",
+        "word": "Mutter",
+        "en": "mother",
+        "note": "The u of put."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Half closed, long",
+     "cells": [
+      [
+       {
+        "ipa": "eː",
+        "sp": "e, ee, eh",
+        "say": "See",
+        "word": "See",
+        "en": "lake",
+        "note": "The ay of day without the slide."
+       }
+      ],
+      [
+       {
+        "ipa": "øː",
+        "sp": "ö, öh",
+        "say": "schön",
+        "word": "schön",
+        "en": "beautiful",
+        "note": "Say eh and round the lips."
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "oː",
+        "sp": "o, oo, oh",
+        "say": "Boot",
+        "word": "Boot",
+        "en": "boat",
+        "note": "With no slide."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Half open, short",
+     "cells": [
+      [
+       {
+        "ipa": "ɛ",
+        "sp": "e, ä",
+        "say": "Bett",
+        "word": "Bett",
+        "en": "bed",
+        "note": "The e of bet."
+       }
+      ],
+      [
+       {
+        "ipa": "œ",
+        "sp": "ö",
+        "say": "zwölf",
+        "word": "zwölf",
+        "en": "twelve"
+       }
+      ],
+      [
+       {
+        "ipa": "ə",
+        "sp": "e",
+        "say": "bitte",
+        "word": "bitte",
+        "en": "please",
+        "note": "The weak e at the end of a word."
+       },
+       {
+        "ipa": "ɐ",
+        "sp": "er",
+        "say": "Lehrer",
+        "word": "Lehrer",
+        "en": "teacher",
+        "note": "-er at the end is a short a-like sound, with no r."
+       }
+      ],
+      [
+       {
+        "ipa": "ɔ",
+        "sp": "o",
+        "say": "Sonne",
+        "word": "Sonne",
+        "en": "sun"
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Open",
+     "cells": [
+      [],
+      [],
+      [
+       {
+        "ipa": "aː",
+        "sp": "a, aa, ah",
+        "say": "Tag",
+        "word": "Tag",
+        "en": "day",
+        "note": "The a of father."
+       },
+       {
+        "ipa": "a",
+        "sp": "a",
+        "say": "Mann",
+        "word": "Mann",
+        "en": "man",
+        "note": "The same sound, cut short."
+       }
+      ],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Three vowels that slide",
+     "text": "ei is said like eye, au like the ow of now, and eu or äu like the oy of boy.",
+     "examples": [
+      {
+       "say": "nein",
+       "word": "nein",
+       "en": "no"
+      },
+      {
+       "say": "Haus",
+       "word": "Haus",
+       "en": "house"
+      },
+      {
+       "say": "heute",
+       "word": "heute",
+       "en": "today"
+      },
+      {
+       "say": "Häuser",
+       "word": "Häuser",
+       "en": "houses"
+      }
+     ]
+    },
+    {
+     "title": "ie and ei",
+     "text": "ie is a long ee; ei is eye. The second letter names the sound.",
+     "examples": [
+      {
+       "say": "Wien",
+       "word": "Wien",
+       "en": "Vienna"
+      },
+      {
+       "say": "Wein",
+       "word": "Wein",
+       "en": "wine"
+      }
+     ]
+    }
+   ],
+   "drill": {
+    "title": "Which word?",
+    "about": "Listen, then pick the word you heard. Nothing depends on it.",
+    "items": [
+     {
+      "say": "schon",
+      "options": [
+       "schon, already",
+       "schön, beautiful"
+      ],
+      "answer": "schon, already"
+     },
+     {
+      "say": "schön",
+      "options": [
+       "schon, already",
+       "schön, beautiful"
+      ],
+      "answer": "schön, beautiful"
+     },
+     {
+      "say": "Mütter",
+      "options": [
+       "Mutter, mother",
+       "Mütter, mothers"
+      ],
+      "answer": "Mütter, mothers"
+     },
+     {
+      "say": "Bruder",
+      "options": [
+       "Bruder, brother",
+       "Brüder, brothers"
+      ],
+      "answer": "Bruder, brother"
+     },
+     {
+      "say": "Stadt",
+      "options": [
+       "Staat, state",
+       "Stadt, city"
+      ],
+      "answer": "Stadt, city"
+     },
+     {
+      "say": "Miete",
+      "options": [
+       "Miete, rent",
+       "Mitte, middle"
+      ],
+      "answer": "Miete, rent"
+     },
+     {
+      "say": "Wein",
+      "options": [
+       "Wien, Vienna",
+       "Wein, wine"
+      ],
+      "answer": "Wein, wine"
+     },
+     {
+      "say": "Kirsche",
+      "options": [
+       "Kirche, church",
+       "Kirsche, cherry"
+      ],
+      "answer": "Kirsche, cherry"
+     }
+    ]
+   }
+  },
+  {
+   "key": "consonants",
+   "kind": "chart",
+   "name": "Consonants",
+   "title": "The consonants",
+   "idea": [
+    "Across the chart is where in the mouth the sound is made; down it is how. Several letters do not mean what they mean in English: w is a v, v is usually an f, z is ts, and j is the y of yes."
+   ],
+   "cols": [
+    "Lips",
+    "Gum ridge",
+    "Palate",
+    "Back of the mouth",
+    "Throat"
+   ],
+   "rows": [
+    {
+     "name": "Stop",
+     "cells": [
+      [
+       {
+        "ipa": "p",
+        "sp": "p",
+        "say": "Park",
+        "word": "Park",
+        "en": "park"
+       },
+       {
+        "ipa": "b",
+        "sp": "b",
+        "say": "Buch",
+        "word": "Buch",
+        "en": "book"
+       }
+      ],
+      [
+       {
+        "ipa": "t",
+        "sp": "t",
+        "say": "Tag",
+        "word": "Tag",
+        "en": "day"
+       },
+       {
+        "ipa": "d",
+        "sp": "d",
+        "say": "du",
+        "word": "du",
+        "en": "you"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "k",
+        "sp": "k, ck",
+        "say": "Kind",
+        "word": "Kind",
+        "en": "child"
+       },
+       {
+        "ipa": "ɡ",
+        "sp": "g",
+        "say": "gut",
+        "word": "gut",
+        "en": "good"
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Stop into a hiss",
+     "cells": [
+      [
+       {
+        "ipa": "pf",
+        "sp": "pf",
+        "say": "Apfel",
+        "word": "Apfel",
+        "en": "apple",
+        "note": "Both letters are said, as one sound."
+       }
+      ],
+      [
+       {
+        "ipa": "ts",
+        "sp": "z, tz",
+        "say": "Zeit",
+        "word": "Zeit",
+        "en": "time",
+        "note": "The ts of cats, also at the start of a word."
+       }
+      ],
+      [
+       {
+        "ipa": "tʃ",
+        "sp": "tsch",
+        "say": "Deutsch",
+        "word": "Deutsch",
+        "en": "German",
+        "note": "The ch of church."
+       }
+      ],
+      [],
+      []
+     ]
+    },
+    {
+     "name": "Hiss",
+     "cells": [
+      [
+       {
+        "ipa": "f",
+        "sp": "f, v",
+        "say": "Vater",
+        "word": "Vater",
+        "en": "father",
+        "note": "v is an f in German words."
+       },
+       {
+        "ipa": "v",
+        "sp": "w",
+        "say": "Wasser",
+        "word": "Wasser",
+        "en": "water",
+        "note": "w is always the v of very."
+       }
+      ],
+      [
+       {
+        "ipa": "s",
+        "sp": "ss, ß, s",
+        "say": "groß",
+        "word": "groß",
+        "en": "big",
+        "note": "ß and ss are always this sound."
+       },
+       {
+        "ipa": "z",
+        "sp": "s",
+        "say": "Sonne",
+        "word": "Sonne",
+        "en": "sun",
+        "note": "One s before a vowel is a z."
+       }
+      ],
+      [
+       {
+        "ipa": "ʃ",
+        "sp": "sch, s",
+        "say": "Schule",
+        "word": "Schule",
+        "en": "school",
+        "note": "The sh of shoe. s has this sound before p and t at the start of a word: Stadt, sprechen."
+       },
+       {
+        "ipa": "ç",
+        "sp": "ch",
+        "say": "ich",
+        "word": "ich",
+        "en": "I",
+        "note": "After i, e, ä, ö, ü and consonants. Say the h of huge and hold it."
+       }
+      ],
+      [
+       {
+        "ipa": "x",
+        "sp": "ch",
+        "say": "Buch",
+        "word": "Buch",
+        "en": "book",
+        "note": "After a, o, u and au. The ch of Scottish loch."
+       },
+       {
+        "ipa": "ʁ",
+        "sp": "r",
+        "say": "rot",
+        "word": "rot",
+        "en": "red",
+        "note": "Made at the back of the throat. After a vowel it fades into a short a."
+       }
+      ],
+      [
+       {
+        "ipa": "h",
+        "sp": "h",
+        "say": "Haus",
+        "word": "Haus",
+        "en": "house",
+        "note": "After a vowel h is silent and only makes it long: Lehrer."
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Through the nose",
+     "cells": [
+      [
+       {
+        "ipa": "m",
+        "sp": "m",
+        "say": "Mann",
+        "word": "Mann",
+        "en": "man"
+       }
+      ],
+      [
+       {
+        "ipa": "n",
+        "sp": "n",
+        "say": "nein",
+        "word": "nein",
+        "en": "no"
+       }
+      ],
+      [],
+      [
+       {
+        "ipa": "ŋ",
+        "sp": "ng, n",
+        "say": "lang",
+        "word": "lang",
+        "en": "long",
+        "note": "The ng of sing. No g is heard after it."
+       }
+      ],
+      []
+     ]
+    },
+    {
+     "name": "Around the tongue",
+     "cells": [
+      [],
+      [
+       {
+        "ipa": "l",
+        "sp": "l",
+        "say": "lernen",
+        "word": "lernen",
+        "en": "to learn",
+        "note": "Always light, as in leaf."
+       }
+      ],
+      [],
+      [],
+      []
+     ]
+    },
+    {
+     "name": "Glide",
+     "cells": [
+      [],
+      [],
+      [
+       {
+        "ipa": "j",
+        "sp": "j",
+        "say": "ja",
+        "word": "ja",
+        "en": "yes",
+        "note": "The y of yes."
+       }
+      ],
+      [],
+      []
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "The end of a word is never voiced",
+     "text": "b, d, g and s at the end of a word or syllable are said as p, t, k and s.",
+     "examples": [
+      {
+       "say": "Tag",
+       "word": "Tag",
+       "en": "day"
+      },
+      {
+       "say": "und",
+       "word": "und",
+       "en": "and"
+      },
+      {
+       "say": "Kind",
+       "word": "Kind",
+       "en": "child"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "stress",
+   "kind": "list",
+   "name": "Stress",
+   "title": "Where the stress falls",
+   "idea": [
+    "A German word is stressed on its first syllable unless it begins with one of a few weak prefixes (be-, ge-, er-, ver-, ent-, zer-), which are never stressed. Words taken from other languages keep their own stress."
+   ],
+   "lead": "sp",
+   "items": [
+    {
+     "ipa": "ˈaʁ.baɪ.tən",
+     "sp": "the first syllable",
+     "say": "arbeiten",
+     "word": "arbeiten",
+     "en": "to work",
+     "note": "AR-bei-ten."
+    },
+    {
+     "ipa": "ˈleː.ʁə.ʁɪn",
+     "sp": "the first syllable",
+     "say": "Lehrerin",
+     "word": "Lehrerin",
+     "en": "teacher (a woman)",
+     "note": "LEH-re-rin."
+    },
+    {
+     "ipa": "fɛɐ̯.ˈʃteː.ən",
+     "sp": "a weak prefix",
+     "say": "verstehen",
+     "word": "verstehen",
+     "en": "to understand",
+     "note": "ver-STE-hen."
+    },
+    {
+     "ipa": "ʃtu.ˈdɛnt",
+     "sp": "a borrowed word",
+     "say": "Student",
+     "word": "Student",
+     "en": "student",
+     "note": "Stu-DENT."
+    }
+   ]
+  },
+  {
+   "key": "words",
+   "kind": "build",
+   "name": "Words",
+   "title": "How German builds words",
+   "idea": [
+    "German builds long words out of short ones, written with no space. The last piece says what the thing is and gives the word its gender; everything before it narrows it down.",
+    "Verbs and nouns also take endings: on a verb for who does it, on a noun for more than one."
+   ],
+   "pieces": [
+    {
+     "word": "Haustür",
+     "pieces": [
+      [
+       "Haus",
+       "house"
+      ],
+      [
+       "Tür",
+       "door"
+      ]
+     ],
+     "en": "front door",
+     "note": "die Tür, so die Haustür."
+    },
+    {
+     "word": "Handschuh",
+     "pieces": [
+      [
+       "Hand",
+       "hand"
+      ],
+      [
+       "Schuh",
+       "shoe"
+      ]
+     ],
+     "en": "glove"
+    },
+    {
+     "word": "Krankenhaus",
+     "pieces": [
+      [
+       "krank",
+       "sick"
+      ],
+      [
+       "-en",
+       "joins the pieces"
+      ],
+      [
+       "Haus",
+       "house"
+      ]
+     ],
+     "en": "hospital"
+    },
+    {
+     "word": "Lehrerin",
+     "pieces": [
+      [
+       "lehr",
+       "teach"
+      ],
+      [
+       "-er",
+       "one who"
+      ],
+      [
+       "-in",
+       "a woman"
+      ]
+     ],
+     "en": "teacher (a woman)"
+    },
+    {
+     "word": "arbeitest",
+     "pieces": [
+      [
+       "arbeit",
+       "work"
+      ],
+      [
+       "-est",
+       "you, now"
+      ]
+     ],
+     "en": "you work"
+    },
+    {
+     "word": "unglücklich",
+     "pieces": [
+      [
+       "un-",
+       "not"
+      ],
+      [
+       "Glück",
+       "luck, happiness"
+      ],
+      [
+       "-lich",
+       "-ly, -y"
+      ]
+     ],
+     "en": "unhappy"
+    },
+    {
+     "word": "Häuschen",
+     "pieces": [
+      [
+       "Haus",
+       "house"
+      ],
+      [
+       "-chen",
+       "small"
+      ]
+     ],
+     "en": "little house",
+     "note": "-chen makes any noun small and neuter, and often changes the vowel: a to ä, o to ö, u to ü."
+    }
+   ]
+  }
+ ]
+}
