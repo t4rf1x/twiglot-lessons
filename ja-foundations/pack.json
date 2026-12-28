@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "ja-foundations",
+ "language": "ja",
+ "name": "Japanese foundations",
+ "about": "From the first sentence. The system: markers after each piece, and the verb last. Readings in romaji, kana taught two at a time.",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "ja-1",
+   "name": "Lesson 1",
+   "title": "A marker after each piece, and です at the end",
+   "file": "lesson-1.json",
+   "needs": null,
+   "checked": null
+  }
+ ],
+ "planned": [
+  {
+   "name": "Lesson 2",
+   "title": "の ties a word to its noun"
+  },
+  {
+   "name": "Lesson 3",
+   "title": "Verbs come last, and を marks what they act on"
+  },
+  {
+   "name": "Lesson 4",
+   "title": "に, で and へ: where and when"
+  },
+  {
+   "name": "Lesson 5",
+   "title": "Two kinds of describing word"
+  },
+  {
+   "name": "Lesson 6",
+   "title": "あります and います: there is"
+  },
+  {
+   "name": "Lesson 7",
+   "title": "The past, and denying in the past"
+  },
+  {
+   "name": "Lesson 8",
+   "title": "The て form links actions"
+  },
+  {
+   "name": "Lesson 9",
+   "title": "が and は divide the subject"
+  },
+  {
+   "name": "Lesson 10",
+   "title": "Plain forms: how friends talk"
+  }
+ ],
+ "credits": []
+}

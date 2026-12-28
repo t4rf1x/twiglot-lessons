@@ -1,0 +1,3845 @@
+{
+ "id": "ja-1",
+ "language": "ja",
+ "name": "Lesson 1",
+ "title": "A marker after each piece, and です at the end",
+ "intro": "English shows who is who by word order and puts the verb in the middle. Japanese puts a small marker after each piece to say what it is doing, and saves the verb for the end. There are no articles, no plurals and no endings for person: です is am, is and are.",
+ "can": "Say who you are and what you do, introduce someone, ask who or what, answer yes and no, and say me too.",
+ "credit": "The dialogue, examples and notes are original, written for this app. No textbook text is used. The stroke paths were drawn for this app.",
+ "slots": [
+  {
+   "key": "s",
+   "name": "Topic",
+   "about": "What the sentence is about. Left out once it is known."
+  },
+  {
+   "key": "p",
+   "name": "Marker",
+   "about": "は for the topic, or も for also. Right after its piece."
+  },
+  {
+   "key": "o",
+   "name": "What",
+   "about": "What the topic is: a noun, or a question word."
+  },
+  {
+   "key": "v",
+   "name": "Ending",
+   "about": "です, or じゃないです to deny. One form for every person."
+  },
+  {
+   "key": "q",
+   "name": "Question",
+   "about": "か comes last and turns the whole sentence into a question."
+  }
+ ],
+ "words": {
+  "私": {
+   "py": "watashi",
+   "gl": "I",
+   "alt": [
+    "わたし"
+   ],
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "I and me, for anyone. Once it is clear you are talking about yourself, leave it out."
+  },
+  "田中": {
+   "py": "Tanaka",
+   "gl": "Tanaka",
+   "alt": [
+    "たなか"
+   ],
+   "pos": "Name",
+   "slot": "s",
+   "note": "A common family name. Japanese gives the family name first, and people who have just met use it."
+  },
+  "エマ": {
+   "py": "Ema",
+   "gl": "Emma",
+   "alt": [
+    "えま"
+   ],
+   "pos": "Name",
+   "slot": "s",
+   "note": "A foreign name, written in katakana, the kana for borrowed words."
+  },
+  "さん": {
+   "py": "san",
+   "gl": "Mr., Ms.",
+   "cue": "the polite word after someone's name",
+   "pos": "Title",
+   "slot": "s",
+   "note": "Follows a name, for anyone but yourself: 田中さん. It works for men and women, family names and given names."
+  },
+  "こちら": {
+   "py": "kochira",
+   "gl": "this person",
+   "cue": "this person (when you introduce someone)",
+   "pos": "Pronoun",
+   "slot": "s",
+   "note": "Word for word: this side. The polite way to point at someone you are introducing."
+  },
+  "は": {
+   "py": "wa",
+   "gl": "as for",
+   "cue": "the marker for the topic",
+   "alt": [
+    "ha"
+   ],
+   "pos": "Marker",
+   "slot": "p",
+   "note": "Marks the topic: what the sentence is about. Written with the kana ha and said wa. It follows the piece it marks."
+  },
+  "も": {
+   "py": "mo",
+   "gl": "also",
+   "cue": "the marker for also",
+   "pos": "Marker",
+   "slot": "p",
+   "note": "Also, too. It stands where は would stand, and は disappears."
+  },
+  "学生": {
+   "py": "gakusei",
+   "gl": "student",
+   "alt": [
+    "がくせい"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A student, the student or students: nouns have no plural and no article."
+  },
+  "先生": {
+   "py": "sensei",
+   "gl": "teacher",
+   "alt": [
+    "せんせい"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A teacher. Also a title after a name, for teachers and doctors: 田中先生. Never used of yourself."
+  },
+  "会社員": {
+   "py": "kaishain",
+   "gl": "office worker",
+   "cue": "office worker, company employee",
+   "alt": [
+    "かいしゃいん"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "Someone employed by a company. 会社 is a company, and 員 a member."
+  },
+  "医者": {
+   "py": "isha",
+   "gl": "doctor",
+   "alt": [
+    "いしゃ"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A medical doctor."
+  },
+  "日本人": {
+   "py": "nihonjin",
+   "gl": "Japanese",
+   "cue": "Japanese (a person)",
+   "alt": [
+    "にほんじん"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "A Japanese person: 日本, Japan, and 人, person. Nationalities are made this way."
+  },
+  "アメリカ人": {
+   "py": "amerikajin",
+   "gl": "American",
+   "cue": "American (a person)",
+   "alt": [
+    "あめりかじん"
+   ],
+   "pos": "Noun",
+   "slot": "o",
+   "note": "An American: アメリカ in katakana, and 人, person."
+  },
+  "誰": {
+   "py": "dare",
+   "gl": "who",
+   "alt": [
+    "だれ"
+   ],
+   "pos": "Question word",
+   "slot": "o",
+   "note": "Stands where the answer will go: 先生は誰ですか."
+  },
+  "何": {
+   "py": "nan",
+   "gl": "what",
+   "alt": [
+    "nani",
+    "なん",
+    "なに"
+   ],
+   "pos": "Question word",
+   "slot": "o",
+   "note": "Said nan before です, and nani in most other places."
+  },
+  "お名前": {
+   "py": "onamae",
+   "gl": "your name",
+   "cue": "name (someone else's, politely)",
+   "alt": [
+    "おなまえ"
+   ],
+   "pos": "Noun",
+   "slot": "s",
+   "note": "名前 is a name. The お in front is polite, so this is someone else's name, never your own."
+  },
+  "お仕事": {
+   "py": "oshigoto",
+   "gl": "your job",
+   "cue": "job (someone else's, politely)",
+   "alt": [
+    "おしごと"
+   ],
+   "pos": "Noun",
+   "slot": "s",
+   "note": "仕事 is work, a job. With the polite お it is someone else's job, never your own."
+  },
+  "そう": {
+   "py": "sō",
+   "gl": "so",
+   "cue": "so, that way",
+   "alt": [
+    "sou",
+    "so"
+   ],
+   "pos": "Adverb",
+   "slot": "o",
+   "note": "So, that way. そうです is that is so, the usual way to confirm."
+  },
+  "です": {
+   "py": "desu",
+   "gl": "is",
+   "cue": "am, is, are",
+   "alt": [
+    "des"
+   ],
+   "pos": "Copula",
+   "slot": "v",
+   "note": "Am, is and are, in the polite style. It never changes for person and always comes last. The u is barely said: des."
+  },
+  "じゃないです": {
+   "py": "ja nai desu",
+   "gl": "is not",
+   "cue": "am not, is not, are not",
+   "pos": "Copula",
+   "slot": "v",
+   "note": "Denies what stands before it. The spoken form. In formal speech and writing it is ではありません."
+  },
+  "か": {
+   "py": "ka",
+   "gl": "?",
+   "cue": "the word that closes a question",
+   "pos": "Marker",
+   "slot": "q",
+   "note": "Closes a sentence and makes it a question. Nothing else moves."
+  },
+  "はい": {
+   "py": "hai",
+   "gl": "yes",
+   "pos": "Answer",
+   "slot": "",
+   "note": "Yes. Also said simply to show you are listening."
+  },
+  "いいえ": {
+   "py": "iie",
+   "gl": "no",
+   "alt": [
+    "ie"
+   ],
+   "pos": "Answer",
+   "slot": "",
+   "note": "No. A long i and then e: i-i-e."
+  },
+  "こんにちは": {
+   "py": "konnichiwa",
+   "gl": "hello",
+   "alt": [
+    "konnichiha",
+    "konichiwa"
+   ],
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Hello, during the day. Its last kana is the marker は, so it is said wa."
+  },
+  "初めまして": {
+   "py": "hajimemashite",
+   "gl": "nice to meet you",
+   "cue": "nice to meet you (at a first meeting)",
+   "alt": [
+    "はじめまして"
+   ],
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Said once, the first time you meet someone. Word for word: for the first time."
+  },
+  "よろしくお願いします": {
+   "py": "yoroshiku onegaishimasu",
+   "gl": "please be good to me",
+   "cue": "the phrase that closes an introduction",
+   "alt": [
+    "よろしくおねがいします"
+   ],
+   "pos": "Greeting",
+   "slot": "",
+   "note": "Closes an introduction. It asks for goodwill in what comes next, and English has no match for it."
+  }
+ },
+ "dialogue": {
+  "title": "Before the first class",
+  "scene": "The first evening of a pottery class in Kyoto. Emma walks in and finds one man at the long table.",
+  "lines": [
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "x": [
+       "こんにちは"
+      ],
+      "end": "。",
+      "en": "Hello."
+     },
+     {
+      "o": [
+       "田中",
+       "さん"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "Are you Tanaka-san?"
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "x": [
+       "はい"
+      ],
+      "end": "、",
+      "en": "Yes,"
+     },
+     {
+      "o": [
+       "田中"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "I am Tanaka."
+     },
+     {
+      "x": [
+       "初めまして"
+      ],
+      "end": "。",
+      "en": "Nice to meet you."
+     }
+    ]
+   },
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "x": [
+       "初めまして"
+      ],
+      "end": "。",
+      "en": "Nice to meet you."
+     },
+     {
+      "s": [
+       "私"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "エマ"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "I am Emma."
+     },
+     {
+      "x": [
+       "よろしくお願いします"
+      ],
+      "end": "。",
+      "en": "Please be good to me."
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "s": [
+       "エマ",
+       "さん"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "学生"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "Are you a student, Emma?"
+     }
+    ]
+   },
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "x": [
+       "いいえ"
+      ],
+      "end": "、",
+      "en": "No,"
+     },
+     {
+      "o": [
+       "学生"
+      ],
+      "v": [
+       "じゃないです"
+      ],
+      "end": "。",
+      "en": "I'm not a student."
+     },
+     {
+      "o": [
+       "会社員"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "I'm an office worker."
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "s": [
+       "私"
+      ],
+      "p": [
+       "も"
+      ],
+      "o": [
+       "会社員"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "I am an office worker too."
+     }
+    ]
+   },
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "s": [
+       "先生"
+      ],
+      "p": [
+       "は"
+      ],
+      "o": [
+       "日本人"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "Is the teacher Japanese?"
+     }
+    ]
+   },
+   {
+    "who": "田中",
+    "parts": [
+     {
+      "x": [
+       "いいえ"
+      ],
+      "end": "、",
+      "en": "No,"
+     },
+     {
+      "o": [
+       "日本人"
+      ],
+      "v": [
+       "じゃないです"
+      ],
+      "end": "。",
+      "en": "she is not Japanese."
+     },
+     {
+      "o": [
+       "アメリカ人"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "。",
+      "en": "She is American."
+     }
+    ]
+   },
+   {
+    "who": "エマ",
+    "parts": [
+     {
+      "o": [
+       "アメリカ人"
+      ],
+      "v": [
+       "です"
+      ],
+      "q": [
+       "か"
+      ],
+      "end": "。",
+      "en": "American?"
+     },
+     {
+      "s": [
+       "私"
+      ],
+      "p": [
+       "も"
+      ],
+      "o": [
+       "アメリカ人"
+      ],
+      "v": [
+       "です"
+      ],
+      "end": "！",
+      "en": "I am American too!"
+     }
+    ]
+   }
+  ]
+ },
+ "idea": [
+  {
+   "s": [
+    "私"
+   ],
+   "p": [
+    "は"
+   ],
+   "o": [
+    "学生"
+   ],
+   "v": [
+    "です"
+   ],
+   "end": "。",
+   "en": "I am a student.",
+   "hl": "p"
+  },
+  {
+   "s": [
+    "田中",
+    "さん"
+   ],
+   "p": [
+    "は"
+   ],
+   "o": [
+    "先生"
+   ],
+   "v": [
+    "です"
+   ],
+   "end": "。",
+   "en": "Tanaka-san is a teacher.",
+   "hl": "p"
+  },
+  {
+   "s": [
+    "私"
+   ],
+   "p": [
+    "も"
+   ],
+   "o": [
+    "先生"
+   ],
+   "v": [
+    "です"
+   ],
+   "end": "。",
+   "en": "I am a teacher too.",
+   "hl": "p"
+  },
+  {
+   "s": [
+    "エマ",
+    "さん"
+   ],
+   "p": [
+    "は"
+   ],
+   "o": [
+    "学生"
+   ],
+   "v": [
+    "です"
+   ],
+   "q": [
+    "か"
+   ],
+   "end": "。",
+   "en": "Is Emma a student?",
+   "hl": "p"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "は marks the topic, and です closes the sentence",
+   "idea": [
+    "A は B です says that A is B. は is written with the kana ha and said wa. It comes after the piece it marks: 私は is as for me.",
+    "です stands at the very end and never changes: it is am, is and are. There is no a or the and no plural, so 学生 is a student, the student or students."
+   ],
+   "focus": "p",
+   "examples": [
+    {
+     "s": [
+      "私"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "学生"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "I am a student."
+    },
+    {
+     "s": [
+      "田中",
+      "さん"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "先生"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "Tanaka-san is a teacher."
+    },
+    {
+     "s": [
+      "エマ",
+      "さん"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "会社員"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "Emma is an office worker."
+    },
+    {
+     "s": [
+      "先生"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "アメリカ人"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "The teacher is American."
+    },
+    {
+     "s": [
+      "こちら"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "田中",
+      "さん"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "This is Tanaka-san."
+    },
+    {
+     "s": [
+      "私"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "エマ"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "I am Emma."
+    }
+   ],
+   "notice": "Read down the marker column: は every time, whoever the topic is. さん follows a name, anyone's but your own. That is why Emma says 私はエマです, and Tanaka calls her エマさん.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "私はです学生。",
+     "why": "です closes the sentence. What the topic is comes before it: 私は学生です。"
+    },
+    {
+     "mark": "*",
+     "text": "は私学生です。",
+     "why": "A marker follows its piece: 私は."
+    },
+    {
+     "mark": "?",
+     "text": "私はエマさんです。",
+     "why": "さん is for other people. Of yourself: 私はエマです。"
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I am a student. She is a student.",
+     "The verb sits in the middle and changes with the person."
+    ],
+    [
+     "Mandarin",
+     "我是学生。",
+     "The verb sits in the middle and never changes."
+    ],
+    [
+     "Japanese",
+     "私は学生です。",
+     "A marker after the topic, and the verb last."
+    ],
+    [
+     "Spanish",
+     "Soy estudiante.",
+     "The subject is in the verb's ending."
+    ]
+   ]
+  },
+  {
+   "title": "か asks, and nothing moves",
+   "idea": [
+    "Put か after です and the statement is a question. No word moves, and nothing like do appears. In careful writing the sentence still ends with 。",
+    "A question word sits where its answer will go: 先生は誰ですか. The answer puts a name in the same place: 先生は田中さんです."
+   ],
+   "focus": "q",
+   "examples": [
+    {
+     "s": [
+      "田中",
+      "さん"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "先生"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Is Tanaka-san a teacher?"
+    },
+    {
+     "x": [
+      "はい"
+     ],
+     "end": "、",
+     "en": "Yes,"
+    },
+    {
+     "o": [
+      "そう"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "that's right."
+    },
+    {
+     "s": [
+      "エマ",
+      "さん"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "学生"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Is Emma a student?"
+    },
+    {
+     "s": [
+      "先生"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "誰"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Who is the teacher?",
+     "hl": "o"
+    },
+    {
+     "s": [
+      "お名前"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "何"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "What is your name?",
+     "hl": "o"
+    },
+    {
+     "s": [
+      "お仕事"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "何"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "What is your job?",
+     "hl": "o"
+    }
+   ],
+   "notice": "はい、そうです is yes, that is so. The お before 名前 and 仕事 is a polite prefix for someone else's name or job. Of your own you say 名前 and 仕事, without it.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "か田中さんは先生です。",
+     "why": "か comes last: 田中さんは先生ですか。"
+    },
+    {
+     "mark": "*",
+     "text": "誰は先生ですか。",
+     "why": "A question word cannot be the topic. Put it where the answer goes: 先生は誰ですか。"
+    },
+    {
+     "mark": "?",
+     "text": "田中さんは先生です？",
+     "why": "Heard between friends, with a rising voice. The polite question takes か."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "Is Tanaka a teacher?",
+     "The verb moves to the front."
+    ],
+    [
+     "Mandarin",
+     "田中是老师吗？",
+     "吗 closes the question. Nothing moves."
+    ],
+    [
+     "Japanese",
+     "田中さんは先生ですか。",
+     "か closes the question. Nothing moves."
+    ],
+    [
+     "Spanish",
+     "¿Tanaka es profesor?",
+     "Only the melody, and a mark at each end."
+    ]
+   ]
+  },
+  {
+   "title": "も takes the place of は",
+   "idea": [
+    "も is also. It goes exactly where は would go, and は disappears: 私も学生です. The two never stand together.",
+    "も follows the piece that is the same as before. English too can float around a sentence. も is fixed after its noun."
+   ],
+   "focus": "p",
+   "examples": [
+    {
+     "s": [
+      "私"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "会社員"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "I am an office worker."
+    },
+    {
+     "s": [
+      "田中",
+      "さん"
+     ],
+     "p": [
+      "も"
+     ],
+     "o": [
+      "会社員"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "Tanaka-san is an office worker too."
+    },
+    {
+     "s": [
+      "私"
+     ],
+     "p": [
+      "も"
+     ],
+     "o": [
+      "学生"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "I am a student too."
+    },
+    {
+     "s": [
+      "エマ",
+      "さん"
+     ],
+     "p": [
+      "も"
+     ],
+     "o": [
+      "アメリカ人"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Is Emma American too?"
+    },
+    {
+     "s": [
+      "私"
+     ],
+     "p": [
+      "も"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "Me too."
+    }
+   ],
+   "notice": "The marker slot holds one marker. Choosing も says two things at once: this is the topic, and what was true of someone else is true here as well.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "私はも学生です。",
+     "why": "も replaces は: 私も学生です。"
+    },
+    {
+     "mark": "*",
+     "text": "私は学生もです。",
+     "why": "も follows the piece that is also so, here 私."
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I am a student too.",
+     "Too comes at the end, far from I."
+    ],
+    [
+     "Mandarin",
+     "我也是学生。",
+     "也 goes before the verb."
+    ],
+    [
+     "Japanese",
+     "私も学生です。",
+     "も goes after the topic, in place of は."
+    ],
+    [
+     "Spanish",
+     "Yo también soy estudiante.",
+     "También goes before the verb."
+    ]
+   ]
+  },
+  {
+   "title": "じゃないです denies, and what is known is left out",
+   "idea": [
+    "To deny, です becomes じゃないです: 学生じゃないです. It still comes last. In formal speech and in writing it is ではありません.",
+    "Once it is clear who the talk is about, the topic and its は are left out. 会社員です can be I am, you are or she is an office worker. The situation says which."
+   ],
+   "focus": "v",
+   "examples": [
+    {
+     "s": [
+      "私"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "学生"
+     ],
+     "v": [
+      "じゃないです"
+     ],
+     "end": "。",
+     "en": "I am not a student."
+    },
+    {
+     "s": [
+      "田中",
+      "さん"
+     ],
+     "p": [
+      "は"
+     ],
+     "o": [
+      "先生"
+     ],
+     "v": [
+      "じゃないです"
+     ],
+     "end": "。",
+     "en": "Tanaka-san is not a teacher."
+    },
+    {
+     "x": [
+      "いいえ"
+     ],
+     "end": "、",
+     "en": "No,"
+    },
+    {
+     "o": [
+      "学生"
+     ],
+     "v": [
+      "じゃないです"
+     ],
+     "end": "。",
+     "en": "I'm not a student."
+    },
+    {
+     "o": [
+      "会社員"
+     ],
+     "v": [
+      "です"
+     ],
+     "end": "。",
+     "en": "I'm an office worker."
+    },
+    {
+     "o": [
+      "日本人"
+     ],
+     "v": [
+      "です"
+     ],
+     "q": [
+      "か"
+     ],
+     "end": "。",
+     "en": "Are you Japanese?"
+    },
+    {
+     "s": [
+      "私"
+     ],
+     "p": [
+      "も"
+     ],
+     "o": [
+      "医者"
+     ],
+     "v": [
+      "じゃないです"
+     ],
+     "end": "。",
+     "en": "I'm not a doctor either."
+    }
+   ],
+   "notice": "English must say I, you or she every time. Japanese says the topic once and then trusts the listener, and saying 私は in every sentence sounds like insisting on yourself. For you, use the person's name with さん.",
+   "breaks": [
+    {
+     "mark": "*",
+     "text": "私は学生ですじゃない。",
+     "why": "じゃないです takes the place of です: 学生じゃないです。"
+    },
+    {
+     "mark": "*",
+     "text": "私はじゃないです学生。",
+     "why": "What is denied comes first, and the denial closes the sentence."
+    },
+    {
+     "mark": "?",
+     "text": "あなたは学生ですか。",
+     "why": "Understood, but あなた, you, can sound distant or blunt. Say the name: エマさんは学生ですか。"
+    }
+   ],
+   "compare": [
+    [
+     "English",
+     "I'm not a student. I'm an office worker.",
+     "I has to be said both times."
+    ],
+    [
+     "Mandarin",
+     "我不是学生。",
+     "不 goes before the verb."
+    ],
+    [
+     "Japanese",
+     "学生じゃないです。会社員です。",
+     "The denial comes last, and the topic is left out."
+    ],
+    [
+     "Spanish",
+     "No soy estudiante.",
+     "No before the verb. The subject is in the ending."
+    ]
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "ch": "は",
+   "names": [
+    "vertical with a flick",
+    "horizontal",
+    "vertical with a loop"
+   ],
+   "strokes": [
+    "M24 18 C19 40 19 62 23 82 L30 70",
+    "M46 36 L86 33",
+    "M66 16 L66 70 C66 82 54 87 46 80 C39 73 47 64 59 68 C69 71 79 78 87 85"
+   ],
+   "hints": [
+    "Start at the top left, come straight down with a slight bow, and flick up to the right at the bottom.",
+    "A short bar on the right side, left to right.",
+    "Start above the bar, come straight down through it, loop round to the left at the bottom and finish out to the right."
+   ],
+   "note": "Three strokes, left side first. The loop at the end is one movement with the vertical."
+  },
+  {
+   "ch": "も",
+   "names": [
+    "vertical with a hook",
+    "horizontal",
+    "horizontal"
+   ],
+   "strokes": [
+    "M48 12 C44 36 39 60 42 72 C45 87 62 90 73 82 C81 75 82 65 77 55",
+    "M24 37 L68 33",
+    "M22 57 L66 53"
+   ],
+   "hints": [
+    "Start at the top, come down bowing a little to the left, and swing round at the bottom into a hook that rises on the right.",
+    "The upper bar, left to right, across the vertical.",
+    "The lower bar, left to right, a little longer."
+   ],
+   "note": "Three strokes. Unlike most kana, the long hook comes first and the two bars after it."
+  }
+ ],
+ "practice": [
+  {
+   "type": "order",
+   "kind": "Build",
+   "ask": "I am a student too.",
+   "tiles": [
+    "です",
+    "私",
+    "学生",
+    "も"
+   ],
+   "answers": [
+    "私も学生です"
+   ],
+   "rules": [
+    {
+     "before": [
+      "私",
+      "も"
+     ],
+     "say": "A marker follows its piece: 私も."
+    },
+    {
+     "before": [
+      "も",
+      "学生"
+     ],
+     "say": "The topic and its marker come first."
+    },
+    {
+     "before": [
+      "学生",
+      "です"
+     ],
+     "say": "です closes the sentence."
+    }
+   ],
+   "done": "Topic, marker, what it is, です."
+  },
+  {
+   "type": "order",
+   "kind": "Transform",
+   "ask": "Ask the question this sentence answers.",
+   "given": {
+    "s": [
+     "先生"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "田中",
+     "さん"
+    ],
+    "v": [
+     "です"
+    ],
+    "end": "。",
+    "en": "The teacher is Tanaka-san.",
+    "hl": "o"
+   },
+   "tiles": [
+    "か",
+    "先生",
+    "誰",
+    "です",
+    "は"
+   ],
+   "answers": [
+    "先生は誰ですか"
+   ],
+   "rules": [
+    {
+     "before": [
+      "先生",
+      "は"
+     ],
+     "say": "The topic keeps its marker."
+    },
+    {
+     "before": [
+      "は",
+      "誰"
+     ],
+     "say": "誰 stands where 田中さん stood."
+    },
+    {
+     "before": [
+      "誰",
+      "です"
+     ],
+     "say": "です still follows what the topic is."
+    },
+    {
+     "before": [
+      "です",
+      "か"
+     ],
+     "say": "か comes last."
+    }
+   ],
+   "done": "Only 田中さん changed, into 誰. Then か closed the sentence."
+  },
+  {
+   "type": "choose",
+   "kind": "Fill the slot",
+   "ask": "Tanaka-san is an office worker. Emma is an office worker too.",
+   "before": [
+    "エマ",
+    "さん"
+   ],
+   "after": [
+    "会社員",
+    "です"
+   ],
+   "options": [
+    "は",
+    "も",
+    "か"
+   ],
+   "answer": "も",
+   "why": {
+    "は": "That would only say Emma is an office worker, without the too.",
+    "か": "か only closes a sentence.",
+    "も": "も marks that the same thing is true again."
+   },
+   "end": "。"
+  },
+  {
+   "type": "judge",
+   "kind": "Can you say it?",
+   "ask": "Decide whether each sentence works, then see why.",
+   "items": [
+    {
+     "text": "私は学生です。",
+     "ok": true,
+     "why": "Topic, は, what it is, です."
+    },
+    {
+     "text": "私はも学生です。",
+     "ok": false,
+     "why": "も replaces は: 私も学生です。"
+    },
+    {
+     "text": "会社員です。",
+     "ok": true,
+     "why": "The topic is known, so it is left out."
+    },
+    {
+     "text": "田中さんは先生かです。",
+     "ok": false,
+     "why": "か comes last: 先生ですか。"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "kind": "Translate",
+   "ask": "I am not a teacher.",
+   "accept": [
+    "私は先生じゃないです",
+    "先生じゃないです"
+   ],
+   "done": "私は先生じゃないです。 Without 私は it is just as right, once it is clear you mean yourself."
+  }
+ ],
+ "test": {
+  "title": "Lesson 1 test",
+  "intro": "Eight short parts, one for each thing the lesson teaches. Each is passed on its own, and lesson 2 opens when all eight are. Type in romaji or in kana. Only the writing part needs your finger or Pencil.",
+  "pass": 0.8,
+  "texts": {
+   "a": [
+    [
+     "田中",
+     "こちらはエマさんです。エマさんはアメリカ人です。"
+    ],
+    [
+     "先生",
+     "初めまして。エマさんは学生ですか。"
+    ],
+    [
+     "エマ",
+     "いいえ、学生じゃないです。会社員です。"
+    ],
+    [
+     "先生",
+     "田中さんも会社員ですか。"
+    ],
+    [
+     "田中",
+     "いいえ、私は医者です。"
+    ]
+   ],
+   "b": [
+    [
+     "田中",
+     "エマさんは日本人ですか。"
+    ],
+    [
+     "エマ",
+     "いいえ、日本人じゃないです。アメリカ人です。"
+    ],
+    [
+     "田中",
+     "学生ですか。"
+    ],
+    [
+     "エマ",
+     "いいえ、学生じゃないです。"
+    ],
+    [
+     "田中",
+     "先生は誰ですか。"
+    ],
+    [
+     "エマ",
+     "私です。私は先生です！"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "key": "idea",
+    "part": "idea",
+    "name": "Markers and the ending",
+    "how": "What follows each piece, and what comes last",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "Where does です go?",
+      "options": [
+       "Right after the topic",
+       "At the very end",
+       "Before the noun",
+       "Anywhere"
+      ],
+      "answer": "At the very end",
+      "why": "The verb closes a Japanese sentence."
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "Which word is the topic?",
+      "options": [
+       "は",
+       "学生",
+       "です",
+       "私"
+      ],
+      "answer": "私",
+      "why": "The topic is the piece before は.",
+      "show": [
+       "私",
+       "は",
+       "学生",
+       "です",
+       "。"
+      ]
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "What does は do?",
+      "options": [
+       "Means is",
+       "Marks what the sentence is about",
+       "Asks a question",
+       "Means not"
+      ],
+      "answer": "Marks what the sentence is about",
+      "why": "It follows the topic: 私は, as for me."
+     },
+     {
+      "id": "3",
+      "type": "choose",
+      "ask": "How is the marker は said?",
+      "options": [
+       "ha",
+       "ba",
+       "wa",
+       "na"
+      ],
+      "answer": "wa",
+      "why": "Written with the kana ha, said wa."
+     },
+     {
+      "id": "4",
+      "type": "choose",
+      "ask": "学生です, with no topic. Who is the student?",
+      "options": [
+       "Whoever the talk is about",
+       "Always the speaker",
+       "Always the listener",
+       "Nobody"
+      ],
+      "answer": "Whoever the talk is about",
+      "why": "A known topic is left out."
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "What turns a statement into a question?",
+      "options": [
+       "Moving です to the front",
+       "A word like do",
+       "か at the end",
+       "Dropping は"
+      ],
+      "answer": "か at the end",
+      "why": "か closes the sentence, and nothing moves."
+     },
+     {
+      "id": "6",
+      "type": "type",
+      "ask": "Make it about Tanaka-san.",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "は",
+        "学生",
+        "です"
+       ]
+      ],
+      "why": "Only the topic changes. さん follows the name.",
+      "show": [
+       "私",
+       "は",
+       "学生",
+       "です",
+       "。"
+      ]
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "Make it also true of this person.",
+      "answers": [
+       [
+        "私",
+        "も",
+        "会社員",
+        "です"
+       ]
+      ],
+      "why": "も takes the place of は.",
+      "show": [
+       "私",
+       "は",
+       "会社員",
+       "です",
+       "。"
+      ]
+     }
+    ]
+   },
+   {
+    "key": "dialogue",
+    "part": "dialogue",
+    "name": "Reading a dialogue",
+    "how": "Two new dialogues in the lesson's words, in characters only",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "What does Tanaka-san say about Emma first?",
+      "options": [
+       "She is Japanese",
+       "She is a teacher",
+       "She is American",
+       "She is a student"
+      ],
+      "answer": "She is American",
+      "why": "エマさんはアメリカ人です。",
+      "text": "a"
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "Is Emma a student?",
+      "options": [
+       "Yes",
+       "No, an office worker",
+       "No, a doctor",
+       "No, a teacher"
+      ],
+      "answer": "No, an office worker",
+      "why": "学生じゃないです。会社員です。",
+      "text": "a"
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "What is Tanaka-san's job?",
+      "options": [
+       "Office worker",
+       "Teacher",
+       "Student",
+       "Doctor"
+      ],
+      "answer": "Doctor",
+      "why": "私は医者です。",
+      "text": "a"
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "The teacher turns to Tanaka-san. Ask: \"Are you American too, Tanaka-san?\"",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "も",
+        "アメリカ人",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "も after the name, and か to close.",
+      "text": "a"
+     },
+     {
+      "id": "4",
+      "type": "choose",
+      "ask": "Who is the teacher?",
+      "options": [
+       "Tanaka-san",
+       "Nobody says",
+       "A student",
+       "Emma"
+      ],
+      "answer": "Emma",
+      "why": "私です。私は先生です！",
+      "text": "b"
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "Is Emma Japanese?",
+      "options": [
+       "No, American",
+       "Yes",
+       "She doesn't say",
+       "No, and she doesn't say what she is"
+      ],
+      "answer": "No, American",
+      "why": "日本人じゃないです。アメリカ人です。",
+      "text": "b"
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Tanaka-san asks 学生ですか. Who is he asking about?",
+      "options": [
+       "Emma: the topic is left out",
+       "Himself",
+       "The teacher",
+       "Nobody"
+      ],
+      "answer": "Emma: the topic is left out",
+      "why": "The talk is already about Emma.",
+      "text": "b"
+     },
+     {
+      "id": "7",
+      "type": "type",
+      "ask": "Answer the last question for a class that Tanaka-san teaches: \"The teacher is Tanaka-san.\"",
+      "answers": [
+       [
+        "先生",
+        "は",
+        "田中",
+        "さん",
+        "です"
+       ]
+      ],
+      "why": "The name goes where 誰 stood.",
+      "text": "b"
+     }
+    ]
+   },
+   {
+    "key": "words",
+    "part": "words",
+    "name": "Words",
+    "how": "Every word from its meaning, and how three of them are said",
+    "words": [
+     "私",
+     "学生",
+     "先生",
+     "会社員",
+     "医者",
+     "日本人",
+     "アメリカ人",
+     "誰",
+     "何",
+     "はい",
+     "いいえ",
+     "こんにちは",
+     "初めまして",
+     "も",
+     "か",
+     "です",
+     "は",
+     "さん"
+    ],
+    "items": [
+     {
+      "id": "0",
+      "type": "choose",
+      "ask": "How is は said when it marks the topic?",
+      "options": [
+       "ha",
+       "wo",
+       "wa",
+       "e"
+      ],
+      "answer": "wa",
+      "why": "Written ha, said wa."
+     },
+     {
+      "id": "1",
+      "type": "choose",
+      "ask": "How is こんにちは said?",
+      "options": [
+       "konnichiha",
+       "konnichiwa",
+       "konnichiba",
+       "kochira"
+      ],
+      "answer": "konnichiwa",
+      "why": "Its last kana is the marker は."
+     },
+     {
+      "id": "2",
+      "type": "choose",
+      "ask": "Which is the reading of 先生?",
+      "options": [
+       "gakusei",
+       "sensei",
+       "kaishain",
+       "isha"
+      ],
+      "answer": "sensei",
+      "why": "先生, sensei: teacher."
+     }
+    ]
+   },
+   {
+    "key": "grammar-1",
+    "part": "grammar-1",
+    "name": "Grammar 1: topic and ending",
+    "how": "A is B",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "I am a student.",
+      "answers": [
+       [
+        "私",
+        "は",
+        "学生",
+        "です"
+       ],
+       [
+        "学生",
+        "です"
+       ]
+      ],
+      "why": "Topic, は, what it is, です."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "Tanaka-san is a teacher.",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "は",
+        "先生",
+        "です"
+       ]
+      ],
+      "why": "さん after the name, は after the topic."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "This is Emma. (you are introducing her)",
+      "answers": [
+       [
+        "こちら",
+        "は",
+        "エマ",
+        "さん",
+        "です"
+       ]
+      ],
+      "why": "こちら points politely at the person."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "I am Emma. (Emma is speaking)",
+      "answers": [
+       [
+        "私",
+        "は",
+        "エマ",
+        "です"
+       ],
+       [
+        "エマ",
+        "です"
+       ]
+      ],
+      "why": "No さん on your own name."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "The teacher is American.",
+      "answers": [
+       [
+        "先生",
+        "は",
+        "アメリカ人",
+        "です"
+       ]
+      ],
+      "why": "No word for the, and です for is."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "Emma is an office worker.",
+      "answers": [
+       [
+        "エマ",
+        "さん",
+        "は",
+        "会社員",
+        "です"
+       ]
+      ],
+      "why": "No word for an."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Emma says 私はエマさんです. What is wrong?",
+      "options": [
+       "さん is never used of yourself",
+       "は is missing",
+       "です is in the wrong place",
+       "Nothing"
+      ],
+      "answer": "さん is never used of yourself",
+      "why": "Of yourself: 私はエマです。"
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "What can 学生 mean?",
+      "options": [
+       "Only one student",
+       "Only students",
+       "A student, the student or students",
+       "Only the student"
+      ],
+      "answer": "A student, the student or students",
+      "why": "No article and no plural."
+     }
+    ]
+   },
+   {
+    "key": "grammar-2",
+    "part": "grammar-2",
+    "name": "Grammar 2: questions",
+    "how": "Asking them and answering them",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "Is Tanaka-san a teacher?",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "は",
+        "先生",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "The statement, then か."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "Is Emma a student?",
+      "answers": [
+       [
+        "エマ",
+        "さん",
+        "は",
+        "学生",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "The statement, then か."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "Who is the teacher?",
+      "answers": [
+       [
+        "先生",
+        "は",
+        "誰",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "誰 stands where the answer will go."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "What is your name? (politely)",
+      "answers": [
+       [
+        "お名前",
+        "は",
+        "何",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "お名前 is the other person's name."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "What is your job? (politely)",
+      "answers": [
+       [
+        "お仕事",
+        "は",
+        "何",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "お仕事 is the other person's job."
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "Yes, that's right.",
+      "answers": [
+       [
+        "はい",
+        "そう",
+        "です"
+       ]
+      ],
+      "why": "はい、そうです。"
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Where does 誰 go in a question?",
+      "options": [
+       "Where the answer will go",
+       "At the start",
+       "After か",
+       "Before は"
+      ],
+      "answer": "Where the answer will go",
+      "why": "先生は誰ですか。 先生は田中さんです。"
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "In careful writing, which mark ends a question with か?",
+      "options": [
+       "？",
+       "！",
+       "、",
+       "。"
+      ],
+      "answer": "。",
+      "why": "か already says it is a question."
+     }
+    ]
+   },
+   {
+    "key": "grammar-3",
+    "part": "grammar-3",
+    "name": "Grammar 3: also",
+    "how": "Saying also",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "I am a student too.",
+      "answers": [
+       [
+        "私",
+        "も",
+        "学生",
+        "です"
+       ]
+      ],
+      "why": "も in place of は."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "Tanaka-san is an office worker too.",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "も",
+        "会社員",
+        "です"
+       ]
+      ],
+      "why": "も after the name and さん."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "Is Emma American too?",
+      "answers": [
+       [
+        "エマ",
+        "さん",
+        "も",
+        "アメリカ人",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "も after the topic, か at the end."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "The teacher is Japanese too.",
+      "answers": [
+       [
+        "先生",
+        "も",
+        "日本人",
+        "です"
+       ]
+      ],
+      "why": "も in place of は."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "Me too.",
+      "answers": [
+       [
+        "私",
+        "も",
+        "です"
+       ]
+      ],
+      "why": "私もです。"
+     },
+     {
+      "id": "5",
+      "type": "choose",
+      "ask": "私はも学生です. What is wrong?",
+      "options": [
+       "も must come last",
+       "です is missing",
+       "も replaces は: they never stand together",
+       "Nothing"
+      ],
+      "answer": "も replaces は: they never stand together",
+      "why": "私も学生です。"
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "Where does も go?",
+      "options": [
+       "Before です",
+       "At the start",
+       "Right after the piece that is also so",
+       "After か"
+      ],
+      "answer": "Right after the piece that is also so",
+      "why": "It marks its piece, as は does."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "田中さんも先生です. What else do we know?",
+      "options": [
+       "Tanaka-san has two jobs",
+       "Someone else is a teacher as well",
+       "Tanaka-san is not a teacher",
+       "Nothing more"
+      ],
+      "answer": "Someone else is a teacher as well",
+      "why": "も says the same is true again."
+     }
+    ]
+   },
+   {
+    "key": "grammar-4",
+    "part": "grammar-4",
+    "name": "Grammar 4: denying, and leaving out",
+    "how": "The ending that denies, and the topic you do not say",
+    "ask": 5,
+    "items": [
+     {
+      "id": "0",
+      "type": "type",
+      "ask": "I am not a student.",
+      "answers": [
+       [
+        "私",
+        "は",
+        "学生",
+        "じゃないです"
+       ],
+       [
+        "学生",
+        "じゃないです"
+       ]
+      ],
+      "why": "じゃないです in place of です."
+     },
+     {
+      "id": "1",
+      "type": "type",
+      "ask": "Tanaka-san is not a teacher.",
+      "answers": [
+       [
+        "田中",
+        "さん",
+        "は",
+        "先生",
+        "じゃないです"
+       ]
+      ],
+      "why": "The denial comes last."
+     },
+     {
+      "id": "2",
+      "type": "type",
+      "ask": "The teacher is not Japanese.",
+      "answers": [
+       [
+        "先生",
+        "は",
+        "日本人",
+        "じゃないです"
+       ]
+      ],
+      "why": "The denial comes last."
+     },
+     {
+      "id": "3",
+      "type": "type",
+      "ask": "No, I'm not an office worker. (leave yourself out)",
+      "answers": [
+       [
+        "いいえ",
+        "会社員",
+        "じゃないです"
+       ]
+      ],
+      "why": "The topic is known, so it is not said."
+     },
+     {
+      "id": "4",
+      "type": "type",
+      "ask": "Are you a doctor? (you are already talking with the person, so leave the topic out)",
+      "answers": [
+       [
+        "医者",
+        "です",
+        "か"
+       ]
+      ],
+      "why": "医者ですか。"
+     },
+     {
+      "id": "5",
+      "type": "type",
+      "ask": "Emma is not a doctor.",
+      "answers": [
+       [
+        "エマ",
+        "さん",
+        "は",
+        "医者",
+        "じゃないです"
+       ]
+      ],
+      "why": "The denial comes last."
+     },
+     {
+      "id": "6",
+      "type": "choose",
+      "ask": "会社員です. How can this be a whole sentence?",
+      "options": [
+       "It is slang",
+       "It is a question",
+       "The topic is known, so it is left out",
+       "It is not one"
+      ],
+      "answer": "The topic is known, so it is left out",
+      "why": "Japanese says the topic once."
+     },
+     {
+      "id": "7",
+      "type": "choose",
+      "ask": "How do you say you to Emma politely?",
+      "options": [
+       "With 私",
+       "With her name and さん",
+       "With こちら",
+       "With です"
+      ],
+      "answer": "With her name and さん",
+      "why": "エマさんは学生ですか。"
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "part": "writing",
+    "name": "Writing from memory",
+    "how": "Two kana, by finger or Pencil",
+    "items": [
+     {
+      "id": "0",
+      "type": "hand",
+      "ch": "も",
+      "ask": "Write the marker for \"also\", mo.",
+      "why": "Three strokes: the long hook first, then the two bars."
+     },
+     {
+      "id": "1",
+      "type": "hand",
+      "ch": "は",
+      "ask": "Write the marker for the topic, said wa.",
+      "why": "Three strokes: the left vertical, the bar, then the vertical with its loop."
+     }
+    ]
+   }
+  ]
+ },
+ "writingLead": {
+  "title": "Write the marker slot",
+  "text": "are the two markers of this lesson, and your first two kana. Use a finger or your Pencil."
+ },
+ "practiceRef": {
+  "title": "The five slots",
+  "rows": [
+   {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "先生"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "end": "。",
+    "en": "Is Tanaka-san a teacher too?"
+   },
+   {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "end": "。",
+    "en": "I am not a student."
+   },
+   {
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "end": "。",
+    "en": "I'm an office worker."
+   }
+  ]
+ },
+ "builder": {
+  "title": "Build one",
+  "about": "Change the topic, swap は for も, deny it, and ask. Watch the order: it never changes.",
+  "controls": [
+   {
+    "key": "s",
+    "pick": [
+     "私",
+     "田中さん",
+     "エマさん"
+    ]
+   },
+   {
+    "key": "mo",
+    "switch": "も"
+   },
+   {
+    "key": "neg",
+    "switch": "じゃない"
+   },
+   {
+    "key": "ka",
+    "switch": "か"
+   },
+   {
+    "key": "o",
+    "pick": [
+     "学生",
+     "会社員",
+     "アメリカ人"
+    ]
+   }
+  ],
+  "start": {
+   "s": "私",
+   "mo": "0",
+   "neg": "0",
+   "ka": "0",
+   "o": "学生"
+  },
+  "say": [
+   {
+    "when": {
+     "ka": "1"
+    },
+    "text": "か comes last, after です or じゃないです. Nothing else moves."
+   },
+   {
+    "when": {
+     "mo": "1"
+    },
+    "text": "も stands where は stood. The two never appear together."
+   },
+   {
+    "when": {
+     "neg": "1"
+    },
+    "text": "Only the ending changes: です becomes じゃないです."
+   },
+   {
+    "when": {},
+    "text": "Topic, marker, what it is, です. The verb closes the sentence."
+   }
+  ],
+  "rows": {
+   "私|0|0|0|学生": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "I am a student.",
+    "end": "。"
+   },
+   "私|0|0|0|会社員": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "I am an office worker.",
+    "end": "。"
+   },
+   "私|0|0|0|アメリカ人": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "I am American.",
+    "end": "。"
+   },
+   "私|0|0|1|学生": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I a student?",
+    "end": "。"
+   },
+   "私|0|0|1|会社員": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I an office worker?",
+    "end": "。"
+   },
+   "私|0|0|1|アメリカ人": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I American?",
+    "end": "。"
+   },
+   "私|0|1|0|学生": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "I am not a student.",
+    "end": "。"
+   },
+   "私|0|1|0|会社員": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "I am not an office worker.",
+    "end": "。"
+   },
+   "私|0|1|0|アメリカ人": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "I am not American.",
+    "end": "。"
+   },
+   "私|0|1|1|学生": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I not a student?",
+    "end": "。"
+   },
+   "私|0|1|1|会社員": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I not an office worker?",
+    "end": "。"
+   },
+   "私|0|1|1|アメリカ人": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I not American?",
+    "end": "。"
+   },
+   "私|1|0|0|学生": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "I am a student too.",
+    "end": "。"
+   },
+   "私|1|0|0|会社員": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "I am an office worker too.",
+    "end": "。"
+   },
+   "私|1|0|0|アメリカ人": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "I am American too.",
+    "end": "。"
+   },
+   "私|1|0|1|学生": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I a student too?",
+    "end": "。"
+   },
+   "私|1|0|1|会社員": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I an office worker too?",
+    "end": "。"
+   },
+   "私|1|0|1|アメリカ人": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I American too?",
+    "end": "。"
+   },
+   "私|1|1|0|学生": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "I am not a student either.",
+    "end": "。"
+   },
+   "私|1|1|0|会社員": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "I am not an office worker either.",
+    "end": "。"
+   },
+   "私|1|1|0|アメリカ人": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "I am not American either.",
+    "end": "。"
+   },
+   "私|1|1|1|学生": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I not a student either?",
+    "end": "。"
+   },
+   "私|1|1|1|会社員": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I not an office worker either?",
+    "end": "。"
+   },
+   "私|1|1|1|アメリカ人": {
+    "s": [
+     "私"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Am I not American either?",
+    "end": "。"
+   },
+   "田中さん|0|0|0|学生": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Tanaka-san is a student.",
+    "end": "。"
+   },
+   "田中さん|0|0|0|会社員": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Tanaka-san is an office worker.",
+    "end": "。"
+   },
+   "田中さん|0|0|0|アメリカ人": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Tanaka-san is American.",
+    "end": "。"
+   },
+   "田中さん|0|0|1|学生": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Tanaka-san a student?",
+    "end": "。"
+   },
+   "田中さん|0|0|1|会社員": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Tanaka-san an office worker?",
+    "end": "。"
+   },
+   "田中さん|0|0|1|アメリカ人": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Tanaka-san American?",
+    "end": "。"
+   },
+   "田中さん|0|1|0|学生": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Tanaka-san is not a student.",
+    "end": "。"
+   },
+   "田中さん|0|1|0|会社員": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Tanaka-san is not an office worker.",
+    "end": "。"
+   },
+   "田中さん|0|1|0|アメリカ人": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Tanaka-san is not American.",
+    "end": "。"
+   },
+   "田中さん|0|1|1|学生": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Tanaka-san a student?",
+    "end": "。"
+   },
+   "田中さん|0|1|1|会社員": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Tanaka-san an office worker?",
+    "end": "。"
+   },
+   "田中さん|0|1|1|アメリカ人": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Tanaka-san American?",
+    "end": "。"
+   },
+   "田中さん|1|0|0|学生": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Tanaka-san is a student too.",
+    "end": "。"
+   },
+   "田中さん|1|0|0|会社員": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Tanaka-san is an office worker too.",
+    "end": "。"
+   },
+   "田中さん|1|0|0|アメリカ人": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Tanaka-san is American too.",
+    "end": "。"
+   },
+   "田中さん|1|0|1|学生": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Tanaka-san a student too?",
+    "end": "。"
+   },
+   "田中さん|1|0|1|会社員": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Tanaka-san an office worker too?",
+    "end": "。"
+   },
+   "田中さん|1|0|1|アメリカ人": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Tanaka-san American too?",
+    "end": "。"
+   },
+   "田中さん|1|1|0|学生": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Tanaka-san is not a student either.",
+    "end": "。"
+   },
+   "田中さん|1|1|0|会社員": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Tanaka-san is not an office worker either.",
+    "end": "。"
+   },
+   "田中さん|1|1|0|アメリカ人": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Tanaka-san is not American either.",
+    "end": "。"
+   },
+   "田中さん|1|1|1|学生": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Tanaka-san a student either?",
+    "end": "。"
+   },
+   "田中さん|1|1|1|会社員": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Tanaka-san an office worker either?",
+    "end": "。"
+   },
+   "田中さん|1|1|1|アメリカ人": {
+    "s": [
+     "田中",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Tanaka-san American either?",
+    "end": "。"
+   },
+   "エマさん|0|0|0|学生": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Emma is a student.",
+    "end": "。"
+   },
+   "エマさん|0|0|0|会社員": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Emma is an office worker.",
+    "end": "。"
+   },
+   "エマさん|0|0|0|アメリカ人": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Emma is American.",
+    "end": "。"
+   },
+   "エマさん|0|0|1|学生": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Emma a student?",
+    "end": "。"
+   },
+   "エマさん|0|0|1|会社員": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Emma an office worker?",
+    "end": "。"
+   },
+   "エマさん|0|0|1|アメリカ人": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Emma American?",
+    "end": "。"
+   },
+   "エマさん|0|1|0|学生": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Emma is not a student.",
+    "end": "。"
+   },
+   "エマさん|0|1|0|会社員": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Emma is not an office worker.",
+    "end": "。"
+   },
+   "エマさん|0|1|0|アメリカ人": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Emma is not American.",
+    "end": "。"
+   },
+   "エマさん|0|1|1|学生": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Emma a student?",
+    "end": "。"
+   },
+   "エマさん|0|1|1|会社員": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Emma an office worker?",
+    "end": "。"
+   },
+   "エマさん|0|1|1|アメリカ人": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "は"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Emma American?",
+    "end": "。"
+   },
+   "エマさん|1|0|0|学生": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Emma is a student too.",
+    "end": "。"
+   },
+   "エマさん|1|0|0|会社員": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Emma is an office worker too.",
+    "end": "。"
+   },
+   "エマさん|1|0|0|アメリカ人": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "en": "Emma is American too.",
+    "end": "。"
+   },
+   "エマさん|1|0|1|学生": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Emma a student too?",
+    "end": "。"
+   },
+   "エマさん|1|0|1|会社員": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Emma an office worker too?",
+    "end": "。"
+   },
+   "エマさん|1|0|1|アメリカ人": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "です"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Is Emma American too?",
+    "end": "。"
+   },
+   "エマさん|1|1|0|学生": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Emma is not a student either.",
+    "end": "。"
+   },
+   "エマさん|1|1|0|会社員": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Emma is not an office worker either.",
+    "end": "。"
+   },
+   "エマさん|1|1|0|アメリカ人": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "en": "Emma is not American either.",
+    "end": "。"
+   },
+   "エマさん|1|1|1|学生": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "学生"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Emma a student either?",
+    "end": "。"
+   },
+   "エマさん|1|1|1|会社員": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "会社員"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Emma an office worker either?",
+    "end": "。"
+   },
+   "エマさん|1|1|1|アメリカ人": {
+    "s": [
+     "エマ",
+     "さん"
+    ],
+    "p": [
+     "も"
+    ],
+    "o": [
+     "アメリカ人"
+    ],
+    "v": [
+     "じゃないです"
+    ],
+    "q": [
+     "か"
+    ],
+    "en": "Isn't Emma American either?",
+    "end": "。"
+   }
+  }
+ },
+ "casual": {
+  "title": "How people really say it",
+  "idea": [
+   "The lesson teaches the polite style, the one you use with anyone you have just met. Between friends the same sentences shrink: です falls away, は falls away, and a rising voice does the work of か.",
+   "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
+   "Slang changes fast. These have not yet been read by a fluent speaker."
+  ],
+  "items": [
+   {
+    "said": "うん。",
+    "py": "un",
+    "plain": "はい。",
+    "en": "Yeah.",
+    "where": "spoken",
+    "note": "The everyday yes between friends. はい is the polite one."
+   },
+   {
+    "said": "ううん。",
+    "py": "uun",
+    "plain": "いいえ。",
+    "en": "Nope.",
+    "where": "spoken",
+    "note": "The everyday no: a longer sound with a dip in the middle. いいえ can sound stiff."
+   },
+   {
+    "said": "学生じゃない。",
+    "py": "gakusei ja nai",
+    "plain": "学生じゃないです。",
+    "en": "Not a student.",
+    "where": "spoken",
+    "note": "Among friends です drops off the end. じゃない alone is the plain form."
+   },
+   {
+    "said": "学生？",
+    "py": "gakusei?",
+    "plain": "学生ですか。",
+    "en": "A student?",
+    "where": "spoken",
+    "note": "A rising voice does the work of ですか."
+   },
+   {
+    "said": "私、エマ。",
+    "py": "watashi, Ema",
+    "plain": "私はエマです。",
+    "en": "I'm Emma.",
+    "where": "spoken",
+    "note": "In casual speech は and です can both drop. A short pause stands in for は."
+   },
+   {
+    "said": "よろしく！",
+    "py": "yoroshiku",
+    "plain": "よろしくお願いします。",
+    "en": "Nice to meet you!",
+    "where": "spoken",
+    "note": "The short form, for people your own age."
+   },
+   {
+    "said": "どうも。",
+    "py": "dōmo",
+    "en": "Hi. Thanks.",
+    "where": "spoken",
+    "note": "A light word for many moments: a nod of hello or of thanks."
+   },
+   {
+    "said": "マジ？",
+    "py": "maji?",
+    "en": "Seriously?",
+    "where": "slang",
+    "note": "From 真面目, serious. Said when something surprises you."
+   },
+   {
+    "said": "草",
+    "py": "kusa",
+    "en": "lol",
+    "where": "texting",
+    "say": "くさ",
+    "note": "Laughter online. It began as the letter w, for 笑う, to laugh. A row of w's looks like grass, and 草 is grass."
+   }
+  ]
+ }
+}

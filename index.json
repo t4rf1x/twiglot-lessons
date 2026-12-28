@@ -52,6 +52,21 @@
    ]
   },
   {
+   "id": "ja-foundations",
+   "language": "ja",
+   "name": "Japanese foundations",
+   "version": 1,
+   "path": "ja-foundations/pack.json",
+   "sha256": "a230722f5a4bf51dab5d10008eb5e5a6bb8fc94e50ed5f47809e12cf7fb8786f",
+   "files": [
+    {
+     "file": "lesson-1.json",
+     "bytes": 69323,
+     "sha256": "248c850129686c4e725a423f7907c22476688d1b2275c7b44a34caf444c13a3c"
+    }
+   ]
+  },
+  {
    "id": "pt-foundations",
    "language": "pt",
    "name": "Portuguese foundations",
