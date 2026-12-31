@@ -107,7 +107,7 @@
    "notes": [
     {
      "title": "Two vowels in one beat",
-     "text": "A weak vowel (i, u) beside a strong one (a, e, o) is said in one syllable with it.",
+     "text": "A weak vowel (i, u) beside a strong one (a, e, o) is said in one syllable with it. When the weak one carries a written accent, the two are apart: día has two syllables.",
      "examples": [
       {
        "say": "bien",
@@ -140,7 +140,7 @@
    "title": "The consonants",
    "idea": [
     "Across the chart is where in the mouth the sound is made, from the lips to the back. Down it is how.",
-    "p, t and k have no puff of air. b, d and g are full stops only at the start and after n or m; between vowels they soften until the air never quite stops."
+    "p, t and k have no puff of air. b, d and g are full stops at the start and after n or m, and d is one after l too, as in falda, skirt; between vowels they soften until the air never quite stops."
    ],
    "cols": [
     "Lips",
@@ -431,7 +431,7 @@
         "say": "perro",
         "word": "perro",
         "en": "dog",
-        "note": "The tongue tip flutters. rr between vowels, and r at the start of a word: rojo.",
+        "note": "The tongue tip flutters. rr between vowels, and r at the start of a word or after n, l or s: rojo, alrededor.",
         "term": "alveolar trill"
        }
       ],

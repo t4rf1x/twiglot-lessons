@@ -4,7 +4,7 @@
  "language": "pt",
  "name": "Portuguese foundations",
  "about": "From the first sentence, in the Portuguese of Brazil or of Portugal. The system, starting with the small words that fuse.",
- "version": 6,
+ "version": 7,
  "sounds": "sounds.json",
  "varieties": [
   {"tag": "pt-BR", "name": "Brazil"},
@@ -17,7 +17,7 @@
    "title": "Small words fuse with the article",
    "file": "lesson-1.json",
    "needs": null,
-   "checked": null
+   "checked": {"against": "the lesson checker, the Wiktionary language file and a dictionary's page on stress", "by": "Claude (no fluent speaker yet)", "on": "2026-12-31"}
   },
   {
    "id": "pt-2",

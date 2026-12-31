@@ -13,7 +13,7 @@
    "name": "Vowels",
    "title": "Vowels through the mouth",
    "idea": [
-    "Portuguese has two e sounds and two o sounds, one closed and one open, and the difference can change a word: avô is grandfather, avó is grandmother. An accent shows which: ê and ô are closed, é and ó are open.",
+    "Portuguese has two e sounds and two o sounds, one closed and one open, and the difference can change a word: avô is grandfather, avó is grandmother. An accent shows which: ê and ô are closed, é and ó are open. Before a final m, as in também, é is nasal and not open.",
     "Across the chart is where the tongue is; down it is how open the mouth is."
    ],
    "cols": [
@@ -245,7 +245,7 @@
    "title": "Vowels through the nose",
    "idea": [
     "A vowel with a til (ã, õ), or followed by m or n in the same syllable, is said through the nose. The m or n is not pronounced as a consonant: do not close the lips at the end of bom or sim.",
-    "Two nasal vowels can slide together. ão, the most common ending in the language, is one of them."
+    "Two nasal vowels can slide together. ão, a very common ending, is one of them."
    ],
    "items": [
     {
@@ -652,7 +652,7 @@
    "name": "Stress",
    "title": "Where the stress falls",
    "idea": [
-    "A word ending in a, e, o (with or without s) or in m is stressed on the syllable before the last. A word ending in anything else, such as i, u, l, r or z, is stressed on the last. A written accent marks every word that breaks those two rules."
+    "A word ending in a, e or o (with or without s), or in -am, -em or -ens, is stressed on the syllable before the last. A word ending in anything else, such as i, u, l, r, z, -im, -om or -um, is stressed on the last. A written accent marks every word that breaks those two rules."
    ],
    "lead": "sp",
    "items": [
@@ -666,11 +666,19 @@
     },
     {
      "ipa": "ˈfa.lɐ̃w̃",
-     "sp": "ends in m",
+     "sp": "ends in -am or -em",
      "say": "falam",
      "word": "falam",
      "en": "they speak",
      "note": "Next to last: FA-lam."
+    },
+    {
+     "ipa": "a.ˈsĩ",
+     "sp": "ends in -im, -om or -um",
+     "say": "assim",
+     "word": "assim",
+     "en": "like this",
+     "note": "Last: as-SIM. It needs no accent."
     },
     {
      "ipa": "fa.ˈlah",

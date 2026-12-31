@@ -479,7 +479,7 @@
    "gl": "happy",
    "pos": "Adjective",
    "slot": "o",
-   "note": "Happy. It ends in a consonant, so it is the same for a man and a woman. The stress is on the last syllable."
+   "note": "Happy. It ends in z, so it is the same for a man and a woman. The stress is on the last syllable."
   },
   "brasileiro": {
    "gl": "Brazilian",
@@ -539,7 +539,7 @@
    "gl": "teacher",
    "pos": "Noun for a person",
    "slot": "o",
-   "note": "A teacher. A woman is professora: a word ending in a consonant adds -a.",
+   "note": "A teacher. A woman is professora: a word in -or usually adds -a.",
    "forms": [
     [
      "professor",
@@ -2333,7 +2333,7 @@
    "title": "Ser says what someone is",
    "idea": [
     "Ser names what a person is: a profession, a nationality, where they are from. These are answers to who are you, and they do not change from one day to the next.",
-    "After ser a profession takes no article: ela é médica, not a doctor but simply doctor. Words for people match the person: -o for a man and -a for a woman, and a word ending in a consonant adds -a."
+    "After ser a profession takes no article: ela é médica, not a doctor but simply doctor. Words for people match the person: -o for a man and -a for a woman, and a word in -or or -ês usually adds -a: professora, francesa."
    ],
    "focus": "v",
    "examples": [
@@ -2513,7 +2513,7 @@
    "title": "Estar says how someone is right now",
    "idea": [
     "A state that comes and goes takes estar: tired, ill, busy, fine. Eu estou cansado is true today and may not be tomorrow.",
-    "The describing word matches the person: cansado for a man, cansada for a woman. Words ending in e or a consonant do not change: doente, feliz. Muito, very, goes right before the word."
+    "The describing word matches the person: cansado for a man, cansada for a woman. Words ending in e do not change, and neither do most that end in z or l: doente, feliz. Those in -or and -ês are the ones that usually add -a. Muito, very, goes right before the word."
    ],
    "focus": "o",
    "examples": [
@@ -2838,7 +2838,7 @@
    },
    {
     "name": "The stroke and the roof",
-    "text": "The stroke marks an open vowel, and the roof a closed one, close to the ay of day cut short.",
+    "text": "The stroke marks an open vowel, and the roof a closed one, close to the ay of day cut short. Before a final m the vowel is nasal and not open, even with the stroke: também.",
     "words": [
      "é",
      "médico",
@@ -2906,7 +2906,7 @@
     ],
     "strong": 1,
     "word": "estamos",
-    "why": "It ends in s, so the second to last."
+    "why": "It ends in -os, so the second to last."
    },
    {
     "syl": [
@@ -3573,7 +3573,7 @@
        "professore"
       ],
       "answer": "professora",
-      "why": "A word ending in a consonant adds -a."
+      "why": "A word in -or usually adds -a."
      }
     ]
    },

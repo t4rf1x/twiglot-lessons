@@ -2197,7 +2197,7 @@
     [
      "French",
      "j’habite, tu habites, il habite",
-     "Three spellings, one sound."
+     "Two spellings, one sound."
     ]
    ]
   },
@@ -2304,7 +2304,7 @@
    "title": "Em and de fuse with the article",
    "idea": [
     "Em is in, and de is from. Before a noun with an article they do not stand alone. They fuse with it into one short word: em + o is no, em + a is na, de + o is do, de + a is da.",
-    "The fusion is not a choice. Em o Brasil is never written or said. Where the noun has no article, there is nothing to fuse with, and em and de stay as they are."
+    "The fusion is not a choice. Em o Brasil is never written or said. Where the noun has no article, there is nothing to fuse with, and em and de stay as they are. One exception comes much later: before the subject of an infinitive, careful writing keeps de and o apart, as in antes de o Lucas chegar, before Lucas arrives."
    ],
    "focus": "p",
    "examples": [
@@ -2656,7 +2656,7 @@
   "title": "Nasal vowels, and vowels that fade",
   "idea": [
    "Portuguese is spelled regularly, but several letters do not sound as an English reader expects. These are the sounds of Portugal, where a vowel without stress fades and is often barely said.",
-   "Stress falls on the second to last syllable of a word that ends in a, e, o, m or s, and on the last syllable of one that ends in l, r, z, i or u. A written accent overrides both: olá, também, inglês."
+   "Stress falls on the second to last syllable of a word that ends in a, e or o, with or without s, or in -am, -em or -ens. It falls on the last syllable of a word that ends in l, r, z, i or u, or in -im, -om or -um: jardim, garden, needs no accent. A written accent overrides both: olá, também, inglês."
   ],
   "rules": [
    {
@@ -2689,7 +2689,7 @@
    },
    {
     "name": "S at the end",
-    "text": "At the end of a word, s is the sh of shoe: moras ends in sh. Before b, d, g or m it is the s of measure, as in Lisboa.",
+    "text": "At the end of a word, s is the sh of shoe: moras ends in sh. When the next word starts with a vowel it is a z instead: moras aqui has a z in the middle. Before a voiced consonant, such as b, d, g, m or n, it is the s of measure, as in Lisboa.",
     "words": [
      "moras",
      "falas",
@@ -2699,7 +2699,7 @@
    },
    {
     "name": "R",
-    "text": "Between vowels and beside a consonant, r is one quick tap of the tongue. At the start of a word, and written rr, it is made at the back of the throat.",
+    "text": "Between vowels and beside most consonants, r is one quick tap of the tongue. At the start of a word, after n, l or s, as in honra, honor, and written rr, it is made at the back of the throat.",
     "words": [
      "moro",
      "Porto",
@@ -2782,7 +2782,7 @@
     ],
     "strong": 1,
     "word": "falamos",
-    "why": "It ends in s, so the second to last."
+    "why": "It ends in -os, so the second to last."
    },
    {
     "syl": [
@@ -2800,7 +2800,7 @@
     ],
     "strong": 1,
     "word": "também",
-    "why": "It ends in m, but the accent overrides the rule."
+    "why": "It ends in -em, but the accent overrides the rule."
    },
    {
     "syl": [
@@ -3905,7 +3905,7 @@
       "answers": [
        "também"
       ],
-      "why": "It ends in m, so the stress on the last syllable has to be marked."
+      "why": "It ends in -em, so the stress on the last syllable has to be marked."
      },
      {
       "id": "aqui",

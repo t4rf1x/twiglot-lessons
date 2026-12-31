@@ -2677,7 +2677,7 @@
     ],
     "note": "These are hints and not rules. La mano, the hand, ends in -o and is feminine. El día, the day, ends in -a and is masculine."
    },
-   "notice": "For a person the gender follows the person: un amigo, una amiga, el profesor, la profesora. Estudiante has one form for both, so only the article tells: el estudiante, la estudiante. In the dialogue Marta says Diego needs una amiga española.",
+   "notice": "For a person the gender usually follows the person: un amigo, una amiga, el profesor, la profesora. A few nouns keep one gender for everyone: una persona, una víctima. Estudiante has one form for both, so only the article tells: el estudiante, la estudiante. In the dialogue Marta says Diego needs una amiga española.",
    "breaks": [
     {
      "mark": "*",
@@ -2704,7 +2704,7 @@
     [
      "Spanish",
      "un libro, la casa",
-     "Two genders. The article shows which, and the ending often does too."
+     "Two genders. The article nearly always shows which, and the ending often does too."
     ],
     [
      "French",
@@ -2721,7 +2721,7 @@
   {
    "title": "More than one: -s or -es, and the article follows",
    "idea": [
-    "More than one adds -s after a vowel and -es after a consonant: libro, libros and ciudad, ciudades. Unlike French, the ending is said aloud.",
+    "More than one adds -s after a vowel and -es after a consonant: libro, libros and ciudad, ciudades. A noun that already ends in an -s without stress does not change: el lunes, los lunes, Monday and Mondays. Unlike French, the ending is said aloud, though in some regions the -s is only a breath or is lost.",
     "The article follows its noun into the plural: el becomes los, and la becomes las. Un and una become unos and unas, some, which can be left out. Hay never changes: it is there is and there are."
    ],
    "focus": "n",
@@ -2920,7 +2920,7 @@
    "title": "The adjective comes after the noun and copies it",
    "idea": [
     "A describing word follows its noun: un libro nuevo, a book new. Then it copies the noun's gender and number, so the same ending runs through the whole phrase: unas casas nuevas.",
-    "An adjective in -o has four forms: nuevo, nueva, nuevos, nuevas. One that ends in -e or in a consonant has two, since it has no -o to turn into -a: grande, grandes and difícil, difíciles."
+    "An adjective in -o has four forms: nuevo, nueva, nuevos, nuevas. One that ends in -e or in a consonant usually has two, since it has no -o to turn into -a: grande, grandes and difícil, difíciles. Nationalities and words in -dor are the main exceptions, and the table shows them."
    ],
    "focus": "j",
    "examples": [
@@ -3075,9 +3075,14 @@
       "a nationality",
       "español, española",
       "españoles, españolas"
+     ],
+     [
+      "ends in -dor",
+      "trabajador, trabajadora",
+      "trabajadores, trabajadoras"
      ]
     ],
-    "note": "Nationalities are the exception among the consonant words: they add -a for the feminine. Inglés does the same and loses its accent on the way: inglesa, ingleses, inglesas."
+    "note": "Nationalities and words in -dor, such as trabajador, hard-working, are the main exceptions among the consonant words: they add -a for the feminine. So do many in -ón, -án and -ín. Inglés does the same and loses its accent on the way: inglesa, ingleses, inglesas."
    },
    "notice": "The noun decides and the adjective follows, even when the noun's ending misleads: un problema nuevo, una ciudad nueva. In the dialogue every adjective comes after its noun: un libro pequeño, libros caros, una amiga española.",
    "breaks": [
@@ -3453,7 +3458,7 @@
  "casual": {
   "title": "How people really say it",
   "idea": [
-   "The lesson teaches the Spanish you write. In speech the endings all stay, and agreement is never dropped. What changes is the words: long ones are clipped and everyday ones replace them.",
+   "The lesson teaches the Spanish you write. In speech agreement stays, but the sound of an ending can weaken: in the Caribbean, in southern Spain and along much of the coast of Latin America, a final -s is often only a breath, or is lost. The words change too: long ones are clipped and everyday ones replace them.",
    "None of this is in the test. Read it so that real speech and real messages do not surprise you, and use it once you know who you are talking to.",
    "Slang changes fast and differs from country to country. These have not yet been read by a fluent speaker."
   ],
@@ -3812,7 +3817,7 @@
        "Yes, the -s is said"
       ],
       "answer": "Yes, the -s is said",
-      "why": "Spanish says its plural -s aloud."
+      "why": "Spanish says its plural -s aloud, though in some regions it is only a breath or is lost."
      },
      {
       "id": "hint",
@@ -3850,7 +3855,7 @@
        "With an adjective"
       ],
       "answer": "With its article: la ciudad",
-      "why": "The article always shows the gender, even where the ending does not."
+      "why": "The article nearly always shows the gender, even where the ending does not. A few feminine nouns take el in the singular, such as el agua, the water."
      },
      {
       "id": "house",

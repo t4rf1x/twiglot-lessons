@@ -30,9 +30,9 @@
    "id": "es-foundations",
    "language": "es",
    "name": "Spanish foundations",
-   "version": 8,
+   "version": 9,
    "path": "es-foundations/pack.json",
-   "sha256": "a550b98c07e4e41456db5bf9ff2b9a4e2d5bea8dc554eb7a1039e8ef1f8bff30",
+   "sha256": "425b546abecd74859e70eadd43fbc783fce8b82ad952ed097eee8704d882a2bc",
    "files": [
     {
      "file": "lesson-1.json",
@@ -41,13 +41,13 @@
     },
     {
      "file": "lesson-2.json",
-     "bytes": 86338,
-     "sha256": "48084032bf58aaab6bc78e8d15efbcb23072016fc97abed0b19e4e6169e444e2"
+     "bytes": 87147,
+     "sha256": "062ef7e3125c0238e3ea5098c6f7e778571504a5c81c3da1285a97b0003e330a"
     },
     {
      "file": "sounds.json",
-     "bytes": 14918,
-     "sha256": "80b58bf3baf1d9b808df7ab51b75e35d39ff001997878e222b575f9fdcb0f180"
+     "bytes": 15076,
+     "sha256": "c1b1e40944b1c48e31373a830247980b477ae19835188ee9766f24ea9f16a08f"
     }
    ]
   },
@@ -105,39 +105,39 @@
    "id": "pt-foundations",
    "language": "pt",
    "name": "Portuguese foundations",
-   "version": 6,
+   "version": 7,
    "path": "pt-foundations/pack.json",
-   "sha256": "9cf74935a108724c0b1d032e4c37518d968c4975c7ec0d6ff120f5205098b4fb",
+   "sha256": "635771ae0e1ef79d61c4b822d25bdaa04457c951bc0ed725468d3ca043ce827d",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 71515,
-     "sha256": "185df062871332b7c4ca43d5cabd9ec41ca71c106f32f0819d67b7420f24d37b"
+     "bytes": 71780,
+     "sha256": "65671f73daa36a2c2cd6b71db0b09dd49b8268057e7dd50e736bfdf264f7371d"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 74999,
-     "sha256": "30028a838b417869b186807675e5c161c09c6f3f79de7bd4cf865462926a804f"
+     "bytes": 75162,
+     "sha256": "a1cfd3552edb600c61a96db9cd8dcdb6b4cbe5de01ae7c12025bf127b6d8b16f"
     },
     {
      "file": "sounds.json",
-     "bytes": 16829,
-     "sha256": "192f922421bab738c26f03312d6eb5c2cceb7fbe2b840e94303f7b0e29f8ca14"
+     "bytes": 17103,
+     "sha256": "c612971101c8d836fe77c7688ae4c59b5ca92137a80c9c0a976e6762c07cab08"
     },
     {
      "file": "lesson-1.pt-PT.json",
-     "bytes": 72016,
-     "sha256": "2cdb586cfca8f7eab5df2dcef2663edb78e0981a13557b23b39f274c6ac14348"
+     "bytes": 72446,
+     "sha256": "15ea2d45e4248ed83bc3486e326dc5bfdd16b862ba50bac1711b67fd3b684617"
     },
     {
      "file": "lesson-2.pt-PT.json",
-     "bytes": 76518,
-     "sha256": "17bd1f1ee03410025c55f95add1d0c76aa3e623ae18c392642cbe8576e591984"
+     "bytes": 76683,
+     "sha256": "45a9ca2af05fdde4acfcbf7e06235e20a85637b6e88ad9b8f317fa4ae0119fff"
     },
     {
      "file": "sounds.pt-PT.json",
-     "bytes": 18944,
-     "sha256": "e84ba0b69ce5431a9db80e39debfb172b07ac572f9fc05aa3f5ce022ee852103"
+     "bytes": 19611,
+     "sha256": "886243fc96afcbb4162b4d4cd3bf48aea2e2b0ee7883fd3614c79cc7dfd05fed"
     }
    ]
   },

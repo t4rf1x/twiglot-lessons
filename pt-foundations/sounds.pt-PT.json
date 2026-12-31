@@ -13,8 +13,8 @@
    "name": "Vowels",
    "title": "Vowels through the mouth",
    "idea": [
-    "Portuguese has two e sounds and two o sounds, one closed and one open, and the difference can change a word: avô is grandfather, avó is grandmother. An accent shows which: ê and ô are closed, é and ó are open.",
-    "Across the chart is where the tongue is; down it is how open the mouth is. The two in the middle column that English lacks belong to syllables without stress."
+    "Portuguese has two e sounds and two o sounds, one closed and one open, and the difference can change a word: avô is grandfather, avó is grandmother. An accent shows which: ê and ô are closed, é and ó are open. Before a final m, as in também, é is nasal and not open.",
+    "Across the chart is where the tongue is; down it is how open the mouth is. In the middle column, the short e of de belongs only to syllables without stress. The weak a mostly does too, but before m, n or nh it can carry the stress: cama, bed, and falamos, we speak."
    ],
    "cols": [
     "Front",
@@ -117,7 +117,7 @@
         "say": "casa",
         "word": "casa",
         "en": "house",
-        "note": "An a without stress, close to the a of about: listen to the second a.",
+        "note": "An a without stress, close to the a of about: listen to the second a. Before m, n or nh a stressed a has this sound too: cama.",
         "term": "near-open central vowel"
        }
       ],
@@ -276,7 +276,7 @@
    "title": "Vowels through the nose",
    "idea": [
     "A vowel with a til (ã, õ), or followed by m or n in the same syllable, is said through the nose. The m or n is not pronounced as a consonant: do not close the lips at the end of bom or sim.",
-    "Two nasal vowels can slide together. ão, the most common ending in the language, is one of them."
+    "Two nasal vowels can slide together. ão, a very common ending, is one of them."
    ],
    "items": [
     {
@@ -353,7 +353,7 @@
    "name": "Consonants",
    "title": "The consonants",
    "idea": [
-    "Across the chart is where in the mouth the sound is made; down it is how. Three things are Portugal's own: an s at the end of a syllable is a sh, an l at the end of a syllable is dark, and the strong r is made at the back of the throat."
+    "Across the chart is where in the mouth the sound is made; down it is how. Three things are Portugal's own: an s at the end of a syllable is usually a sh, an l at the end of a syllable is dark, and the strong r is made at the back of the throat."
    ],
    "cols": [
     "Lips",
@@ -469,7 +469,7 @@
         "say": "casa",
         "word": "casa",
         "en": "house",
-        "note": "One s between two vowels is a z.",
+        "note": "One s between two vowels is a z. So is an s or z at the end of a word when the next word starts with a vowel: os amigos.",
         "term": "voiced alveolar fricative"
        }
       ],
@@ -480,7 +480,7 @@
         "say": "inglês",
         "word": "inglês",
         "en": "English",
-        "note": "The sh of shoe. An s or z that ends a word or stands before p, t, c or f has this sound: inglês, estou, feliz.",
+        "note": "The sh of shoe. An s or z has this sound at the end of a word said alone, and before p, t, c or f: inglês, feliz, estou.",
         "term": "voiceless postalveolar fricative"
        },
        {
@@ -489,7 +489,7 @@
         "say": "hoje",
         "word": "hoje",
         "en": "today",
-        "note": "The s of measure. g has this sound before e and i, and so has an s before b, d, g or m: Lisboa, mesmo.",
+        "note": "The s of measure. g has this sound before e and i, and so has an s before a voiced consonant, such as b, d, g, m or n: Lisboa, mesmo.",
         "term": "voiced postalveolar fricative"
        }
       ],
@@ -650,7 +650,7 @@
     },
     {
      "title": "S changes with its neighbour",
-     "text": "The same written s is four sounds: s at the start of a word, z between vowels, sh at the end, and the s of measure before b, d, g or m.",
+     "text": "The same written s is four sounds: s at the start of a word, z between vowels, sh at the end, and the s of measure before a voiced consonant, such as b, d, g, m or n. A final s follows the next word: os amigos has a z, because a vowel comes after it.",
      "examples": [
       {
        "say": "sim",
@@ -682,8 +682,8 @@
    "name": "Stress",
    "title": "Where the stress falls",
    "idea": [
-    "A word ending in a, e, o (with or without s) or in m is stressed on the syllable before the last. A word ending in anything else, such as i, u, l, r or z, is stressed on the last. A written accent marks every word that breaks those two rules.",
-    "Stress matters more in Portugal than anywhere else Portuguese is spoken, because only the stressed vowel is said in full."
+    "A word ending in a, e or o (with or without s), or in -am, -em or -ens, is stressed on the syllable before the last. A word ending in anything else, such as i, u, l, r, z, -im, -om or -um, is stressed on the last. A written accent marks every word that breaks those two rules.",
+    "Stress matters a great deal in Portugal, because the vowels around the stressed one are weakened."
    ],
    "lead": "sp",
    "items": [
@@ -697,11 +697,19 @@
     },
     {
      "ipa": "ˈfa.lɐ̃w̃",
-     "sp": "ends in m",
+     "sp": "ends in -am or -em",
      "say": "falam",
      "word": "falam",
      "en": "they speak",
      "note": "Next to last: FA-lam."
+    },
+    {
+     "ipa": "ɐ.ˈsĩ",
+     "sp": "ends in -im, -om or -um",
+     "say": "assim",
+     "word": "assim",
+     "en": "like this",
+     "note": "Last: as-SIM. It needs no accent."
     },
     {
      "ipa": "fɐ.ˈlaɾ",
