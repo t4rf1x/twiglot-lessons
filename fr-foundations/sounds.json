@@ -186,7 +186,17 @@
       ],
       [],
       [],
-      []
+      [
+       {
+        "ipa": "ɑ",
+        "sp": "â",
+        "say": "pâte",
+        "word": "pâte",
+        "en": "dough",
+        "note": "The a of father, further back. Many speakers no longer make it and say the a of chat instead, so you may hear no difference.",
+        "term": "open back unrounded vowel"
+       }
+      ]
      ]
     }
    ],
@@ -597,7 +607,7 @@
     },
     {
      "title": "Liaison",
-     "text": "A silent last consonant wakes up when the next word starts with a vowel, and is said as that word's first sound.",
+     "text": "A silent last consonant often wakes up when the next word starts with a vowel, and is said as that word's first sound. The t of et never does: et elle is said with no t.",
      "examples": [
       {
        "say": "les amis",
@@ -613,7 +623,7 @@
     },
     {
      "title": "h is silent",
-     "text": "It is never said.",
+     "text": "It is never said. Most words that start with h act as if they started with the vowel: l’hôtel. Some do not, and take no linking sound either: le héros, les héros.",
      "examples": [
       {
        "say": "homme",

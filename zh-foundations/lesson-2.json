@@ -50,7 +50,7 @@
    "gl": "this",
    "pos": "Pronoun",
    "slot": "s",
-   "note": "Points at something near. Also said zhèi in everyday speech."
+   "note": "Points at something near. Alone it is zhè. Before a measure word, which comes in Lesson 4, many people say zhèi."
   },
   "那": {
    "py": "nà",
@@ -60,7 +60,7 @@
    "gl": "that",
    "pos": "Pronoun",
    "slot": "s",
-   "note": "Points at something further away. Also said nèi in everyday speech."
+   "note": "Points at something further away. Alone it is nà. Before a measure word, which comes in Lesson 4, many people say nèi."
   },
   "书": {
    "py": "shū",
@@ -271,7 +271,7 @@
    "gl": "student",
    "pos": "Noun",
    "slot": "o",
-   "note": "No article and no plural ending: 学生 is a student, the student, or students."
+   "note": "Needs no article and no plural ending: 学生 is a student, the student, or students."
   },
   "名字": {
    "py": "míngzi",
@@ -1167,7 +1167,7 @@
      "hl": "o"
     }
    ],
-   "notice": "们 makes a pronoun plural: 我们 we, 你们 you all, 他们 they. Nouns and verbs stay as they are, so 他们是学生 is \"they are students\" with nothing else changed.",
+   "notice": "们 makes a pronoun plural: 我们 we, 你们 you all, 他们 they. Verbs stay as they are and nouns can too, so 他们是学生 is \"they are students\" with nothing else changed. A noun for people can also take 们, as in 老师们, teachers, but not after a number.",
    "breaks": [
     {
      "mark": "?",

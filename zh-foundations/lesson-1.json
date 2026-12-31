@@ -68,7 +68,7 @@
    "gl": "student",
    "pos": "Noun",
    "slot": "o",
-   "note": "No article and no plural ending: 学生 is a student, the student, or students."
+   "note": "Needs no article and no plural ending: 学生 is a student, the student, or students."
   },
   "名字": {"py": "míngzi", "gl": "name", "pos": "Noun", "slot": "o", "note": "Often used with 什么: 什么名字, \"what name\"."},
   "什么": {

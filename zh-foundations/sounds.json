@@ -776,6 +776,7 @@
      "cells": [
       [],
       [],
+      [],
       [
        {
         "ipa": "ɤ",
@@ -787,9 +788,7 @@
         "en": "hungry",
         "note": "Like the u of fur without the r: an o said with the lips spread.",
         "term": "close-mid back unrounded vowel"
-       }
-      ],
-      [
+       },
        {
         "ipa": "o",
         "sp": "o",
@@ -1113,7 +1112,7 @@
    "name": "Words",
    "title": "How Mandarin builds words",
    "idea": [
-    "A Mandarin word never changes its shape. There is no ending for who does it, for when, or for more than one: 是 is am, is, are, was and were.",
+    "A Mandarin word hardly ever changes its shape. There is no ending for who does it or for when, and none for more than one except 们, for people: 是 is am, is, are, was and were.",
     "New words are made by putting whole syllables side by side. Each syllable is one character, and nearly always carries a meaning of its own, so a long word can be read from its pieces."
    ],
    "pieces": [

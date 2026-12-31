@@ -55,24 +55,24 @@
    "id": "fr-foundations",
    "language": "fr",
    "name": "French foundations",
-   "version": 9,
+   "version": 10,
    "path": "fr-foundations/pack.json",
-   "sha256": "dd212038809767cbcc428695dd8b960a32996bada2edff92673bd5eb23263a5d",
+   "sha256": "fc0d2dffdb706d58166c1c925dd4a31a6ccca7851255ac92efbbd761be0de2f8",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 75453,
-     "sha256": "8e034264fc334ec001ef5088f358b2c0cc9a5689209d3791ce941c2d95c3a027"
+     "bytes": 75743,
+     "sha256": "d9c74dfa0605898d77590e56f990f10627dfa50fd6ebe947e21402fcd0d0ff3c"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 78969,
-     "sha256": "10198460a62ca0807c5bfd86576d712257beaf0bfbb1960d1f5f7ea7231e21f5"
+     "bytes": 79377,
+     "sha256": "b6db1c58c2b3d57bd2e50141d3285ba117d9f98ca32649481828be472ffffde6"
     },
     {
      "file": "sounds.json",
-     "bytes": 16281,
-     "sha256": "cc523b330c57f8f7e41c69cdae6c8a9653db00ff503f4ba6fe3d09219bb1d46c"
+     "bytes": 16814,
+     "sha256": "28046601a56e3397f962e501f5276ec1f286ea2e396c0984eb401c1fa0d85bf1"
     }
    ]
   },
@@ -145,24 +145,24 @@
    "id": "zh-foundations",
    "language": "zh-Hans",
    "name": "Mandarin foundations",
-   "version": 11,
+   "version": 12,
    "path": "zh-foundations/pack.json",
-   "sha256": "22d9380626ad78c5a40983aeb9dce6f0e093f0228211782a06d157b91966fab4",
+   "sha256": "a26186979a1f44f6fd1e0bd3030befe7e052480bd2e1946c816f2ce6933d5733",
    "files": [
     {
      "file": "lesson-1.json",
-     "bytes": 49558,
-     "sha256": "81dd4e6aa13146e2e636b5b1e9ac630464e30bbe9d1cafa86c5258028317c984"
+     "bytes": 49564,
+     "sha256": "915fd4dbfd0b1c2a704625617a0796eff3f58bc6313c4df05f14a18041ada657"
     },
     {
      "file": "lesson-2.json",
-     "bytes": 78433,
-     "sha256": "f16576ea79fd1b4aa90cc200e82a5bf7310af6e7b9a25b58c1c7932168840c20"
+     "bytes": 78640,
+     "sha256": "0f398e6c1b7332eb2799dac48fe2f57f104fe0e912239e6ebc95acac92ebfe0e"
     },
     {
      "file": "sounds.json",
-     "bytes": 24629,
-     "sha256": "c716221844bccb03010096c8f426f6757607826160714aa4c4cfcd30dd60b095"
+     "bytes": 24660,
+     "sha256": "d593ec14e8d3030ca04fec18647dbf5ca0177595ea1b03a2a7e3002a6c5cc0de"
     }
    ]
   }

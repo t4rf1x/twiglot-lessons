@@ -704,18 +704,18 @@
  },
  "talks": [
   {
-   "title": "Vous habitez à Lyon ?",
-   "scene": "The same evening, an hour later. Now Camille asks the questions.",
+   "title": "Tu habites à Lyon ?",
+   "scene": "The same evening, an hour later. Now Camille asks the questions, and the two still say tu.",
    "lines": [
     {
      "who": "Camille",
      "parts": [
       {
        "s": [
-        "Vous"
+        "Tu"
        ],
        "v": [
-        "habitez"
+        "habites"
        ],
        "o": [
         "à",
@@ -775,10 +775,10 @@
         "Et"
        ],
        "s": [
-        "vous"
+        "tu"
        ],
        "v": [
-        "travaillez"
+        "travailles"
        ],
        "o": [
         "à",
@@ -832,10 +832,10 @@
      "parts": [
       {
        "s": [
-        "Vous"
+        "Tu"
        ],
        "v": [
-        "cherchez"
+        "cherches"
        ],
        "o": [
         "un",
@@ -883,20 +883,20 @@
         "Est-ce que"
        ],
        "s": [
-        "vous"
+        "tu"
        ],
        "v": [
-        "parlez"
+        "aimes"
        ],
        "o": [
-        "anglais"
+        "Paris"
        ],
        "end": " ?",
-       "en": "Do you speak English?"
+       "en": "Do you like Paris?"
       }
      ],
      "also": [
-      "Vous parlez anglais ?"
+      "Tu aimes Paris ?"
      ]
     },
     {
@@ -904,24 +904,30 @@
      "parts": [
       {
        "c": [
-        "Oui,"
+        "Non,"
        ],
        "s": [
         "je"
        ],
+       "n": [
+        "n’"
+       ],
        "v": [
-        "parle"
+        "aime"
+       ],
+       "a": [
+        "pas"
        ],
        "o": [
-        "anglais"
+        "Paris"
        ],
        "end": ".",
-       "en": "Yes, I speak English."
+       "en": "No, I don't like Paris."
       },
       {
        "x": [
         "Et",
-        "vous"
+        "toi"
        ],
        "end": " ?",
        "en": "And you?"
@@ -933,19 +939,19 @@
      "parts": [
       {
        "s": [
-        "Je"
+        "J’"
        ],
        "v": [
-        "parle"
+        "aime"
        ],
        "a": [
-        "aussi"
+        "beaucoup"
        ],
        "o": [
-        "anglais"
+        "Paris"
        ],
        "end": ".",
-       "en": "I speak English too."
+       "en": "I like Paris a lot."
       },
       {
        "c": [
@@ -956,13 +962,13 @@
         "on"
        ],
        "v": [
-        "parle"
+        "aime"
        ],
        "o": [
-        "français"
+        "Lyon"
        ],
        "end": " !",
-       "en": "But here, we speak French!"
+       "en": "But here, we like Lyon!"
       }
      ]
     }
@@ -2569,7 +2575,7 @@
      "en": "They study in Paris."
     }
    ],
-   "notice": "In the dialogue every verb has its subject, even in a short answer: Oui, je parle français. Spanish would answer Sí, hablo. Je shrinks to j’ before a vowel sound, and a silent h counts as one: j’habite, j’aime, j’étudie.",
+   "notice": "In the dialogue every verb has its subject, even in a short answer: Oui, je parle français. Spanish would answer Sí, hablo. Je shrinks to j’ before a vowel sound, and a silent h usually counts as one: j’habite, j’aime, j’étudie. Some words that start with h block the shrinking and the linking z, though their h is not said either: the hero is le héros, not l’héros, and les héros has no z. Those words have to be learned one by one.",
    "breaks": [
     {
      "mark": "*",

@@ -478,7 +478,7 @@
    ],
    "pos": "Article",
    "slot": "o",
-   "note": "After ne and pas, un, une and des all become de: pas de travail. It shrinks to d’ before a vowel sound: pas d’appartement."
+   "note": "After ne and pas, un, une and des become de: pas de travail. It shrinks to d’ before a vowel sound: pas d’appartement. After être, to be, they stay: ce n’est pas un livre."
   },
   "livre": {
    "gl": "book",
@@ -2203,7 +2203,7 @@
    "title": "Le, la, l’: the same choice for the",
    "idea": [
     "The works the same way: le before a masculine noun, la before a feminine one. Un livre becomes le livre once you both know which book is meant.",
-    "Before a vowel sound, le and la both shrink to l’, just as je shrinks to j’. A silent h counts: l’hôtel. Then the article no longer shows the gender, which is one more reason to learn the noun with un or une."
+    "Before a vowel sound, le and la both shrink to l’, just as je shrinks to j’. A silent h usually counts: l’hôtel. Some words that start with h block it, though their h is not said either: le héros, the hero, never l’héros. After l’ the article no longer shows the gender, which is one more reason to learn the noun with un or une."
    ],
    "focus": "o",
    "examples": [
@@ -2491,7 +2491,7 @@
       "les livres, les villes, les amis"
      ]
     ],
-    "note": "Before a vowel sound the s of les and des is heard as z and links to the noun: les amis, des écoles. Before a consonant it is silent."
+    "note": "Before a vowel sound the s of les and des is heard as z and links to the noun: les amis, des écoles. Before a consonant it is silent, and so it is before the h of les héros."
    },
    "notice": "Listen to the article. Le livre and les livres differ only in le and les, and un film and des films only in un and des. Spanish says its plural -s aloud, libros, so it leans on the article much less.",
    "breaks": [
@@ -2533,7 +2533,7 @@
    "title": "Le, la, les for a thing in general, and de after pas",
    "idea": [
     "To speak of a thing in general, French uses le, la or les where English uses nothing: j’aime le café is I like coffee, and j’aime les films is I like films. That is why aimer is nearly always followed by le, la or les.",
-    "After ne and pas, the articles un, une and des all become de, or d’ before a vowel sound: je cherche un travail, je ne cherche pas de travail. Le, la and les never change."
+    "After ne and pas, the articles un, une and des all become de, or d’ before a vowel sound: je cherche un travail, je ne cherche pas de travail. Le, la and les never change. The exception is être, to be, which comes in Lesson 3: after it un, une and des stay, as in ce n’est pas un livre, it isn't a book."
    ],
    "focus": "o",
    "examples": [
@@ -2753,7 +2753,7 @@
    },
    {
     "name": "The apostrophe",
-    "text": "Le, la, de, je and ne drop their vowel before a vowel sound, and a silent h counts as one.",
+    "text": "Le, la, de, je and ne drop their vowel before a vowel sound, and a silent h usually counts as one. Le héros is one of the words that block it.",
     "words": [
      "l’ami",
      "l’école",
