@@ -4,7 +4,7 @@
  "language": "ja",
  "name": "Japanese foundations",
  "about": "From the first sentence. The system: markers after each piece, and the verb last. Readings in romaji, kana taught two at a time.",
- "version": 5,
+ "version": 6,
  "sounds": "sounds.json",
  "lessons": [
   {

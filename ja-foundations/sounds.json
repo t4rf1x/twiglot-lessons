@@ -790,7 +790,7 @@
    "key": "beats",
    "kind": "list",
    "name": "Length",
-   "title": "Small kana, long vowels and the pause",
+   "title": "Small kana, long vowels and held consonants",
    "idea": [
     "A small ゃ, ゅ or ょ after an i-row kana melts into it: き and a small ゃ are kya, one beat.",
     "A vowel held for two beats is a different word from the short one, and so is a consonant held for a beat, which is written with a small っ. Length is as much a part of the word as a tone is in Mandarin."
@@ -870,7 +870,7 @@
      "word": "切手",
      "py": "kitte",
      "en": "stamp",
-     "note": "The small っ is a beat of silence before the next consonant: kit-te.",
+     "note": "The small っ holds the next consonant for one more beat: kit-te. Before t, k and p you hear that beat as a silence. Before s and sh the hiss itself is held: zasshi, magazine.",
      "term": "long voiceless alveolar plosive"
     }
    ],

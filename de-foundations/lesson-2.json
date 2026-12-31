@@ -152,9 +152,9 @@
   "kommen": {
    "gl": "come",
    "cue": "to come",
-   "pos": "Verb, regular",
+   "pos": "Verb, regular in the present",
    "slot": "v",
-   "note": "With aus it says where you are from: ich komme aus London.",
+   "note": "With aus it says where you are from: ich komme aus London. Its past, kam, is irregular.",
    "forms": [
     [
      "komm-e",
@@ -181,9 +181,9 @@
   "verstehen": {
    "gl": "understand",
    "cue": "to understand",
-   "pos": "Verb, regular",
+   "pos": "Verb, regular in the present",
    "slot": "v",
-   "note": "The stress is on steh, and st is said sht. A language follows with nothing in between: ich verstehe Englisch.",
+   "note": "The stress is on steh, and st is said sht. A language follows with nothing in between: ich verstehe Englisch. Its past, verstand, is irregular.",
    "forms": [
     [
      "versteh-e",
@@ -521,7 +521,7 @@
    "gl": "flat",
    "pos": "Noun, feminine",
    "slot": "o",
-   "note": "Die Wohnung, from wohnen. Every noun in -ung is feminine. The plural adds -en: die Wohnungen.",
+   "note": "Die Wohnung, from wohnen. A noun made with the ending -ung is feminine. The plural adds -en: die Wohnungen.",
    "forms": [
     [
      "Wohnung-en",
@@ -540,7 +540,7 @@
    "gl": "newspaper",
    "pos": "Noun, feminine",
    "slot": "o",
-   "note": "Die Zeitung. It ends in -ung, so it is feminine. The plural adds -en: die Zeitungen.",
+   "note": "Die Zeitung. It has the ending -ung, so it is feminine. The plural adds -en: die Zeitungen.",
    "forms": [
     [
      "Zeitung-en",
@@ -653,9 +653,9 @@
   "kennen": {
    "gl": "know",
    "cue": "to know (a person or a place)",
-   "pos": "Verb, regular",
+   "pos": "Verb, regular in the present",
    "slot": "v",
-   "note": "To know a person, a place or a thing because you have met it: ich kenne die Stadt. Knowing a fact is another verb.",
+   "note": "To know a person, a place or a thing because you have met it: ich kenne die Stadt. Knowing a fact is another verb. Its past, kannte, is irregular.",
    "forms": [
     [
      "kenn-e",
@@ -2086,12 +2086,12 @@
       "die Wohnung, die Zeitung"
      ],
      [
-      "-in",
+      "-in, for a woman",
       "feminine",
       "die Lehrerin"
      ],
      [
-      "-er, for a person",
+      "-er, for a person who does something",
       "masculine",
       "der Lehrer"
      ],
@@ -2101,7 +2101,7 @@
       "das Mädchen"
      ]
     ],
-    "note": "Most nouns give no hint. Das Zimmer ends in -er and is neuter, because a room is not a person. Das Mädchen, the girl, is neuter because of its -chen."
+    "note": "Most nouns give no hint. Das Zimmer ends in -er and is neuter, because a room is not a person. Die Mutter, the mother, is a person, but the word does not say what she does, so it is no exception. Das Benzin, gasoline, only happens to end in -in, and in der Sprung, the jump, -ung is part of the stem. Das Mädchen, the girl, is neuter because of its -chen."
    },
    "notice": "In this lesson a masculine noun always stands first, as the subject: der Mann wohnt hier. As an object its article changes, and that is lesson 4. Feminine and neuter nouns look the same in both places: ich suche das Buch, Emma kennt die Stadt.",
    "breaks": [
@@ -2310,7 +2310,7 @@
     {
      "mark": "*",
      "text": "Wir kennen ein Lehrerin.",
-     "why": "Lehrerin is feminine, like every noun in -in: eine Lehrerin."
+     "why": "Lehrerin is feminine, like every word for a woman made with -in: eine Lehrerin."
     }
    ],
    "compare": [
@@ -2567,7 +2567,7 @@
    "title": "Kein denies a noun, and nicht denies the rest",
    "idea": [
     "Not a is one word, kein. It is ein with a k in front and takes the same endings: kein Mann, keine Frau, kein Kind. Unlike ein it has a plural, keine: keine Bücher. It also denies a noun that has no article: ich suche keine Arbeit.",
-    "Nicht denies everything else: a verb, a place, or a noun with der, die or das. After a noun with der, die or das it comes last: ich kenne die Lehrerin nicht."
+    "Nicht denies everything else: a verb, a place, or a noun with der, die or das. When a noun with der, die or das is the object, nicht comes after it, at the end: ich kenne die Lehrerin nicht. Before a place it stands in front: der Mann wohnt nicht hier."
    ],
    "focus": "o",
    "examples": [
@@ -2950,7 +2950,7 @@
     "en": "the shared flat",
     "where": "spoken",
     "say": "die Wehgeh",
-    "note": "Two letters for a long word, said vay-gay. It is where most students live, so a room in one is ein WG-Zimmer."
+    "note": "Two letters for a long word, said vay-gay. It is where many students live, so a room in one is ein WG-Zimmer."
    },
    {
     "said": "die Bude",
@@ -2980,7 +2980,7 @@
     "en": "np",
     "where": "texting",
     "say": "Kein Problem.",
-    "note": "The first letters of kein Problem. Some people use it for kein Plan, no clue, so the context decides."
+    "note": "The first letters of kein Problem. It also stands for kein Plan, no idea, as in Lesson 1, so the context decides."
    }
   ]
  },
@@ -3497,7 +3497,7 @@
       "answers": [
        "eine Wohnung"
       ],
-      "why": "Nouns in -ung are feminine: eine."
+      "why": "The ending -ung makes a noun feminine: eine."
      },
      {
       "id": "zug",
@@ -3515,7 +3515,7 @@
       "answers": [
        "eine Lehrerin"
       ],
-      "why": "Nouns in -in are feminine."
+      "why": "Words for women made with -in are feminine."
      },
      {
       "id": "kennen",
@@ -3618,7 +3618,7 @@
      {
       "id": "ung",
       "type": "choose",
-      "ask": "A new noun ends in -ung. What is its gender?",
+      "ask": "A new noun is made with the ending -ung. What is its gender?",
       "options": [
        "Masculine",
        "Feminine",

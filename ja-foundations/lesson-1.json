@@ -117,7 +117,7 @@
    ],
    "pos": "Noun",
    "slot": "o",
-   "note": "A teacher. Also a title after a name, for teachers and doctors: 田中先生. Never used of yourself."
+   "note": "A teacher. Also a title after a name, for teachers and doctors: 田中先生. Never put it after your own name. 先生です is heard for I'm a teacher, and 教師, kyōshi, is the careful word for your own job."
   },
   "会社員": {
    "py": "kaishain",
@@ -170,7 +170,15 @@
    ],
    "pos": "Question word",
    "slot": "o",
-   "note": "Stands where the answer will go: 先生は誰ですか."
+   "note": "Stands where the answer will go: 先生は誰ですか. The polite form is どなた."
+  },
+  "どなた": {
+   "py": "donata",
+   "gl": "who (polite)",
+   "cue": "who (the polite word)",
+   "pos": "Question word",
+   "slot": "o",
+   "note": "The polite who, for someone who is there with you: こちらはどなたですか."
   },
   "何": {
    "py": "nan",
@@ -182,7 +190,7 @@
    ],
    "pos": "Question word",
    "slot": "o",
-   "note": "Said nan before です, and nani in most other places."
+   "note": "Said nan before です and before の, and nani in most other places."
   },
   "お名前": {
    "py": "onamae",
@@ -572,7 +580,7 @@
        "x": [
         "初めまして"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Nice to meet you."
       },
       {
@@ -582,7 +590,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "I am Emma."
       },
       {
@@ -601,7 +609,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "What is your name?"
       }
      ],
@@ -630,14 +638,14 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "I am Tanaka."
       },
       {
        "x": [
         "よろしくお願いします"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Please be good to me."
       },
       {
@@ -657,7 +665,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Are you a student, Emma?"
       }
      ],
@@ -694,7 +702,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "that's right."
       },
       {
@@ -714,7 +722,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Are you a student too, Tanaka-san?"
       }
      ],
@@ -749,7 +757,7 @@
        "v": [
         "じゃないです"
        ],
-       "end": ".",
+       "end": "。",
        "en": "I'm not a student."
       },
       {
@@ -759,7 +767,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "I'm a teacher."
       }
      ]
@@ -777,7 +785,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "A teacher?"
       },
       {
@@ -797,7 +805,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Are you Japanese, Tanaka-san?"
       }
      ]
@@ -819,7 +827,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "I'm Japanese."
       },
       {
@@ -839,7 +847,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Are you American, Emma?"
       }
      ]
@@ -861,7 +869,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "I'm American."
       },
       {
@@ -872,7 +880,7 @@
         "は"
        ],
        "o": [
-        "誰"
+        "どなた"
        ],
        "v": [
         "です"
@@ -880,9 +888,21 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Who is this?"
       }
+     ],
+     "also": [
+      [
+       "はい",
+       "アメリカ人",
+       "です",
+       "こちら",
+       "は",
+       "誰",
+       "です",
+       "か"
+      ]
      ]
     },
     {
@@ -901,7 +921,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "This is a teacher too."
       },
       {
@@ -911,7 +931,7 @@
        "v": [
         "じゃないです"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Not Japanese."
       },
       {
@@ -921,7 +941,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "American."
       }
      ]

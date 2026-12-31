@@ -117,7 +117,7 @@
    ],
    "pos": "Noun",
    "slot": "o",
-   "note": "A teacher. Also a title after a name, for teachers and doctors: 田中先生. Never used of yourself."
+   "note": "A teacher. Also a title after a name, for teachers and doctors: 田中先生. Never put it after your own name. 先生です is heard for I'm a teacher, and 教師, kyōshi, is the careful word for your own job."
   },
   "会社員": {
    "py": "kaishain",
@@ -182,7 +182,7 @@
    ],
    "pos": "Question word",
    "slot": "o",
-   "note": "Said nan before です, and nani in most other places."
+   "note": "Said nan before です and before の, as in 何の本, and nani in most other places."
   },
   "お名前": {
    "py": "onamae",
@@ -837,7 +837,7 @@
        "x": [
         "すみません"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Excuse me."
       },
       {
@@ -859,7 +859,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Is this your key, Tanaka-san?"
       }
      ]
@@ -885,7 +885,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "What kind of key is that?"
       }
      ],
@@ -911,7 +911,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "It's a car key."
       }
      ]
@@ -927,7 +927,7 @@
        "v": [
         "じゃないです"
        ],
-       "end": ".",
+       "end": "。",
        "en": "It's not mine."
       },
       {
@@ -945,7 +945,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "My car is that one over there."
       },
       {
@@ -963,7 +963,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "My key is this."
       }
      ]
@@ -983,7 +983,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Whose key is it?"
       },
       {
@@ -997,7 +997,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Is it the teacher's?"
       }
      ]
@@ -1020,7 +1020,7 @@
        "v": [
         "じゃないです"
        ],
-       "end": ".",
+       "end": "。",
        "en": "it's not the teacher's."
       },
       {
@@ -1040,7 +1040,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "That is my friend's key."
       }
      ]
@@ -1067,7 +1067,7 @@
        "q": [
         "か"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Who is your friend?"
       }
      ]
@@ -1084,7 +1084,7 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "A friend from university."
       },
       {
@@ -1096,14 +1096,14 @@
        "v": [
         "です"
        ],
-       "end": ".",
+       "end": "。",
        "en": "An English teacher."
       },
       {
        "x": [
         "ありがとうございます"
        ],
-       "end": ".",
+       "end": "。",
        "en": "Thank you."
       }
      ]
@@ -1328,7 +1328,7 @@
     {
      "mark": "*",
      "text": "私名前はエマです。",
-     "why": "Two nouns need の between them: 私の名前."
+     "why": "An owner needs の before the thing: 私の名前."
     },
     {
      "mark": "?",
@@ -1519,7 +1519,7 @@
    "title": "の also says what kind, and it chains",
    "idea": [
     "The word before の need not be an owner. It can say what kind of thing the noun is: 日本語の本 is a Japanese book, 大学の先生 a university teacher, 車の会社 a car company.",
-    "の can follow の. Each one ties everything before it to the next noun, and the last noun is the thing itself: 私の友達の車 is a car. 何の asks what kind."
+    "の can follow の. Each one ties everything before it to the next noun, and the last noun is the thing itself: 私の友達の車 is a car. 何の asks what kind. Some pieces join with no の, but they make a single word that you learn whole, as in 日本語 and 会社員."
    ],
    "focus": "o",
    "examples": [
@@ -1659,7 +1659,7 @@
     {
      "mark": "*",
      "text": "これは日本語本です。",
-     "why": "Two nouns need の between them: 日本語の本."
+     "why": "日本語 says what kind of book it is, so it needs の: 日本語の本."
     },
     {
      "mark": "?",
@@ -2052,7 +2052,7 @@
     {
      "text": "これは日本語本です。",
      "ok": false,
-     "why": "Two nouns need の: 日本語の本."
+     "why": "The kind needs の before the thing: 日本語の本."
     }
    ]
   },
@@ -5391,7 +5391,7 @@
     "plain": "これは何ですか。",
     "en": "What's this?",
     "where": "spoken",
-    "note": "Without です after it, 何 is said nani."
+    "note": "With no です or の after it, 何 is said nani."
    },
    {
     "said": "俺の",

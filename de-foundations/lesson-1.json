@@ -152,9 +152,9 @@
   "kommen": {
    "gl": "come",
    "cue": "to come",
-   "pos": "Verb, regular",
+   "pos": "Verb, regular in the present",
    "slot": "v",
-   "note": "With aus it says where you are from: ich komme aus London.",
+   "note": "With aus it says where you are from: ich komme aus London. Its past, kam, is irregular.",
    "forms": [
     [
      "komm-e",
@@ -181,9 +181,9 @@
   "verstehen": {
    "gl": "understand",
    "cue": "to understand",
-   "pos": "Verb, regular",
+   "pos": "Verb, regular in the present",
    "slot": "v",
-   "note": "The stress is on steh, and st is said sht. A language follows with nothing in between: ich verstehe Englisch.",
+   "note": "The stress is on steh, and st is said sht. A language follows with nothing in between: ich verstehe Englisch. Its past, verstand, is irregular.",
    "forms": [
     [
      "versteh-e",
@@ -2464,7 +2464,7 @@
     "en": "no idea",
     "where": "texting",
     "say": "Kein Plan.",
-    "note": "Short for kein Plan, no plan, which is how speech says I have no idea."
+    "note": "Short for kein Plan, no plan, which is how speech says I have no idea. It also stands for kein Problem, no problem, so the context decides."
    },
    {
     "said": "lg",

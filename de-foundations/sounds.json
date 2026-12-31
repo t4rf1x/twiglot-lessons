@@ -13,7 +13,7 @@
    "name": "Vowels",
    "title": "Long and short vowels",
    "idea": [
-    "Every vowel letter has a long sound and a short one. The spelling tells which: a vowel is long before one consonant, when doubled, or before h (Tag, Boot, Lehrer), and short before two consonants (Mann, Mitte).",
+    "Every vowel letter has a long sound and a short one. The spelling usually tells which: a vowel is usually long before one consonant, when doubled, or before h (Tag, Boot, Lehrer), and usually short before two consonants (Mann, Mitte). Some words go their own way: the u of Buch is long, and the a of das is short.",
     "Across the chart is where the tongue is; down it is how open the mouth is. The second column is the new one: front vowels with rounded lips."
    ],
    "cols": [
@@ -682,7 +682,7 @@
    "name": "Stress",
    "title": "Where the stress falls",
    "idea": [
-    "A German word is stressed on its first syllable unless it begins with one of a few weak prefixes (be-, ge-, er-, ver-, ent-, zer-), which are never stressed. Words taken from other languages keep their own stress."
+    "A German word is usually stressed on its first syllable. The main exception is a word that begins with one of a few weak prefixes (be-, ge-, er-, ver-, ent-, zer-), which are never stressed. A few other verbs leave their first piece weak too: wiederholen, to repeat, is stressed on hol. Words taken from other languages keep their own stress."
    ],
    "lead": "sp",
    "items": [
